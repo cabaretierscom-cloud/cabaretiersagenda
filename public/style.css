@@ -337,7 +337,7 @@ h1, h2, h3 { text-wrap: balance; margin: 0; }
 .poster-foto { --naad: 50%; width: 240px; height: 430px; display: flex; flex-direction: column; padding: 0; border-radius: 18px; }
 /* Losse kaartjes met wat ruimte ertussen; de eerste begint op de lijn van de koppen. */
 .strip:has(.artist-card),
-.strip:has(.poster-foto) { --rand: max(16px, calc((100vw - var(--wrap)) / 2 + 16px)); gap: 14px; padding-inline: var(--rand); scroll-padding-inline: var(--rand); }
+.strip:has(.poster-foto) { --rand: max(16px, calc((var(--vb, 100vw) - var(--wrap)) / 2 + 16px)); gap: 14px; padding-inline: var(--rand); scroll-padding-inline: var(--rand); }
 /* De stippen en de scheurlijn horen bij het kleurvlak: dat groeit mee als de tekst langer is (de foto wordt
    dan iets lager), en de knipgaten blijven op de naad. */
 .poster-foto::before { display: none; }
@@ -1386,7 +1386,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
    zijn verborgen tot je met de muis over de rij gaat; dan schuiven ze in beeld. Zoals een schap waar je pas
    meer van ziet als je ernaar kijkt. Twee vlakken in de achtergrondkleur dekken de zijkanten af. */
 @media (hover: hover) and (pointer: fine) {
-  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto)) { --rand: max(16px, calc((100vw - var(--wrap)) / 2 + 16px)); }
+  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto)) { --rand: max(16px, calc((var(--vb, 100vw) - var(--wrap)) / 2 + 16px)); }
   .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::before,
   .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::after {
     content: ""; position: absolute; top: 0; bottom: 0; width: calc(var(--rand) - 2px); z-index: 3; pointer-events: none;
@@ -1858,3 +1858,12 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .zaal-socials svg { width: 18px; height: 18px; }
 .artiest-links { margin-top: 16px; }
 .artiest-kop .zaal-aantal + .zaal-feiten { margin-top: 14px; }
+
+/* Op de computer is alles op 90% (verzoek van de eigenaar, november 2026: alles was zo groot), zoals zoomen in de
+   browser. Telefoons en tablets houden 100%. --vb is de breedte van het scherm in CSS-pixels van de pagina: 100vw
+   wordt onder zoom niet mee verkleind, dus delen door de zoom (voor de affichewanden tot de rand van het scherm).
+   De inhoud blijft even breed op het scherm (1240 px), dus --wrap 1380 (1240 / 0,9). */
+@media (min-width: 1024px) {
+  html { zoom: .9; }
+  :root { --vb: calc(100vw / .9); --wrap: 1380px; }
+}
