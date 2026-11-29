@@ -1,4 +1,14 @@
 {
+  "acropolis-megen": {
+    "lat": 51.82285,
+    "lon": 5.56584,
+    "osm": "https://www.openstreetmap.org/node/2925353109",
+    "bus": {
+      "naam": "Willem Kippstraat",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
   "afas-theater-leusden": {
     "lat": 52.14193,
     "lon": 5.42111,
@@ -78,6 +88,38 @@
         "garage": true
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "amphion": {
+    "lat": 51.96874,
+    "lon": 6.28804,
+    "osm": "https://www.openstreetmap.org/way/384963167",
+    "trein": {
+      "naam": "Doetinchem",
+      "m": 1250
+    },
+    "bus": {
+      "naam": "Centrum",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Mediamarkt",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Nieuweweg",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Catharina Parkeergarage",
+        "m": 200,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "arenberg": {
@@ -1207,6 +1249,37 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "cinema-gouda": {
+    "lat": 52.01816,
+    "lon": 4.70575,
+    "osm": "https://www.openstreetmap.org/node/4612300666",
+    "trein": {
+      "naam": "Gouda",
+      "m": 100
+    },
+    "bus": {
+      "naam": "Station",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "NS Station Gouda, Stationsplein",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Tunnelhof",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "van Limburg Stirumstraat",
+        "m": 400,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cinema-walburg-hamont-achel": {
     "lat": 51.25178,
     "lon": 5.54749,
@@ -1364,6 +1437,37 @@
       {
         "naam": "Zilverpand",
         "m": 250,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "concertzaal-tilburg": {
+    "lat": 51.55443,
+    "lon": 5.08243,
+    "osm": "https://www.openstreetmap.org/node/4723679183",
+    "trein": {
+      "naam": "Tilburg",
+      "m": 700
+    },
+    "bus": {
+      "naam": "Schouwburgring",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Louis Bouwmeesterplein",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Parkeergarage Schouwburg",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Parkeergarage Koningsplein",
+        "m": 350,
         "garage": true
       }
     ],
@@ -1632,6 +1736,32 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cultuurcentrum-van-beresteyn-veendam": {
+    "lat": 53.1076,
+    "lon": 6.87602,
+    "osm": "https://www.openstreetmap.org/node/2844273459",
+    "trein": {
+      "naam": "Veendam",
+      "m": 700
+    },
+    "bus": {
+      "naam": "Hertenkampstraat",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Kerkplein",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Julianapark",
+        "m": 400,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cultuurhuis-merelbeke": {
     "lat": 50.99316,
     "lon": 3.74801,
@@ -1692,6 +1822,37 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "cultuurhuys-de-kroon-waddinxveen": {
+    "lat": 52.04181,
+    "lon": 4.65158,
+    "osm": "https://www.openstreetmap.org/node/3791759438",
+    "trein": {
+      "naam": "Waddinxveen",
+      "m": 250
+    },
+    "bus": {
+      "naam": "Winkelcentrum Gouweplein",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Oude Dreef",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Beukenhof",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Passage",
+        "m": 400,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "cultuurpodium-in-de-lugt-rotterdam": {
@@ -1831,6 +1992,76 @@
     "osm": "https://www.openstreetmap.org/node/6447809448",
     "opgehaald": "2026-11-29"
   },
+  "de-doelen-rotterdam": {
+    "lat": 51.92175,
+    "lon": 4.47319,
+    "osm": "https://www.openstreetmap.org/node/2610262413",
+    "trein": {
+      "naam": "Rotterdam Centraal",
+      "m": 450
+    },
+    "metro": {
+      "naam": "Rotterdam Centraal",
+      "m": 350
+    },
+    "tram": {
+      "naam": "Kruisplein",
+      "m": 150
+    },
+    "bus": {
+      "naam": "Rotterdam Centraal",
+      "m": 400
+    },
+    "parkeren": [
+      {
+        "naam": "Central Plaza Parking",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Stadsgarage Schouwburgplein 1",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Q-Park Weena",
+        "m": 100,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-drom-enkhuizen": {
+    "lat": 52.70079,
+    "lon": 5.293,
+    "osm": "https://www.openstreetmap.org/node/2808870045",
+    "trein": {
+      "naam": "Enkhuizen",
+      "m": 350
+    },
+    "bus": {
+      "naam": "Station",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "Boschplein",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Dirck Chinapein",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Station",
+        "m": 550,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "de-eendracht-gemert": {
     "lat": 51.55781,
     "lon": 5.69215,
@@ -1967,6 +2198,33 @@
       {
         "naam": "Irenegarage",
         "m": 300,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-kom-nieuwegein": {
+    "lat": 52.02731,
+    "lon": 5.08499,
+    "osm": "https://www.openstreetmap.org/node/3004024699",
+    "bus": {
+      "naam": "Stadshuis",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Het theater P6",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "Stadshuis P4/P5",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "Stadshuis",
+        "m": 100,
         "garage": true
       }
     ],
@@ -2159,6 +2417,37 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "de-nieuwe-vorst-tilburg": {
+    "lat": 51.55704,
+    "lon": 5.08653,
+    "osm": "https://www.openstreetmap.org/node/2849384452",
+    "trein": {
+      "naam": "Tilburg",
+      "m": 450
+    },
+    "bus": {
+      "naam": "Heuvelring",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Pieter Vreedeplein",
+        "m": 200,
+        "garage": true
+      },
+      {
+        "naam": "Parkeergarage Emmapassage",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "Parkeergarage Koningsplein",
+        "m": 350,
+        "garage": true
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "de-nobelaer-etten-leur": {
@@ -2793,6 +3082,47 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "dok6-panningen": {
+    "lat": 51.32837,
+    "lon": 5.98068,
+    "osm": "https://www.openstreetmap.org/node/320951465",
+    "bus": {
+      "naam": "Centrum",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Raadhuisplein",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Pastoor Huijbenplein",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "2h",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "dorpstheater-town-wijdewormer": {
+    "lat": 52.50792,
+    "lon": 4.91587,
+    "osm": "https://www.openstreetmap.org/node/11962268568",
+    "trein": {
+      "naam": "Purmerend Weidevenne",
+      "m": 1800
+    },
+    "bus": {
+      "naam": "Neckerbrug",
+      "m": 250
+    },
+    "opgehaald": "2026-11-29"
+  },
   "dru-industriepark-ulft": {
     "lat": 51.89518,
     "lon": 6.38374,
@@ -2847,6 +3177,37 @@
       {
         "naam": "P+R Bodegraven",
         "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "fidei-et-arti-oudenbosch": {
+    "lat": 51.58944,
+    "lon": 4.52822,
+    "osm": "https://www.openstreetmap.org/node/2762677146",
+    "trein": {
+      "naam": "Oudenbosch",
+      "m": 400
+    },
+    "bus": {
+      "naam": "Pastoor Hellemonsstraat",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Wagenhoekse parking",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Gonzagaplein",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Kade",
+        "m": 300,
         "garage": false
       }
     ],
@@ -3325,6 +3686,38 @@
       }
     ],
     "rolstoel": "no",
+    "opgehaald": "2026-11-29"
+  },
+  "het-klooster-woerden": {
+    "lat": 52.08473,
+    "lon": 4.8864,
+    "osm": "https://www.openstreetmap.org/node/2851437660",
+    "trein": {
+      "naam": "Woerden",
+      "m": 400
+    },
+    "bus": {
+      "naam": "Rijnstraat",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Castellum",
+        "m": 350,
+        "garage": true
+      },
+      {
+        "naam": "Warmoeshof",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Park & Ride Station Woerden",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "rolstoel": "limited",
     "opgehaald": "2026-11-29"
   },
   "het-nationale-theater-den-haag": {
@@ -4066,6 +4459,37 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "musiater-zevenaar": {
+    "lat": 51.92443,
+    "lon": 6.07574,
+    "osm": "https://www.openstreetmap.org/node/12735470643",
+    "trein": {
+      "naam": "Zevenaar",
+      "m": 300
+    },
+    "bus": {
+      "naam": "Station",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Melangeurplein",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Andreaskerk",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Kiss & Ride",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "musis-arnhem": {
     "lat": 51.9827,
     "lon": 5.9138,
@@ -4551,6 +4975,37 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "posthuis-theater-heerenveen": {
+    "lat": 52.96032,
+    "lon": 5.92046,
+    "osm": "https://www.openstreetmap.org/node/1982861129",
+    "trein": {
+      "naam": "Heerenveen",
+      "m": 350
+    },
+    "bus": {
+      "naam": "Gemeentehuis",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Geerts Willigen",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "Nieuwe Baptistengemeente",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Ernst van Harenplein",
+        "m": 400,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "posttheater-arnhem": {
     "lat": 51.98605,
     "lon": 5.92062,
@@ -4709,6 +5164,38 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "schiller-theater-utrecht": {
+    "lat": 52.09244,
+    "lon": 5.12078,
+    "osm": "https://www.openstreetmap.org/node/874315916",
+    "trein": {
+      "naam": "Utrecht Centraal",
+      "m": 800
+    },
+    "bus": {
+      "naam": "Janskerkhof",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Q-Park La Vie",
+        "m": 450,
+        "garage": true
+      },
+      {
+        "naam": "Hoog Catharijne P6",
+        "m": 450,
+        "garage": true
+      },
+      {
+        "naam": "Hoog Catharijne P5",
+        "m": 550,
+        "garage": true
+      }
+    ],
+    "rolstoel": "no",
     "opgehaald": "2026-11-29"
   },
   "schouwburg-amstelveen": {
@@ -5065,6 +5552,17 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "spectrum-podium-schijndel": {
+    "lat": 51.62206,
+    "lon": 5.43758,
+    "osm": "https://www.openstreetmap.org/node/2794155482",
+    "bus": {
+      "naam": "Kluisstraat",
+      "m": 250
+    },
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "spiegeltent-stabroek": {
     "lat": 51.3347,
     "lon": 4.36933,
@@ -5082,6 +5580,23 @@
       {
         "naam": "Bib Stabroek",
         "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "splotsz-roelofarendsveen": {
+    "lat": 52.20486,
+    "lon": 4.63377,
+    "osm": "https://www.openstreetmap.org/node/2844235921",
+    "bus": {
+      "naam": "Stationsstraat",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Noordhoek",
+        "m": 250,
         "garage": false
       }
     ],
@@ -5145,6 +5660,60 @@
         "naam": "P+R terrein Eerste Oude Heselaan",
         "m": 500,
         "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "stadsschouwburg-utrecht": {
+    "lat": 52.09339,
+    "lon": 5.1275,
+    "osm": "https://www.openstreetmap.org/node/5542022421",
+    "trein": {
+      "naam": "Utrecht Maliebaan",
+      "m": 650
+    },
+    "bus": {
+      "naam": "Stadsschouwburg",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Kruisstraat",
+        "m": 150,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "stadstheater-zoetermeer": {
+    "lat": 52.06233,
+    "lon": 4.49374,
+    "osm": "https://www.openstreetmap.org/node/509692003",
+    "trein": {
+      "naam": "Zoetermeer Oost",
+      "m": 1800
+    },
+    "bus": {
+      "naam": "Theaterplein",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Stadshart P9 Duitslandlaan",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "Cadenza/Hoogvliet",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Stadshart P4 Luxemburglaan",
+        "m": 150,
+        "garage": true
       }
     ],
     "rolstoel": "yes",
@@ -5972,6 +6541,37 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "theater-de-stoep": {
+    "lat": 51.85149,
+    "lon": 4.33064,
+    "osm": "https://www.openstreetmap.org/node/4001505507",
+    "metro": {
+      "naam": "Spijkenisse Centrum",
+      "m": 600
+    },
+    "bus": {
+      "naam": "Dr.J.M. Den Uyllaan",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Damstraat",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Theatergarage",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Parkeergarage Kolkplein",
+        "m": 150,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "theater-de-stoomfabriek-dalfsen": {
     "lat": 52.50205,
     "lon": 6.25786,
@@ -6250,6 +6850,20 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "theater-het-punt-vroomshoop": {
+    "lat": 52.4583,
+    "lon": 6.56851,
+    "osm": "https://www.openstreetmap.org/node/3304394158",
+    "trein": {
+      "naam": "Vroomshoop",
+      "m": 150
+    },
+    "bus": {
+      "naam": "Beatrixstraat",
+      "m": 350
+    },
+    "opgehaald": "2026-11-29"
+  },
   "theater-het-speelhuis": {
     "lat": 51.47889,
     "lon": 5.64887,
@@ -6277,6 +6891,23 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "theater-het-trefpunt-warmond": {
+    "lat": 52.19734,
+    "lon": 4.5037,
+    "osm": "https://www.openstreetmap.org/node/2887397066",
+    "bus": {
+      "naam": "De Baan",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Gemeentehaven",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "theater-hofpoort-coevorden": {
     "lat": 52.6616,
     "lon": 6.74113,
@@ -6302,6 +6933,33 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "theater-junushoff-wageningen": {
+    "lat": 51.96678,
+    "lon": 5.66145,
+    "osm": "https://www.openstreetmap.org/node/3013387277",
+    "bus": {
+      "naam": "Lawickse Allee",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "Beuningplein",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Duivendaal",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Straelenstoren oost",
+        "m": 150,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "theater-kaleidoskoop-nieuwkoop": {
@@ -6568,6 +7226,20 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "theater-t-mozaiek-wijchen": {
+    "lat": 51.80283,
+    "lon": 5.73656,
+    "osm": "https://www.openstreetmap.org/node/5124112629",
+    "trein": {
+      "naam": "Wijchen",
+      "m": 1050
+    },
+    "bus": {
+      "naam": "Mozaïek",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "theater-t-spieker-eibergen": {
     "lat": 52.10074,
     "lon": 6.64287,
@@ -6733,6 +7405,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "theaterkerk-wadway": {
+    "lat": 52.69223,
+    "lon": 4.98106,
+    "osm": "https://www.openstreetmap.org/way/277668032",
+    "bus": {
+      "naam": "Wadway",
+      "m": 150
+    },
+    "opgehaald": "2026-11-29"
+  },
   "theaterzaal-gemeentepunt-anzegem": {
     "lat": 50.84386,
     "lon": 3.42845,
@@ -6756,6 +7438,37 @@
         "naam": "Parking C",
         "m": 200,
         "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "usva-groningen": {
+    "lat": 53.21544,
+    "lon": 6.56208,
+    "osm": "https://www.openstreetmap.org/node/2752212429",
+    "trein": {
+      "naam": "Groningen",
+      "m": 550
+    },
+    "bus": {
+      "naam": "Emmaplein",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Bios",
+        "m": 300,
+        "garage": true
+      },
+      {
+        "naam": "Q-Park Westerhaven",
+        "m": 350,
+        "garage": true
+      },
+      {
+        "naam": "Museum Centrum",
+        "m": 400,
+        "garage": true
       }
     ],
     "opgehaald": "2026-11-29"
@@ -6947,6 +7660,37 @@
       "naam": "Dilbeek Mollekens",
       "m": 200
     },
+    "opgehaald": "2026-11-29"
+  },
+  "zaantheater": {
+    "lat": 52.43827,
+    "lon": 4.82494,
+    "osm": "https://www.openstreetmap.org/way/46485596",
+    "trein": {
+      "naam": "Zaandam",
+      "m": 750
+    },
+    "bus": {
+      "naam": "Gedempte Gracht",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Zaantheater",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "De Burcht",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Parkeerplaats / Markt ( Donderdag, Zaterdag )",
+        "m": 350,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "zuiderpershuis-antwerpen": {
