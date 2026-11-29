@@ -962,7 +962,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   <div class="buurt-js buurt-veld" hidden>
     ${ICON_ZOEK}
     <label class="buurt-plaats"><span class="visually-hidden">Plaats of postcode</span><input type="search" list="buurt-plaatsen" placeholder="Plaats of postcode" autocomplete="off" enterkeyhint="search"></label>
-    <datalist id="buurt-plaatsen">${plaatsLijst.map(([p]) => `<option value="${esc(p)}">`).join("")}</datalist>
+    <datalist id="buurt-plaatsen">${(() => { const n = new Map(); for (const g of up) { const pl = T.get(g.theater).plaats; n.set(pl, (n.get(pl) || 0) + 1); } return plaatsLijst.map(([p]) => `<option value="${esc(p)}" data-n="${n.get(p) || 0}">`).join(""); })()}</datalist>
   </div>
   <div class="buurt-js buurt-knoppen" hidden>
     <button type="button" class="buurt-locatie" aria-pressed="false">${ICON.pin}Mijn locatie</button>

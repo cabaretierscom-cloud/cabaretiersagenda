@@ -568,7 +568,44 @@
     locKnop.addEventListener("click", vraagLocatie);
     // Geen nieuwe zoekopdracht als het veld nog toont wat we net kozen (een change bij het verlaten van het veld).
     invoer.addEventListener("change", () => { if (invoer.value.trim() !== naam) kiesPlaats(invoer.value); });
-    invoer.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); kiesPlaats(invoer.value); } });
+    // Eigen keuzelijst met plaatsen in de huisstijl, in plaats van de lijst van de browser (datalist), die niet op te
+    // maken is (verzoek van de eigenaar, november 2026). Pijltjes en Enter kiezen, Escape sluit, een klik kiest.
+    // Plaatsen met de meeste voorstellingen eerst, zodat "ams" Amsterdam bovenaan zet.
+    const plaatsNamen = [...buurt.querySelectorAll("#buurt-plaatsen option")].sort((x, y) => (+y.dataset.n || 0) - (+x.dataset.n || 0)).map((o) => o.value);
+    invoer.removeAttribute("list");
+    const sugLijst = document.createElement("ul");
+    sugLijst.className = "buurt-suggesties"; sugLijst.id = "buurt-suggesties"; sugLijst.setAttribute("role", "listbox"); sugLijst.hidden = true;
+    invoer.parentElement.after(sugLijst);
+    invoer.setAttribute("role", "combobox"); invoer.setAttribute("aria-controls", sugLijst.id); invoer.setAttribute("aria-expanded", "false"); invoer.setAttribute("aria-autocomplete", "list");
+    const zonderTeken = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    let gekozen = -1;
+    const sluitLijst = () => { sugLijst.hidden = true; gekozen = -1; invoer.setAttribute("aria-expanded", "false"); invoer.removeAttribute("aria-activedescendant"); };
+    const markeerKeuze = () => {
+      [...sugLijst.children].forEach((li, i) => li.setAttribute("aria-selected", i === gekozen ? "true" : "false"));
+      if (gekozen >= 0) { invoer.setAttribute("aria-activedescendant", sugLijst.children[gekozen].id); sugLijst.children[gekozen].scrollIntoView({ block: "nearest" }); }
+    };
+    const toonLijst = () => {
+      const q = zonderTeken(invoer.value.trim());
+      if (!q || /^\d/.test(q)) { sluitLijst(); return; }
+      const begin = [], midden = [];
+      for (const p of plaatsNamen) { const z = zonderTeken(p); if (z.startsWith(q)) begin.push(p); else if (z.includes(q)) midden.push(p); }
+      const vondst = [...begin, ...midden].slice(0, 8);
+      if (!vondst.length || (vondst.length === 1 && zonderTeken(vondst[0]) === q)) { sluitLijst(); return; }
+      sugLijst.innerHTML = vondst.map((p, i) => `<li role="option" id="buurt-optie-${i}" aria-selected="false">${p.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`)}</li>`).join("");
+      gekozen = -1; sugLijst.hidden = false; invoer.setAttribute("aria-expanded", "true");
+    };
+    const kies = (p) => { invoer.value = p; sluitLijst(); kiesPlaats(p); };
+    invoer.addEventListener("input", toonLijst);
+    invoer.addEventListener("blur", () => setTimeout(sluitLijst, 120));
+    sugLijst.addEventListener("mousedown", (e) => e.preventDefault()); // het veld houdt de focus
+    sugLijst.addEventListener("click", (e) => { const li = e.target.closest("li"); if (li) kies(li.textContent); });
+    invoer.addEventListener("keydown", (e) => {
+      const n = sugLijst.hidden ? 0 : sugLijst.children.length;
+      if (e.key === "ArrowDown" && n) { e.preventDefault(); gekozen = (gekozen + 1) % n; markeerKeuze(); }
+      else if (e.key === "ArrowUp" && n) { e.preventDefault(); gekozen = (gekozen - 1 + n) % n; markeerKeuze(); }
+      else if (e.key === "Escape" && n) { e.preventDefault(); sluitLijst(); }
+      else if (e.key === "Enter") { e.preventDefault(); if (n && gekozen >= 0) kies(sugLijst.children[gekozen].textContent); else { sluitLijst(); kiesPlaats(invoer.value); } }
+    });
     buurt.querySelector(".buurt-straal").addEventListener("click", (e) => { const b = e.target.closest("button[data-km]"); if (b) { km = +b.dataset.km; zetKnoppen(); zoek(); } });
     uitverkocht.addEventListener("change", zoek);
     maandVeld?.addEventListener("change", zoek);

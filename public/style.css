@@ -1581,6 +1581,20 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .buurt-ander { border: 0; padding: 0; background: none; color: var(--ink); font: inherit; text-decoration: underline; cursor: pointer; }
 .buurt-veld[hidden], .buurt-js[hidden] { display: none; }
 .buurt-veld .buurt-plaats { display: block; max-width: none; }
+/* Keuzelijst met plaatsen onder het veld, zoals de uitklapvakken van genre en maand (verzoek van de eigenaar,
+   november 2026; de lijst van de browser zelf was niet op te maken). */
+.buurt-suggesties {
+  position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; right: 0; margin: 0; list-style: none; max-height: 340px; overflow-y: auto;
+  background: var(--paper); border: 1.5px solid var(--ink); border-radius: 12px; padding: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+}
+.buurt-suggesties[hidden] { display: none; }
+.buurt-suggesties li { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; cursor: pointer; color: var(--ink); font: 500 var(--step-0) var(--font-body); }
+.buurt-suggesties li:hover, .buurt-suggesties li[aria-selected="true"] { background: var(--wash, rgba(0, 0, 0, .05)); }
+.buurt-suggesties li[aria-selected="true"] { box-shadow: inset 0 0 0 1.5px var(--ink); }
+/* Geen kruisje of pijltje van de browser in het veld. */
+.buurt-veld input::-webkit-calendar-picker-indicator { display: none !important; }
+.buurt-veld input::-webkit-search-cancel-button { filter: grayscale(1) brightness(0); }
+:root[data-theme="dark"] .buurt-veld input::-webkit-search-cancel-button { filter: grayscale(1) brightness(0) invert(1); }
 .buurt-kop .buurt-straal button { min-height: 40px; padding: 0 13px; border: 0; border-radius: 0; background: var(--paper); color: var(--ink); font-size: .95rem; white-space: nowrap; }
 .buurt-kop .buurt-straal button + button { border-left: 1.5px solid var(--ink); }
 .buurt-kop .buurt-straal button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
