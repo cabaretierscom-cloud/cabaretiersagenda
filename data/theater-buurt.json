@@ -119,6 +119,37 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "arjaan-theater-geraardsbergen": {
+    "lat": 50.7767,
+    "lon": 3.88645,
+    "osm": "https://www.openstreetmap.org/way/901088418",
+    "trein": {
+      "naam": "Geraardsbergen",
+      "m": 1250
+    },
+    "bus": {
+      "naam": "Geraardsbergen Denderland",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Arjaan",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Boelarestraat",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Abdijstraat",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "artishock-soest": {
     "lat": 52.18068,
     "lon": 5.30412,
@@ -480,6 +511,23 @@
         "naam": "Parking Centrum",
         "m": 300,
         "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-de-borre-bierbeek": {
+    "lat": 50.82739,
+    "lon": 4.75346,
+    "osm": "https://www.openstreetmap.org/relation/15523199",
+    "bus": {
+      "naam": "Bierbeek De Borre",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "De Borre",
+        "m": 100,
+        "garage": false
       }
     ],
     "opgehaald": "2026-11-29"
@@ -986,6 +1034,28 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "cc-muze-heusden-zolder": {
+    "lat": 51.03953,
+    "lon": 5.32974,
+    "osm": "https://www.openstreetmap.org/way/626849125",
+    "bus": {
+      "naam": "Zolder Muze",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Schachtplein",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Brancardiershof",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cc-nova-nazareth": {
     "lat": 50.95745,
     "lon": 3.64152,
@@ -1043,6 +1113,23 @@
       "naam": "Knokke Scharpoord",
       "m": 150
     },
+    "opgehaald": "2026-11-29"
+  },
+  "centrum-ysara-nieuwpoort": {
+    "lat": 51.12931,
+    "lon": 2.75146,
+    "osm": "https://www.openstreetmap.org/node/2921862776",
+    "bus": {
+      "naam": "Nieuwpoort Langestraat",
+      "m": 350
+    },
+    "parkeren": [
+      {
+        "naam": "Vismijn",
+        "m": 550,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "chasse": {
@@ -1206,6 +1293,37 @@
       "naam": "Van Limburg Stirumstraat",
       "m": 100
     },
+    "opgehaald": "2026-11-29"
+  },
+  "concertgebouw-brugge": {
+    "lat": 51.20386,
+    "lon": 3.2184,
+    "osm": "https://www.openstreetmap.org/way/92039703",
+    "trein": {
+      "naam": "Brugge",
+      "m": 750
+    },
+    "bus": {
+      "naam": "Brugge 't Zand",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Centrum Zand",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "Parking Centrum Zand",
+        "m": 150,
+        "garage": true
+      },
+      {
+        "naam": "Zilverpand",
+        "m": 250,
+        "garage": true
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "cool-kunst-en-cultuur-heerhugowaard": {
@@ -1466,6 +1584,23 @@
       {
         "naam": "Parking Lt. Emmerechtsplein",
         "m": 400,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cultuurhuis-merelbeke": {
+    "lat": 50.99316,
+    "lon": 3.74801,
+    "osm": "https://www.openstreetmap.org/way/1270589944",
+    "bus": {
+      "naam": "Merelbeke Kerk",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Conversatieparking",
+        "m": 250,
         "garage": false
       }
     ],
@@ -2462,6 +2597,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "den-hoogen-pad-maldegem": {
+    "lat": 51.20331,
+    "lon": 3.48307,
+    "osm": "https://www.openstreetmap.org/way/165582624",
+    "bus": {
+      "naam": "Adegem Cultureel Centrum",
+      "m": 150
+    },
+    "opgehaald": "2026-11-29"
+  },
   "den-ichter-oudsbergen": {
     "lat": 51.09592,
     "lon": 5.52086,
@@ -2701,6 +2846,16 @@
     "osm": "https://www.openstreetmap.org/way/199790177",
     "bus": {
       "naam": "Scheldewindeke Sportstraat",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "gc-de-kroon-bocholt": {
+    "lat": 51.17375,
+    "lon": 5.57922,
+    "osm": "https://www.openstreetmap.org/way/264346729",
+    "bus": {
+      "naam": "Bocholt Gemeentehuis",
       "m": 50
     },
     "opgehaald": "2026-11-29"
@@ -6342,6 +6497,23 @@
       "naam": "Anzegem Administratief Centrum",
       "m": 100
     },
+    "opgehaald": "2026-11-29"
+  },
+  "trixxo": {
+    "lat": 50.93366,
+    "lon": 5.36482,
+    "osm": "https://www.openstreetmap.org/way/43653492",
+    "bus": {
+      "naam": "Hasselt Park H",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Parking C",
+        "m": 200,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "veluvine-nunspeet": {
