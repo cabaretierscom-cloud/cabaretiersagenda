@@ -3193,6 +3193,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div></div>
       <div class="wrap detail-body zaal-lijst">
         ${adresBlok(t)}
+        ${list.length ? `<h2 class="sub-head speellijst-kop">Programma ${[...new Set([list[0].datum.slice(0, 4), list.at(-1).datum.slice(0, 4)])].join("-")}</h2>` : ""}
         ${list.length > 12 ? filters(list, { maand: true, icoon: true, voorbeeld: "Zoek een artiest of voorstelling" }) : ""}
         <div id="gigs">${monthGroups(list, { showVenue: false })}</div>
         ${list.length > 12 ? leegBlok : ""}
