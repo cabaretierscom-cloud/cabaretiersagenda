@@ -1791,14 +1791,12 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 
 /* Zaalfoto groter (verzoek van de eigenaar, november 2026): breder op de computer, op de telefoon de volle breedte. */
 .zaal-kop .theater-foto { width: var(--zaal-foto-b); }
-:root { --zaal-foto-b: clamp(280px, 38vw, 520px); }
-/* Op de computer zo hoog als de tekst ernaast: de bovenkant bij de naam, de onderkant bij de laatste regel tekst
-   (verzoek van de eigenaar, november 2026). De foto vult dat vak, bijgesneden. */
+:root { --zaal-foto-b: clamp(260px, 32vw, 420px); }
+/* Voorstel: op de computer een vaste verhouding van 4:3 (niet meer uitgerekt), de bovenkant bij de naam. */
 @media (min-width: 641px) {
-  .zaal-kop .hero-met-foto:has(.theater-foto) { align-items: stretch; }
+  .zaal-kop .hero-met-foto:has(.theater-foto) { align-items: start; }
   .zaal-kop .hero-met-foto:has(.theater-foto) h1 { margin-top: 0; }
-  .zaal-kop .theater-foto { position: relative; min-height: 240px; }
-  .zaal-kop .theater-foto img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+  .zaal-kop .theater-foto { margin-top: 4px; }
 }
 /* Op de telefoon iets lager dan 4:3. */
 @media (max-width: 640px) { .zaal-kop .theater-foto img { aspect-ratio: 16 / 10; } }
