@@ -824,6 +824,27 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "cc-gildhof-tielt": {
+    "lat": 50.99702,
+    "lon": 3.3221,
+    "osm": "https://www.openstreetmap.org/node/2615178372",
+    "trein": {
+      "naam": "Tielt",
+      "m": 900
+    },
+    "bus": {
+      "naam": "Tielt Polenplein",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Rameplein",
+        "m": 450,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cc-guldenberg-wevelgem": {
     "lat": 50.80863,
     "lon": 3.18152,
@@ -1805,6 +1826,23 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "de-gam-rumst": {
+    "lat": 51.10141,
+    "lon": 4.41209,
+    "osm": "https://www.openstreetmap.org/node/1584584748",
+    "bus": {
+      "naam": "Reet Kerk",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Brooikensplein",
+        "m": 150,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "de-harmonie": {
     "lat": 53.20013,
     "lon": 5.79008,
@@ -2497,6 +2535,37 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "de-warande-turnhout": {
+    "lat": 51.32458,
+    "lon": 4.94372,
+    "osm": "https://www.openstreetmap.org/way/1298749250",
+    "trein": {
+      "naam": "Turnhout",
+      "m": 450
+    },
+    "bus": {
+      "naam": "Turnhout Warande",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Warande (420plaatsen)",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Hema",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Hannuit",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "de-weeffabriek-geldrop": {
     "lat": 51.42241,
     "lon": 5.56336,
@@ -2921,6 +2990,34 @@
       "naam": "Weelde Gemeentehuis",
       "m": 50
     },
+    "opgehaald": "2026-11-29"
+  },
+  "gc-den-egger-scherpenheuvel": {
+    "lat": 50.97687,
+    "lon": 4.9764,
+    "osm": "https://www.openstreetmap.org/way/138404951",
+    "bus": {
+      "naam": "Scherpenheuvel Zwembad",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Den Egger",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Parking Stadhuis",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "De Vlier",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "gc-felix-sohie-hoeilaart": {
@@ -6516,6 +6613,32 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "vayamundo-oostende": {
+    "lat": 51.22609,
+    "lon": 2.91739,
+    "osm": "https://www.openstreetmap.org/node/6371082977",
+    "trein": {
+      "naam": "Oostende",
+      "m": 650
+    },
+    "bus": {
+      "naam": "Oostende Stadhuis",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Zeeparking",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Ziekenhuis Hendrik Serruys",
+        "m": 500,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "veluvine-nunspeet": {
     "lat": 52.38307,
     "lon": 5.7899,
@@ -6595,6 +6718,23 @@
       {
         "naam": "Parking De Treffer/Zwembad",
         "m": 250,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "werf-44-schilde": {
+    "lat": 51.23545,
+    "lon": 4.58114,
+    "osm": "https://www.openstreetmap.org/way/487969312",
+    "bus": {
+      "naam": "Schilde Bogaertslaan",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Rijsblok",
+        "m": 550,
         "garage": false
       }
     ],
