@@ -217,6 +217,28 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "calypso-theater-wijk-bij-duurstede": {
+    "lat": 51.97308,
+    "lon": 5.34496,
+    "osm": "https://www.openstreetmap.org/node/5184573254",
+    "bus": {
+      "naam": "Steenstraat/Centrum",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Walplantsoen",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Haven",
+        "m": 400,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "casa-cadanza-berkel-en-rodenrijs": {
     "lat": 51.99465,
     "lon": 4.47362,
@@ -2080,6 +2102,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "de-poorterij-zaltbommel": {
+    "lat": 51.80024,
+    "lon": 5.19378,
+    "osm": "https://www.openstreetmap.org/node/2740537946",
+    "bus": {
+      "naam": "Ridderstraat",
+      "m": 150
+    },
+    "opgehaald": "2026-11-29"
+  },
   "de-purmaryn": {
     "lat": 52.51005,
     "lon": 4.94708,
@@ -3106,6 +3138,16 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "het-wolderhuus-zuidwolde": {
+    "lat": 52.67036,
+    "lon": 6.4332,
+    "osm": "https://www.openstreetmap.org/node/2818855770",
+    "bus": {
+      "naam": "Burgerzinstraat",
+      "m": 250
+    },
+    "opgehaald": "2026-11-29"
+  },
   "hoftheater-raalte": {
     "lat": 52.40435,
     "lon": 6.26833,
@@ -3344,6 +3386,27 @@
         "naam": "Q-Park Muzenplein",
         "m": 300,
         "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "kultuerhus-klameare-workum": {
+    "lat": 52.97933,
+    "lon": 5.44392,
+    "osm": "https://www.openstreetmap.org/node/2966552114",
+    "trein": {
+      "naam": "Workum",
+      "m": 1150
+    },
+    "bus": {
+      "naam": "Merk",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Stedspôle",
+        "m": 200,
+        "garage": false
       }
     ],
     "opgehaald": "2026-11-29"
@@ -5505,6 +5568,16 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "theater-de-schuur-zevenbergen": {
+    "lat": 51.7313,
+    "lon": 5.52192,
+    "osm": "https://www.openstreetmap.org/node/2798129919",
+    "bus": {
+      "naam": "Gildestraat",
+      "m": 150
+    },
+    "opgehaald": "2026-11-29"
+  },
   "theater-de-speeldoos-baarn": {
     "lat": 52.21541,
     "lon": 5.29473,
@@ -5699,6 +5772,20 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-hanzehof-zutphen": {
+    "lat": 52.14827,
+    "lon": 6.20177,
+    "osm": "https://www.openstreetmap.org/node/12753091552",
+    "trein": {
+      "naam": "Zutphen",
+      "m": 650
+    },
+    "bus": {
+      "naam": "Coehoornsingel",
+      "m": 150
+    },
     "opgehaald": "2026-11-29"
   },
   "theater-harderwijk": {
@@ -6156,6 +6243,28 @@
       {
         "naam": "World Port Center: P1",
         "m": 350,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-warenar-wassenaar": {
+    "lat": 52.13967,
+    "lon": 4.39176,
+    "osm": "https://www.openstreetmap.org/way/266245466",
+    "bus": {
+      "naam": "Burchtlaan",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Den Hoek (auto's)",
+        "m": 400,
+        "garage": true
+      },
+      {
+        "naam": "Parkeergarage Den Hoek (voetgangers)",
+        "m": 450,
         "garage": true
       }
     ],
