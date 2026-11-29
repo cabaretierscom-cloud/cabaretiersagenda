@@ -1396,6 +1396,9 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::after { right: 0; }
   .strip-wrap:is(:hover, :focus-within)::before, .strip-wrap:is(:hover, :focus-within)::after { opacity: 0; }
   .strip-wrap .strip-nav { z-index: 4; }
+  /* De knoppen staan dicht bij de affiches, in het vlak naast de lijn van de inhoud waar de kaarten worden
+     afgesneden (verzoek van de eigenaar, november 2026); op een smal scherm gewoon tegen de rand. */
+  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto)) .strip-nav { right: max(12px, calc(var(--rand) - 76px)); }
   /* In de gele kop van de homepage zou een afdekvlak het bolletjesraster onderbreken. Daar maakt een masker op de
      rij de kaarten buiten de lijn doorzichtig, zodat de echte achtergrond doorloopt; met de muis erop vervaagt het. */
   .home-kop .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::before,

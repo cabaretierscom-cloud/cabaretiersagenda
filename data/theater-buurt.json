@@ -2511,6 +2511,34 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "dru-industriepark-ulft": {
+    "lat": 51.89518,
+    "lon": 6.38374,
+    "osm": "https://www.openstreetmap.org/node/1795584739",
+    "bus": {
+      "naam": "DRU-Laan",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "De Doorsteek",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Bongerd",
+        "m": 400,
+        "garage": false
+      },
+      {
+        "naam": "Kennedyplein",
+        "m": 400,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "emotia-erpe-mere": {
     "lat": 50.92267,
     "lon": 3.94507,
@@ -3165,6 +3193,38 @@
       "naam": "Hove Berkenlaan",
       "m": 250
     },
+    "opgehaald": "2026-11-29"
+  },
+  "kartoffel-utrecht": {
+    "lat": 52.09155,
+    "lon": 5.11791,
+    "osm": "https://www.openstreetmap.org/node/876203875",
+    "trein": {
+      "naam": "Utrecht Centraal",
+      "m": 600
+    },
+    "bus": {
+      "naam": "Neude",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Hoog Catharijne P6",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "P5 Vredenburg",
+        "m": 300,
+        "garage": true
+      },
+      {
+        "naam": "Hoog Catharijne P5",
+        "m": 350,
+        "garage": true
+      }
+    ],
+    "rolstoel": "no",
     "opgehaald": "2026-11-29"
   },
   "kasteel-hof-de-bist-ekeren": {
@@ -4117,6 +4177,33 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "rabo-theater-de-meenthe-steenwijk": {
+    "lat": 52.79021,
+    "lon": 6.11525,
+    "osm": "https://www.openstreetmap.org/node/2754601799",
+    "trein": {
+      "naam": "Steenwijk",
+      "m": 150
+    },
+    "bus": {
+      "naam": "Station",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Spoorstraat",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "P+R Steenwijk",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "rietveld-theater-delft": {
     "lat": 52.01355,
     "lon": 4.36072,
@@ -4430,6 +4517,37 @@
         "naam": "Rondplein",
         "m": 350,
         "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "schouwburg-tilburg": {
+    "lat": 51.55443,
+    "lon": 5.08243,
+    "osm": "https://www.openstreetmap.org/node/4723679183",
+    "trein": {
+      "naam": "Tilburg",
+      "m": 700
+    },
+    "bus": {
+      "naam": "Schouwburgring",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Louis Bouwmeesterplein",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Parkeergarage Schouwburg",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Parkeergarage Koningsplein",
+        "m": 350,
+        "garage": true
       }
     ],
     "opgehaald": "2026-11-29"
@@ -5052,6 +5170,28 @@
     "rolstoel": "limited",
     "opgehaald": "2026-11-29"
   },
+  "theater-de-leest-waalwijk": {
+    "lat": 51.68726,
+    "lon": 5.07046,
+    "osm": "https://www.openstreetmap.org/node/2892150098",
+    "bus": {
+      "naam": "Busstation Vredesplein",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Unna-plein",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Sint Jansplein",
+        "m": 250,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "theater-de-leeuw-arnhem": {
     "lat": 51.98896,
     "lon": 5.92761,
@@ -5190,6 +5330,21 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "theater-de-musketon-utrecht": {
+    "lat": 52.06403,
+    "lon": 5.13592,
+    "osm": "https://www.openstreetmap.org/node/2580209290",
+    "trein": {
+      "naam": "Utrecht Lunetten",
+      "m": 550
+    },
+    "bus": {
+      "naam": "Betuwe",
+      "m": 200
+    },
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "theater-de-mythe-goes": {
     "lat": 51.50429,
     "lon": 3.88729,
@@ -5320,6 +5475,34 @@
       "naam": "De Ruchte",
       "m": 50
     },
+    "opgehaald": "2026-11-29"
+  },
+  "theater-de-schalm-veldhoven": {
+    "lat": 51.4211,
+    "lon": 5.40481,
+    "osm": "https://www.openstreetmap.org/node/2833274482",
+    "bus": {
+      "naam": "Heemweg/Centrum",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Geer",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "Parkeerterrein Geer",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Repel",
+        "m": 150,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "theater-de-speeldoos-baarn": {
@@ -5709,6 +5892,37 @@
       {
         "naam": "Geesterduin",
         "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-lampegiet": {
+    "lat": 52.02447,
+    "lon": 5.55297,
+    "osm": "https://www.openstreetmap.org/node/1804083391",
+    "trein": {
+      "naam": "Veenendaal Centrum",
+      "m": 550
+    },
+    "bus": {
+      "naam": "Gemeentehuis",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Duivenweide",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Duivenwal",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Smidstraat",
+        "m": 250,
         "garage": false
       }
     ],
