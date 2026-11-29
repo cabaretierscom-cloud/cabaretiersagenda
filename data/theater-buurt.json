@@ -69,6 +69,48 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cc-binder-puurs": {
+    "lat": 51.07525,
+    "lon": 4.27481,
+    "osm": "https://www.openstreetmap.org/way/532595449",
+    "trein": {
+      "naam": "Puurs (Seinhuiskaai)",
+      "m": 350
+    },
+    "bus": {
+      "naam": "Puurs Hof Ten Berg",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Dorpshart",
+        "m": 350,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-binder-puurs-sint-amands": {
+    "lat": 51.07525,
+    "lon": 4.27481,
+    "osm": "https://www.openstreetmap.org/way/532595449",
+    "trein": {
+      "naam": "Puurs (Seinhuiskaai)",
+      "m": 350
+    },
+    "bus": {
+      "naam": "Puurs Hof Ten Berg",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Dorpshart",
+        "m": 350,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cc-de-balluchon-koekelare": {
     "lat": 51.09149,
     "lon": 2.97864,
@@ -87,6 +129,37 @@
         "naam": "Sint Maartensplein",
         "m": 200,
         "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-de-bogaard-sint-truiden": {
+    "lat": 50.81342,
+    "lon": 5.18717,
+    "osm": "https://www.openstreetmap.org/way/194800293",
+    "trein": {
+      "naam": "Sint-Truiden",
+      "m": 900
+    },
+    "bus": {
+      "naam": "Sint-Truiden Europaplein",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Europaplein",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Grote Markt",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Parking Centrum",
+        "m": 300,
+        "garage": true
       }
     ],
     "opgehaald": "2026-11-29"
@@ -132,6 +205,29 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cc-de-warandepoort-tervuren": {
+    "lat": 50.82505,
+    "lon": 4.51462,
+    "osm": "https://www.openstreetmap.org/way/180149717",
+    "bus": {
+      "naam": "Tervuren Kerk",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Marktplein",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Parking Panquin",
+        "m": 400,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "cc-de-werft-geel": {
     "lat": 51.16148,
     "lon": 4.98553,
@@ -162,6 +258,64 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "cc-de-woeker-oudenaarde": {
+    "lat": 50.84546,
+    "lon": 3.60704,
+    "osm": "https://www.openstreetmap.org/node/12099380104",
+    "trein": {
+      "naam": "Oudenaarde",
+      "m": 750
+    },
+    "bus": {
+      "naam": "Oudenaarde Einestraat (Markthalte)",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Brandwoeker",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Parking Dugardein",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "Tussenbruggen",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-den-blank-overijse": {
+    "lat": 50.76996,
+    "lon": 4.53516,
+    "osm": "https://www.openstreetmap.org/node/3724616164",
+    "bus": {
+      "naam": "Overijse Stationsplein",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Vuurmolen",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Begijntjesbad",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Justus Lipsiusplein",
+        "m": 400,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "cc-het-perron-ieper": {
@@ -301,6 +455,27 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "cc-palethe-pelt": {
+    "lat": 51.21138,
+    "lon": 5.42853,
+    "osm": "https://www.openstreetmap.org/way/109616777",
+    "trein": {
+      "naam": "Overpelt",
+      "m": 550
+    },
+    "bus": {
+      "naam": "Overpelt Ursulinen",
+      "m": 350
+    },
+    "parkeren": [
+      {
+        "naam": "Nieuwe Markt",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cc-scharpoord-knokke-heist": {
     "lat": 51.34363,
     "lon": 3.28005,
@@ -363,6 +538,82 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "cultuurcentrum-strombeek": {
+    "lat": 50.90736,
+    "lon": 4.35305,
+    "osm": "https://www.openstreetmap.org/node/8247688523",
+    "metro": {
+      "naam": "Heysel - Heizel",
+      "m": 1650
+    },
+    "bus": {
+      "naam": "Strombeek-Bever Rijkendalstraat",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Jetsestraat",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Parking Sint-Amandsplein",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Parking Lt. Emmerechtsplein",
+        "m": 400,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cultuurhuis-stekene": {
+    "lat": 51.20634,
+    "lon": 4.04382,
+    "osm": "https://www.openstreetmap.org/way/1474755735",
+    "bus": {
+      "naam": "Stekene Kerk",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Tack",
+        "m": 100,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cultuurhuis-tessenderlo-ham": {
+    "lat": 51.06802,
+    "lon": 5.08796,
+    "osm": "https://www.openstreetmap.org/way/250657872",
+    "bus": {
+      "naam": "Tessenderlo Kerk",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Binnenhof",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Langdurig parkeren",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Parking Kolmen",
+        "m": 250,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "de-biekorf-lebbeke": {
     "lat": 51.00183,
     "lon": 4.13185,
@@ -378,6 +629,12 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-boesdaalhoeve-sint-genesius-rode": {
+    "lat": 50.75396,
+    "lon": 4.35798,
+    "osm": "https://www.openstreetmap.org/way/149158754",
     "opgehaald": "2026-11-29"
   },
   "de-branding-middelkerke": {
@@ -473,6 +730,54 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "de-singer-rijkevorsel": {
+    "lat": 51.35145,
+    "lon": 4.76255,
+    "osm": "https://www.openstreetmap.org/way/377481868",
+    "bus": {
+      "naam": "Rijkevorsel Kerk",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Noord",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Parking Kinderclub Centrum",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Parking Doelenpad",
+        "m": 250,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-spil": {
+    "lat": 50.93755,
+    "lon": 3.12478,
+    "osm": "https://www.openstreetmap.org/node/1329659439",
+    "trein": {
+      "naam": "Roeselare",
+      "m": 1350
+    },
+    "bus": {
+      "naam": "Roeselare De Spil",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Parking VIVES",
+        "m": 450,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "de-studio-antwerpen": {
     "lat": 51.21332,
     "lon": 4.40425,
@@ -510,6 +815,38 @@
         "garage": true
       }
     ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "de-valkaart-oostkamp": {
+    "lat": 51.14826,
+    "lon": 3.23486,
+    "osm": "https://www.openstreetmap.org/node/3733085498",
+    "trein": {
+      "naam": "Oostkamp",
+      "m": 1700
+    },
+    "bus": {
+      "naam": "Oostkamp Siemenslaan",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Schoolparking",
+        "m": 400,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-vidange-oostkamp": {
+    "lat": 51.13675,
+    "lon": 3.23293,
+    "osm": "https://www.openstreetmap.org/node/1590642815",
+    "bus": {
+      "naam": "Oostkamp Cardijnplein",
+      "m": 150
+    },
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
@@ -606,6 +943,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "gc-de-wouwer-ravels": {
+    "lat": 51.41138,
+    "lon": 5.00568,
+    "osm": "https://www.openstreetmap.org/way/136513115",
+    "bus": {
+      "naam": "Weelde Gemeentehuis",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "gc-felix-sohie-hoeilaart": {
     "lat": 50.76829,
     "lon": 4.47392,
@@ -613,6 +960,20 @@
     "bus": {
       "naam": "Hoeilaart Kerk",
       "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "gc-hof-ten-hemelrijk-opwijk": {
+    "lat": 50.96758,
+    "lon": 4.18751,
+    "osm": "https://www.openstreetmap.org/way/98723668",
+    "trein": {
+      "naam": "Opwijk",
+      "m": 800
+    },
+    "bus": {
+      "naam": "Opwijk Kerk",
+      "m": 300
     },
     "opgehaald": "2026-11-29"
   },
@@ -646,6 +1007,37 @@
       "naam": "Beerse Busselen",
       "m": 50
     },
+    "opgehaald": "2026-11-29"
+  },
+  "ghybe-poperinge": {
+    "lat": 50.85543,
+    "lon": 2.72736,
+    "osm": "https://www.openstreetmap.org/node/2299515778",
+    "trein": {
+      "naam": "Poperinge",
+      "m": 700
+    },
+    "bus": {
+      "naam": "Poperinge Markt Vroonhof",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Burgemeester Bertenplein",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Burgemeester de Sagherplein",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Oudstrijdersplein",
+        "m": 350,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "het-depot-leuven": {
@@ -709,6 +1101,41 @@
       {
         "naam": "Hof De Bist",
         "m": 100,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "kursaal": {
+    "lat": 51.23177,
+    "lon": 2.91206,
+    "osm": "https://www.openstreetmap.org/node/1597357628",
+    "trein": {
+      "naam": "Oostende",
+      "m": 1050
+    },
+    "tram": {
+      "naam": "Oostende Marie-Joséplein",
+      "m": 200
+    },
+    "bus": {
+      "naam": "Oostende Casino-Kursaal",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Kursaal 2",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "Europacentrum",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "Zeeparking",
+        "m": 400,
         "garage": false
       }
     ],
@@ -816,6 +1243,20 @@
       "m": 1950
     },
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "roxy-temse": {
+    "lat": 51.12424,
+    "lon": 4.21092,
+    "osm": "https://www.openstreetmap.org/node/3736135495",
+    "trein": {
+      "naam": "Temse",
+      "m": 750
+    },
+    "bus": {
+      "naam": "Temse Schoolstraat",
+      "m": 350
+    },
     "opgehaald": "2026-11-29"
   },
   "santa-s-house-niel": {
@@ -1006,6 +1447,33 @@
         "naam": "Interparking",
         "m": 550,
         "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "t-poorthuis-peer": {
+    "lat": 51.13238,
+    "lon": 5.44962,
+    "osm": "https://www.openstreetmap.org/node/1453611354",
+    "bus": {
+      "naam": "Peer Kerk",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Parking 3 A. Preud'hommeplein",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Parking 4 Bomerstraat",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Parking 5 Kloosterstraat",
+        "m": 150,
+        "garage": false
       }
     ],
     "opgehaald": "2026-11-29"
