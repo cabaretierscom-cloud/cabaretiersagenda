@@ -6016,7 +6016,15 @@
     "artiesten": [
       "joosen-en-de-jager"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": null,
+        "citaat": "absolute must-see",
+        "bron": "https://www.theaterzuidplein.nl/agenda/niks-aan-het-handje-9cbw"
+      }
+    ]
   },
   {
     "id": "joost-spijkers-hoop-en-troost-in-bange-tijden",
@@ -6729,10 +6737,7 @@
     "artiesten": [
       "kommil-foo"
     ],
-    "genre": "cabaret",
-    "ookGenres": [
-      "kleinkunst"
-    ]
+    "genre": "cabaret"
   },
   {
     "id": "koning-van-hier-theater-scala-gent",
@@ -9656,6 +9661,22 @@
     ]
   },
   {
+    "id": "rayen-panday-rayen-panday",
+    "titel": "Rayen Panday",
+    "artiesten": [
+      "rayen-panday"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "rayen-panday-wonderful-christmastime",
+    "titel": "Wonderful Christmastime",
+    "artiesten": [
+      "rayen-panday"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "reece-kidd-1-irishman-in-amsterdam",
     "titel": "1 Irishman in Amsterdam",
     "artiesten": [
@@ -11088,13 +11109,6 @@
       "studio-vavoom-panama-pictures-verkadefabriek"
     ],
     "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "stuutjes-en-cinema-de-spil",
-    "titel": "Stuutjes en cinema",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "de-spil"
   },
   {
     "id": "sven-de-ridder-fokke-van-der-meulen-een-verrassende-gast-be-de-moppenkoning",

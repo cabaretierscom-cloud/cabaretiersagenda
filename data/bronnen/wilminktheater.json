@@ -1,7 +1,7 @@
 {
   "bron": "wilminktheater",
   "naam": "Wilminktheater en Muziekcentrum Enschede",
-  "opgehaald": "2026-11-28",
+  "opgehaald": "2026-11-29",
   "theaters": [
     {
       "id": "wilminktheater",
@@ -23,52 +23,6 @@
   "speeldata": [
     {
       "theater": {
-        "id": "de-kleine-willem-enschede",
-        "naam": "De Kleine Willem",
-        "plaats": "Enschede",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Kaaskop & Van Vleuten"
-      ],
-      "titel": "Breekbare Mensen",
-      "genre": "cabaret",
-      "datum": "2026-11-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.wilminktheater.nl/nl/agenda/breekbare-mensen-bcrr"
-    },
-    {
-      "theater": "wilminktheater",
-      "artiesten": [
-        "Sinterklaas, Hoofdpiet, Pelota e.v.a."
-      ],
-      "titel": "Daar wordt aan de deur geklopt",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-11-29",
-      "tijd": "13:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.wilminktheater.nl/nl/agenda/daar-wordt-aan-de-deur-geklopt-cyh4"
-    },
-    {
-      "theater": "wilminktheater",
-      "artiesten": [
-        "Sinterklaas, Hoofdpiet, Pelota e.v.a."
-      ],
-      "titel": "Daar wordt aan de deur geklopt",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-11-29",
-      "tijd": "15:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.wilminktheater.nl/nl/agenda/daar-wordt-aan-de-deur-geklopt-cyh4"
-    },
-    {
-      "theater": {
         "id": "externe-locatie-enschede",
         "naam": "Externe locatie",
         "plaats": "Enschede",
@@ -86,6 +40,32 @@
       "status": "uitverkocht",
       "soort": "dernière",
       "bron": "https://www.wilminktheater.nl/nl/agenda/supermens-gezocht-6-derniere-d1zg"
+    },
+    {
+      "theater": "wilminktheater",
+      "artiesten": [
+        "Sinterklaas, Hoofdpiet, Pelota e.v.a."
+      ],
+      "titel": "Daar wordt aan de deur geklopt",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-11-29",
+      "tijd": "15:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/daar-wordt-aan-de-deur-geklopt-cyh4"
+    },
+    {
+      "theater": "wilminktheater",
+      "artiesten": [
+        "Sinterklaas, Hoofdpiet, Pelota e.v.a."
+      ],
+      "titel": "Daar wordt aan de deur geklopt",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-11-29",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/daar-wordt-aan-de-deur-geklopt-cyh4"
     },
     {
       "theater": "wilminktheater",

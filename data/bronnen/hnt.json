@@ -1,7 +1,7 @@
 {
   "bron": "hnt",
   "naam": "Het Nationale Theater",
-  "opgehaald": "2026-11-28",
+  "opgehaald": "2026-11-29",
   "theaters": [
     {
       "id": "koninklijke-schouwburg",
@@ -13,79 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "koninklijke-schouwburg",
-      "artiesten": [
-        "Cameretten Festival"
-      ],
-      "titel": "Grande Finale Cameretten",
-      "genre": "cabaret",
-      "datum": "2026-11-28",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/grande-finale-cameretten-tzfd"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Het leven is kort, net als ik!"
-      ],
-      "titel": "Eva Eikhout",
-      "genre": "cabaret",
-      "datum": "2026-11-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/eva-eikhout-j6p3"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Het leven is kort, net als ik!"
-      ],
-      "titel": "Eva Eikhout",
-      "genre": "cabaret",
-      "datum": "2026-11-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/eva-eikhout-j6p3"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Het leven is kort, net als ik!"
-      ],
-      "titel": "Eva Eikhout",
-      "genre": "cabaret",
-      "datum": "2026-11-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/eva-eikhout-j6p3"
-    },
     {
       "theater": {
         "id": "theater-aan-het-spui-den-haag",
@@ -140,6 +67,19 @@
       "bron": "https://www.hnt.nl/nl/voorstellingen/sara-kroos-jx88"
     },
     {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Rayen Panday"
+      ],
+      "titel": "Wonderful Christmastime",
+      "genre": "cabaret",
+      "datum": "2026-12-10",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/rayen-panday-y6s2"
+    },
+    {
       "theater": {
         "id": "plt-den-haag",
         "naam": "PLT",
@@ -149,9 +89,9 @@
         "website": null
       },
       "artiesten": [
-        "Time Machine"
+        "HNTjong & Theater Utrecht | regie Noël Fischer"
       ],
-      "titel": "HNTjong & Theater Utrecht | regie Noël Fischer",
+      "titel": "Time Machine",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-01",
       "tijd": "19:30",
@@ -169,9 +109,9 @@
         "website": null
       },
       "artiesten": [
-        "Time Machine"
+        "HNTjong & Theater Utrecht | regie Noël Fischer"
       ],
-      "titel": "HNTjong & Theater Utrecht | regie Noël Fischer",
+      "titel": "Time Machine",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-02",
       "tijd": "19:30",
@@ -189,9 +129,9 @@
         "website": null
       },
       "artiesten": [
-        "Time Machine"
+        "HNTjong & Theater Utrecht | regie Noël Fischer"
       ],
-      "titel": "HNTjong & Theater Utrecht | regie Noël Fischer",
+      "titel": "Time Machine",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-03",
       "tijd": "19:30",
@@ -209,9 +149,9 @@
         "website": null
       },
       "artiesten": [
-        "Time Machine"
+        "HNTjong & Theater Utrecht | regie Noël Fischer"
       ],
-      "titel": "HNTjong & Theater Utrecht | regie Noël Fischer",
+      "titel": "Time Machine",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-04",
       "tijd": "19:30",
@@ -229,9 +169,9 @@
         "website": null
       },
       "artiesten": [
-        "Time Machine"
+        "HNTjong & Theater Utrecht | regie Noël Fischer"
       ],
-      "titel": "HNTjong & Theater Utrecht | regie Noël Fischer",
+      "titel": "Time Machine",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-11",
       "tijd": "19:30",
@@ -249,9 +189,9 @@
         "website": null
       },
       "artiesten": [
-        "Time Machine"
+        "HNTjong & Theater Utrecht | regie Noël Fischer"
       ],
-      "titel": "HNTjong & Theater Utrecht | regie Noël Fischer",
+      "titel": "Time Machine",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-12",
       "tijd": "19:30",

@@ -1,7 +1,7 @@
 {
   "bron": "kampanje",
   "naam": "Theater de Kampanje",
-  "opgehaald": "2026-11-28",
+  "opgehaald": "2026-11-29",
   "theaters": [
     {
       "id": "theater-de-kampanje",
@@ -13,32 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-de-kampanje",
-      "artiesten": [
-        "Tis Hier Geen Hotel 3"
-      ],
-      "titel": "Met Hanneke Drenth en Dianne Liesker",
-      "genre": "cabaret",
-      "datum": "2026-11-28",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.kampanje.nl/voorstellingen/tis-hier-geen-hotel-3-mtjl"
-    },
-    {
-      "theater": "theater-de-kampanje",
-      "artiesten": [
-        "Peter van Ewijk"
-      ],
-      "titel": "Groeiramp",
-      "genre": "cabaret",
-      "datum": "2026-11-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.kampanje.nl/voorstellingen/peter-van-ewijk-qyx2"
-    },
     {
       "theater": "theater-de-kampanje",
       "artiesten": [
@@ -113,7 +87,7 @@
       "genre": "cabaret",
       "datum": "2026-12-18",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.kampanje.nl/voorstellingen/wina-ricardo-1hdh"
     },
@@ -217,7 +191,7 @@
       "genre": "cabaret",
       "datum": "2027-01-21",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://www.kampanje.nl/voorstellingen/rene-van-meurs-reprise-h6c6"
     },
@@ -709,7 +683,7 @@
       "genre": "cabaret",
       "datum": "2027-04-24",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "geannuleerd",
       "soort": null,
       "bron": "https://www.kampanje.nl/voorstellingen/jandino-qyv8"
     },

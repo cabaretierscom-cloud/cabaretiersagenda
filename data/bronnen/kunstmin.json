@@ -1,7 +1,7 @@
 {
   "bron": "kunstmin",
   "naam": "Kunstmin",
-  "opgehaald": "2026-11-28",
+  "opgehaald": "2026-11-29",
   "theaters": [
     {
       "id": "kunstmin",
@@ -633,7 +633,7 @@
       "genre": "cabaret",
       "datum": "2026-12-04",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.kunstmin.nl/voorstellingen/christel-de-laat-kende-da/"
     },
@@ -942,32 +942,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.kunstmin.nl/voorstellingen/de-horde-het-huis-dat-stopte-met-staan-8/"
-    },
-    {
-      "theater": "kunstmin",
-      "artiesten": [
-        "Fien en Teun"
-      ],
-      "titel": "Het Geheim van Sinterklaas (2+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-11-28",
-      "tijd": "13:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.kunstmin.nl/voorstellingen/fien-en-teun-het-geheim-van-sinterklaas-2/"
-    },
-    {
-      "theater": "kunstmin",
-      "artiesten": [
-        "Fien en Teun"
-      ],
-      "titel": "Het Geheim van Sinterklaas (2+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-11-28",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.kunstmin.nl/voorstellingen/fien-en-teun-het-geheim-van-sinterklaas-2/"
     }
   ],
   "recensies": {}
