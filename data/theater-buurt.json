@@ -51,6 +51,23 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "amalia-oegstgeest": {
+    "lat": 52.18536,
+    "lon": 4.46882,
+    "osm": "https://www.openstreetmap.org/node/2850090375",
+    "bus": {
+      "naam": "Duinzichtstraat",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Korenbloemlaan",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "amare-den-haag": {
     "lat": 52.07742,
     "lon": 4.31837,
@@ -204,6 +221,33 @@
       "naam": "Kerkplein",
       "m": 100
     },
+    "opgehaald": "2026-11-29"
+  },
+  "arto-theater-schoonhoven": {
+    "lat": 51.94477,
+    "lon": 4.85374,
+    "osm": "https://www.openstreetmap.org/node/2850950689",
+    "bus": {
+      "naam": "Centrum/Veer",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "P1 Centrum",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Doelenplein",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "P2 Centrum",
+        "m": 350,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "benelux-theater-berlicum": {
@@ -1200,6 +1244,37 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "cc-zwaneberg-heist-op-den-berg": {
+    "lat": 51.07577,
+    "lon": 4.71736,
+    "osm": "https://www.openstreetmap.org/way/107851879",
+    "trein": {
+      "naam": "Heist-op-den-Berg",
+      "m": 600
+    },
+    "bus": {
+      "naam": "Heist-op-den-Berg Kattestraat",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "parking Bib",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "parking Cultuurplein",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "parking Kattestraat (Cultuurcentrum)",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "centrum-ysara-nieuwpoort": {
     "lat": 51.12931,
     "lon": 2.75146,
@@ -1348,6 +1423,16 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "comedy-cafe-noordkade-veghel": {
+    "lat": 51.61486,
+    "lon": 5.52989,
+    "osm": "https://www.openstreetmap.org/node/4413078729",
+    "bus": {
+      "naam": "Noordkade",
+      "m": 100
+    },
     "opgehaald": "2026-11-29"
   },
   "comedy-club-haug-rotterdam": {
@@ -1984,6 +2069,23 @@
       "naam": "Monseigneur Schaepmanlaan",
       "m": 200
     },
+    "opgehaald": "2026-11-29"
+  },
+  "de-cirkel-heemskerk": {
+    "lat": 52.51169,
+    "lon": 4.67432,
+    "osm": "https://www.openstreetmap.org/node/2905567268",
+    "bus": {
+      "naam": "Offenbachstraat",
+      "m": 350
+    },
+    "parkeren": [
+      {
+        "naam": "Haydnplein",
+        "m": 200,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "de-dillewijn-ankeveen": {
@@ -2743,6 +2845,23 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "de-stoelendans-oirschot": {
+    "lat": 51.50516,
+    "lon": 5.31323,
+    "osm": "https://www.openstreetmap.org/node/2825999340",
+    "bus": {
+      "naam": "Sint Jorisstraat",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Westerlohof",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "de-studio-antwerpen": {
     "lat": 51.21332,
     "lon": 4.40425,
@@ -2991,6 +3110,58 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "den-amer-diest": {
+    "lat": 50.98839,
+    "lon": 5.03982,
+    "osm": "https://www.openstreetmap.org/way/288800833",
+    "trein": {
+      "naam": "Diest",
+      "m": 950
+    },
+    "bus": {
+      "naam": "Diest Nijverheidslaan",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Parking KTA 1",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "den-belgiek-geraardsbergen": {
+    "lat": 50.77134,
+    "lon": 3.88169,
+    "osm": "https://www.openstreetmap.org/way/683911254",
+    "trein": {
+      "naam": "Geraardsbergen",
+      "m": 700
+    },
+    "bus": {
+      "naam": "Geraardsbergen De Post",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Vesten",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Spoed",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Weverijstraat",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "den-hoogen-pad-maldegem": {
     "lat": 51.20331,
     "lon": 3.48307,
@@ -3104,6 +3275,27 @@
       {
         "naam": "2h",
         "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "dorpshuis-de-zwaan-uitgeest": {
+    "lat": 52.52876,
+    "lon": 4.71404,
+    "osm": "https://www.openstreetmap.org/node/2884845603",
+    "trein": {
+      "naam": "Uitgeest",
+      "m": 1100
+    },
+    "bus": {
+      "naam": "Melis Stokelaan",
+      "m": 350
+    },
+    "parkeren": [
+      {
+        "naam": "Ooievaarsterrein",
+        "m": 50,
         "garage": false
       }
     ],
@@ -3326,6 +3518,20 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "gc-de-melkerij-zemst": {
+    "lat": 50.98608,
+    "lon": 4.46936,
+    "osm": "https://www.openstreetmap.org/way/187054988",
+    "trein": {
+      "naam": "Weerde",
+      "m": 950
+    },
+    "bus": {
+      "naam": "Zemst Melkerij",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "gc-de-pit-buggenhout": {
     "lat": 51.01509,
     "lon": 4.20265,
@@ -3390,6 +3596,34 @@
     "opgehaald": "2026-11-29"
   },
   "gc-den-egger-scherpenheuvel": {
+    "lat": 50.97687,
+    "lon": 4.9764,
+    "osm": "https://www.openstreetmap.org/way/138404951",
+    "bus": {
+      "naam": "Scherpenheuvel Zwembad",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Den Egger",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Parking Stadhuis",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "De Vlier",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "gc-den-egger-scherpenheuvel-zichem": {
     "lat": 50.97687,
     "lon": 4.9764,
     "osm": "https://www.openstreetmap.org/way/138404951",
@@ -4459,7 +4693,69 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "munttheater-weert": {
+    "lat": 51.25399,
+    "lon": 5.70469,
+    "osm": "https://www.openstreetmap.org/node/2849423981",
+    "trein": {
+      "naam": "Weert",
+      "m": 600
+    },
+    "bus": {
+      "naam": "Emmasingel",
+      "m": 350
+    },
+    "parkeren": [
+      {
+        "naam": "Collegeplein",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Parkeerdek Collegeplein",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Patronaatsplein",
+        "m": 100,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "musiater-zevenaar": {
+    "lat": 51.92443,
+    "lon": 6.07574,
+    "osm": "https://www.openstreetmap.org/node/12735470643",
+    "trein": {
+      "naam": "Zevenaar",
+      "m": 300
+    },
+    "bus": {
+      "naam": "Station",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Melangeurplein",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Andreaskerk",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Kiss & Ride",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "musiatheater-zevenaar": {
     "lat": 51.92443,
     "lon": 6.07574,
     "osm": "https://www.openstreetmap.org/node/12735470643",
@@ -4784,6 +5080,33 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "orpheus": {
+    "lat": 52.21971,
+    "lon": 5.95295,
+    "osm": "https://www.openstreetmap.org/node/2686428331",
+    "trein": {
+      "naam": "Apeldoorn",
+      "m": 1600
+    },
+    "bus": {
+      "naam": "Orpheus",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Orpheus Parkeergarage",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Museum Centrum",
+        "m": 500,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "panishof-borgloon": {
@@ -5475,6 +5798,28 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "schouwburg-venray": {
+    "lat": 51.52514,
+    "lon": 5.97371,
+    "osm": "https://www.openstreetmap.org/node/2097248481",
+    "bus": {
+      "naam": "Prins Bernhardstraat",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Blekersveld",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Raadhuisplein",
+        "m": 400,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "sint-lucas-zaal-boxtel": {
     "lat": 51.59734,
     "lon": 5.3172,
@@ -5685,6 +6030,37 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "stadstheater-de-bond-oldenzaal": {
+    "lat": 52.31586,
+    "lon": 6.93198,
+    "osm": "https://www.openstreetmap.org/node/470348865",
+    "trein": {
+      "naam": "Oldenzaal",
+      "m": 1100
+    },
+    "bus": {
+      "naam": "Vos de Waelstraat",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Citadel",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "De Driehoek",
+        "m": 350,
+        "garage": true
+      },
+      {
+        "naam": "In Den Vijfhoek",
+        "m": 450,
+        "garage": true
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "stadstheater-zoetermeer": {
@@ -6121,6 +6497,20 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-de-garage-venlo": {
+    "lat": 51.36155,
+    "lon": 6.16369,
+    "osm": "https://www.openstreetmap.org/node/2942123247",
+    "trein": {
+      "naam": "Venlo",
+      "m": 650
+    },
+    "bus": {
+      "naam": "Zwanenstraat",
+      "m": 200
+    },
     "opgehaald": "2026-11-29"
   },
   "theater-de-kampanje": {
@@ -6592,6 +6982,28 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "theater-de-storm-winterswijk": {
+    "lat": 51.97444,
+    "lon": 6.71337,
+    "osm": "https://www.openstreetmap.org/node/2800598695",
+    "trein": {
+      "naam": "Winterswijk West",
+      "m": 650
+    },
+    "parkeren": [
+      {
+        "naam": "De Ontmoeting",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Dalphin",
+        "m": 450,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "theater-de-tuin-leusden": {
@@ -7110,6 +7522,46 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "theater-rotterdam": {
+    "lat": 51.91998,
+    "lon": 4.4741,
+    "osm": "https://www.openstreetmap.org/way/255338202",
+    "trein": {
+      "naam": "Rotterdam Centraal",
+      "m": 650
+    },
+    "metro": {
+      "naam": "Eendrachtsplein",
+      "m": 400
+    },
+    "tram": {
+      "naam": "Lijnbaan",
+      "m": 150
+    },
+    "bus": {
+      "naam": "Westblaak",
+      "m": 350
+    },
+    "parkeren": [
+      {
+        "naam": "Stadsgarage Schouwburgplein 1",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Lijnbaan",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "Q-Park Bijenkorf Rotterdam",
+        "m": 300,
+        "garage": true
+      }
+    ],
+    "rolstoel": "limited",
+    "opgehaald": "2026-11-29"
+  },
   "theater-scala-gent": {
     "lat": 51.05378,
     "lon": 3.7446,
@@ -7406,6 +7858,16 @@
     "opgehaald": "2026-11-29"
   },
   "theaterkerk-wadway": {
+    "lat": 52.69223,
+    "lon": 4.98106,
+    "osm": "https://www.openstreetmap.org/way/277668032",
+    "bus": {
+      "naam": "Wadway",
+      "m": 150
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "theaterkerk-wadway-spanbroek": {
     "lat": 52.69223,
     "lon": 4.98106,
     "osm": "https://www.openstreetmap.org/way/277668032",
