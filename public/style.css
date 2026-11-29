@@ -1904,7 +1904,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .bereik-bron a { color: inherit; }
 @media (max-width: 760px) { .zaal-locatie:has(.zaal-bereik) .zaal-adres { padding-bottom: 16px; } }
 @media (min-width: 761px) {
-  .zaal-locatie:has(.zaal-bereik), .zaal-kop:has(.theater-foto) + .detail-body .zaal-locatie:has(.zaal-bereik) { grid-template-columns: minmax(0, 1fr) minmax(200px, 230px) minmax(280px, 340px); }
+  .zaal-locatie:has(.zaal-bereik), .zaal-kop:has(.theater-foto) + .detail-body .zaal-locatie:has(.zaal-bereik) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .zaal-bereik { display: flex; flex-direction: column; justify-content: center; padding: 18px 24px 20px; border-left: 1.5px dashed var(--ink); }
   .zaal-bereik h2 { border-top: 0; padding-top: 0; }
   /* Adres en bereikbaarheid beginnen op dezelfde hoogte: de koppen en de eerste regels liggen op één lijn. */

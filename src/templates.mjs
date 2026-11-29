@@ -3239,6 +3239,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     tram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 2h6M12 2v4M6 12h12M9 21l-1 1M15 21l1 1" stroke-linecap="round"/></svg>',
     bus: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="3"/><path d="M4 11h16M8 17v3M16 17v3M8 14h.01M16 14h.01" stroke-linecap="round"/></svg>',
     p: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M10 17V8h3a2.5 2.5 0 0 1 0 5h-3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    m: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 17V8l4 5 4-5v9" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     rolstoel: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="4.5" r="1.6"/><path d="M11 7.5v6h5l2 5M11 10h4M8 11.2a5 5 0 1 0 6.5 6.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   };
   function bereikRijtje(t) {
@@ -3247,7 +3248,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const rij = (icoon, tekst, m) => `<li>${BI[icoon]}<span>${tekst}</span>${m ? `<span class="bereik-m">${meter(m).replace(" meter", " m")}</span>` : ""}</li>`;
     const rijen = [];
     if (b.trein) rijen.push(rij("trein", `Station ${esc(b.trein.naam)}`, b.trein.m));
-    if (b.metro) rijen.push(rij("tram", `Metro ${esc(b.metro.naam)}`, b.metro.m));
+    if (b.metro) rijen.push(rij("m", `Metro ${esc(b.metro.naam)}`, b.metro.m));
     if (b.tram) rijen.push(rij("tram", `Tram ${esc(b.tram.naam)}`, b.tram.m));
     if (b.bus && !(b.tram && b.tram.naam === b.bus.naam) && rijen.length < 3) rijen.push(rij("bus", `Bus ${esc(b.bus.naam)}`, b.bus.m));
     const p = b.parkeren?.find((x) => x.garage) || b.parkeren?.[0];
