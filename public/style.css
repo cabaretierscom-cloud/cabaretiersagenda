@@ -1779,7 +1779,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 
 /* Locatie op de theaterpagina: Google Maps-kaart met het adres en de knop Routebeschrijving (november 2026). */
 .zaal-locatie { display: grid; grid-template-columns: minmax(0, 1fr); margin: 8px 0 32px; border: 1.5px solid var(--ink); border-radius: 16px; overflow: hidden; background: var(--paper); }
-.zaal-kaart { display: block; width: 100%; height: 260px; border: 0; background: var(--wash, #eee); }
+.zaal-kaart { display: block; width: 100%; height: 150px; /* op de telefoon even hoog als het adresblok eronder (verzoek van de eigenaar, november 2026) */ border: 0; background: var(--wash, #eee); }
 .zaal-adres { padding: 18px 20px 20px; }
 .zaal-adres h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--step-1); margin: 0 0 6px; }
 .zaal-adres p { margin: 0; line-height: 1.5; }
