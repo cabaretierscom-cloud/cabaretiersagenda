@@ -957,6 +957,8 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .az-group { padding-top: 28px; scroll-margin-top: 90px; }
 .az-group h3 { font-family: var(--font-display); font-weight: 900; font-size: 3rem; line-height: 1; margin: 0 0 16px; padding-bottom: 6px; border-bottom: 3px dotted var(--ink); }
 .az-group ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 22px 18px; }
+/* Op de computer zes artiesten naast elkaar (verzoek van de eigenaar, november 2026); de theaters (.az-zalen) houden hun eigen raster. */
+@media (min-width: 1024px) { .az-group ul { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 26px 22px; } }
 .az-group li { position: relative; min-width: 0; }
 .az-group li a { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); }
 .az-foto { position: relative; display: block; overflow: hidden; aspect-ratio: 4 / 5; margin-bottom: 10px; border-radius: 16px; background: var(--bg); color: var(--fg); transition: transform .2s, box-shadow .2s; }
