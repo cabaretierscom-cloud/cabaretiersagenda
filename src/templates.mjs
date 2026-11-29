@@ -2133,7 +2133,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     // Bereikbaarheid: adres, openbaar vervoer, parkeren en rolstoel (alleen wat bekend is).
     const eigen = THEATER_BEREIK[t.id];
     const bereik = [adres ? `Het adres is ${esc(adres.straat)}, ${esc([adres.postcode, adres.plaats].filter(Boolean).join(" "))}.` : "", eigenOv(t), eigenParkeren(t), eigenRolstoel(t, naam)].filter(Boolean);
-    if (bereik.length) delen.push(`<h2>Bereikbaarheid</h2>
+    if (bereik.length) delen.push(`<h2 id="bereikbaarheid">Bereikbaarheid</h2>
         <p>${bereik.join(" ")}${eigen ? ` Dit is een samenvatting van ${bereikBron(t, naam)}; kijk daar voor actuele informatie over route, parkeren en toegankelijkheid.` : t.website ? ` Actuele informatie over route, parkeren en toegankelijkheid staat op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a>.` : ""}</p>`);
     const buren = zalenMetData.filter((x) => x.plaats === t.plaats && x.id !== t.id);
     delen.push(`<p>${buren.length
@@ -3232,6 +3232,35 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   }
   // Adres met Google Maps-kaart (meteen zichtbaar, verzoek van de eigenaar november 2026; uitgelegd op /privacy/) en
   // het adres (verzoek van de eigenaar november 2026: de knop Routebeschrijving is weer weg).
+  // Voorstel (november 2026): naast het adres een kort rijtje Bereikbaarheid in het locatieblok: station, halte,
+  // parkeren en rolstoel met een icoontje en de afstand (hemelsbreed, OpenStreetMap), en een link naar de uitleg onderaan.
+  const BI = {
+    trein: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M9 20l-2 2M15 20l2 2M8.5 13h.01M15.5 13h.01" stroke-linecap="round"/></svg>',
+    tram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 2h6M12 2v4M6 12h12M9 21l-1 1M15 21l1 1" stroke-linecap="round"/></svg>',
+    bus: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="3"/><path d="M4 11h16M8 17v3M16 17v3M8 14h.01M16 14h.01" stroke-linecap="round"/></svg>',
+    p: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M10 17V8h3a2.5 2.5 0 0 1 0 5h-3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    m: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 17V8l4 5 4-5v9" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    rolstoel: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="4.5" r="1.6"/><path d="M11 7.5v6h5l2 5M11 10h4M8 11.2a5 5 0 1 0 6.5 6.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  };
+  function bereikRijtje(t) {
+    const b = THEATER_BUURT[t.id];
+    if (!b) return "";
+    const rij = (icoon, tekst, m) => `<li>${BI[icoon]}<span>${tekst}</span>${m ? `<span class="bereik-m">${meter(m).replace(" meter", " m")}</span>` : ""}</li>`;
+    const rijen = [];
+    if (b.trein) rijen.push(rij("trein", `Station ${esc(b.trein.naam)}`, b.trein.m));
+    if (b.metro) rijen.push(rij("m", `Metro ${esc(b.metro.naam)}`, b.metro.m));
+    if (b.tram) rijen.push(rij("tram", `Tram ${esc(b.tram.naam)}`, b.tram.m));
+    if (b.bus && !(b.tram && b.tram.naam === b.bus.naam) && rijen.length < 3) rijen.push(rij("bus", `Bus ${esc(b.bus.naam)}`, b.bus.m));
+    const p = b.parkeren?.find((x) => x.garage) || b.parkeren?.[0];
+    if (p) rijen.push(rij("p", `${p.garage && !/garage|parking|q-park/i.test(p.naam) ? "Parkeergarage " : ""}${esc(p.naam)}`, p.m));
+    // Alleen als de zaal rolstoeltoegankelijk is (verzoek van de eigenaar); anders staat het niet in het rijtje.
+    if (b.rolstoel === "yes") rijen.push(rij("rolstoel", "Rolstoeltoegankelijk"));
+    if (!rijen.length) return "";
+    return `<div class="zaal-bereik">
+            <h2>Bereikbaarheid</h2>
+            <ul class="bereik-rij">${rijen.slice(0, 5).join("")}</ul>
+          </div>`;
+  }
   function adresBlok(t) {
     const a = adresVan(t);
     if (!a) return "";
@@ -3242,6 +3271,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
             <h2 id="locatie-titel">Adres</h2>
             <p>${esc(t.naam)}<br>${esc(a.straat)}<br>${a.postcode ? `${esc(a.postcode)} ` : ""}${esc(a.plaats)}${t.land === "BE" ? ", België" : ""}</p>
           </div>
+          ${bereikRijtje(t)}
         </section>`;
   }
   function theaterPage(t) {
