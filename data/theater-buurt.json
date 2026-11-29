@@ -164,6 +164,28 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "benelux-theater-berlicum": {
+    "lat": 51.67671,
+    "lon": 5.40448,
+    "osm": "https://www.openstreetmap.org/node/564201279",
+    "bus": {
+      "naam": "Sassenheimseweg",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Den Durpsherd",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Mercuriusplein",
+        "m": 450,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "boerderij-kamps-rolde": {
     "lat": 52.99157,
     "lon": 6.61495,
@@ -2597,6 +2619,20 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "de-weijer-boxmeer": {
+    "lat": 51.64943,
+    "lon": 5.95067,
+    "osm": "https://www.openstreetmap.org/node/2754641379",
+    "trein": {
+      "naam": "Boxmeer",
+      "m": 950
+    },
+    "bus": {
+      "naam": "Weijerplein",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "de-werf-aalst": {
     "lat": 50.93904,
     "lon": 4.04231,
@@ -4030,6 +4066,38 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "musis-arnhem": {
+    "lat": 51.9827,
+    "lon": 5.9138,
+    "osm": "https://www.openstreetmap.org/node/5792928305",
+    "trein": {
+      "naam": "Arnhem Velperpoort",
+      "m": 500
+    },
+    "bus": {
+      "naam": "Velperplein",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Velperbuitensingel",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Parkeergarage Musis",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Parkeergarage Velperplein",
+        "m": 200,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "myllesweerd-mill": {
     "lat": 51.68678,
     "lon": 5.78279,
@@ -4430,6 +4498,28 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "podium-mozaiek-amsterdam": {
+    "lat": 52.38008,
+    "lon": 4.85413,
+    "osm": "https://www.openstreetmap.org/node/2808740948",
+    "trein": {
+      "naam": "Amsterdam Sloterdijk",
+      "m": 1450
+    },
+    "metro": {
+      "naam": "De Vlugtlaan",
+      "m": 1100
+    },
+    "tram": {
+      "naam": "Bos en Lommerweg",
+      "m": 100
+    },
+    "bus": {
+      "naam": "Bos en Lommerweg",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "podium-victorie-alkmaar": {
     "lat": 52.63766,
     "lon": 4.74857,
@@ -4585,6 +4675,37 @@
       {
         "naam": "Antwerpsestraat",
         "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "schaffelaartheater-barneveld": {
+    "lat": 52.136,
+    "lon": 5.5864,
+    "osm": "https://www.openstreetmap.org/node/2635100225",
+    "trein": {
+      "naam": "Barneveld Centrum",
+      "m": 550
+    },
+    "bus": {
+      "naam": "Schaffelaartheater",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Theater voor",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Parkeren Aldi",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Theater achter",
+        "m": 50,
         "garage": false
       }
     ],
@@ -6097,6 +6218,32 @@
       },
       {
         "naam": "Raadhuisparking",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-het-kruispunt-barendrecht": {
+    "lat": 51.85626,
+    "lon": 4.53672,
+    "osm": "https://www.openstreetmap.org/node/2744860901",
+    "trein": {
+      "naam": "Barendrecht",
+      "m": 1100
+    },
+    "bus": {
+      "naam": "2e Barendrechtseweg",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Binnenhof",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Doormanplein",
         "m": 300,
         "garage": false
       }
