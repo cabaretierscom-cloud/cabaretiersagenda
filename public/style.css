@@ -1790,5 +1790,12 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 }
 
 /* Zaalfoto groter (verzoek van de eigenaar, november 2026): breder op de computer, op de telefoon de volle breedte. */
-.zaal-kop .theater-foto { width: clamp(300px, 46vw, 620px); }
+.zaal-kop .theater-foto { width: var(--zaal-foto-b); }
+:root { --zaal-foto-b: clamp(300px, 46vw, 620px); }
+/* Op de computer eindigt de kaart waar de zaalfoto erboven begint (verzoek van de eigenaar, november 2026): het
+   adres staat dan in een kolom zo breed als de foto. */
+@media (min-width: 761px) {
+  .zaal-kop:has(.theater-foto) + .detail-body .zaal-locatie { grid-template-columns: minmax(0, 1fr) var(--zaal-foto-b); }
+  .zaal-kop:has(.theater-foto) + .detail-body .zaal-adres { padding-left: 28px; }
+}
 @media (max-width: 640px) { .zaal-kop .theater-foto { width: 100%; } }
