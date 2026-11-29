@@ -3133,7 +3133,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     return zinnen.join(" ");
   }
   // Adres met Google Maps-kaart (meteen zichtbaar, verzoek van de eigenaar november 2026; uitgelegd op /privacy/) en
-  // de knop Routebeschrijving (gewone link naar Google Maps met de zaal als bestemming).
+  // het adres (verzoek van de eigenaar november 2026: de knop Routebeschrijving is weer weg).
   function adresBlok(t) {
     const a = adresVan(t);
     if (!a) return "";
@@ -3141,9 +3141,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     return `<section class="zaal-locatie" aria-labelledby="locatie-titel">
           <iframe class="zaal-kaart" src="https://www.google.com/maps?q=${zoek}&amp;hl=nl&amp;z=15&amp;output=embed" title="Kaart van ${esc(t.naam)} in ${esc(a.plaats)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
           <div class="zaal-adres">
-            <h2 id="locatie-titel">Locatie</h2>
+            <h2 id="locatie-titel">Adres</h2>
             <p>${esc(t.naam)}<br>${esc(a.straat)}<br>${a.postcode ? `${esc(a.postcode)} ` : ""}${esc(a.plaats)}${t.land === "BE" ? ", België" : ""}</p>
-            <a class="btn zaal-route" href="https://www.google.com/maps/dir/?api=1&amp;destination=${zoek}" target="_blank" rel="noopener">${ICON.pin}Routebeschrijving${ICON.extern}<span class="visually-hidden"> (Google Maps, opent in een nieuw tabblad)</span></a>
           </div>
         </section>`;
   }
@@ -3202,7 +3201,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <h2 id="video">Video's</h2>
         <p>Op sommige artiestpagina's staan video's van YouTube. Die laden pas als je erop klikt; dan maakt je browser verbinding met YouTube (in de privacyvriendelijke modus zonder cookies vooraf) en gelden de privacyregels van Google.</p>
         <h2 id="kaarten">Kaarten van Google Maps</h2>
-        <p>Op de pagina's van theaters staat een kaart van Google Maps met het adres van de zaal. Die kaart laadt meteen als je de pagina opent. Je browser maakt dan verbinding met Google, en Google kan daarbij gegevens verwerken, zoals je IP-adres, en cookies zetten of lezen, ook als je in de cookiemelding <em>Liever niet</em> kiest. Daarvoor gelden de <a href="https://policies.google.com/privacy?hl=nl" rel="noopener">privacyregels van Google</a>; Google kan gegevens verwerken in de Verenigde Staten, onder het EU-VS-gegevensprivacykader. Wij krijgen van Google geen gegevens over jou door die kaart. De knop <em>Routebeschrijving</em> opent Google Maps in een nieuw tabblad.</p>
+        <p>Op de pagina's van theaters staat een kaart van Google Maps met het adres van de zaal. Die kaart laadt meteen als je de pagina opent. Je browser maakt dan verbinding met Google, en Google kan daarbij gegevens verwerken, zoals je IP-adres, en cookies zetten of lezen, ook als je in de cookiemelding <em>Liever niet</em> kiest. Daarvoor gelden de <a href="https://policies.google.com/privacy?hl=nl" rel="noopener">privacyregels van Google</a>; Google kan gegevens verwerken in de Verenigde Staten, onder het EU-VS-gegevensprivacykader. Wij krijgen van Google geen gegevens over jou door die kaart.</p>
         <h2 id="links">Links naar theaters en sociale media</h2>
         <p>Via <em>Tickets</em> ga je naar de site van het theater of de artiest, en via de iconen onderaan naar onze pagina's op Instagram, Facebook, YouTube en TikTok. Daar gelden hun eigen privacyregels. Aan de link naar het theater voegen we een label toe (<code>utm_source=cabaretiers.com</code>), zodat het theater in zijn eigen statistieken ziet dat je via Cabaretiers.com komt. Daarmee geven wij geen gegevens over jou door.</p>
         <h2 id="mail">Mail</h2>
