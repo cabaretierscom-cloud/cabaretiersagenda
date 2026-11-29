@@ -479,6 +479,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cc-achterolmen-maaseik": {
+    "lat": 51.10012,
+    "lon": 5.7886,
+    "osm": "https://www.openstreetmap.org/way/183349483",
+    "bus": {
+      "naam": "Maaseik Van Eycklaan",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "cc-adelberg-lommel": {
     "lat": 51.23203,
     "lon": 5.30791,
@@ -1366,6 +1376,20 @@
     "bus": {
       "naam": "Hamont Kerk",
       "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "city-of-wesopa-weesp": {
+    "lat": 52.30886,
+    "lon": 5.03982,
+    "osm": "https://www.openstreetmap.org/node/2860109374",
+    "trein": {
+      "naam": "Weesp",
+      "m": 450
+    },
+    "bus": {
+      "naam": "Nieuwstad",
+      "m": 100
     },
     "opgehaald": "2026-11-29"
   },
@@ -2667,6 +2691,20 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "de-ploter-ternat": {
+    "lat": 50.87299,
+    "lon": 4.15539,
+    "osm": "https://www.openstreetmap.org/way/246896376",
+    "trein": {
+      "naam": "Ternat",
+      "m": 750
+    },
+    "bus": {
+      "naam": "Sint-Katherina-Lombeek Kerk",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "de-pluk-geldermalsen": {
     "lat": 51.87326,
     "lon": 5.28956,
@@ -3301,6 +3339,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "dorpshuis-oostknollendam": {
+    "lat": 52.51785,
+    "lon": 4.79045,
+    "osm": "https://www.openstreetmap.org/node/2881330665",
+    "bus": {
+      "naam": "Pleintje",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "dorpstheater-town-wijdewormer": {
     "lat": 52.50792,
     "lon": 4.91587,
@@ -3400,6 +3448,33 @@
       {
         "naam": "Kade",
         "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "figi-theater-zeist": {
+    "lat": 52.08204,
+    "lon": 5.23945,
+    "osm": "https://www.openstreetmap.org/node/1335580101",
+    "bus": {
+      "naam": "Het Rond",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Figi",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Parkeergarage Gemeentehuis",
+        "m": 150,
+        "garage": true
+      },
+      {
+        "naam": "Passage",
+        "m": 350,
         "garage": false
       }
     ],
@@ -3583,6 +3658,33 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "gc-de-wiek-zele": {
+    "lat": 51.06788,
+    "lon": 4.04462,
+    "osm": "https://www.openstreetmap.org/way/391279373",
+    "trein": {
+      "naam": "Zele",
+      "m": 600
+    },
+    "bus": {
+      "naam": "Zele Zandberg",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Zandbergplein",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Station",
+        "m": 450,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "gc-de-wouwer-ravels": {
@@ -3782,6 +3884,27 @@
       {
         "naam": "Oudstrijdersplein",
         "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "gildenzaal-nijlen": {
+    "lat": 51.16164,
+    "lon": 4.67184,
+    "osm": "https://www.openstreetmap.org/way/334521783",
+    "trein": {
+      "naam": "Nijlen",
+      "m": 400
+    },
+    "bus": {
+      "naam": "Nijlen Kerk",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "August Hermansplein",
+        "m": 150,
         "garage": false
       }
     ],
@@ -4051,6 +4174,37 @@
       "naam": "Damlaan",
       "m": 100
     },
+    "opgehaald": "2026-11-29"
+  },
+  "het-werftheater-utrecht": {
+    "lat": 52.09477,
+    "lon": 5.1168,
+    "osm": "https://www.openstreetmap.org/node/2709755401",
+    "trein": {
+      "naam": "Utrecht Centraal",
+      "m": 750
+    },
+    "bus": {
+      "naam": "Neude",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Q-Park La Vie",
+        "m": 150,
+        "garage": true
+      },
+      {
+        "naam": "Paardenveld",
+        "m": 350,
+        "garage": true
+      },
+      {
+        "naam": "Hoog Catharijne P5",
+        "m": 450,
+        "garage": true
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "het-wolderhuus-zuidwolde": {
@@ -5739,6 +5893,37 @@
       "m": 50
     },
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "schouwburg-ogterop": {
+    "lat": 52.69268,
+    "lon": 6.19063,
+    "osm": "https://www.openstreetmap.org/node/2733465089",
+    "trein": {
+      "naam": "Meppel",
+      "m": 500
+    },
+    "bus": {
+      "naam": "Hoofdstraat",
+      "m": 400
+    },
+    "parkeren": [
+      {
+        "naam": "Ogterop",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Kiss & Ride Station Meppel",
+        "m": 450,
+        "garage": false
+      },
+      {
+        "naam": "P+R Station Meppel",
+        "m": 500,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "schouwburg-rex-mol": {
