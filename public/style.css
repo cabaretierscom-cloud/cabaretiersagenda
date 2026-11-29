@@ -1108,6 +1108,11 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   .dashboard .ga-dagen .ga-assen .ga-wd { display: none; }
   .dashboard .ga-dagen .ga-assen span.ga-week { text-align: left; }
 }
+/* De tabel met pagina's loopt op de computer even ver door als de kaart ernaast (verzoek van de eigenaar, november 2026). */
+@media (min-width: 880px) {
+  .dashboard .ga-naast-kaart { display: flex; flex-direction: column; }
+  .dashboard .ga-naast-kaart .ga-tabel { flex: 1 1 0; min-height: 0; max-height: none; }
+}
 .dashboard .ga-twee { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 24px; }
 @media (max-width: 560px) { .dashboard .ga-kaart { padding: 16px; } }
 .dashboard .ga-tabel { max-height: 30rem; overflow: auto; }

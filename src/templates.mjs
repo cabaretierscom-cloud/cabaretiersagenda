@@ -3454,6 +3454,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       totaal[land] += n;
       const c = zoek(r);
       if (!c) { totaal.onbekend += n; continue; }
+      if (r.region === "Wallonia") continue; // telt mee bij België, maar Wallonië staat niet op de kaart
       const k = `${land}|${r.city}`;
       const oud = punten.get(k) || { naam: r.city, land, c, bezoekers: 0, bezoeken: 0 };
       oud.bezoekers += n; oud.bezoeken += Number(r.sessions || 0);
@@ -3465,7 +3466,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     if (!lijst.length) return `<p class="mis">Nog geen plaatsen bekend.</p>`;
     const max = lijst[0].bezoekers;
     const straal = (n) => Math.max(4, 46 * Math.sqrt(n / max));
-    const xy = ([lat, lon]) => [(lon - KAART.lon0) * KAART.k * KAART.schaal, (KAART.lat1 - lat) * KAART.schaal];
+    // Dezelfde kaart van Nederland en Vlaanderen als op /plaatsen/, zonder Wallonië (verzoek van de eigenaar, november 2026).
+    const { provs, vx, vb, xy, viewBox } = vlaanderenKaart();
     const naamVan = (p) => NL_NAAM[p.naam] || p.naam;
     const stippen = [...lijst].reverse().map((p) => {
       const [x, y] = xy(p.c);
@@ -3483,17 +3485,17 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       const keuzes = [
         { x0: x + r + 6, x1: x + r + 6 + b, kant: "start" },
         { x0: x - r - 6 - b, x1: x - r - 6, kant: "end" },
-      ].map((v) => ({ ...v, y0: y - h / 2, y1: y + h / 2 })).filter((v) => v.x0 > 0 && v.x1 < KAART.breedte);
+      ].map((v) => ({ ...v, y0: y - h / 2, y1: y + h / 2 })).filter((v) => v.x0 > vx && v.x1 < vx + vb);
       const vak = keuzes.find((v) => !raakt(v, p));
       if (!vak) continue;
       bezet.push(vak);
       labels.push(`<text x="${(vak.kant === "start" ? vak.x0 + 4 : vak.x1 - 4).toFixed(1)}" y="${(y + 9).toFixed(1)}" text-anchor="${vak.kant}">${esc(naamVan(p))} <tspan>${getal(p.bezoekers)}</tspan></text>`);
     }
-    const svg = `<svg class="ga-landkaart" viewBox="0 0 ${KAART.breedte} ${KAART.hoogte}" role="img" aria-label="Kaart van Nederland en België met de bezoekers per plaats">
-      <g class="ga-provincies">${PROVINCIES.map((p) => `<path class="ga-${p.land.toLowerCase()}" d="${p.d}"><title>${esc(p.naam)}</title></path>`).join("")}${MEREN.map((m) => `<path class="ga-meer" d="${m.d}"/>`).join("")}</g>
+    const svg = `<svg class="ga-landkaart" viewBox="${viewBox}" role="img" aria-label="Kaart van Nederland en Vlaanderen met de bezoekers per plaats">
+      <g class="ga-provincies">${provs.map((p) => `<path class="ga-${p.land.toLowerCase()}" d="${p.d}"><title>${esc(p.naam)}</title></path>`).join("")}${MEREN.map((m) => `<path class="ga-meer" d="${m.d}"/>`).join("")}</g>
       <g>${stippen}</g><g class="ga-labels" aria-hidden="true">${labels.join("")}</g></svg>`;
     const deel = (n) => `${getal(n)} (${Math.round((100 * n) / (totaal.NL + totaal.BE + totaal.elders + totaal.onbekend || 1))}%)`;
-    return `<p class="ga-noot">Bezoekers per plaats, volgens Google Analytics. Hoe groter de stip, hoe meer bezoekers. De plaats komt uit het internetadres en is soms die van de internetaanbieder. Ga met de muis op een stip staan voor de cijfers, of open de lijst onder de kaart.</p>
+    return `<p class="ga-noot">Bezoekers per plaats, volgens Google Analytics. Hoe groter de stip, hoe meer bezoekers. De plaats komt uit het internetadres en is soms die van de internetaanbieder. Ga met de muis op een stip staan voor de cijfers. Bezoekers uit Wallonië tellen mee bij België, maar staan niet op de kaart.</p>
       ${svg}
       <ul class="ga-landen"><li><strong>Nederland</strong> ${deel(totaal.NL)}</li><li><strong>België</strong> ${deel(totaal.BE)}</li><li><strong>Elders</strong> ${deel(totaal.elders)}</li><li><strong>Plaats onbekend</strong> ${deel(totaal.onbekend)}</li></ul>`;
   }
@@ -3583,7 +3585,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div>
 
       <div class="ga-twee">
-        <section class="ga-kaart"><h2 class="sub-head">Meest bekeken pagina's</h2><p class="ga-noot">De 50 pagina's met de meeste weergaven.</p>${paginas}</section>
+        <section class="ga-kaart ga-naast-kaart"><h2 class="sub-head">Meest bekeken pagina's</h2><p class="ga-noot">De 50 pagina's met de meeste weergaven.</p>${paginas}</section>
         <section class="ga-kaart"><h2 class="sub-head">Waar komen de bezoekers vandaan?</h2>${kaart}</section>
       </div>
 

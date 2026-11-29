@@ -119,6 +119,20 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "artishock-soest": {
+    "lat": 52.18068,
+    "lon": 5.30412,
+    "osm": "https://www.openstreetmap.org/node/273115300",
+    "trein": {
+      "naam": "Soestdijk",
+      "m": 450
+    },
+    "bus": {
+      "naam": "Kerkplein",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
   "boerderij-kamps-rolde": {
     "lat": 52.99157,
     "lon": 6.61495,
@@ -1311,6 +1325,28 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cultura-en-zo-nootdorp": {
+    "lat": 52.04267,
+    "lon": 4.39361,
+    "osm": "https://www.openstreetmap.org/node/5557439594",
+    "trein": {
+      "naam": "Den Haag Ypenburg",
+      "m": 1450
+    },
+    "metro": {
+      "naam": "Nootdorp",
+      "m": 1550
+    },
+    "tram": {
+      "naam": "Nootdorp Centrum",
+      "m": 250
+    },
+    "bus": {
+      "naam": "Dominee C. Spoorlaan",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
   "cultureel-cafe-bacchus-aalsmeer": {
     "lat": 52.26461,
     "lon": 4.75364,
@@ -2373,6 +2409,27 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "demess-naarden": {
+    "lat": 52.29471,
+    "lon": 5.16478,
+    "osm": "https://www.openstreetmap.org/node/2866454596",
+    "trein": {
+      "naam": "Naarden-Bussum",
+      "m": 1650
+    },
+    "bus": {
+      "naam": "Westwalstraat",
+      "m": 400
+    },
+    "parkeren": [
+      {
+        "naam": "Burgemeester Wesselingplein",
+        "m": 500,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "den-ichter-oudsbergen": {
     "lat": 51.09592,
     "lon": 5.52086,
@@ -2846,6 +2903,17 @@
       "naam": "Vichte Molen",
       "m": 150
     },
+    "opgehaald": "2026-11-29"
+  },
+  "het-behouden-huis-oudkarspel": {
+    "lat": 52.7139,
+    "lon": 4.80486,
+    "osm": "https://www.openstreetmap.org/node/2909602832",
+    "bus": {
+      "naam": "Zaagmolenweg",
+      "m": 200
+    },
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "het-depot-leuven": {
@@ -3913,6 +3981,21 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "perron-3-rosmalen": {
+    "lat": 51.71597,
+    "lon": 5.37042,
+    "osm": "https://www.openstreetmap.org/node/2745302981",
+    "trein": {
+      "naam": "Rosmalen",
+      "m": 100
+    },
+    "bus": {
+      "naam": "Station",
+      "m": 50
+    },
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "phil-haarlem": {
     "lat": 52.38153,
     "lon": 4.63874,
@@ -4533,6 +4616,37 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "t-onderdak-sassenheim": {
+    "lat": 52.22445,
+    "lon": 4.52335,
+    "osm": "https://www.openstreetmap.org/node/2939612857",
+    "trein": {
+      "naam": "Sassenheim",
+      "m": 1150
+    },
+    "bus": {
+      "naam": "Menneweg",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Oranjeplein",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Voorhavenkwartier",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Essenplein",
+        "m": 450,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "t-oude-parochiehuis-mijdrecht": {
     "lat": 52.20014,
     "lon": 4.87229,
@@ -4646,6 +4760,41 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "theater-aan-de-schie": {
+    "lat": 51.91865,
+    "lon": 4.40353,
+    "osm": "https://www.openstreetmap.org/node/332296275",
+    "metro": {
+      "naam": "Schiedam Centrum",
+      "m": 500
+    },
+    "tram": {
+      "naam": "Broersvest",
+      "m": 100
+    },
+    "bus": {
+      "naam": "Broersvest",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Stadserf",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "ABC Garage",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Nieuwe Passage",
+        "m": 450,
+        "garage": true
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "theater-aan-de-slinger-houten": {
@@ -5299,6 +5448,28 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "theater-de-willem-papendrecht": {
+    "lat": 51.83254,
+    "lon": 4.68403,
+    "osm": "https://www.openstreetmap.org/node/2860708989",
+    "bus": {
+      "naam": "Paulus Potterstraat",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Weteringsingel",
+        "m": 500,
+        "garage": false
+      },
+      {
+        "naam": "Winkelcentrum Westpolder",
+        "m": 500,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "theater-de-winsinghhof-roden": {
     "lat": 53.13546,
     "lon": 6.43366,
@@ -5605,6 +5776,38 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-sittard": {
+    "lat": 50.99879,
+    "lon": 5.8612,
+    "osm": "https://www.openstreetmap.org/node/2887245030",
+    "trein": {
+      "naam": "Sittard",
+      "m": 400
+    },
+    "bus": {
+      "naam": "Toon Hermans Theater",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Steenweg",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Monseigneur Claessensstraat",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "ABC-complex",
+        "m": 450,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "theater-streams-breede-beek": {
