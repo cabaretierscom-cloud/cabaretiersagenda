@@ -3252,13 +3252,12 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     if (b.bus && !(b.tram && b.tram.naam === b.bus.naam) && rijen.length < 3) rijen.push(rij("bus", `Bus ${esc(b.bus.naam)}`, b.bus.m));
     const p = b.parkeren?.find((x) => x.garage) || b.parkeren?.[0];
     if (p) rijen.push(rij("p", `${p.garage && !/garage|parking|q-park/i.test(p.naam) ? "Parkeergarage " : ""}${esc(p.naam)}`, p.m));
-    const RS = { yes: "Rolstoeltoegankelijk", limited: "Deels rolstoeltoegankelijk", no: "Niet goed rolstoeltoegankelijk" };
-    if (b.rolstoel) rijen.push(rij("rolstoel", RS[b.rolstoel]));
+    // Alleen als de zaal rolstoeltoegankelijk is (verzoek van de eigenaar); anders staat het niet in het rijtje.
+    if (b.rolstoel === "yes") rijen.push(rij("rolstoel", "Rolstoeltoegankelijk"));
     if (!rijen.length) return "";
     return `<div class="zaal-bereik">
             <h2>Bereikbaarheid</h2>
             <ul class="bereik-rij">${rijen.slice(0, 5).join("")}</ul>
-            <p class="bereik-bron">Hemelsbreed, volgens ${osmBron}. <a href="#bereikbaarheid">Meer over bereikbaarheid</a></p>
           </div>`;
   }
   function adresBlok(t) {
