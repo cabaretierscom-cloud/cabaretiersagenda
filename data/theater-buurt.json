@@ -1054,6 +1054,34 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cultuurcentrum-asse": {
+    "lat": 50.91112,
+    "lon": 4.20144,
+    "osm": "https://www.openstreetmap.org/node/2306076339",
+    "bus": {
+      "naam": "Asse Cultureel Centrum",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Huinegem (ondergronds)",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Parking KunstAs",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Parking Huinegem (bovengronds)",
+        "m": 150,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "cultuurcentrum-strombeek": {
     "lat": 50.90736,
     "lon": 4.35305,
@@ -1142,6 +1170,23 @@
       {
         "naam": "Saenredamplein",
         "m": 150,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "d-iefte-deerlijk": {
+    "lat": 50.8523,
+    "lon": 3.35288,
+    "osm": "https://www.openstreetmap.org/node/1673439410",
+    "bus": {
+      "naam": "Deerlijk Gemeentehuis",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Uzien",
+        "m": 450,
         "garage": false
       }
     ],
@@ -1823,6 +1868,23 @@
         "naam": "De Burcht",
         "m": 250,
         "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-zeepziederij-bree": {
+    "lat": 51.1427,
+    "lon": 5.6022,
+    "osm": "https://www.openstreetmap.org/way/169686609",
+    "bus": {
+      "naam": "Bree Toleikstraat",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "P3 Stadsplein",
+        "m": 500,
+        "garage": false
       }
     ],
     "opgehaald": "2026-11-29"
@@ -2621,6 +2683,78 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "leietheater-deinze": {
+    "lat": 50.98182,
+    "lon": 3.52458,
+    "osm": "https://www.openstreetmap.org/way/706824597",
+    "trein": {
+      "naam": "Deinze",
+      "m": 850
+    },
+    "bus": {
+      "naam": "Deinze Mouterijdreef",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Centrum",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Brieljant",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Brielpoort",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "lotto-arena-antwerpen": {
+    "lat": 51.2311,
+    "lon": 4.44108,
+    "osm": "https://www.openstreetmap.org/way/23634249",
+    "trein": {
+      "naam": "Antwerpen-Luchtbal",
+      "m": 1850
+    },
+    "metro": {
+      "naam": "Sport",
+      "m": 150
+    },
+    "tram": {
+      "naam": "Sport",
+      "m": 150
+    },
+    "bus": {
+      "naam": "Sport",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "AFAS Dome - Parking Vaart",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Interparking",
+        "m": 500,
+        "garage": false
+      },
+      {
+        "naam": "Spoor Oost",
+        "m": 800,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "capaciteit": 23359,
+    "opgehaald": "2026-11-29"
+  },
   "lux-kapellen": {
     "lat": 51.31448,
     "lon": 4.42797,
@@ -2650,6 +2784,20 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "magdalenazaal-brugge": {
+    "lat": 51.2013,
+    "lon": 3.20839,
+    "osm": "https://www.openstreetmap.org/way/92033017",
+    "trein": {
+      "naam": "Brugge",
+      "m": 800
+    },
+    "bus": {
+      "naam": "Sint-Andries Phare",
+      "m": 250
+    },
     "opgehaald": "2026-11-29"
   },
   "mark-liebrecht-mortsel": {
@@ -2783,6 +2931,27 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "oc-de-kleine-beer-beernem": {
+    "lat": 51.13985,
+    "lon": 3.33321,
+    "osm": "https://www.openstreetmap.org/way/91276300",
+    "trein": {
+      "naam": "Beernem",
+      "m": 1350
+    },
+    "bus": {
+      "naam": "Beernem Gemeentehuis",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Kleine Beer",
+        "m": 100,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "oc-de-kwelle-alveringem": {
     "lat": 51.01198,
     "lon": 2.70737,
@@ -2824,6 +2993,20 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "ocp-de-pinte": {
+    "lat": 50.9856,
+    "lon": 3.63538,
+    "osm": "https://www.openstreetmap.org/way/1238811241",
+    "trein": {
+      "naam": "De Pinte",
+      "m": 1600
+    },
+    "bus": {
+      "naam": "De Pinte Geelgorslaan",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
   "olt-rivierenhof-antwerpen": {
     "lat": 51.2151,
     "lon": 4.47073,
@@ -2842,6 +3025,33 @@
     "bus": {
       "naam": "Hof van Bethanië",
       "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "onyx-boulder-brugge": {
+    "lat": 51.21056,
+    "lon": 3.24821,
+    "osm": "https://www.openstreetmap.org/way/293116430",
+    "bus": {
+      "naam": "Brugge Altebijstraat",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "P+R Boogschutterslaan",
+        "m": 450,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "panishof-borgloon": {
+    "lat": 50.78741,
+    "lon": 5.38786,
+    "osm": "https://www.openstreetmap.org/way/267874889",
+    "bus": {
+      "naam": "Bommershoven Kruispunt",
+      "m": 250
     },
     "opgehaald": "2026-11-29"
   },
@@ -4491,6 +4701,24 @@
     "bus": {
       "naam": "Dilbeek Mollekens",
       "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "zuiderpershuis-antwerpen": {
+    "lat": 51.21177,
+    "lon": 4.391,
+    "osm": "https://www.openstreetmap.org/way/191782199",
+    "trein": {
+      "naam": "Antwerpen-Zuid",
+      "m": 1600
+    },
+    "metro": {
+      "naam": "Van Eeden",
+      "m": 1050
+    },
+    "tram": {
+      "naam": "Museum",
+      "m": 350
     },
     "opgehaald": "2026-11-29"
   }
