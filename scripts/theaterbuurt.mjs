@@ -62,9 +62,9 @@ for (const z of zalen) {
       metro: eerste((g) => g.station === "subway" || g.subway === "yes"),
       tram: eerste((g) => g.railway === "tram_stop"),
       bus: eerste((g) => g.highway === "bus_stop"),
-      parkeren: [...new Map(metAfstand.filter(({ e }) => e.tags.amenity === "parking").map(({ e, m }) => [e.tags.name, { naam: e.tags.name, m: rond(m), garage: /multi-storey|underground/.test(e.tags.parking || "") }])).values()].slice(0, 3),
+      parkeren: [...new Map(metAfstand.filter(({ e }) => e.tags.amenity === "parking" && !/^P\s?\d+$/i.test(e.tags.name)).map(({ e, m }) => [e.tags.name, { naam: e.tags.name, m: rond(m), garage: /multi-storey|underground/.test(e.tags.parking || "") }])).values()].slice(0, 3),
       ...(["yes", "limited", "no"].includes(zaal.tags.wheelchair) ? { rolstoel: zaal.tags.wheelchair } : {}),
-      ...(/^\d+$/.test(zaal.tags.capacity || "") ? { capaciteit: Number(zaal.tags.capacity) } : {}),
+      ...(/^\d+$/.test(zaal.tags.capacity || "") && Number(zaal.tags.capacity) >= 20 ? { capaciteit: Number(zaal.tags.capacity) } : {}),
       opgehaald: vandaag,
     };
     for (const k of Object.keys(r)) if (r[k] === undefined || (Array.isArray(r[k]) && !r[k].length)) delete r[k];
