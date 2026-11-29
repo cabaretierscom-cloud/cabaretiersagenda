@@ -429,7 +429,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     const t = T.get(id);
     return {
       "@type": ZAAL_TYPE[t.soort] || "EventVenue", "@id": URL(`/theaters/${id}/#zaal`), name: t.naam, url: URL(`/theaters/${id}/`),
-      ...((eigenSite(t.website) || t.foto?.wikidata) ? { sameAs: [eigenSite(t.website), t.foto?.wikidata && `https://www.wikidata.org/wiki/${t.foto.wikidata}`].filter(Boolean) } : {}),
+      ...(() => { const so = THEATER_SOCIALS[t.id]?.fout ? {} : THEATER_SOCIALS[t.id] || {}; const same = [eigenSite(t.website), t.foto?.wikidata && `https://www.wikidata.org/wiki/${t.foto.wikidata}`, so.instagram, so.facebook, so.tiktok, so.youtube].filter(Boolean); return same.length ? { sameAs: same } : {}; })(),
       ...(t.foto ? { image: URL(t.foto.bestand) } : {}),
       address: { "@type": "PostalAddress", ...(adresVan(t) ? { streetAddress: adresVan(t).straat, ...(adresVan(t).postcode ? { postalCode: adresVan(t).postcode } : {}) } : {}), addressLocality: adresVan(t)?.plaats || t.plaats, addressCountry: t.land },
     };
@@ -819,6 +819,9 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   }
   // Korte bio per zaal (data/theater-bios.json, gemaakt door scripts/theaterbios.mjs en theaterbios-verwerk.mjs): de eigen
   // omschrijving van de zaal van haar homepage, in de kop van de theaterpagina (verzoek van de eigenaar, november 2026).
+  const THEATER_SOCIALS = (() => {
+    try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-socials.json", import.meta.url), "utf8")); } catch { return {}; }
+  })();
   const THEATER_BIOS = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-bios.json", import.meta.url), "utf8")); } catch { return {}; }
   })();
@@ -3155,6 +3158,10 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       `<li><a href="${plaatsPad(t.plaats)}">${ICON.pin}${esc(t.plaats)}, ${LANDEN[t.land]}</a></li>`,
       t.website ? `<li><a href="${esc(metUtm(t.website))}" rel="noopener">Website${ICON.extern}<span class="visually-hidden"> van ${esc(t.naam)}</span></a></li>` : "",
     ].join("");
+    // Sociale media van de zaal (data/theater-socials.json, scripts/theatersocials.mjs), als ronde icoonknopjes onder
+    // plaats en website (verzoek van de eigenaar, november 2026).
+    const so = THEATER_SOCIALS[t.id];
+    const socials = so && !so.fout ? SITE.social.filter((x) => so[x.naam.toLowerCase()]).map((x) => `<li><a href="${esc(so[x.naam.toLowerCase()])}" rel="noopener" aria-label="${esc(t.naam)} op ${x.naam}" title="${x.naam}">${x.icoon}</a></li>`).join("") : "";
     const body = `<div class="detail-hero zaal-kop" style="${ink(zaalKleur(t))}">
       <!--kruimelpad-->
       <div class="wrap${t.foto ? " hero-met-foto" : ""}">
@@ -3162,6 +3169,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <h1>${esc(t.naam)}</h1>
         ${t.voorheen ? `<p>Voorheen ${esc(t.voorheen.naam)}.</p>` : ""}
         <ul class="zaal-feiten">${feiten}</ul>
+        ${socials ? `<ul class="zaal-socials">${socials}</ul>` : ""}
         <p class="zaal-aantal">${list.length ? `${plural(list.length, "aankomende voorstelling", "aankomende voorstellingen")}` : "Op dit moment staan er geen voorstellingen gepland."}</p>
         ${THEATER_BIOS[t.id] ? `<p class="zaal-bio">${esc(THEATER_BIOS[t.id].tekst)} <span class="zaal-bio-bron">(omschrijving van de <a href="${esc(metUtm(THEATER_BIOS[t.id].bron))}" rel="noopener">website van de zaal</a>)</span></p>` : list.length ? `<p class="zaal-bio">${eigenBio(t, list)}</p>` : ""}
         </div>

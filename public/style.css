@@ -1799,3 +1799,10 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .zaal-kop:has(.theater-foto) + .detail-body .zaal-adres { padding-left: 28px; }
 }
 @media (max-width: 640px) { .zaal-kop .theater-foto { width: 100%; } }
+
+/* Sociale media van de zaal: ronde icoonknopjes onder plaats en website (november 2026). */
+.zaal-socials { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; padding: 0; }
+.zaal-socials a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 999px; border: 1.5px solid var(--fg); color: var(--fg); }
+.zaal-socials a:hover { box-shadow: inset 0 0 0 1px var(--fg); }
+.zaal-socials a:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }
+.zaal-socials svg { width: 18px; height: 18px; }
