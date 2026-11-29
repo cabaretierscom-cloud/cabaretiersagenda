@@ -3255,9 +3255,11 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const RS = { yes: "Rolstoeltoegankelijk", limited: "Deels rolstoeltoegankelijk", no: "Niet goed rolstoeltoegankelijk" };
     if (b.rolstoel) rijen.push(rij("rolstoel", RS[b.rolstoel]));
     if (!rijen.length) return "";
-    return `<h3>Bereikbaarheid</h3>
+    return `<div class="zaal-bereik">
+            <h2>Bereikbaarheid</h2>
             <ul class="bereik-rij">${rijen.slice(0, 5).join("")}</ul>
-            <p class="bereik-bron">Hemelsbreed, volgens ${osmBron}. <a href="#bereikbaarheid">Meer over bereikbaarheid</a></p>`;
+            <p class="bereik-bron">Hemelsbreed, volgens ${osmBron}. <a href="#bereikbaarheid">Meer over bereikbaarheid</a></p>
+          </div>`;
   }
   function adresBlok(t) {
     const a = adresVan(t);
@@ -3268,8 +3270,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           <div class="zaal-adres">
             <h2 id="locatie-titel">Adres</h2>
             <p>${esc(t.naam)}<br>${esc(a.straat)}<br>${a.postcode ? `${esc(a.postcode)} ` : ""}${esc(a.plaats)}${t.land === "BE" ? ", België" : ""}</p>
-            ${bereikRijtje(t)}
           </div>
+          ${bereikRijtje(t)}
         </section>`;
   }
   function theaterPage(t) {
