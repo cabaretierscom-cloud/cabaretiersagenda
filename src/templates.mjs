@@ -3532,13 +3532,13 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const xMidden = (i) => ((i + 0.5) * 100) / n;
     const punten = dagen.map((d, i) => `${(i + 0.5).toFixed(2)},${(100 - hLijn(d)).toFixed(2)}`).join(" ");
     const perDag = `<div class="ga-legenda"><span class="ga-leg-balk"></span>Bezoeken <span class="ga-leg-lijn"></span>Paginaweergaven</div>
-      <div class="ga-combi"><div class="ga-combi-binnen" style="min-width:${n * 40}px">
+      <div class="ga-combi"><div class="ga-combi-binnen" style="min-width:${n * 30}px">
         <div class="ga-plot" role="img" aria-label="Bezoeken en paginaweergaven per dag">
           ${dagen.map((d) => `<div class="ga-kolom" title="${esc(dagNaam(d.date))}: ${getal(d.sessions)} bezoeken, ${getal(d.screenPageViews)} paginaweergaven, ${getal(d.activeUsers)} bezoekers"><span class="ga-balk" style="height:${hBalk(d).toFixed(1)}%"><span>${getal(d.sessions)}</span></span></div>`).join("")}
           <svg class="ga-lijn" viewBox="0 0 ${n} 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${punten}" fill="none" vector-effect="non-scaling-stroke"/></svg>
           ${dagen.map((d, i) => `<span class="ga-punt" style="left:${xMidden(i).toFixed(2)}%;bottom:${hLijn(d).toFixed(2)}%"></span><span class="ga-punt-getal" style="left:${xMidden(i).toFixed(2)}%;bottom:${hLijn(d).toFixed(2)}%">${getal(d.screenPageViews)}</span>`).join("")}
         </div>
-        <div class="ga-assen">${dagen.map((d) => `<span>${esc(fmt.weekdayShort(d.date))}<br>${esc(fmt.day(d.date))} ${esc(fmt.monthShort(d.date))}</span>`).join("")}</div>
+        <div class="ga-assen">${dagen.map((d) => `<span>${esc(fmt.weekdayShort(d.date))}<br>${esc(fmt.day(d.date))}<span class="ga-maand"> ${esc(fmt.monthShort(d.date))}</span></span>`).join("")}</div>
       </div></div>`;
 
     // Tabel met een balkje bij de weergaven; rijen: { naam (HTML), sub (tekst), weergaven, bezoekers? }.
@@ -3571,14 +3571,16 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const body = `<section class="block wrap dashboard" aria-labelledby="t">
       ${kop}
 
+      <div class="ga-boven">
       <div class="ga-tegels">
         <div class="ga-tegel" style="--bg:var(--riso-orange)"><h2>Bezoeken</h2><strong>${getal(bezoeken)}</strong><p>Sessies op de site, alle dagen samen.</p></div>
         <div class="ga-tegel" style="--bg:var(--riso-yellow)"><h2>Paginaweergaven</h2><strong>${getal(weergaven)}</strong><p>Gemiddeld ${(bezoeken ? weergaven / bezoeken : 0).toLocaleString("nl-NL", { maximumFractionDigits: 1 })} pagina's per bezoek.</p></div>
         <div class="ga-tegel" style="--bg:var(--riso-lime)"><h2>Tickets-klikken</h2><strong>${getal(klikken)}</strong><p>Keer doorgeklikt naar een theater om kaartjes te kopen.</p></div>
       </div>
 
-      <section class="ga-kaart"><h2 class="sub-head">Bezoeken en paginaweergaven per dag</h2>
+      <section class="ga-kaart ga-dagen"><h2 class="sub-head">Bezoeken en paginaweergaven per dag</h2>
       ${perDag}</section>
+      </div>
 
       <div class="ga-twee">
         <section class="ga-kaart"><h2 class="sub-head">Meest bekeken pagina's</h2><p class="ga-noot">De 50 pagina's met de meeste weergaven.</p>${paginas}</section>

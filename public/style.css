@@ -1075,6 +1075,22 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .dashboard .ga-punt-getal { position: absolute; transform: translate(-50%, -10px); font-weight: 700; font-size: var(--step--1); font-variant-numeric: tabular-nums; line-height: 1; color: var(--ink); background: var(--paper); padding: 1px 3px; border-radius: 3px; pointer-events: none; white-space: nowrap; }
 .dashboard .ga-assen { display: flex; border-top: 2px solid var(--ink); padding-top: 6px; }
 .dashboard .ga-assen span { flex: 1 1 0; text-align: center; font-size: .75rem; line-height: 1.25; color: var(--ink-2); white-space: nowrap; }
+/* Op de computer de drie tegels links onder elkaar en de grafiek per dag rechts (verzoek van de eigenaar, november 2026). */
+@media (min-width: 1000px) {
+  .dashboard .ga-boven { display: grid; grid-template-columns: minmax(240px, 300px) minmax(0, 1fr); gap: 12px 24px; margin: 24px 0; align-items: stretch; }
+  .dashboard .ga-boven .ga-tegels { grid-template-columns: 1fr; margin: 0; }
+  .dashboard .ga-boven .ga-tegel { min-height: 0; }
+  .dashboard .ga-boven .ga-dagen { margin: 0; display: flex; flex-direction: column; }
+  .dashboard .ga-boven .ga-combi { flex: 1; display: flex; }
+  .dashboard .ga-boven .ga-combi-binnen { flex: 1; display: flex; flex-direction: column; }
+  .dashboard .ga-boven .ga-plot { flex: 1; min-height: 260px; }
+  .dashboard .ga-boven .ga-kolom { padding-inline: 3px; }
+  .dashboard .ga-boven .ga-combi-binnen { min-width: 0 !important; }
+  .dashboard .ga-boven .ga-punt-getal, .dashboard .ga-boven .ga-balk { font-size: .66rem; letter-spacing: -.02em; }
+  .dashboard .ga-boven .ga-punt-getal { padding: 0 1px; }
+  .dashboard .ga-boven .ga-assen span { font-size: .7rem; }
+  .dashboard .ga-boven .ga-maand { display: none; }
+}
 .dashboard .ga-twee { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 24px; }
 @media (max-width: 560px) { .dashboard .ga-kaart { padding: 16px; } }
 .dashboard .ga-tabel { max-height: 30rem; overflow: auto; }

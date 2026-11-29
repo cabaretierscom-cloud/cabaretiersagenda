@@ -193,6 +193,64 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "castellum": {
+    "lat": 52.12943,
+    "lon": 4.66215,
+    "osm": "https://www.openstreetmap.org/node/2929246391",
+    "trein": {
+      "naam": "Alphen aan den Rijn",
+      "m": 600
+    },
+    "bus": {
+      "naam": "Castellumstraat",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Hoogvliet",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Toussaintplein",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Castellum",
+        "m": 250,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-adelberg-lommel": {
+    "lat": 51.23203,
+    "lon": 5.30791,
+    "osm": "https://www.openstreetmap.org/way/110237108",
+    "bus": {
+      "naam": "Lommel Stadhuis",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Hertog Jan plein",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "P5 Mudakkers",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Stadhuis 1",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cc-amstel-amsterdam": {
     "lat": 52.35335,
     "lon": 4.90632,
@@ -310,6 +368,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cc-de-fabriek-sint-lievens-houtem": {
+    "lat": 50.92035,
+    "lon": 3.85952,
+    "osm": "https://www.openstreetmap.org/way/369801922",
+    "bus": {
+      "naam": "Sint-Lievens-Houtem Kerk",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "cc-de-factorij-zaventem": {
     "lat": 50.8843,
     "lon": 4.47,
@@ -326,6 +394,27 @@
       {
         "naam": "Station",
         "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-de-mol-lier": {
+    "lat": 51.12515,
+    "lon": 4.57561,
+    "osm": "https://www.openstreetmap.org/way/88790786",
+    "trein": {
+      "naam": "Lier",
+      "m": 1500
+    },
+    "bus": {
+      "naam": "Lier De Mol",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "De Mol",
+        "m": 200,
         "garage": false
       }
     ],
@@ -415,6 +504,27 @@
       "naam": "Willebroek Bibliotheek",
       "m": 150
     },
+    "opgehaald": "2026-11-29"
+  },
+  "cc-de-velinx-tongeren": {
+    "lat": 50.77556,
+    "lon": 5.46244,
+    "osm": "https://www.openstreetmap.org/way/542054702",
+    "trein": {
+      "naam": "Tongeren",
+      "m": 1250
+    },
+    "bus": {
+      "naam": "Tongeren Luikerpoort",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Q-Park Grote Markt",
+        "m": 450,
+        "garage": true
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "cc-de-warandepoort-tervuren": {
@@ -705,6 +815,37 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "cc-lokeren": {
+    "lat": 51.10461,
+    "lon": 3.99267,
+    "osm": "https://www.openstreetmap.org/way/911351582",
+    "trein": {
+      "naam": "Lokeren",
+      "m": 550
+    },
+    "bus": {
+      "naam": "Lokeren Markt",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Cultureel Centrum",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Kerkplein",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Parking Markt",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cc-maasmechelen": {
     "lat": 50.99046,
     "lon": 5.69547,
@@ -820,6 +961,20 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "cinema-walburg-hamont-achel": {
+    "lat": 51.25178,
+    "lon": 5.54749,
+    "osm": "https://www.openstreetmap.org/node/11513565213",
+    "trein": {
+      "naam": "Hamont",
+      "m": 700
+    },
+    "bus": {
+      "naam": "Hamont Kerk",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "club-kalmthout": {
     "lat": 51.38202,
     "lon": 4.47827,
@@ -913,6 +1068,28 @@
         "garage": true
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "comedytrain": {
+    "lat": 52.38607,
+    "lon": 4.87426,
+    "osm": "https://www.openstreetmap.org/node/2788448906",
+    "trein": {
+      "naam": "Amsterdam Centraal",
+      "m": 1950
+    },
+    "metro": {
+      "naam": "Isolatorweg",
+      "m": 1900
+    },
+    "tram": {
+      "naam": "Van Limburg Stirumplein",
+      "m": 200
+    },
+    "bus": {
+      "naam": "Van Limburg Stirumstraat",
+      "m": 100
+    },
     "opgehaald": "2026-11-29"
   },
   "cool-kunst-en-cultuur-heerhugowaard": {
@@ -1054,6 +1231,12 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cultureel-cafe-bacchus-aalsmeer": {
+    "lat": 52.26461,
+    "lon": 4.75364,
+    "osm": "https://www.openstreetmap.org/node/2767014765",
+    "opgehaald": "2026-11-29"
+  },
   "cultuurcentrum-asse": {
     "lat": 50.91112,
     "lon": 4.20144,
@@ -1080,6 +1263,16 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "cultuurcentrum-evergem": {
+    "lat": 51.13068,
+    "lon": 3.676,
+    "osm": "https://www.openstreetmap.org/way/849435788",
+    "bus": {
+      "naam": "Sleidinge Dorp",
+      "m": 200
+    },
     "opgehaald": "2026-11-29"
   },
   "cultuurcentrum-strombeek": {
@@ -1889,6 +2082,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "den-ichter-oudsbergen": {
+    "lat": 51.09592,
+    "lon": 5.52086,
+    "osm": "https://www.openstreetmap.org/way/92308281",
+    "bus": {
+      "naam": "Meeuwen Kerk",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "deventer-schouwburg": {
     "lat": 52.25565,
     "lon": 6.16156,
@@ -2084,6 +2287,16 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "gc-de-kluize-oosterzele": {
+    "lat": 50.94154,
+    "lon": 3.79367,
+    "osm": "https://www.openstreetmap.org/way/199790177",
+    "bus": {
+      "naam": "Scheldewindeke Sportstraat",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "gc-de-pit-buggenhout": {
     "lat": 51.01509,
     "lon": 4.20265,
@@ -2094,6 +2307,17 @@
     },
     "bus": {
       "naam": "Buggenhout Station",
+      "m": 100
+    },
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "gc-de-stegel-kinrooi": {
+    "lat": 51.14472,
+    "lon": 5.7744,
+    "osm": "https://www.openstreetmap.org/way/69684953",
+    "bus": {
+      "naam": "Kinrooi Gemeentehuis",
       "m": 100
     },
     "rolstoel": "yes",
@@ -2310,6 +2534,16 @@
     "bus": {
       "naam": "Kromhoutstraat",
       "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "herberg-t-molenhuis-vichte": {
+    "lat": 50.83762,
+    "lon": 3.40257,
+    "osm": "https://www.openstreetmap.org/way/738855963",
+    "bus": {
+      "naam": "Vichte Molen",
+      "m": 150
     },
     "opgehaald": "2026-11-29"
   },
@@ -2714,6 +2948,27 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "liers-cultuurcentrum": {
+    "lat": 51.12515,
+    "lon": 4.57561,
+    "osm": "https://www.openstreetmap.org/way/88790786",
+    "trein": {
+      "naam": "Lier",
+      "m": 1500
+    },
+    "bus": {
+      "naam": "Lier De Mol",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "De Mol",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "lotto-arena-antwerpen": {
     "lat": 51.2311,
     "lon": 4.44108,
@@ -2931,6 +3186,37 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "nova-wetteren": {
+    "lat": 51.00649,
+    "lon": 3.88684,
+    "osm": "https://www.openstreetmap.org/way/220797940",
+    "trein": {
+      "naam": "Wetteren",
+      "m": 600
+    },
+    "bus": {
+      "naam": "Wetteren Centrum",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Markt",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Zeshoek",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Berg",
+        "m": 250,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "oc-de-kleine-beer-beernem": {
     "lat": 51.13985,
     "lon": 3.33321,
@@ -2962,6 +3248,16 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "oc-de-lier-lierde": {
+    "lat": 50.8044,
+    "lon": 3.85498,
+    "osm": "https://www.openstreetmap.org/way/893428696",
+    "bus": {
+      "naam": "Hemelveerdegem Dorp",
+      "m": 300
+    },
+    "opgehaald": "2026-11-29"
+  },
   "oc-de-schouw-lichtervelde": {
     "lat": 51.02476,
     "lon": 3.13524,
@@ -2990,6 +3286,26 @@
     "bus": {
       "naam": "Marke De Prins",
       "m": 300
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "oc-merselborre-sint-pieters-leeuw": {
+    "lat": 50.78111,
+    "lon": 4.24431,
+    "osm": "https://www.openstreetmap.org/way/867728534",
+    "bus": {
+      "naam": "Sint-Pieters-Leeuw Gemeentehuis",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "ocar-rumbeke": {
+    "lat": 50.9276,
+    "lon": 3.15794,
+    "osm": "https://www.openstreetmap.org/way/279141705",
+    "bus": {
+      "naam": "Rumbeke Wervickhove",
+      "m": 150
     },
     "opgehaald": "2026-11-29"
   },
@@ -3178,6 +3494,37 @@
       {
         "naam": "Parcade",
         "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "posttheater-arnhem": {
+    "lat": 51.98605,
+    "lon": 5.92062,
+    "osm": "https://www.openstreetmap.org/node/6320258212",
+    "trein": {
+      "naam": "Arnhem Velperpoort",
+      "m": 100
+    },
+    "bus": {
+      "naam": "Station Velperpoort",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Velperpoort",
+        "m": 150,
+        "garage": true
+      },
+      {
+        "naam": "1e Wijkstraat",
+        "m": 400,
+        "garage": false
+      },
+      {
+        "naam": "Bloemstraat",
+        "m": 400,
         "garage": false
       }
     ],
@@ -3484,6 +3831,59 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "souplex-cafe-deinze": {
+    "lat": 50.98207,
+    "lon": 3.52656,
+    "osm": "https://www.openstreetmap.org/node/13028427884",
+    "trein": {
+      "naam": "Deinze",
+      "m": 750
+    },
+    "bus": {
+      "naam": "Deinze Mouterijdreef",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Centrum",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Brieljant",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Brielpoort",
+        "m": 250,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "spiegeltent-stabroek": {
+    "lat": 51.3347,
+    "lon": 4.36933,
+    "osm": "https://www.openstreetmap.org/node/1308246803",
+    "bus": {
+      "naam": "Stabroek Sigarenstraat",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Hoeve Brouwers",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Bib Stabroek",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "stadsschouwburg-brugge": {
     "lat": 51.21053,
     "lon": 3.22363,
@@ -3742,6 +4142,42 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-bellevue": {
+    "lat": 52.3641,
+    "lon": 4.88044,
+    "osm": "https://www.openstreetmap.org/node/918524711",
+    "metro": {
+      "naam": "Vijzelgracht",
+      "m": 800
+    },
+    "tram": {
+      "naam": "Leidseplein",
+      "m": 50
+    },
+    "bus": {
+      "naam": "Leidseplein",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Nassaukade",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Hirschgebouw",
+        "m": 150,
+        "garage": true
+      },
+      {
+        "naam": "Q-Park Byzantium",
+        "m": 250,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "theater-de-beun-heiloo": {
@@ -4636,6 +5072,45 @@
       "naam": "Verzorgings Bunterhoek",
       "m": 250
     },
+    "opgehaald": "2026-11-29"
+  },
+  "vu-griffioen-amsterdam": {
+    "lat": 52.33461,
+    "lon": 4.86365,
+    "osm": "https://www.openstreetmap.org/node/4457838804",
+    "trein": {
+      "naam": "Amsterdam Zuid",
+      "m": 700
+    },
+    "metro": {
+      "naam": "Amstelveenseweg",
+      "m": 600
+    },
+    "tram": {
+      "naam": "De Boelelaan/VU",
+      "m": 150
+    },
+    "bus": {
+      "naam": "VUmc Hoofdingang",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "P3 VU Campus",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "Weekend P+R VUmc",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "P1 VUmc",
+        "m": 350,
+        "garage": true
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "waregem-expo": {
