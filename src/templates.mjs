@@ -43,6 +43,8 @@ export const SITE = {
 // Vergrootglas voor de zoekknop op de homepage.
 const ICON_ZOEK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>';
 const ICON = {
+  // Wereldbol: de eigen website van een artiest, als rond icoonknopje naast de sociale media.
+  web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg>',
   pin: '<svg class="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
   sold: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6 18L18 6"/></svg>',
   doubt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v4M12 17.5v.01"/></svg>',
@@ -2276,10 +2278,10 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     ].filter(Boolean).join(" ");
     const aantal = list.length ? `${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(cityCount, "plaats", "plaatsen")}` : a.nietOpTournee ? `Op dit moment staan er geen voorstellingen van ${esc(a.naam)} in de agenda.` : "Op dit moment staan er geen voorstellingen gepland.";
     // Website en sociale media van de artiest zelf (verzoek van de eigenaar, november 2026): de website als rond knopje
-    // (met utm, zoals de zalen), de profielen als icoonknopjes zoals op de theaterpagina's (eigen profielen zonder utm).
+    // met een wereldbol (met utm, zoals de zalen), de profielen als icoonknopjes zoals op de theaterpagina's (eigen profielen zonder utm).
     const al = ARTIEST_LINKS[a.id] || {};
     const alItems = [
-      al.website ? `<li><a class="website" href="${esc(metUtm(al.website))}" rel="noopener">Website${ICON.extern}<span class="visually-hidden"> van ${esc(a.naam)}</span></a></li>` : "",
+      al.website ? `<li><a href="${esc(metUtm(al.website))}" rel="noopener" aria-label="Website van ${esc(a.naam)}" title="Website">${ICON.web}</a></li>` : "",
       ...SITE.social.filter((x) => al[x.naam.toLowerCase()]).map((x) => `<li><a href="${esc(al[x.naam.toLowerCase()])}" rel="noopener" aria-label="${esc(a.naam)} op ${x.naam}" title="${x.naam}">${x.icoon}</a></li>`),
     ].join("");
     const artiestLinks = alItems ? `<ul class="zaal-socials artiest-links">${alItems}</ul>` : "";
