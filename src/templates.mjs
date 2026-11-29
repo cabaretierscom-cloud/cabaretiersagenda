@@ -399,7 +399,8 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
       "@type": isGroep(a) ? "PerformingGroup" : "Person", "@id": URL(`${artiestPad(id)}#artiest`), name: a.naam, url: URL(artiestPad(id)),
       ...(a.foto ? { image: URL(a.foto.bestand) } : {}),
       // De foto kwam via Wikidata: dat item is deze artiest.
-      ...(a.foto?.wikidata ? { sameAs: `https://www.wikidata.org/wiki/${a.foto.wikidata}` } : {}),
+      // Eigen website en profielen (ARTIEST_LINKS).
+      ...(() => { const l = ARTIEST_LINKS[id] || {}; const same = [a.foto?.wikidata && `https://www.wikidata.org/wiki/${a.foto.wikidata}`, l.website, l.instagram, l.facebook, l.tiktok, l.youtube].filter(Boolean); return same.length ? { sameAs: same.length === 1 ? same[0] : same } : {}; })(),
     };
   };
   // Foto van een artiest of een zaal (een zaal herken je aan de plaats).
@@ -821,6 +822,11 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // omschrijving van de zaal van haar homepage, in de kop van de theaterpagina (verzoek van de eigenaar, november 2026).
   const THEATER_SOCIALS = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-socials.json", import.meta.url), "utf8")); } catch { return {}; }
+  })();
+  // Website en sociale media van artiesten (data/artiest-links.json, scripts/artiestlinks.mjs), in de kop van de
+  // artiestpagina en in sameAs (verzoek van de eigenaar, november 2026).
+  const ARTIEST_LINKS = (() => {
+    try { const d = JSON.parse(readFileSync(new globalThis.URL("../data/artiest-links.json", import.meta.url), "utf8")); return Object.fromEntries(Object.entries(d).filter(([, v]) => !v.fout)); } catch { return {}; }
   })();
   const THEATER_BIOS = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-bios.json", import.meta.url), "utf8")); } catch { return {}; }
@@ -2269,12 +2275,21 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       festival ? `Onderdeel van <a href="/festivals/${festival.id}/">${esc(festival.naam)}</a>.` : "",
     ].filter(Boolean).join(" ");
     const aantal = list.length ? `${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(cityCount, "plaats", "plaatsen")}` : a.nietOpTournee ? `Op dit moment staan er geen voorstellingen van ${esc(a.naam)} in de agenda.` : "Op dit moment staan er geen voorstellingen gepland.";
+    // Website en sociale media van de artiest zelf (verzoek van de eigenaar, november 2026): de website als rond knopje
+    // (met utm, zoals de zalen), de profielen als icoonknopjes zoals op de theaterpagina's (eigen profielen zonder utm).
+    const al = ARTIEST_LINKS[a.id] || {};
+    const alItems = [
+      al.website ? `<li><a class="website" href="${esc(metUtm(al.website))}" rel="noopener">Website${ICON.extern}<span class="visually-hidden"> van ${esc(a.naam)}</span></a></li>` : "",
+      ...SITE.social.filter((x) => al[x.naam.toLowerCase()]).map((x) => `<li><a href="${esc(al[x.naam.toLowerCase()])}" rel="noopener" aria-label="${esc(a.naam)} op ${x.naam}" title="${x.naam}">${x.icoon}</a></li>`),
+    ].join("");
+    const artiestLinks = alItems ? `<ul class="zaal-socials artiest-links">${alItems}</ul>` : "";
     const body = `<div class="detail-hero zaal-kop artiest-kop" style="${ink(a.kleur)}">
       <!--kruimelpad-->
       <div class="wrap${a.foto ? " hero-met-foto" : ""}">
         <div class="hero-tekst">
           <h1>${esc(a.naam)}</h1>
           ${showIds.length ? `<ul class="zaal-feiten">${showIds.map((vid) => `<li>${voorstellingPad.has(vid) ? `<a href="${voorstellingPad.get(vid)}">“${esc(V.get(vid).titel)}”</a>` : `<span>“${esc(V.get(vid).titel)}”</span>`}</li>`).join("")}</ul>` : ""}
+          ${artiestLinks}
           <p class="zaal-aantal">${aantal}</p>
           ${extra ? `<p class="kop-extra">${extra}</p>` : ""}
         </div>
