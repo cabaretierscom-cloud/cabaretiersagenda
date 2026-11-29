@@ -1,4 +1,46 @@
 {
+  "afas-theater-leusden": {
+    "lat": 52.14193,
+    "lon": 5.42111,
+    "osm": "https://www.openstreetmap.org/node/8437477180",
+    "bus": {
+      "naam": "Plesmanstraat",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "agora-theater-lelystad": {
+    "lat": 52.51087,
+    "lon": 5.47632,
+    "osm": "https://www.openstreetmap.org/node/154981361",
+    "trein": {
+      "naam": "Lelystad Centrum",
+      "m": 400
+    },
+    "bus": {
+      "naam": "Agora",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Waaggarage",
+        "m": 200,
+        "garage": true
+      },
+      {
+        "naam": "'t Pleintje",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Florijnhof",
+        "m": 450,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "amare-den-haag": {
     "lat": 52.07742,
     "lon": 4.31837,
@@ -85,6 +127,27 @@
       {
         "naam": "Toegangspoort Deurze",
         "m": 500,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "bon-theater-medemblik": {
+    "lat": 52.76217,
+    "lon": 5.10175,
+    "osm": "https://www.openstreetmap.org/node/2816252480",
+    "trein": {
+      "naam": "Medemblik",
+      "m": 1350
+    },
+    "bus": {
+      "naam": "Schuitevoerderslaan",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Truckparking",
+        "m": 350,
         "garage": false
       }
     ],
@@ -1452,6 +1515,33 @@
         "naam": "Koningin Astridplein",
         "m": 200,
         "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-boerderij-huizen": {
+    "lat": 52.3008,
+    "lon": 5.23459,
+    "osm": "https://www.openstreetmap.org/node/2871204846",
+    "bus": {
+      "naam": "Baanbergenweg",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Schipperstraat",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Koperslagerplein",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "AH garage",
+        "m": 400,
+        "garage": true
       }
     ],
     "opgehaald": "2026-11-29"
@@ -2902,6 +2992,24 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "het-veur-theater-leidschendam": {
+    "lat": 52.08245,
+    "lon": 4.39547,
+    "osm": "https://www.openstreetmap.org/node/2711566193",
+    "trein": {
+      "naam": "Den Haag Mariahoeve",
+      "m": 2000
+    },
+    "metro": {
+      "naam": "Leidschendam-Voorburg",
+      "m": 1050
+    },
+    "bus": {
+      "naam": "Damlaan",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
   "hoftheater-raalte": {
     "lat": 52.40435,
     "lon": 6.26833,
@@ -2917,6 +3025,33 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "ins-blau-leiden": {
+    "lat": 52.15898,
+    "lon": 4.47905,
+    "osm": "https://www.openstreetmap.org/way/272062122",
+    "trein": {
+      "naam": "Leiden Centraal",
+      "m": 850
+    },
+    "bus": {
+      "naam": "De Genestetstraat",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Stadsparkeerrerein Haagweg",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Morspoortgarage",
+        "m": 400,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "isala-theater-capelle-aan-den-ijssel": {
@@ -3192,6 +3327,37 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "leidse-schouwburg": {
+    "lat": 52.16215,
+    "lon": 4.48917,
+    "osm": "https://www.openstreetmap.org/way/288150152",
+    "trein": {
+      "naam": "Leiden Centraal",
+      "m": 650
+    },
+    "bus": {
+      "naam": "Energiepark",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Dirk Langegracht",
+        "m": 200,
+        "garage": true
+      },
+      {
+        "naam": "Parkeergarage Lammermarkt",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "Morssingel",
+        "m": 550,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "leietheater-deinze": {
     "lat": 50.98182,
     "lon": 3.52458,
@@ -3419,6 +3585,23 @@
       "naam": "Van Aben",
       "m": 300
     },
+    "opgehaald": "2026-11-29"
+  },
+  "myllesweerd-mill": {
+    "lat": 51.68678,
+    "lon": 5.78279,
+    "osm": "https://www.openstreetmap.org/node/3006798664",
+    "bus": {
+      "naam": "Schoolstraat",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeerplaats Centrum",
+        "m": 100,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "natlab-eindhoven": {
@@ -5033,6 +5216,23 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "theater-de-tuin-leusden": {
+    "lat": 52.12894,
+    "lon": 5.42865,
+    "osm": "https://www.openstreetmap.org/node/1964641799",
+    "bus": {
+      "naam": "Geertrudishof",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "Hamershof",
+        "m": 100,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "theater-de-vest-alkmaar": {
     "lat": 52.63388,
     "lon": 4.74392,
@@ -5723,6 +5923,33 @@
         "naam": "World Port Center: P1",
         "m": 350,
         "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "westlandtheater-de-naald-naaldwijk": {
+    "lat": 51.99421,
+    "lon": 4.20951,
+    "osm": "https://www.openstreetmap.org/node/13278789807",
+    "bus": {
+      "naam": "Busstation",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Van Tijnplein",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Kleine Woerdlaan",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Emmaplein",
+        "m": 250,
+        "garage": false
       }
     ],
     "opgehaald": "2026-11-29"

@@ -1084,14 +1084,29 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   .dashboard .ga-boven .ga-combi { flex: 1; display: flex; }
   .dashboard .ga-boven .ga-combi-binnen { flex: 1; display: flex; flex-direction: column; }
   .dashboard .ga-boven .ga-plot { flex: 1; min-height: 260px; }
-  .dashboard .ga-boven .ga-kolom { padding-inline: 3px; }
-  .dashboard .ga-boven .ga-combi-binnen { min-width: 0 !important; }
-  .dashboard .ga-boven .ga-punt-getal, .dashboard .ga-boven .ga-balk { font-size: .66rem; letter-spacing: -.02em; }
-  .dashboard .ga-boven .ga-punt-getal { padding: 0 1px; }
-  .dashboard .ga-boven .ga-assen span { font-size: .7rem; }
-  .dashboard .ga-boven .ga-maand { display: none; }
-  /* Om en om onder de lijn, zodat de getallen in de smallere grafiek niet over elkaar vallen. */
-  .dashboard .ga-boven .ga-onder { transform: translate(-50%, calc(100% + 8px)); }
+}
+/* De grafiek per dag past overal in de breedte, zonder opzij te scrollen (verzoek van de eigenaar, november 2026):
+   kleine getallen, om en om onder de lijn; op de telefoon alleen de hoogste en de laatste dag en een datum per week. */
+.dashboard .ga-dagen .ga-kolom { padding-inline: 3px; }
+.dashboard .ga-dagen .ga-punt-getal, .dashboard .ga-dagen .ga-balk { font-size: .66rem; letter-spacing: -.02em; }
+.dashboard .ga-dagen .ga-punt-getal { padding: 0 1px; }
+.dashboard .ga-dagen .ga-assen span { font-size: .7rem; }
+.dashboard .ga-dagen .ga-maand { display: none; }
+.dashboard .ga-dagen .ga-onder { transform: translate(-50%, calc(100% + 8px)); }
+@media (max-width: 640px) {
+  .dashboard .ga-dagen .ga-kolom { padding-inline: 1px; }
+  .dashboard .ga-dagen .ga-balk:not(.ga-hoog) > span, .dashboard .ga-dagen .ga-punt-getal:not(.ga-hoog) { display: none; }
+  .dashboard .ga-dagen .ga-kolom { min-width: 0; }
+  .dashboard .ga-dagen .ga-balk { position: relative; }
+  .dashboard .ga-dagen .ga-balk.ga-hoog > span { position: absolute; bottom: calc(100% + 4px); right: 0; color: var(--ink); background: var(--paper); padding: 1px 2px; border-radius: 3px; }
+  .dashboard .ga-dagen .ga-punt-getal.ga-hoog:last-of-type { transform: translate(-100%, -10px); }
+  .dashboard .ga-dagen .ga-punt-getal.ga-hoog { transform: translate(-50%, -10px); }
+  .dashboard .ga-dagen .ga-punt { width: 6px; height: 6px; margin: 0 0 -3px -3px; border-width: 2px; }
+  .dashboard .ga-dagen .ga-assen > span { min-width: 0; overflow: visible; white-space: nowrap; }
+  .dashboard .ga-dagen .ga-assen > span:not(.ga-week) { visibility: hidden; }
+  .dashboard .ga-dagen .ga-assen .ga-week .ga-maand { display: inline; }
+  .dashboard .ga-dagen .ga-assen .ga-wd { display: none; }
+  .dashboard .ga-dagen .ga-assen span.ga-week { text-align: left; }
 }
 .dashboard .ga-twee { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 24px; }
 @media (max-width: 560px) { .dashboard .ga-kaart { padding: 16px; } }
