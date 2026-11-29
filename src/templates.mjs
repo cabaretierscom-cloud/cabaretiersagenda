@@ -3138,7 +3138,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
 
 
   // Bio uit de eigen gegevens voor zalen zonder omschrijving op hun website (verzoek van de eigenaar, november 2026):
-  // soort zaal en plaats, de genres die het vaakst op het programma staan en een paar artiesten die er gaan spelen.
+  // soort zaal en plaats en de genres die het vaakst op het programma staan, zonder aantallen of namen van artiesten
+  // (die veranderen steeds; verzoek van de eigenaar november 2026).
   function eigenBio(t, list) {
     const soort = t.soort === "comedyclub" ? "een comedyclub" : t.soort === "café" ? "een café met cabaret en comedy"
       : t.soort === "cultuurcentrum" || /^(CC|GC|OC)\b|cultuurcentrum|gemeenschapscentrum/i.test(t.naam) ? "een cultuurcentrum"
@@ -3147,9 +3148,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const NAAM = { ...GENRE_TEKST, kindervoorstellingen: "kindervoorstellingen", "open-mic": "open mics" };
     const genres = telPer(list.flatMap((g) => genresVanV(V.get(g.voorstelling))), (x) => x).filter(([x]) => NAAM[x]).slice(0, 3);
     const tryouts = list.filter((g) => g.soort === "try-out").length;
-    if (genres.length) zinnen.push(`Op het programma staat vooral ${opsomming(genres.map(([x]) => esc(NAAM[x])))}${tryouts ? `, met ${plural(tryouts, "try-out", "try-outs")}` : ""}.`);
-    const artiesten = telPer(list.flatMap((g) => V.get(g.voorstelling).artiesten).filter((id) => !isFestival(id) && !A.get(id).geenArtiest && !GEEN_CABARETIER.test(A.get(id).naam)), (id) => id).slice(0, 3);
-    if (artiesten.length) zinnen.push(`De komende tijd ${artiesten.length === 1 && list.length === 1 ? "speelt" : "spelen"} er onder meer ${opsomming(artiesten.map(([id]) => esc(A.get(id).naam)))}.`);
+    if (genres.length) zinnen.push(`Op het programma staat vooral ${opsomming(genres.map(([x]) => esc(NAAM[x])))}${tryouts ? `, en er zijn ook try-outs` : ""}.`);
     return zinnen.join(" ");
   }
   // Adres met Google Maps-kaart (meteen zichtbaar, verzoek van de eigenaar november 2026; uitgelegd op /privacy/) en
