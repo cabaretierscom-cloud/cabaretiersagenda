@@ -1792,10 +1792,10 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Zaalfoto groter (verzoek van de eigenaar, november 2026): breder op de computer, op de telefoon de volle breedte. */
 .zaal-kop .theater-foto { width: var(--zaal-foto-b); }
 :root { --zaal-foto-b: clamp(260px, 32vw, 420px); }
-/* Op de computer een vaste verhouding van 4:3 (niet meer uitgerekt), de bovenkant bij de naam (verzoek van de
-   eigenaar, november 2026). */
+/* Op de computer een vaste verhouding van 4:3 (niet meer uitgerekt); de tekst links staat verticaal in het midden
+   van de foto (verzoek van de eigenaar, november 2026). */
 @media (min-width: 641px) {
-  .zaal-kop .hero-met-foto:has(.theater-foto) { align-items: start; }
+  .zaal-kop .hero-met-foto:has(.theater-foto) { align-items: center; }
   .zaal-kop .hero-met-foto:has(.theater-foto) h1 { margin-top: 0; }
   .zaal-kop .theater-foto { margin-top: 4px; }
 }
