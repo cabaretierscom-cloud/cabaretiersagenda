@@ -970,3 +970,56 @@
   document.addEventListener("toggle", (e) => { if (e.target.matches?.("details.keuze") && e.target.open) pas(e.target); }, true);
   addEventListener("resize", () => document.querySelectorAll("details.keuze[open]").forEach(pas));
 })();
+
+// Slepen om opzij te scrollen (verzoek van de eigenaar, november 2026): op de computer kan elke rij die opzij scrolt
+// (affichewanden, letters, maanden, periodes, knopjes) ook met de muis worden versleept, naast de pijlknoppen en het
+// scrollwiel. Pas na 5 px beweging is het slepen; dan telt de klik op een affiche of link niet. Alleen met de muis:
+// op een touchscreen veeg je zoals altijd.
+(() => {
+  const scroller = (el) => {
+    for (; el && el !== document.body; el = el.parentElement) {
+      const o = getComputedStyle(el).overflowX;
+      if ((o === "auto" || o === "scroll") && el.scrollWidth > el.clientWidth + 2) return el;
+    }
+    return null;
+  };
+  let rij = null, startX = 0, startScroll = 0, schaal = 1, sleept = false, snap = "";
+  addEventListener("pointerdown", (e) => {
+    if (e.pointerType !== "mouse" || e.button !== 0 || e.target.closest("input, select, textarea, summary, details[open] .keuze-lijst, iframe")) return;
+    rij = scroller(e.target);
+    if (!rij) return;
+    startX = e.clientX; startScroll = rij.scrollLeft; sleept = false;
+    schaal = rij.getBoundingClientRect().width / rij.offsetWidth || 1; // onder de zoom van 90%
+  });
+  addEventListener("pointermove", (e) => {
+    if (!rij) return;
+    const dx = e.clientX - startX;
+    if (!sleept) {
+      if (Math.abs(dx) < 5) return;
+      sleept = true;
+      snap = rij.style.scrollSnapType;
+      rij.style.scrollSnapType = "none";
+      rij.style.scrollBehavior = "auto";
+      rij.classList.add("slepen");
+    }
+    rij.scrollLeft = startScroll - dx / schaal;
+  });
+  const los = () => {
+    if (!rij) return;
+    if (sleept) {
+      const r = rij;
+      r.classList.remove("slepen");
+      r.style.scrollBehavior = "";
+      r.style.scrollSnapType = snap;
+      // De klik die op het loslaten volgt, hoort bij het slepen en opent dus geen affiche.
+      const stop = (e) => { e.preventDefault(); e.stopPropagation(); };
+      addEventListener("click", stop, true);
+      setTimeout(() => removeEventListener("click", stop, true), 50);
+    }
+    rij = null;
+  };
+  addEventListener("pointerup", los);
+  addEventListener("pointercancel", los);
+  // Geen slepen van plaatjes en links naar een ander venster tijdens het opzij schuiven.
+  addEventListener("dragstart", (e) => { if (e.target instanceof Element && scroller(e.target) && matchMedia("(pointer: fine)").matches) e.preventDefault(); });
+})();

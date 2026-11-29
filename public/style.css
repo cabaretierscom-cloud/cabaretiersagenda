@@ -1867,3 +1867,10 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   html { zoom: .9; }
   :root { --vb: calc(100vw / .9); --wrap: 1380px; }
 }
+
+/* Slepen om opzij te scrollen met de muis (agenda.js, verzoek van de eigenaar november 2026). */
+@media (hover: hover) and (pointer: fine) {
+  .strip, .month-nav, .week-nav, .letters, .periode, .plaats-knoppen { cursor: grab; }
+  .slepen, .slepen * { cursor: grabbing !important; user-select: none; }
+  .slepen a { pointer-events: none; }
+}
