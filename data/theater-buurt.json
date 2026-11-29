@@ -38,6 +38,180 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "c-mine-genk": {
+    "lat": 50.98195,
+    "lon": 5.49197,
+    "osm": "https://www.openstreetmap.org/relation/12209030",
+    "trein": {
+      "naam": "Genk",
+      "m": 1650
+    },
+    "bus": {
+      "naam": "Genk Esserslaan",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "P4",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "C-mine Parking 1 (overdekt)",
+        "m": 150,
+        "garage": true
+      },
+      {
+        "naam": "P2 C-mine",
+        "m": 150,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-de-balluchon-koekelare": {
+    "lat": 51.09149,
+    "lon": 2.97864,
+    "osm": "https://www.openstreetmap.org/way/436775880",
+    "bus": {
+      "naam": "Koekelare Dorp",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Fransmansplein",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Sint Maartensplein",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-de-steenoven-herzele": {
+    "lat": 50.88578,
+    "lon": 3.88367,
+    "osm": "https://www.openstreetmap.org/way/151403345",
+    "bus": {
+      "naam": "Herzele Multifunctioneel Centrum",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "cc-de-steiger-menen": {
+    "lat": 50.79315,
+    "lon": 3.12658,
+    "osm": "https://www.openstreetmap.org/way/270880006",
+    "trein": {
+      "naam": "Menen",
+      "m": 1150
+    },
+    "bus": {
+      "naam": "Menen Waalvest CC De Steiger",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Ecoro",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Parking De Poel",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Oostkaai",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-de-werft-geel": {
+    "lat": 51.16148,
+    "lon": 4.98553,
+    "osm": "https://www.openstreetmap.org/way/142890287",
+    "trein": {
+      "naam": "Geel",
+      "m": 900
+    },
+    "bus": {
+      "naam": "Geel Markt",
+      "m": 350
+    },
+    "parkeren": [
+      {
+        "naam": "Ecodroom",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Grote Werft",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "P autobus/motorhome",
+        "m": 250,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "cc-het-perron-ieper": {
+    "lat": 50.8489,
+    "lon": 2.87654,
+    "osm": "https://www.openstreetmap.org/node/10308688484",
+    "trein": {
+      "naam": "Ieper",
+      "m": 100
+    },
+    "bus": {
+      "naam": "Ieper Station",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Randparking Tulpenlaan",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Randparking Colaertplein",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Randparking Stationsplein",
+        "m": 150,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-jan-tervaert-hamme": {
+    "lat": 51.10198,
+    "lon": 4.13532,
+    "osm": "https://www.openstreetmap.org/way/531826967",
+    "bus": {
+      "naam": "Hamme Kaaiplein",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "KOHa parking",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cc-kruispunt-diksmuide": {
     "lat": 51.03366,
     "lon": 2.86448,
@@ -69,6 +243,103 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cc-leopoldsburg": {
+    "lat": 51.11474,
+    "lon": 5.26467,
+    "osm": "https://www.openstreetmap.org/way/236814024",
+    "trein": {
+      "naam": "Leopoldsburg",
+      "m": 550
+    },
+    "bus": {
+      "naam": "Leopoldsburg Woonzorgcentrum Reigersvliet",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "cc-maasmechelen": {
+    "lat": 50.99046,
+    "lon": 5.69547,
+    "osm": "https://www.openstreetmap.org/way/612085681",
+    "bus": {
+      "naam": "Eisden Cultureel Centrum",
+      "m": 150
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "cc-mortsel": {
+    "lat": 51.1749,
+    "lon": 4.46866,
+    "osm": "https://www.openstreetmap.org/node/7863965611",
+    "trein": {
+      "naam": "Mortsel-Liersesteenweg",
+      "m": 600
+    },
+    "bus": {
+      "naam": "Maxlaan",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "cc-nova-nazareth": {
+    "lat": 50.95745,
+    "lon": 3.64152,
+    "osm": "https://www.openstreetmap.org/way/556295354",
+    "bus": {
+      "naam": "Eke Dorp",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "cc-nova-nazareth-de-pinte": {
+    "lat": 50.95745,
+    "lon": 3.64152,
+    "osm": "https://www.openstreetmap.org/way/556295354",
+    "bus": {
+      "naam": "Eke Dorp",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "cc-scharpoord-knokke-heist": {
+    "lat": 51.34363,
+    "lon": 3.28005,
+    "osm": "https://www.openstreetmap.org/way/749920361",
+    "trein": {
+      "naam": "Knokke",
+      "m": 500
+    },
+    "tram": {
+      "naam": "Knokke Station",
+      "m": 400
+    },
+    "bus": {
+      "naam": "Knokke Scharpoord",
+      "m": 150
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "club-kalmthout": {
+    "lat": 51.38202,
+    "lon": 4.47827,
+    "osm": "https://www.openstreetmap.org/way/368298782",
+    "trein": {
+      "naam": "Kijkuit",
+      "m": 800
+    },
+    "bus": {
+      "naam": "Kalmthout Kerk",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Openbare parking",
+        "m": 100,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "corso-berchem": {
     "lat": 51.19712,
     "lon": 4.42216,
@@ -92,6 +363,50 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "de-biekorf-lebbeke": {
+    "lat": 51.00183,
+    "lon": 4.13185,
+    "osm": "https://www.openstreetmap.org/way/97416091",
+    "bus": {
+      "naam": "Lebbeke Konkelgoedstraat",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Koningin Astridplein",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-branding-middelkerke": {
+    "lat": 51.18495,
+    "lon": 2.82154,
+    "osm": "https://www.openstreetmap.org/way/68783217",
+    "bus": {
+      "naam": "Middelkerke Markt",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Oudstrijdersplein",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Marktplein",
+        "m": 200,
+        "garage": true
+      },
+      {
+        "naam": "Normandpark",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "de-kimpel-bilzen-hoeselt": {
     "lat": 50.84837,
     "lon": 5.48483,
@@ -100,6 +415,48 @@
       "naam": "Hoeselt Grot",
       "m": 200
     },
+    "opgehaald": "2026-11-29"
+  },
+  "de-leest-izegem": {
+    "lat": 50.91273,
+    "lon": 3.20484,
+    "osm": "https://www.openstreetmap.org/way/96861539",
+    "trein": {
+      "naam": "Izegem",
+      "m": 1150
+    },
+    "bus": {
+      "naam": "Izegem De Leest",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Parking De Leest",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Parking JOC",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Parking ISO",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-markhallen-herk-de-stad": {
+    "lat": 50.93534,
+    "lon": 5.16673,
+    "osm": "https://www.openstreetmap.org/node/4040600229",
+    "bus": {
+      "naam": "Herk-de-Stad College",
+      "m": 200
+    },
+    "rolstoel": "no",
     "opgehaald": "2026-11-29"
   },
   "de-pinte-polderbos": {
@@ -187,6 +544,26 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "emotia-erpe-mere": {
+    "lat": 50.92267,
+    "lon": 3.94507,
+    "osm": "https://www.openstreetmap.org/way/845809449",
+    "bus": {
+      "naam": "Bambrugge Domein Steenberg",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "gc-de-bunder-moorslede": {
+    "lat": 50.88958,
+    "lon": 3.0529,
+    "osm": "https://www.openstreetmap.org/node/8319186846",
+    "bus": {
+      "naam": "Moorslede De Amfoor",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
   "gc-de-pit-buggenhout": {
     "lat": 51.01509,
     "lon": 4.20265,
@@ -200,6 +577,43 @@
       "m": 100
     },
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "gc-de-volkskring-lede": {
+    "lat": 50.96698,
+    "lon": 3.98048,
+    "osm": "https://www.openstreetmap.org/way/307428726",
+    "bus": {
+      "naam": "Lede Dorp",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "De Bron 3",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "De Bron 2",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "De Bron 1",
+        "m": 50,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "gc-felix-sohie-hoeilaart": {
+    "lat": 50.76829,
+    "lon": 4.47392,
+    "osm": "https://www.openstreetmap.org/way/278490799",
+    "bus": {
+      "naam": "Hoeilaart Kerk",
+      "m": 50
+    },
     "opgehaald": "2026-11-29"
   },
   "gc-t-blikveld-bonheiden": {
@@ -234,6 +648,124 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "het-depot-leuven": {
+    "lat": 50.88152,
+    "lon": 4.7138,
+    "osm": "https://www.openstreetmap.org/node/3296683073",
+    "trein": {
+      "naam": "Leuven",
+      "m": 200
+    },
+    "bus": {
+      "naam": "Leuven Station",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "De Bond",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Kinepolis",
+        "m": 150,
+        "garage": true
+      },
+      {
+        "naam": "K&R",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "kaleidoscoop-mortsel": {
+    "lat": 51.14977,
+    "lon": 4.46959,
+    "osm": "https://www.openstreetmap.org/way/389502416",
+    "trein": {
+      "naam": "Hove",
+      "m": 500
+    },
+    "bus": {
+      "naam": "Hove Berkenlaan",
+      "m": 250
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "kasteel-hof-de-bist-ekeren": {
+    "lat": 51.2823,
+    "lon": 4.44123,
+    "osm": "https://www.openstreetmap.org/way/358563108",
+    "trein": {
+      "naam": "Ekeren",
+      "m": 500
+    },
+    "bus": {
+      "naam": "Ekeren Margrietlaan",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Hof De Bist",
+        "m": 100,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "lux-kapellen": {
+    "lat": 51.31448,
+    "lon": 4.42797,
+    "osm": "https://www.openstreetmap.org/node/13169166263",
+    "trein": {
+      "naam": "Kapellen",
+      "m": 350
+    },
+    "bus": {
+      "naam": "Kapellen Dorp",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Bruggeske",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "Watertoren",
+        "m": 200,
+        "garage": true
+      },
+      {
+        "naam": "Kerkplein",
+        "m": 250,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "mark-liebrecht-mortsel": {
+    "lat": 51.17087,
+    "lon": 4.45726,
+    "osm": "https://www.openstreetmap.org/way/49248265",
+    "trein": {
+      "naam": "Mortsel-Oude-God",
+      "m": 100
+    },
+    "tram": {
+      "naam": "Station Oude God",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Stadsplein",
+        "m": 100,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "oc-de-kwelle-alveringem": {
     "lat": 51.01198,
     "lon": 2.70737,
@@ -241,6 +773,37 @@
     "bus": {
       "naam": "Alveringem Dorp",
       "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "oc-de-schouw-lichtervelde": {
+    "lat": 51.02476,
+    "lon": 3.13524,
+    "osm": "https://www.openstreetmap.org/node/7463886397",
+    "trein": {
+      "naam": "Lichtervelde",
+      "m": 600
+    },
+    "bus": {
+      "naam": "Lichtervelde Rustoord",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Marktplaats",
+        "m": 450,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "oc-marke": {
+    "lat": 50.80443,
+    "lon": 3.23971,
+    "osm": "https://www.openstreetmap.org/way/1109542011",
+    "bus": {
+      "naam": "Marke De Prins",
+      "m": 300
     },
     "opgehaald": "2026-11-29"
   },
@@ -253,6 +816,32 @@
       "m": 1950
     },
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "santa-s-house-niel": {
+    "lat": 51.10941,
+    "lon": 4.32741,
+    "osm": "https://www.openstreetmap.org/node/3654223485",
+    "trein": {
+      "naam": "Niel",
+      "m": 900
+    },
+    "bus": {
+      "naam": "Niel Gemeentehuis",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Schoolbusparking",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Antwerpsestraat",
+        "m": 350,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "schouwburg-diksmuide": {
@@ -281,6 +870,78 @@
       {
         "naam": "Parking Winkelcomplex",
         "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "schouwburg-kortrijk": {
+    "lat": 50.82493,
+    "lon": 3.26172,
+    "osm": "https://www.openstreetmap.org/node/13206500970",
+    "trein": {
+      "naam": "Kortrijk",
+      "m": 200
+    },
+    "bus": {
+      "naam": "Kortrijk Station",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Station Kortrijk NMBS",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "Parking station",
+        "m": 150,
+        "garage": true
+      },
+      {
+        "naam": "Parking Schouwburg",
+        "m": 300,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "schouwburg-noord-merksem": {
+    "lat": 51.25045,
+    "lon": 4.4379,
+    "osm": "https://www.openstreetmap.org/way/104998321",
+    "trein": {
+      "naam": "Antwerpen-Luchtbal",
+      "m": 1150
+    },
+    "bus": {
+      "naam": "Laarsebaan",
+      "m": 50
+    },
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "schouwburg-rex-mol": {
+    "lat": 51.18679,
+    "lon": 5.12113,
+    "osm": "https://www.openstreetmap.org/node/1344967891",
+    "trein": {
+      "naam": "Mol",
+      "m": 650
+    },
+    "bus": {
+      "naam": "Mol Rozenbergschool",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Police",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Rondplein",
+        "m": 350,
         "garage": false
       }
     ],
@@ -379,6 +1040,32 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "theater-scala-gent": {
+    "lat": 51.05378,
+    "lon": 3.7446,
+    "osm": "https://www.openstreetmap.org/way/791088861",
+    "trein": {
+      "naam": "Gent-Dampoort",
+      "m": 350
+    },
+    "bus": {
+      "naam": "Gent Banierstraat",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Gent-Dampoort P1",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Spaanskasteelplein",
+        "m": 450,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "theaterzaal-gemeentepunt-anzegem": {
