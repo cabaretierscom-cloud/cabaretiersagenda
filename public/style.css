@@ -1809,4 +1809,5 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Artiestpagina: de website als knopje met tekst tussen de icoonknopjes. */
 .zaal-socials a.website { width: auto; padding: 0 14px; gap: 6px; font-weight: 600; font-size: .95rem; text-decoration: none; }
 .zaal-socials a.website svg { width: 16px; height: 16px; }
-.artiest-links { margin-top: 12px; }
+.artiest-links { margin-top: 16px; }
+.artiest-kop .zaal-aantal + .zaal-feiten { margin-top: 14px; }
