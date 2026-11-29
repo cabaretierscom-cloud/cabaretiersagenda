@@ -1,0 +1,404 @@
+{
+  "arenberg": {
+    "lat": 51.21525,
+    "lon": 4.40796,
+    "osm": "https://www.openstreetmap.org/node/1121941451",
+    "trein": {
+      "naam": "Antwerpen-Centraal",
+      "m": 900
+    },
+    "metro": {
+      "naam": "Meir",
+      "m": 350
+    },
+    "tram": {
+      "naam": "Oudaan",
+      "m": 200
+    },
+    "bus": {
+      "naam": "Komedieplaats",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Arenberg",
+        "m": 50,
+        "garage": true
+      },
+      {
+        "naam": "Horta",
+        "m": 300,
+        "garage": true
+      },
+      {
+        "naam": "Interparking",
+        "m": 300,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "cc-kruispunt-diksmuide": {
+    "lat": 51.03366,
+    "lon": 2.86448,
+    "osm": "https://www.openstreetmap.org/way/151059734",
+    "trein": {
+      "naam": "Diksmuide",
+      "m": 350
+    },
+    "bus": {
+      "naam": "Diksmuide Markt",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Carrefour",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Parking CC Kruispunt",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Parking Winkelcomplex",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "corso-berchem": {
+    "lat": 51.19712,
+    "lon": 4.42216,
+    "osm": "https://www.openstreetmap.org/way/292606019",
+    "trein": {
+      "naam": "Antwerpen-Berchem",
+      "m": 750
+    },
+    "metro": {
+      "naam": "Plantin",
+      "m": 1500
+    },
+    "tram": {
+      "naam": "Driekoningen",
+      "m": 300
+    },
+    "bus": {
+      "naam": "De Villegasstraat",
+      "m": 100
+    },
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "de-kimpel-bilzen-hoeselt": {
+    "lat": 50.84837,
+    "lon": 5.48483,
+    "osm": "https://www.openstreetmap.org/way/244489354",
+    "bus": {
+      "naam": "Hoeselt Grot",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "de-pinte-polderbos": {
+    "lat": 50.9856,
+    "lon": 3.63538,
+    "osm": "https://www.openstreetmap.org/way/1238811241",
+    "trein": {
+      "naam": "De Pinte",
+      "m": 1600
+    },
+    "bus": {
+      "naam": "De Pinte Geelgorslaan",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "de-studio-antwerpen": {
+    "lat": 51.21332,
+    "lon": 4.40425,
+    "osm": "https://www.openstreetmap.org/node/4809730099",
+    "trein": {
+      "naam": "Antwerpen-Centraal",
+      "m": 1200
+    },
+    "metro": {
+      "naam": "Meir",
+      "m": 550
+    },
+    "tram": {
+      "naam": "Mechelseplein",
+      "m": 50
+    },
+    "bus": {
+      "naam": "Oudaan",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Interparking",
+        "m": 300,
+        "garage": true
+      },
+      {
+        "naam": "Arenberg",
+        "m": 350,
+        "garage": true
+      },
+      {
+        "naam": "Indigo Parking Nationale Bank",
+        "m": 350,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "de-werf-aalst": {
+    "lat": 50.93904,
+    "lon": 4.04231,
+    "osm": "https://www.openstreetmap.org/way/1155828993",
+    "trein": {
+      "naam": "Aalst",
+      "m": 500
+    },
+    "bus": {
+      "naam": "Aalst Oude Vismarkt",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Postsite",
+        "m": 200,
+        "garage": true
+      },
+      {
+        "naam": "Postsite",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "De Burcht",
+        "m": 250,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "gc-de-pit-buggenhout": {
+    "lat": 51.01509,
+    "lon": 4.20265,
+    "osm": "https://www.openstreetmap.org/node/1323410936",
+    "trein": {
+      "naam": "Buggenhout",
+      "m": 150
+    },
+    "bus": {
+      "naam": "Buggenhout Station",
+      "m": 100
+    },
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "gc-t-blikveld-bonheiden": {
+    "lat": 51.02506,
+    "lon": 4.54799,
+    "osm": "https://www.openstreetmap.org/way/49454422",
+    "bus": {
+      "naam": "Bonheiden Gemeentehuis",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "De Meent",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "De Wissel",
+        "m": 500,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "gc-t-heil-beerse": {
+    "lat": 51.32484,
+    "lon": 4.85631,
+    "osm": "https://www.openstreetmap.org/way/364735062",
+    "bus": {
+      "naam": "Beerse Busselen",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "oc-de-kwelle-alveringem": {
+    "lat": 51.01198,
+    "lon": 2.70737,
+    "osm": "https://www.openstreetmap.org/way/361599547",
+    "bus": {
+      "naam": "Alveringem Dorp",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "olt-rivierenhof-antwerpen": {
+    "lat": 51.2151,
+    "lon": 4.47073,
+    "osm": "https://www.openstreetmap.org/way/506024240",
+    "metro": {
+      "naam": "Zegel",
+      "m": 1950
+    },
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "schouwburg-diksmuide": {
+    "lat": 51.03366,
+    "lon": 2.86448,
+    "osm": "https://www.openstreetmap.org/way/151059734",
+    "trein": {
+      "naam": "Diksmuide",
+      "m": 350
+    },
+    "bus": {
+      "naam": "Diksmuide Markt",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Carrefour",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Parking CC Kruispunt",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Parking Winkelcomplex",
+        "m": 300,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "snuffel-comedy-club-brugge": {
+    "lat": 51.21321,
+    "lon": 3.2187,
+    "osm": "https://www.openstreetmap.org/way/160905526",
+    "trein": {
+      "naam": "Brugge-Sint-Pieters",
+      "m": 1600
+    },
+    "bus": {
+      "naam": "Brugge Ezelstraat",
+      "m": 200
+    },
+    "parkeren": [
+      {
+        "naam": "Interparking",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Parking Biekorf",
+        "m": 450,
+        "garage": true
+      },
+      {
+        "naam": "Biekorf",
+        "m": 450,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "stadsschouwburg-brugge": {
+    "lat": 51.21053,
+    "lon": 3.22363,
+    "osm": "https://www.openstreetmap.org/way/93386780",
+    "trein": {
+      "naam": "Brugge",
+      "m": 1550
+    },
+    "bus": {
+      "naam": "Brugge Stadsschouwburg",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Biekorf",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Biekorf",
+        "m": 100,
+        "garage": true
+      },
+      {
+        "naam": "Interparking",
+        "m": 550,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "ter-dilft-bornem": {
+    "lat": 51.09408,
+    "lon": 4.23214,
+    "osm": "https://www.openstreetmap.org/way/108898478",
+    "trein": {
+      "naam": "Bornem",
+      "m": 800
+    },
+    "bus": {
+      "naam": "Bornem Cultureel Centrum Ter Dilft",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Parking Carrefour",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Breeven",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Abdij",
+        "m": 450,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "theaterzaal-gemeentepunt-anzegem": {
+    "lat": 50.84386,
+    "lon": 3.42845,
+    "osm": "https://www.openstreetmap.org/relation/15773290",
+    "bus": {
+      "naam": "Anzegem Administratief Centrum",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
+  "westrand-dilbeek": {
+    "lat": 50.85006,
+    "lon": 4.26035,
+    "osm": "https://www.openstreetmap.org/way/56444798",
+    "bus": {
+      "naam": "Dilbeek Mollekens",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  }
+}
