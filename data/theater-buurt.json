@@ -166,6 +166,23 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "cascade-hendrik-ido-ambacht": {
+    "lat": 51.84525,
+    "lon": 4.63855,
+    "osm": "https://www.openstreetmap.org/node/2740291893",
+    "bus": {
+      "naam": "Cascade",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Burgemeester Hofplein",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "casino-modern-waterschei": {
     "lat": 50.99762,
     "lon": 5.52821,
@@ -1237,6 +1254,33 @@
     "osm": "https://www.openstreetmap.org/node/2767014765",
     "opgehaald": "2026-11-29"
   },
+  "cultureel-centrum-concordia-haastrecht": {
+    "lat": 51.99958,
+    "lon": 4.77624,
+    "osm": "https://www.openstreetmap.org/node/2914876414",
+    "bus": {
+      "naam": "Centrum",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Concordiaplein",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Grote Haven",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "v.v. Haastrecht",
+        "m": 500,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "cultuurcentrum-asse": {
     "lat": 50.91112,
     "lon": 4.20144,
@@ -1385,6 +1429,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "d-n-bogerd-druten": {
+    "lat": 51.88636,
+    "lon": 5.6022,
+    "osm": "https://www.openstreetmap.org/node/13106097102",
+    "bus": {
+      "naam": "Javaplein",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
   "de-biekorf-lebbeke": {
     "lat": 51.00183,
     "lon": 4.13185,
@@ -1449,6 +1503,23 @@
     "lat": 52.26304,
     "lon": 5.09757,
     "osm": "https://www.openstreetmap.org/node/6447809448",
+    "opgehaald": "2026-11-29"
+  },
+  "de-eendracht-gemert": {
+    "lat": 51.55781,
+    "lon": 5.69215,
+    "osm": "https://www.openstreetmap.org/node/3004890322",
+    "bus": {
+      "naam": "Drossard de la Courtstraat",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Sint Gerardusplein",
+        "m": 450,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "de-harmonie": {
@@ -1701,6 +1772,20 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "de-molenberg-delfzijl": {
+    "lat": 53.32309,
+    "lon": 6.88691,
+    "osm": "https://www.openstreetmap.org/node/2832068613",
+    "trein": {
+      "naam": "Delfzijl West",
+      "m": 1650
+    },
+    "bus": {
+      "naam": "Sikkel",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
   "de-nieuwe-kolk": {
     "lat": 52.99479,
     "lon": 6.55827,
@@ -1764,6 +1849,27 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "de-ogtent-cultuurcentrum-duiven": {
+    "lat": 51.94909,
+    "lon": 6.02246,
+    "osm": "https://www.openstreetmap.org/node/4860453820",
+    "trein": {
+      "naam": "Duiven",
+      "m": 850
+    },
+    "bus": {
+      "naam": "Dorp",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Liemersplein",
+        "m": 200,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "de-oosterpoort": {
     "lat": 53.21424,
     "lon": 6.57593,
@@ -1794,6 +1900,23 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "de-pas-heesch": {
+    "lat": 51.73443,
+    "lon": 5.52813,
+    "osm": "https://www.openstreetmap.org/node/4192308217",
+    "bus": {
+      "naam": "Adriaan Poiterstraat",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Stationsplein",
+        "m": 500,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "de-pinte-polderbos": {
@@ -1862,6 +1985,43 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "de-reehorst-ede": {
+    "lat": 52.02402,
+    "lon": 5.67128,
+    "osm": "https://www.openstreetmap.org/node/2761924022",
+    "trein": {
+      "naam": "Ede-Wageningen",
+      "m": 400
+    },
+    "bus": {
+      "naam": "Horalaan",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "P+R",
+        "m": 250,
+        "garage": true
+      },
+      {
+        "naam": "K&R zuid",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "K&R noord",
+        "m": 500,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-schakel-gilze": {
+    "lat": 51.54022,
+    "lon": 4.94117,
+    "osm": "https://www.openstreetmap.org/node/2867511882",
+    "opgehaald": "2026-11-29"
+  },
   "de-singer-rijkevorsel": {
     "lat": 51.35145,
     "lon": 4.76255,
@@ -1887,6 +2047,16 @@
         "garage": false
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "de-skans-gorredijk": {
+    "lat": 53.00446,
+    "lon": 6.06344,
+    "osm": "https://www.openstreetmap.org/node/2927936567",
+    "bus": {
+      "naam": "Winkelcentrum",
+      "m": 150
+    },
     "opgehaald": "2026-11-29"
   },
   "de-smeltkroes-maarheeze": {
@@ -2032,6 +2202,37 @@
       "m": 150
     },
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "de-weeffabriek-geldrop": {
+    "lat": 51.42241,
+    "lon": 5.56336,
+    "osm": "https://www.openstreetmap.org/node/2872356622",
+    "trein": {
+      "naam": "Geldrop",
+      "m": 950
+    },
+    "bus": {
+      "naam": "Weverijmuseum",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Hofdael",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Harks",
+        "m": 250,
+        "garage": false
+      },
+      {
+        "naam": "Het Machinaal",
+        "m": 250,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "de-werf-aalst": {
@@ -2527,6 +2728,16 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "groene-zwaan-de-rijp": {
+    "lat": 52.55976,
+    "lon": 4.85432,
+    "osm": "https://www.openstreetmap.org/node/2880247901",
+    "bus": {
+      "naam": "Oosteinde",
+      "m": 200
+    },
+    "opgehaald": "2026-11-29"
+  },
   "haventheater-ijmuiden": {
     "lat": 52.45388,
     "lon": 4.59138,
@@ -2578,6 +2789,38 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "het-heerenlogement-beusichem": {
+    "lat": 51.95727,
+    "lon": 5.22515,
+    "osm": "https://www.openstreetmap.org/node/2805954955",
+    "trein": {
+      "naam": "Culemborg",
+      "m": 1150
+    },
+    "bus": {
+      "naam": "Het Voorburg",
+      "m": 350
+    },
+    "parkeren": [
+      {
+        "naam": "Het Hof",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Buitenmolenstraat",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Polikliniek",
+        "m": 250,
+        "garage": false
+      }
+    ],
+    "rolstoel": "no",
+    "opgehaald": "2026-11-29"
+  },
   "het-nationale-theater-den-haag": {
     "lat": 52.08167,
     "lon": 4.31595,
@@ -2615,6 +2858,38 @@
         "garage": true
       }
     ],
+    "opgehaald": "2026-11-29"
+  },
+  "het-postkantoor-bovenkarspel": {
+    "lat": 52.69773,
+    "lon": 5.23573,
+    "osm": "https://www.openstreetmap.org/node/1855426215",
+    "trein": {
+      "naam": "Bovenkarspel-Grootebroek",
+      "m": 300
+    },
+    "bus": {
+      "naam": "Station",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Het Postkantoor",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Streekhof Oostzijde",
+        "m": 50,
+        "garage": false
+      },
+      {
+        "naam": "Gemeentehuis",
+        "m": 150,
+        "garage": false
+      }
+    ],
+    "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
   "het-theater-blaricum": {
@@ -3146,6 +3421,38 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "natlab-eindhoven": {
+    "lat": 51.44587,
+    "lon": 5.45447,
+    "osm": "https://www.openstreetmap.org/node/4089879990",
+    "trein": {
+      "naam": "Eindhoven Strijp-S",
+      "m": 550
+    },
+    "bus": {
+      "naam": "Cederlaan",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "P4 Kastanjelaan",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "P3 Strijps Bultje",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Langs het spoor",
+        "m": 500,
+        "garage": true
+      }
+    ],
+    "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
   "nieuwe-luxor": {
     "lat": 51.90678,
     "lon": 4.49118,
@@ -3468,6 +3775,20 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "podium-boxtel": {
+    "lat": 51.59734,
+    "lon": 5.3172,
+    "osm": "https://www.openstreetmap.org/node/2791079554",
+    "trein": {
+      "naam": "Boxtel",
+      "m": 1450
+    },
+    "bus": {
+      "naam": "Achterberghstraat",
+      "m": 150
+    },
+    "opgehaald": "2026-11-29"
+  },
   "podium-victorie-alkmaar": {
     "lat": 52.63766,
     "lon": 4.74857,
@@ -3526,6 +3847,37 @@
         "naam": "Bloemstraat",
         "m": 400,
         "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "rietveld-theater-delft": {
+    "lat": 52.01355,
+    "lon": 4.36072,
+    "osm": "https://www.openstreetmap.org/node/2599513176",
+    "trein": {
+      "naam": "Delft",
+      "m": 700
+    },
+    "bus": {
+      "naam": "Burgwal",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Paardenmarkt",
+        "m": 350,
+        "garage": false
+      },
+      {
+        "naam": "Marktgarage",
+        "m": 400,
+        "garage": true
+      },
+      {
+        "naam": "Phoenixgarage",
+        "m": 500,
+        "garage": true
       }
     ],
     "opgehaald": "2026-11-29"
@@ -3596,6 +3948,37 @@
       }
     ],
     "rolstoel": "yes",
+    "opgehaald": "2026-11-29"
+  },
+  "schouwburg-cuijk": {
+    "lat": 51.72842,
+    "lon": 5.88184,
+    "osm": "https://www.openstreetmap.org/node/2858694933",
+    "trein": {
+      "naam": "Cuijk",
+      "m": 550
+    },
+    "bus": {
+      "naam": "Zwaanstraat",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "Kaneelstraat",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "'t Tuigleerpleintje",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Maaskade",
+        "m": 200,
+        "garage": false
+      }
+    ],
     "opgehaald": "2026-11-29"
   },
   "schouwburg-de-kring-roosendaal": {
@@ -4180,6 +4563,27 @@
     "rolstoel": "yes",
     "opgehaald": "2026-11-29"
   },
+  "theater-dakota-den-haag": {
+    "lat": 52.05179,
+    "lon": 4.26989,
+    "osm": "https://www.openstreetmap.org/node/3512349423",
+    "tram": {
+      "naam": "Zuidwoldepad",
+      "m": 300
+    },
+    "bus": {
+      "naam": "Meppelweg",
+      "m": 150
+    },
+    "parkeren": [
+      {
+        "naam": "Parkeergarage Leyweg 2",
+        "m": 450,
+        "garage": true
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
   "theater-de-beun-heiloo": {
     "lat": 52.6065,
     "lon": 4.71332,
@@ -4201,6 +4605,64 @@
       {
         "naam": "Langparkeren winkelcentrum 't Loo",
         "m": 150,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-de-borgh-budel": {
+    "lat": 51.27572,
+    "lon": 5.5778,
+    "osm": "https://www.openstreetmap.org/node/2839256710",
+    "bus": {
+      "naam": "Dr. Anton Mathijsenstraat",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Kapelstraat",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Capucijnerplein",
+        "m": 300,
+        "garage": false
+      },
+      {
+        "naam": "Keizer Ottostraat",
+        "m": 350,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-de-fransche-school-culemborg": {
+    "lat": 51.95949,
+    "lon": 5.22294,
+    "osm": "https://www.openstreetmap.org/node/2801800410",
+    "trein": {
+      "naam": "Culemborg",
+      "m": 1400
+    },
+    "bus": {
+      "naam": "Het Voorburg",
+      "m": 250
+    },
+    "parkeren": [
+      {
+        "naam": "Lange Meent",
+        "m": 100,
+        "garage": false
+      },
+      {
+        "naam": "Palumbus",
+        "m": 200,
+        "garage": false
+      },
+      {
+        "naam": "Rozenstraat",
+        "m": 200,
         "garage": false
       }
     ],
@@ -4324,6 +4786,20 @@
     ],
     "opgehaald": "2026-11-29"
   },
+  "theater-de-luifel-heemstede": {
+    "lat": 52.35268,
+    "lon": 4.61304,
+    "osm": "https://www.openstreetmap.org/node/5615861717",
+    "trein": {
+      "naam": "Heemstede-Aerdenhout",
+      "m": 850
+    },
+    "bus": {
+      "naam": "Kerklaan",
+      "m": 100
+    },
+    "opgehaald": "2026-11-29"
+  },
   "theater-de-maagd-bergen-op-zoom": {
     "lat": 51.49428,
     "lon": 4.28617,
@@ -4408,6 +4884,31 @@
       {
         "naam": "Koepoort",
         "m": 250,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-de-omval-diemen": {
+    "lat": 52.34205,
+    "lon": 4.96474,
+    "osm": "https://www.openstreetmap.org/node/2830290534",
+    "trein": {
+      "naam": "Diemen",
+      "m": 400
+    },
+    "metro": {
+      "naam": "Station Diemen Zuid",
+      "m": 1450
+    },
+    "bus": {
+      "naam": "Winkelcentrum",
+      "m": 50
+    },
+    "parkeren": [
+      {
+        "naam": "Sporthallen Diemen",
+        "m": 500,
         "garage": false
       }
     ],
@@ -4615,6 +5116,32 @@
       {
         "naam": "Trambaan",
         "m": 450,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-dialoog-ermelo": {
+    "lat": 52.30066,
+    "lon": 5.61755,
+    "osm": "https://www.openstreetmap.org/node/2891718870",
+    "trein": {
+      "naam": "Ermelo",
+      "m": 200
+    },
+    "bus": {
+      "naam": "Gemeentehuis",
+      "m": 100
+    },
+    "parkeren": [
+      {
+        "naam": "Stationsstraat",
+        "m": 150,
+        "garage": false
+      },
+      {
+        "naam": "Station Ermelo",
+        "m": 200,
         "garage": false
       }
     ],
@@ -4840,6 +5367,20 @@
     },
     "opgehaald": "2026-11-29"
   },
+  "theater-podium-heino": {
+    "lat": 52.43515,
+    "lon": 6.23365,
+    "osm": "https://www.openstreetmap.org/node/2502745938",
+    "trein": {
+      "naam": "Heino",
+      "m": 1200
+    },
+    "bus": {
+      "naam": "Marktplein",
+      "m": 50
+    },
+    "opgehaald": "2026-11-29"
+  },
   "theater-scala-gent": {
     "lat": 51.05378,
     "lon": 3.7446,
@@ -4918,6 +5459,23 @@
       },
       {
         "naam": "Gemeentehuis",
+        "m": 250,
+        "garage": false
+      }
+    ],
+    "opgehaald": "2026-11-29"
+  },
+  "theater-t-spieker-eibergen": {
+    "lat": 52.10074,
+    "lon": 6.64287,
+    "osm": "https://www.openstreetmap.org/node/2746483292",
+    "bus": {
+      "naam": "De Meergaarden",
+      "m": 300
+    },
+    "parkeren": [
+      {
+        "naam": "Zwikkelaarsplein",
         "m": 250,
         "garage": false
       }

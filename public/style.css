@@ -1077,7 +1077,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .dashboard .ga-assen span { flex: 1 1 0; text-align: center; font-size: .75rem; line-height: 1.25; color: var(--ink-2); white-space: nowrap; }
 /* Op de computer de drie tegels links onder elkaar en de grafiek per dag rechts (verzoek van de eigenaar, november 2026). */
 @media (min-width: 1000px) {
-  .dashboard .ga-boven { display: grid; grid-template-columns: minmax(240px, 300px) minmax(0, 1fr); gap: 12px 24px; margin: 24px 0; align-items: stretch; }
+  .dashboard .ga-boven { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px 24px; margin: 24px 0; align-items: stretch; }
   .dashboard .ga-boven .ga-tegels { grid-template-columns: 1fr; margin: 0; }
   .dashboard .ga-boven .ga-tegel { min-height: 0; }
   .dashboard .ga-boven .ga-dagen { margin: 0; display: flex; flex-direction: column; }
@@ -1090,6 +1090,8 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   .dashboard .ga-boven .ga-punt-getal { padding: 0 1px; }
   .dashboard .ga-boven .ga-assen span { font-size: .7rem; }
   .dashboard .ga-boven .ga-maand { display: none; }
+  /* Om en om onder de lijn, zodat de getallen in de smallere grafiek niet over elkaar vallen. */
+  .dashboard .ga-boven .ga-onder { transform: translate(-50%, calc(100% + 8px)); }
 }
 .dashboard .ga-twee { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 24px; }
 @media (max-width: 560px) { .dashboard .ga-kaart { padding: 16px; } }
