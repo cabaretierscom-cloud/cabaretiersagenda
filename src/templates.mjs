@@ -835,6 +835,11 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   const THEATER_BUURT = (() => {
     try { const d = JSON.parse(readFileSync(new globalThis.URL("../data/theater-buurt.json", import.meta.url), "utf8")); return Object.fromEntries(Object.entries(d).filter(([, v]) => !v.fout)); } catch { return {}; }
   })();
+  // Bereikbaarheid van de eigen website van de zaal (data/theater-bereikbaarheid.json, scripts/theaterbereikbaarheid.mjs,
+  // samengevat met de hand; verzoek van de eigenaar, november 2026): gaat voor OpenStreetMap.
+  const THEATER_BEREIK = (() => {
+    try { const d = JSON.parse(readFileSync(new globalThis.URL("../data/theater-bereikbaarheid.json", import.meta.url), "utf8")); return Object.fromEntries(Object.entries(d).filter(([, v]) => !v.fout)); } catch { return {}; }
+  })();
   const THEATER_BIOS = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-bios.json", import.meta.url), "utf8")); } catch { return {}; }
   })();
@@ -2075,6 +2080,16 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     if (!p?.length) return "";
     return `In de buurt ${p.length === 1 ? "ligt" : "liggen"} ${opsomming(p.map((x) => `${x.garage ? "parkeergarage " : ""}${esc(x.naam)} (${meter(x.m)})`))}, volgens ${osmBron}.`;
   }
+  // Eigen tekst van de zaal (uit THEATER_BEREIK) of anders OpenStreetMap.
+  // Noemt de eigen tekst geen station of halte ("goed bereikbaar met het openbaar vervoer"), dan komt OpenStreetMap erbij.
+  const eigenOv = (t) => {
+    const e = THEATER_BEREIK[t.id]?.ov;
+    if (!e) return ovZin(t);
+    return /station|halte|tram|metro|bus|lijn/i.test(e.replace(/openbaar vervoer/gi, "")) ? esc(e) : [esc(e), ovZin(t)].filter(Boolean).join(" ");
+  };
+  const eigenParkeren = (t) => THEATER_BEREIK[t.id]?.parkeren ? esc(THEATER_BEREIK[t.id].parkeren) : parkeerZin(t);
+  const eigenRolstoel = (t, naam) => THEATER_BEREIK[t.id]?.rolstoel ? esc(THEATER_BEREIK[t.id].rolstoel) : THEATER_BUURT[t.id]?.rolstoel ? ROLSTOEL[THEATER_BUURT[t.id].rolstoel](naam) : "";
+  const bereikBron = (t, naam) => THEATER_BEREIK[t.id]?.bron ? `<a href="${esc(metUtm(THEATER_BEREIK[t.id].bron))}" rel="noopener">de website van ${naam}</a>` : "";
   const ROLSTOEL = {
     yes: (n) => `Volgens ${osmBron} is ${n} toegankelijk voor rolstoelgebruikers.`,
     limited: (n) => `Volgens ${osmBron} is ${n} gedeeltelijk toegankelijk voor rolstoelgebruikers.`,
@@ -2094,7 +2109,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const b = THEATER_BUURT[t.id];
     const delen = [];
     delen.push(`<h2 id="over-titel">Over ${naam}</h2>
-        <p>${naam} is ${soort ? `een ${soort} ` : ""}in ${plaatsLink(t.plaats)}${adres ? `, aan ${esc(adres.straat)}` : ""}.${b?.capaciteit ? ` Er is plaats voor ongeveer ${b.capaciteit} bezoekers (volgens ${osmBron}).` : ""}` +
+        <p>${naam} is ${soort ? `een ${soort} ` : ""}in ${plaatsLink(t.plaats)}${adres ? `, aan ${esc(adres.straat)}` : ""}.${THEATER_BEREIK[t.id]?.zalen ? ` ${esc(THEATER_BEREIK[t.id].zalen)}` : b?.capaciteit ? ` Er is plaats voor ongeveer ${b.capaciteit} bezoekers (volgens ${osmBron}).` : ""}` +
       ` Op het programma ${list.length === 1 ? "staat één voorstelling" : `staan ${list.length} voorstellingen`}, ${periode(list)}.` +
       `${genres.length > 1 ? ` Je ziet er ${opsomming(genreLinks(genres.slice(0, 6)))}.` : genres.length ? ` Alles is ${GENRE_PAGINAS.includes(genres[0][0]) ? `<a href="${genrePad(genres[0][0])}">${esc(GENRE_MEERVOUD[genres[0][0]])}</a>` : esc(GENRE_MEERVOUD[genres[0][0]])}.` : ""}</p>`);
     // Vroegere naam (Comedytrain was Toomler), met bron.
@@ -2116,9 +2131,10 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     if (tekst) delen.push(`<h2>Het programma van ${naam}</h2>
         <p>${tekst}</p>`);
     // Bereikbaarheid: adres, openbaar vervoer, parkeren en rolstoel (alleen wat bekend is).
-    const bereik = [adres ? `Het adres is ${esc(adres.straat)}, ${esc([adres.postcode, adres.plaats].filter(Boolean).join(" "))}.` : "", ovZin(t), parkeerZin(t), b?.rolstoel ? ROLSTOEL[b.rolstoel](naam) : ""].filter(Boolean);
+    const eigen = THEATER_BEREIK[t.id];
+    const bereik = [adres ? `Het adres is ${esc(adres.straat)}, ${esc([adres.postcode, adres.plaats].filter(Boolean).join(" "))}.` : "", eigenOv(t), eigenParkeren(t), eigenRolstoel(t, naam)].filter(Boolean);
     if (bereik.length) delen.push(`<h2>Bereikbaarheid</h2>
-        <p>${bereik.join(" ")}${t.website ? ` Actuele informatie over route, parkeren en toegankelijkheid staat op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a>.` : ""}</p>`);
+        <p>${bereik.join(" ")}${eigen ? ` Dit is een samenvatting van ${bereikBron(t, naam)}; kijk daar voor actuele informatie over route, parkeren en toegankelijkheid.` : t.website ? ` Actuele informatie over route, parkeren en toegankelijkheid staat op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a>.` : ""}</p>`);
     const buren = zalenMetData.filter((x) => x.plaats === t.plaats && x.id !== t.id);
     delen.push(`<p>${buren.length
       ? `Meer theater in ${esc(t.plaats)} vind je bij ${opsomming(buren.slice(0, 5).map((x) => theaterLink(x.id)))}, of bekijk <a href="${plaatsPad(t.plaats)}">alle voorstellingen in ${esc(t.plaats)}</a>.`
@@ -2172,13 +2188,16 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const kind = list.filter((g) => heeftGenre(g, "kindervoorstellingen"));
     if (kind.length && kind.length < list.length) vragen.push([`Zijn er kindervoorstellingen in ${t.naam}?`, `Ja, ${kind.length === 1 ? "één" : kind.length}, onder meer ${perNaam(kind, 3)}.`]);
     const adres = adresVan(t), b = THEATER_BUURT[t.id];
-    if (b?.capaciteit) vragen.push([`Hoeveel bezoekers passen er in ${t.naam}?`, `Volgens ${osmBron} is er plaats voor ongeveer ${b.capaciteit} bezoekers.${t.website ? ` Het aantal stoelen per zaal staat op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a>.` : ""}`]);
+    const eigen = THEATER_BEREIK[t.id], bron = bereikBron(t, naam);
+    if (eigen?.zalen) vragen.push([`Welke zalen heeft ${t.naam} en hoeveel bezoekers passen erin?`, `${esc(eigen.zalen)} (volgens ${bron})`.replace(/\.? \(volgens/, " (volgens") + "."]);
+    else if (b?.capaciteit) vragen.push([`Hoeveel bezoekers passen er in ${t.naam}?`, `Volgens ${osmBron} is er plaats voor ongeveer ${b.capaciteit} bezoekers.${t.website ? ` Het aantal stoelen per zaal staat op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a>.` : ""}`]);
     vragen.push([`Waar ligt ${t.naam}?`, `${naam} is ${soort ? `een ${soort} ` : ""}in ${plaatsLink(t.plaats)}, ${LANDEN[t.land]}${adres ? `, aan ${esc(adres.straat)}, ${esc([adres.postcode, adres.plaats].filter(Boolean).join(" "))}` : ""}.${!adres && t.website ? ` Het adres staat op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a>.` : ""}`]);
-    const ov = ovZin(t);
-    if (ov) vragen.push([`Hoe kom ik met het openbaar vervoer bij ${t.naam}?`, `${ov} Plan je reis met ${t.land === "BE" ? `<a href="https://www.delijn.be/nl/routeplanner/" rel="noopener">de routeplanner van De Lijn</a> of de NMBS` : `<a href="https://9292.nl/" rel="noopener">9292</a>`}.`]);
-    const pk = parkeerZin(t);
-    if (pk) vragen.push([`Waar kan ik parkeren bij ${t.naam}?`, `${pk}${t.website ? ` Kijk op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a> of het theater zelf parkeerplaatsen of afspraken met een garage heeft.` : ""}`]);
-    if (b?.rolstoel) vragen.push([`Is ${t.naam} toegankelijk voor rolstoelgebruikers?`, `${ROLSTOEL[b.rolstoel](naam)} Vraag het theater bij het bestellen van je kaarten naar rolstoelplaatsen en andere voorzieningen.`]);
+    const ov = eigenOv(t);
+    if (ov) vragen.push([`Hoe kom ik met het openbaar vervoer bij ${t.naam}?`, `${ov}${eigen?.ov ? ` (Bron: ${bron}.)` : ""} Plan je reis met ${t.land === "BE" ? `<a href="https://www.delijn.be/nl/routeplanner/" rel="noopener">de routeplanner van De Lijn</a> of de NMBS` : `<a href="https://9292.nl/" rel="noopener">9292</a>`}.`]);
+    const pk = eigenParkeren(t);
+    if (pk) vragen.push([`Waar kan ik parkeren bij ${t.naam}?`, eigen?.parkeren ? `${pk} (Bron: ${bron}.)` : `${pk}${t.website ? ` Kijk op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a> of het theater zelf parkeerplaatsen of afspraken met een garage heeft.` : ""}`]);
+    const rs = eigenRolstoel(t, naam);
+    if (rs) vragen.push([`Is ${t.naam} toegankelijk voor rolstoelgebruikers?`, `${rs}${eigen?.rolstoel ? ` (Bron: ${bron}.)` : ""} Vraag het theater bij het bestellen van je kaarten naar rolstoelplaatsen en andere voorzieningen.`]);
     vragen.push([`Hoe koop ik kaarten voor ${t.naam}?`, `Kaarten koop je bij ${naam} zelf. Klik bij een voorstelling op de knop <em>Tickets</em>: die opent de speellijst van het theater, waar je kaarten kunt bestellen.`]);
     const buren = zalenMetData.filter((x) => x.plaats === t.plaats && x.id !== t.id);
     if (buren.length) vragen.push([`Welke theaters zijn er nog meer in ${t.plaats}?`, `Ook in ${opsomming(buren.slice(0, 5).map((x) => theaterLink(x.id)))}. Alle voorstellingen staan bij <a href="${plaatsPad(t.plaats)}">theater in ${esc(t.plaats)}</a>.`]);
