@@ -1742,7 +1742,6 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           <input id="f-artiest" type="search" autocomplete="off" placeholder="Bijvoorbeeld: Carré of Utrecht">
         </div>
         <div class="az-sorteer" role="group" aria-label="Sorteren" hidden><span>Sorteer</span><button type="button" data-sorteer="voorstellingen" aria-pressed="true">Meeste voorstellingen</button><button type="button" data-sorteer="populair" aria-pressed="false">Meest bekeken</button><button type="button" data-sorteer="az" aria-pressed="false">A-Z</button></div>
-        <a class="zalen-buurt" href="/in-de-buurt/?locatie=1">${ICON.locatie}In de buurt</a>
         <nav class="letters" aria-label="Spring naar letter">${[...groepen.keys()].map((l) => `<a href="#letter-${l === "#" ? "0" : l}">${l}</a>`).join("")}</nav>
       </div>`;
     return { gereedschap, lijst: `<div class="az az-zalen" id="az">${[...groepen].map(([l, lijst]) => `<section class="az-group" id="letter-${l === "#" ? "0" : l}">

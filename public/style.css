@@ -1729,6 +1729,8 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 @media (max-width: 560px) { .buurt-filters .keuze-maand .keuze-lijst { left: auto; right: 0; width: max-content; min-width: 100%; } }
 /* /theaters/ als affichewand (zalenAz() in src/templates.mjs): liggende foto's, zonder foto de naam groot in het kleurvlak. */
 .az-zalen .az-group ul { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+/* Op de computer vijf theaters naast elkaar (verzoek van de eigenaar, november 2026). */
+@media (min-width: 1024px) { .az-zalen .az-group ul { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 30px 24px; } }
 .az-zalen .az-foto { aspect-ratio: 4 / 3; }
 .az-zalen .az-foto.leeg { display: flex; align-items: flex-end; padding: 14px; }
 .az-zalen .az-letter { font-size: 1.7rem; line-height: .95; text-transform: uppercase; overflow-wrap: anywhere; }
@@ -1744,7 +1746,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 }
 @media (max-width: 389px) { .az-sorteer button { padding: 0 9px; font-size: .85rem; } }
 /* /theaters/: zoeken, sorteren, In de buurt en de letters in het gekleurde vlak (zoals /agenda/), daarna de affichewand. */
-.zalen-kop .az-tools { margin: 16px 0 0; grid-template-columns: minmax(0, 32rem) auto auto; justify-content: start; }
+.zalen-kop .az-tools { margin: 16px 0 0; grid-template-columns: minmax(0, 32rem) auto; justify-content: start; }
 .zalen-kop .az-tools .search input { min-height: 52px; }
 .zalen-kop .letters a { background: var(--paper); }
 .zalen-kop .letters a:hover { background: var(--ink); }
