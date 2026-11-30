@@ -845,12 +845,11 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-zalen.json", import.meta.url), "utf8")); } catch { return {}; }
   })();
   // In het locatieblok onder het adres: de zalen met het aantal stoelen (optie C, verzoek van de eigenaar november 2026).
-  const stoelTal = (n) => n.toLocaleString("nl-NL");
   const STOEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v5M5 11h14v4H5zM7 15v5M17 15v5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   function zalenRijtje(t) {
     const z = THEATER_ZALEN[t.id]?.zalen;
     if (!z?.length) return "";
-    return `<h2 class="zalen-kop-c">Zalen</h2><ul class="bereik-rij zalen-rij">${z.map((x) => `<li>${STOEL}<span>${esc(x.naam)}</span><span class="bereik-m">${stoelTal(x.stoelen)} stoelen</span></li>`).join("")}</ul>`;
+    return `<h2 class="zalen-kop-c">Zalen</h2><ul class="bereik-rij zalen-rij">${z.map((x) => `<li>${STOEL}<span>${esc(x.naam)}</span><span class="bereik-m">${esc(x.aantal)}</span></li>`).join("")}</ul>`;
   }
   const THEATER_BIOS = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-bios.json", import.meta.url), "utf8")); } catch { return {}; }
@@ -2201,7 +2200,9 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     if (kind.length && kind.length < list.length) vragen.push([`Zijn er kindervoorstellingen in ${t.naam}?`, `Ja, ${kind.length === 1 ? "één" : kind.length}, onder meer ${perNaam(kind, 3)}.`]);
     const adres = adresVan(t), b = THEATER_BUURT[t.id];
     const eigen = THEATER_BEREIK[t.id], bron = bereikBron(t, naam);
-    if (eigen?.zalen) vragen.push([`Welke zalen heeft ${t.naam} en hoeveel bezoekers passen erin?`, `${esc(eigen.zalen)} (volgens ${bron})`.replace(/\.? \(volgens/, " (volgens") + "."]);
+    const zl = THEATER_ZALEN[t.id];
+    if (zl?.zalen?.length) vragen.push([`Welke zalen heeft ${t.naam} en hoeveel bezoekers passen erin?`, `${zl.zalen.length === 1 ? `${naam} heeft één zaal` : `${naam} heeft ${zl.zalen.length} zalen`}: ${opsomming(zl.zalen.map((x) => `${esc(x.naam)} (${esc(x.aantal)})`))}, volgens <a href="${esc(metUtm(zl.bron))}" rel="noopener">de website van ${naam}</a>.`]);
+    else if (eigen?.zalen) vragen.push([`Welke zalen heeft ${t.naam} en hoeveel bezoekers passen erin?`, `${esc(eigen.zalen)} (volgens ${bron})`.replace(/\.? \(volgens/, " (volgens") + "."]);
     else if (b?.capaciteit) vragen.push([`Hoeveel bezoekers passen er in ${t.naam}?`, `Volgens ${osmBron} is er plaats voor ongeveer ${b.capaciteit} bezoekers.${t.website ? ` Het aantal stoelen per zaal staat op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a>.` : ""}`]);
     vragen.push([`Waar ligt ${t.naam}?`, `${naam} is ${soort ? `een ${soort} ` : ""}in ${plaatsLink(t.plaats)}, ${LANDEN[t.land]}${adres ? `, aan ${esc(adres.straat)}, ${esc([adres.postcode, adres.plaats].filter(Boolean).join(" "))}` : ""}.${!adres && t.website ? ` Het adres staat op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a>.` : ""}`]);
     const ov = eigenOv(t);
@@ -3275,7 +3276,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   }
   function adresBlok(t) {
     const a = adresVan(t);
-    if (!a) return "";
+    // Zonder adres maar met zalen: alleen het rijtje zalen in een eigen blok.
+    if (!a) return THEATER_ZALEN[t.id]?.zalen?.length ? `<section class="zaal-locatie alleen-zalen" aria-label="Zalen"><div class="zaal-adres">${zalenRijtje(t)}</div></section>` : "";
     const zoek = encodeURIComponent(`${t.naam}, ${a.straat}, ${a.postcode ? a.postcode + " " : ""}${a.plaats}, ${LANDEN[t.land]}`);
     return `<section class="zaal-locatie" aria-labelledby="locatie-titel">
           <iframe class="zaal-kaart" src="https://www.google.com/maps?q=${zoek}&amp;hl=nl&amp;z=15&amp;output=embed" title="Kaart van ${esc(t.naam)} in ${esc(a.plaats)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>

@@ -1918,3 +1918,5 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Zalen met het aantal stoelen in het locatieblok onder het adres (optie C, verzoek van de eigenaar november 2026). */
 .zalen-kop-c { margin-top: 18px !important; }
 .zalen-rij svg { fill: none; }
+.zaal-locatie.alleen-zalen { grid-template-columns: minmax(0, 1fr) !important; max-width: 520px; }
+.alleen-zalen .zalen-kop-c { margin-top: 0 !important; }

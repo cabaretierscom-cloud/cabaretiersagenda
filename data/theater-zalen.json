@@ -1,10 +1,623 @@
 {
+  "castellum": {
+    "bron": "https://castellum.nl",
+    "zalen": [
+      {
+        "naam": "Fonds Alphenzaal",
+        "aantal": "743 stoelen",
+        "bron": "https://castellum.nl"
+      },
+      {
+        "naam": "Kleine zaal",
+        "aantal": "259 stoelen",
+        "bron": "https://castellum.nl"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "cultura-ede": {
+    "bron": "https://cultura-ede.nl/verhuur-events/",
+    "zalen": [
+      {
+        "naam": "Theaterzaal",
+        "aantal": "bijna 400 stoelen",
+        "bron": "https://cultura-ede.nl/verhuur-events/"
+      },
+      {
+        "naam": "Kleine theaterzaal",
+        "aantal": "46 stoelen",
+        "bron": "https://cultura-ede.nl/verhuur-events/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "de-harmonie": {
+    "bron": "https://harmonie.nl/jouw-bezoek/informatie-kaartverkoop",
+    "zalen": [
+      {
+        "naam": "Grote Zaal",
+        "aantal": "950 stoelen",
+        "bron": "https://harmonie.nl/jouw-bezoek/informatie-kaartverkoop"
+      },
+      {
+        "naam": "Middenzaal",
+        "aantal": "450 stoelen",
+        "bron": "https://harmonie.nl/zakelijk/zakelijk"
+      },
+      {
+        "naam": "Bovenzaal",
+        "aantal": "256 stoelen",
+        "bron": "https://harmonie.nl/zakelijk/zakelijk"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "de-kom-nieuwegein": {
+    "bron": "https://dekom.nl/kom-in-zaken-hkwz",
+    "zalen": [
+      {
+        "naam": "Grote Zaal",
+        "aantal": "634 stoelen",
+        "bron": "https://dekom.nl/kom-in-zaken-hkwz"
+      },
+      {
+        "naam": "Kleine Zaal",
+        "aantal": "220 stoelen",
+        "bron": "https://dekom.nl/kom-in-zaken-hkwz"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "de-nieuwe-kolk": {
+    "bron": "https://denieuwekolk.nl/verhuur",
+    "zalen": [
+      {
+        "naam": "Grote Zaal",
+        "aantal": "859 stoelen",
+        "bron": "https://denieuwekolk.nl/verhuur"
+      },
+      {
+        "naam": "VDK Zaal",
+        "aantal": "222 stoelen",
+        "bron": "https://denieuwekolk.nl/verhuur"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "de-purmaryn": {
+    "bron": "https://depurmaryn.nl/zakelijk/verhuur/",
+    "zalen": [
+      {
+        "naam": "Grote zaal",
+        "aantal": "550 stoelen",
+        "bron": "https://depurmaryn.nl/zakelijk/verhuur/"
+      },
+      {
+        "naam": "Kleine zaal",
+        "aantal": "200 stoelen",
+        "bron": "https://depurmaryn.nl/zakelijk/verhuur/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "de-warande-turnhout": {
+    "bron": "https://www.warande.be/nl/podiumzalen-rsy7",
+    "zalen": [
+      {
+        "naam": "Schouwburg",
+        "aantal": "802 plaatsen",
+        "bron": "https://www.warande.be/nl/podiumzalen-rsy7"
+      },
+      {
+        "naam": "KUUB",
+        "aantal": "tot 240 zitplaatsen",
+        "bron": "https://www.warande.be/nl/podiumzalen-rsy7"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "delamar": {
+    "bron": "https://delamar.nl/je-bezoek/zaalplattegrond/",
+    "zalen": [
+      {
+        "naam": "Wim Sonneveld zaal",
+        "aantal": "949 plaatsen",
+        "bron": "https://delamar.nl/je-bezoek/zaalplattegrond/"
+      },
+      {
+        "naam": "Mary Dresselhuys zaal",
+        "aantal": "601 plaatsen",
+        "bron": "https://delamar.nl/je-bezoek/zaalplattegrond/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "flint-amersfoort": {
+    "bron": "https://flint.nl/zakelijk/zalen/",
+    "zalen": [
+      {
+        "naam": "AFAS Theaterzaal",
+        "aantal": "150 tot 800 plaatsen",
+        "bron": "https://flint.nl/zakelijk/zalen/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "goudse-schouwburg": {
+    "bron": "https://goudseschouwburg.nl/zakelijke-verhuur/",
+    "zalen": [
+      {
+        "naam": "Grote zaal",
+        "aantal": "813 stoelen",
+        "bron": "https://goudseschouwburg.nl/zakelijke-verhuur/"
+      },
+      {
+        "naam": "Kleine zaal",
+        "aantal": "232 stoelen",
+        "bron": "https://goudseschouwburg.nl/zakelijke-verhuur/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "hof88": {
+    "bron": "https://www.hof88.nl/zakelijk/zaalhuur/kapelzaal",
+    "zalen": [
+      {
+        "naam": "Kapelzaal",
+        "aantal": "170 stoelen",
+        "bron": "https://www.hof88.nl/zakelijk/zaalhuur/kapelzaal"
+      },
+      {
+        "naam": "Herman Finkerszaal",
+        "aantal": "163 stoelen",
+        "bron": "https://www.hof88.nl/zakelijk/zaalhuur/kapelzaal"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "isala-theater-capelle-aan-den-ijssel": {
+    "bron": "https://isalatheater.nl/zaalverhuur-in-het-isala-theater-md7x",
+    "zalen": [
+      {
+        "naam": "Grote zaal",
+        "aantal": "512 stoelen",
+        "bron": "https://isalatheater.nl/zaalverhuur-in-het-isala-theater-md7x"
+      },
+      {
+        "naam": "Luc Lutz zaal",
+        "aantal": "151 plaatsen",
+        "bron": "https://isalatheater.nl/zaalverhuur-in-het-isala-theater-md7x"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "kattendans-bergeijk": {
+    "bron": "https://kattendans.nl/zalen/",
+    "zalen": [
+      {
+        "naam": "Theaterzaal",
+        "aantal": "tot 310 plaatsen",
+        "bron": "https://kattendans.nl/zalen/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "kleine-komedie": {
+    "bron": "https://www.dekleinekomedie.nl/huur-de-kleine-komedie-c7h1",
+    "zalen": [
+      {
+        "naam": "Theaterzaal",
+        "aantal": "500 stoelen",
+        "bron": "https://www.dekleinekomedie.nl/huur-de-kleine-komedie-c7h1"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "kunstmin": {
+    "bron": "https://www.kunstmin.nl/venue/grote-zaal/",
+    "zalen": [
+      {
+        "naam": "Grote Zaal",
+        "aantal": "tot 735 plaatsen",
+        "bron": "https://www.kunstmin.nl/venue/grote-zaal/"
+      },
+      {
+        "naam": "Kleine Zaal",
+        "aantal": "170 plaatsen",
+        "bron": "https://www.kunstmin.nl/venue/grote-zaal/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "maaspoort": {
+    "bron": "https://www.maaspoort.nl/informatie/bezoekersinformatie/zalen/",
+    "zalen": [
+      {
+        "naam": "Hela zaal",
+        "aantal": "ongeveer 750 stoelen",
+        "bron": "https://www.maaspoort.nl/informatie/bezoekersinformatie/zalen/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "meervaart-amsterdam": {
+    "bron": "https://meervaart.nl/tech",
+    "zalen": [
+      {
+        "naam": "Rode Zaal",
+        "aantal": "800 stoelen",
+        "bron": "https://meervaart.nl/tech"
+      },
+      {
+        "naam": "Blauwe Zaal",
+        "aantal": "260 stoelen",
+        "bron": "https://meervaart.nl/tech"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "nieuwe-luxor": {
+    "bron": "https://luxortheater.nl/verhuur/",
+    "zalen": [
+      {
+        "naam": "Grote zaal",
+        "aantal": "ruim 1.500 stoelen",
+        "bron": "https://luxortheater.nl/verhuur/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
   "orpheus": {
     "bron": "https://www.orpheus.nl/zalen-5q6n",
     "zalen": [
-      { "naam": "Hanoszaal", "stoelen": 1286, "bron": "https://www.orpheus.nl/pQVG2T0/zalen-hanoszaal" },
-      { "naam": "Rabobankzaal", "stoelen": 690, "bron": "https://www.orpheus.nl/pQ1jeFP/zalen-rabobankzaal" },
-      { "naam": "Altioszaal", "stoelen": 242, "bron": "https://www.orpheus.nl/pQOAbtP/zalen-altioszaal" }
+      {
+        "naam": "Hanoszaal",
+        "aantal": "1.286 stoelen",
+        "bron": "https://www.orpheus.nl/pQVG2T0/zalen-hanoszaal"
+      },
+      {
+        "naam": "Rabobankzaal",
+        "aantal": "690 stoelen",
+        "bron": "https://www.orpheus.nl/pQ1jeFP/zalen-rabobankzaal"
+      },
+      {
+        "naam": "Altioszaal",
+        "aantal": "242 stoelen",
+        "bron": "https://www.orpheus.nl/pQOAbtP/zalen-altioszaal"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "oude-luxor": {
+    "bron": "https://luxortheater.nl/verhuur/",
+    "zalen": [
+      {
+        "naam": "Theaterzaal",
+        "aantal": "bijna 1.000 stoelen",
+        "bron": "https://luxortheater.nl/verhuur/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "parktheater-eindhoven": {
+    "bron": "https://www.parktheater.nl/zakelijk-tgcr",
+    "zalen": [
+      {
+        "naam": "Hertog Jan Zaal",
+        "aantal": "940 plaatsen",
+        "bron": "https://www.parktheater.nl/zakelijk-tgcr"
+      },
+      {
+        "naam": "Philipszaal",
+        "aantal": "520 tot 900 plaatsen",
+        "bron": "https://www.parktheater.nl/zakelijk-tgcr"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "posttheater-arnhem": {
+    "bron": "https://posttheater.nl/verhuur/grote-zaal",
+    "zalen": [
+      {
+        "naam": "Grote Zaal",
+        "aantal": "250 stoelen",
+        "bron": "https://posttheater.nl/verhuur/grote-zaal"
+      },
+      {
+        "naam": "Kleine Zaal",
+        "aantal": "maximaal 80 stoelen",
+        "bron": "https://posttheater.nl/verhuur/grote-zaal"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "schaffelaartheater-barneveld": {
+    "bron": "https://schaffelaartheater.nl/zaalverhuur/",
+    "zalen": [
+      {
+        "naam": "BDUmedia Grote Zaal",
+        "aantal": "560 plaatsen",
+        "bron": "https://schaffelaartheater.nl/zaalverhuur/"
+      },
+      {
+        "naam": "Kleine Zaal",
+        "aantal": "200 plaatsen",
+        "bron": "https://schaffelaartheater.nl/zaalverhuur/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "schouwburg-agnietenhof-tiel": {
+    "bron": "https://agnietenhof.nl/verhuur-mogelijkheden-69nb",
+    "zalen": [
+      {
+        "naam": "Theaterzaal",
+        "aantal": "800 stoelen",
+        "bron": "https://agnietenhof.nl/verhuur-mogelijkheden-69nb"
+      },
+      {
+        "naam": "Theater- en filmzaal",
+        "aantal": "250 stoelen",
+        "bron": "https://agnietenhof.nl/verhuur-mogelijkheden-69nb"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "schouwburg-de-kring-roosendaal": {
+    "bron": "https://dekringroosendaal.nl/verhuur-zkl4",
+    "zalen": [
+      {
+        "naam": "Theaterzaal in het EKP-gebouw",
+        "aantal": "900 stoelen",
+        "bron": "https://dekringroosendaal.nl/verhuur-zkl4"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "schouwburg-het-park": {
+    "bron": "https://hetpark.nl/je-bezoek/zaalplattegrond/",
+    "zalen": [
+      {
+        "naam": "Grote zaal (Hamlet)",
+        "aantal": "1.024 stoelen",
+        "bron": "https://hetpark.nl/je-bezoek/zaalplattegrond/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "schouwburg-kortrijk": {
+    "bron": "https://www.schouwburgkortrijk.be/nl/grote-zaal-7qh8",
+    "zalen": [
+      {
+        "naam": "Zaal OAAS",
+        "aantal": "750 zitplaatsen",
+        "bron": "https://www.schouwburgkortrijk.be/nl/grote-zaal-7qh8"
+      },
+      {
+        "naam": "Zaal UTOOP",
+        "aantal": "200 zitplaatsen",
+        "bron": "https://www.schouwburgkortrijk.be/nl/grote-zaal-7qh8"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "schouwburg-venray": {
+    "bron": "https://schouwburgvenray.nl/zakelijk-en-events/ruimtes/grote-zaal",
+    "zalen": [
+      {
+        "naam": "Grote zaal",
+        "aantal": "631 stoelen",
+        "bron": "https://schouwburgvenray.nl/zakelijk-en-events/ruimtes/grote-zaal"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "stadstheater-de-bond-oldenzaal": {
+    "bron": "https://stadstheaterdebond.nl",
+    "zalen": [
+      {
+        "naam": "Theaterzaal",
+        "aantal": "ruim 300 stoelen",
+        "bron": "https://stadstheaterdebond.nl"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "stadstheater-zoetermeer": {
+    "bron": "https://stadstheater.nl/zakelijk/",
+    "zalen": [
+      {
+        "naam": "Grote zaal",
+        "aantal": "tot 770 plaatsen",
+        "bron": "https://stadstheater.nl/zakelijk/"
+      },
+      {
+        "naam": "Kleine Zaal",
+        "aantal": "tot 170 plaatsen",
+        "bron": "https://stadstheater.nl/zakelijk/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-aan-de-parade": {
+    "bron": "https://www.theateraandeparade.nl/nl/verhuur/casinozaal",
+    "zalen": [
+      {
+        "naam": "Casinozaal",
+        "aantal": "920 stoelen",
+        "bron": "https://www.theateraandeparade.nl/nl/verhuur/casinozaal"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-de-blauwe-kei-veghel": {
+    "bron": "https://blauwekei.nl/theaterzalen-x26q",
+    "zalen": [
+      {
+        "naam": "Grote Zaal",
+        "aantal": "696 plaatsen",
+        "bron": "https://blauwekei.nl/theaterzalen-x26q"
+      },
+      {
+        "naam": "Magazijn",
+        "aantal": "99 plaatsen",
+        "bron": "https://blauwekei.nl/theaterzalen-x26q"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-de-kampanje": {
+    "bron": "https://www.kampanje.nl/pQ4WuY/zaalverhuur/zalen",
+    "zalen": [
+      {
+        "naam": "Zaal met twee balkons",
+        "aantal": "748 plaatsen",
+        "bron": "https://www.kampanje.nl/pQ4WuY/zaalverhuur/zalen"
+      },
+      {
+        "naam": "Middenzaal",
+        "aantal": "258 stoelen",
+        "bron": "https://www.kampanje.nl/pQ4WuY/zaalverhuur/zalen"
+      },
+      {
+        "naam": "Rabo Zaal",
+        "aantal": "123 plaatsen",
+        "bron": "https://www.kampanje.nl/pQ4WuY/zaalverhuur/zalen"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-de-leest-waalwijk": {
+    "bron": "https://deleest.nl/zaalverhuur-4ww3",
+    "zalen": [
+      {
+        "naam": "Rabozaal",
+        "aantal": "521 stoelen",
+        "bron": "https://deleest.nl/zaalverhuur-4ww3"
+      },
+      {
+        "naam": "Kleine zaal",
+        "aantal": "201 stoelen",
+        "bron": "https://deleest.nl/zaalverhuur-4ww3"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-de-liefde-haarlem": {
+    "bron": "https://theaterdeliefde.nl/verhuur/",
+    "zalen": [
+      {
+        "naam": "Theaterzaal",
+        "aantal": "120 stoelen",
+        "bron": "https://theaterdeliefde.nl/verhuur/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-de-stoep": {
+    "bron": "https://theaterdestoep.nl/grote-zaal",
+    "zalen": [
+      {
+        "naam": "Grote zaal",
+        "aantal": "maximaal 762 plaatsen",
+        "bron": "https://theaterdestoep.nl/grote-zaal"
+      },
+      {
+        "naam": "Kleine zaal",
+        "aantal": "maximaal 200 plaatsen",
+        "bron": "https://theaterdestoep.nl/grote-zaal"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-de-vest-alkmaar": {
+    "bron": "https://www.theaterdevest.nl/je-bezoek/zaalplattegronden/",
+    "zalen": [
+      {
+        "naam": "Grote Zaal",
+        "aantal": "700 plaatsen",
+        "bron": "https://www.theaterdevest.nl/je-bezoek/zaalplattegronden/"
+      },
+      {
+        "naam": "Kleine Zaal",
+        "aantal": "280 stoelen",
+        "bron": "https://www.theaterdevest.nl/je-bezoek/zaalplattegronden/"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-heerlen": {
+    "bron": "https://www.plt.nl/evenementen-verhuur/zalen-podia/grote-zaal-theater-heerlen",
+    "zalen": [
+      {
+        "naam": "Grote Zaal",
+        "aantal": "maximaal 1.100 stoelen",
+        "bron": "https://www.plt.nl/evenementen-verhuur/zalen-podia/grote-zaal-theater-heerlen"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-het-kruispunt-barendrecht": {
+    "bron": "https://theaterhetkruispunt.nl/verhuur-tgcr",
+    "zalen": [
+      {
+        "naam": "Theaterzaal",
+        "aantal": "maximaal 500 plaatsen",
+        "bron": "https://theaterhetkruispunt.nl/verhuur-tgcr"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "theater-zuidplein": {
+    "bron": "https://www.theaterzuidplein.nl/pQPobhb/grote-zaal",
+    "zalen": [
+      {
+        "naam": "Grote zaal",
+        "aantal": "circa 600 stoelen",
+        "bron": "https://www.theaterzuidplein.nl/pQPobhb/grote-zaal"
+      },
+      {
+        "naam": "Kleine zaal",
+        "aantal": "circa 250 stoelen",
+        "bron": "https://www.theaterzuidplein.nl/pQPobhb/grote-zaal"
+      },
+      {
+        "naam": "Zaal Z",
+        "aantal": "circa 80 stoelen",
+        "bron": "https://www.theaterzuidplein.nl/pQPobhb/grote-zaal"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "vu-griffioen-amsterdam": {
+    "bron": "https://griffioen.vu.nl/zaalverhuur",
+    "zalen": [
+      {
+        "naam": "Grote zaal",
+        "aantal": "300 stoelen",
+        "bron": "https://griffioen.vu.nl/zaalverhuur"
+      },
+      {
+        "naam": "Kleine Zaal",
+        "aantal": "120 stoelen",
+        "bron": "https://griffioen.vu.nl/zaalverhuur"
+      }
+    ],
+    "gecontroleerd": "2026-11-30"
+  },
+  "zaantheater": {
+    "bron": "https://zaantheater.nl/nl/theater/je-bezoek/zaalplattegronden/",
+    "zalen": [
+      {
+        "naam": "Albert Heijnzaal",
+        "aantal": "879 stoelen",
+        "bron": "https://zaantheater.nl/nl/theater/je-bezoek/zaalplattegronden/"
+      },
+      {
+        "naam": "Kleine Zaal",
+        "aantal": "230 stoelen",
+        "bron": "https://zaantheater.nl/nl/theater/je-bezoek/zaalplattegronden/"
+      }
     ],
     "gecontroleerd": "2026-11-30"
   }
