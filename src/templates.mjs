@@ -840,33 +840,16 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   const THEATER_BEREIK = (() => {
     try { const d = JSON.parse(readFileSync(new globalThis.URL("../data/theater-bereikbaarheid.json", import.meta.url), "utf8")); return Object.fromEntries(Object.entries(d).filter(([, v]) => !v.fout)); } catch { return {}; }
   })();
-  // Zalen per theater met het aantal stoelen, van de eigen website (data/theater-zalen.json; voorstel november 2026).
+  // Zalen per theater met het aantal stoelen, van de eigen website (data/theater-zalen.json, met de hand nagelopen).
   const THEATER_ZALEN = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-zalen.json", import.meta.url), "utf8")); } catch { return {}; }
   })();
-  const ZALEN_VOORSTEL = globalThis.process?.env?.ZALEN_VOORSTEL || "B";
+  // In het locatieblok onder het adres: de zalen met het aantal stoelen (optie C, verzoek van de eigenaar november 2026).
   const stoelTal = (n) => n.toLocaleString("nl-NL");
-  // A: ronde knopjes in de kop.
-  function zalenKnoppen(t) {
-    const z = THEATER_ZALEN[t.id]?.zalen;
-    if (!z?.length || ZALEN_VOORSTEL !== "A") return "";
-    return `<ul class="zalen-knoppen" aria-label="Zalen">${z.map((x) => `<li><span class="zk-naam">${esc(x.naam)}</span><span class="zk-n">${stoelTal(x.stoelen)} stoelen</span></li>`).join("")}</ul>`;
-  }
-  // B: eigen blok "Zalen" met een kaart per zaal en een balk naar grootte.
-  function zalenBlok(t) {
-    const d = THEATER_ZALEN[t.id];
-    if (!d?.zalen?.length || ZALEN_VOORSTEL !== "B") return "";
-    const max = Math.max(...d.zalen.map((x) => x.stoelen));
-    return `<section class="zalen-blok" aria-labelledby="zalen-titel">
-          <h2 id="zalen-titel" class="sub-head">De zalen van ${esc(t.naam)}</h2>
-          <ul>${d.zalen.map((x) => `<li><span class="zb-naam">${esc(x.naam)}</span><span class="zb-n">${stoelTal(x.stoelen)}</span><span class="zb-eenheid">stoelen</span><span class="zb-balk" style="--deel:${(x.stoelen / max).toFixed(3)}"></span></li>`).join("")}</ul>
-        </section>`;
-  }
-  // C: rijtje in het locatieblok, onder het adres.
   const STOEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v5M5 11h14v4H5zM7 15v5M17 15v5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   function zalenRijtje(t) {
     const z = THEATER_ZALEN[t.id]?.zalen;
-    if (!z?.length || ZALEN_VOORSTEL !== "C") return "";
+    if (!z?.length) return "";
     return `<h2 class="zalen-kop-c">Zalen</h2><ul class="bereik-rij zalen-rij">${z.map((x) => `<li>${STOEL}<span>${esc(x.naam)}</span><span class="bereik-m">${stoelTal(x.stoelen)} stoelen</span></li>`).join("")}</ul>`;
   }
   const THEATER_BIOS = (() => {
@@ -3326,14 +3309,12 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <ul class="zaal-feiten">${feiten}</ul>
         ${socials ? `<ul class="zaal-socials">${socials}</ul>` : ""}
         <p class="zaal-aantal">${list.length ? `${plural(list.length, "aankomende voorstelling", "aankomende voorstellingen")}` : "Op dit moment staan er geen voorstellingen gepland."}</p>
-        ${zalenKnoppen(t)}
         ${THEATER_BIOS[t.id] ? `<p class="zaal-bio">${esc(THEATER_BIOS[t.id].tekst)} <span class="zaal-bio-bron">(omschrijving van de <a href="${esc(metUtm(THEATER_BIOS[t.id].bron))}" rel="noopener">website van de zaal</a>)</span></p>` : list.length ? `<p class="zaal-bio">${eigenBio(t, list)}</p>` : ""}
         </div>
         ${t.foto ? kopFoto(t, "theater-foto") : ""}
       </div></div>
       <div class="wrap detail-body zaal-lijst">
         ${adresBlok(t)}
-        ${zalenBlok(t)}
         ${list.length ? `<h2 class="sub-head speellijst-kop">Programma ${[...new Set([list[0].datum.slice(0, 4), list.at(-1).datum.slice(0, 4)])].join("-")}</h2>` : ""}
         ${list.length > 12 ? filters(list, { maand: true, icoon: true, voorbeeld: "Zoek een artiest of voorstelling" }) : ""}
         <div id="gigs">${monthGroups(list, { showVenue: false })}</div>
