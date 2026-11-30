@@ -803,18 +803,31 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .home-kop > .wall .strip-wrap { background: linear-gradient(to bottom, transparent var(--kop-overlap), var(--paper) 0); }
 .home-kop > .wall { padding-top: 20px; }
 .home-kop > .wall .wall-head :is(h2, p, a) { color: var(--kop-inkt); }
-.home-intro { padding-block: 44px 0; }
+.home-intro { padding-block: 44px 18px; }
 .home-intro-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 48px; align-items: end; }
 .home-intro h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.1rem, 5.2vw, 3.9rem); line-height: .92; letter-spacing: -.015em; margin: 0; color: var(--kop-inkt); }
 .home-intro h1 em { font-style: normal; }
 .home-intro .intro { max-width: 52ch; margin: 12px 0 0; font-size: 1.125rem; line-height: 1.45; color: var(--kop-inkt); }
-.home-zoek { display: flex; gap: 10px; margin-top: 22px; }
-.home-zoek input { flex: 1; min-width: 0; min-height: 50px; padding: 0 18px; border-radius: 12px; border: 2px solid var(--kop-veldrand, #121212); background: #fff; color: #121212; font: 500 var(--step-1) var(--font-body); }
+/* Zoekveld met de zoekknop erin, daarnaast de knop In de buurt (verzoek van de eigenaar, november 2026). */
+.home-zoek-rij { display: flex; gap: 10px; margin-top: 22px; }
+.home-zoek { position: relative; display: flex; flex: 1; min-width: 0; }
+.home-zoek input { flex: 1; min-width: 0; min-height: 50px; padding: 0 58px 0 18px; border-radius: 12px; border: 2px solid var(--kop-veldrand, #121212); background: #fff; color: #121212; font: 500 var(--step-1) var(--font-body); }
 .home-zoek input::placeholder { color: #6b6b78; }
 .home-zoek input:focus-visible { outline: 3px solid var(--kop-inkt, #121212); outline-offset: 2px; }
-.home-zoek .btn { min-height: 50px; padding: 0 22px; gap: 8px; background: var(--kop-knop, #121212); color: var(--kop-knoptekst, #fff); }
-.home-zoek .btn svg { width: 20px; height: 20px; }
-.home-zoek .btn:focus-visible { outline: 3px solid var(--kop-inkt, #121212); outline-offset: 3px; }
+.home-zoek button { position: absolute; top: 6px; right: 6px; bottom: 6px; width: 40px; display: inline-flex; align-items: center; justify-content: center; padding: 0; border: 0; border-radius: 8px; background: var(--kop-knop, #121212); color: var(--kop-knoptekst, #fff); cursor: pointer; }
+.home-zoek button svg { width: 20px; height: 20px; }
+.home-zoek button:focus-visible { outline: 3px solid var(--kop-inkt, #121212); outline-offset: 2px; }
+.home-buurt { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 50px; padding: 0 18px; border-radius: 12px; border: 2px solid var(--kop-veldrand, #121212); background: #fff; color: #121212; font: 600 var(--step-0) var(--font-body); text-decoration: none; white-space: nowrap; }
+.home-buurt svg { width: 20px; height: 20px; flex: none; }
+.home-buurt:hover { box-shadow: inset 0 0 0 1px var(--kop-veldrand, #121212); }
+.home-buurt:focus-visible { outline: 3px solid var(--kop-inkt, #121212); outline-offset: 2px; }
+/* De tegels Vanavond, Dit weekend … onder Nu in het theater, boven Het jaar goed afsluiten (verzoek van de eigenaar, november 2026). */
+.home-snel-blok { padding-top: 32px; }
+.home-snel-blok .home-snel { margin: 0; }
+.home-snel-blok .home-snel.month-nav a { background: var(--paper); color: var(--ink); border-color: var(--ink); }
+.home-snel-blok .home-snel.month-nav a span { color: var(--ink-2); }
+.home-snel-blok .home-snel.month-nav a:hover { box-shadow: inset 0 0 0 1px var(--ink); }
+.home-snel-blok .home-snel a:focus-visible { outline-color: var(--ink); }
 /* Cijfers achter de stippellijn van de affiches. */
 .home-cijfers { display: grid; margin: 0; padding-left: 28px; border-left: 3px dotted var(--kop-inkt); }
 .home-cijfers > div { display: flex; flex-direction: column-reverse; padding: 6px 0; }
@@ -839,6 +852,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   :root:not([data-theme="light"]) .home-kop { --kop-geel: var(--kop-nacht); --kop-inkt: #fff; --kop-veldrand: #fff; --kop-knop: #fff; --kop-knoptekst: #121212; }
   :root:not([data-theme="light"]) .home-kop::before { opacity: .16; }
   /* Donker: zoekveld en tegels donker met witte rand, zoals elders in de donkere modus. */
+  :root:not([data-theme="light"]) .home-kop .home-buurt { background: var(--paper); color: var(--ink); }
   :root:not([data-theme="light"]) .home-kop .home-zoek input { background: var(--paper); color: var(--ink); }
   :root:not([data-theme="light"]) .home-kop .home-zoek input::placeholder { color: var(--ink-2); }
   :root:not([data-theme="light"]) .home-kop .home-snel.month-nav a { background: var(--paper); color: var(--ink); border-color: #fff; }
@@ -848,6 +862,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 }
 :root[data-theme="dark"] .home-kop { --kop-geel: var(--kop-nacht); --kop-inkt: #fff; --kop-veldrand: #fff; --kop-knop: #fff; --kop-knoptekst: #121212; }
 :root[data-theme="dark"] .home-kop::before { opacity: .16; }
+:root[data-theme="dark"] .home-kop .home-buurt { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .home-kop .home-zoek input { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .home-kop .home-zoek input::placeholder { color: var(--ink-2); }
 :root[data-theme="dark"] .home-kop .home-snel.month-nav a { background: var(--paper); color: var(--ink); border-color: #fff; }
@@ -856,10 +871,12 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 :root[data-theme="dark"] .home-kop .home-snel.month-nav a:focus-visible { outline-color: #fff; }
 /* Dezelfde zoekbalk en tegels zonder geel vlak (bovenaan /alle-cabaretiers/): kleuren van de pagina, ook in donker. */
 .zoek-los { margin-top: 20px; max-width: 760px; }
-.zoek-los .home-zoek { margin-top: 0; }
+.zoek-los .home-zoek-rij { margin-top: 0; }
+.zoek-los .home-buurt { border-color: var(--ink); background: var(--paper); color: var(--ink); }
+.zoek-los .home-buurt:focus-visible, .zoek-los .home-zoek button:focus-visible { outline-color: var(--ink); }
 .zoek-los .home-zoek input { border-color: var(--ink); background: var(--paper); color: var(--ink); }
-.zoek-los .home-zoek input:focus-visible, .zoek-los .home-zoek .btn:focus-visible, .zoek-los .home-snel a:focus-visible { outline-color: var(--ink); }
-.zoek-los .home-zoek .btn { background: var(--ink); color: var(--paper); }
+.zoek-los .home-zoek input:focus-visible, .zoek-los .home-snel a:focus-visible { outline-color: var(--ink); }
+.zoek-los .home-zoek button { background: var(--ink); color: var(--paper); }
 .zoek-los .home-snel.month-nav a { background: var(--paper); color: var(--ink); border-color: var(--ink); }
 .zoek-los .home-snel.month-nav a span { color: var(--ink-2); }
 .zoek-los .home-snel.month-nav a:hover { box-shadow: inset 0 0 0 1px var(--ink); }
@@ -874,10 +891,10 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 @media (max-width: 600px) {
   .home-intro { padding-top: 28px; }
   .home-intro .intro { font-size: var(--step-0); }
-  .home-zoek input { font-size: var(--step-0); padding: 0 14px; }
+  .home-zoek input { font-size: var(--step-0); padding: 0 54px 0 14px; }
   .home-zoek input::placeholder, .field input[type=search]::placeholder { font-size: .875rem; }
-  .home-zoek .btn { padding: 0 16px; }
-  .home-zoek .btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .home-zoek-rij { gap: 8px; }
+  .home-buurt { padding: 0 13px; gap: 6px; font-size: .9375rem; }
 }
 
 /* ---------- Maanden en plaatsen ---------- */
@@ -1516,7 +1533,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .weergave:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; border-radius: 6px; }
 
 /* Smalle telefoons: de voorbeeldtekst in de zoekvelden past dan nog net. */
-@media (max-width: 374px) { .home-zoek input::placeholder, .field input[type=search]::placeholder { font-size: .8rem; } .home-zoek input { padding: 0 11px; } }
+@media (max-width: 374px) { .home-zoek input::placeholder, .field input[type=search]::placeholder { font-size: .8rem; } .home-zoek input { padding: 0 50px 0 11px; } .home-buurt span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .home-buurt { padding: 0 13px; } }
 
 /* ---------- /agenda/: kop in het gekleurde vlak van de homepage ----------
    Zelfde kleur per bezoek en bolletjesraster (.home-kop), met de titel, de zoekbalk, de filters als knopjes en de

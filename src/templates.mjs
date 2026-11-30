@@ -1167,24 +1167,28 @@ ${netBinnenBlok({ link: false, klein: true })}
   // Elk bezoek een andere kleur voor het kopvlak (homepage en /agenda/), nooit twee keer achter elkaar dezelfde
   // (verzoek van de eigenaar, november 2026). Het script staat vóór het vlak, zodat de kleur er meteen is.
   const KOP_KLEUR = `<script>(function(){var r=document.documentElement,o=[];try{o=(localStorage.getItem("cabaretiers-kopkleur")||"").split(",")}catch(e){}function k(n,v){var x;do{x=Math.floor(Math.random()*n)}while(String(x)===v);return x}var d=k(4,o[0]),n=k(3,o[1]);r.dataset.kopDag=d;r.dataset.kopNacht=n;try{localStorage.setItem("cabaretiers-kopkleur",d+","+n)}catch(e){}})()</script>`;
+  // Zoekveld met de zoekknop erin en daarnaast de knop In de buurt met het vizier (verzoek van de eigenaar, november 2026).
   function zoekFormulier(id = "home-q", voorbeeld = "Jochem Myjer, Eindhoven of Carré") {
-    return `<form class="home-zoek" action="/agenda/" method="get" role="search">
+    return `<div class="home-zoek-rij">
+      <form class="home-zoek" action="/agenda/" method="get" role="search">
         <label for="${id}" class="visually-hidden">Zoek op artiest, voorstelling, plaats of theater</label>
         <input id="${id}" name="q" type="search" autocomplete="off" placeholder="${esc(voorbeeld)}" required>
-        <button type="submit" class="btn">${ICON_ZOEK}<span>Zoeken</span></button>
-      </form>`;
+        <button type="submit" aria-label="Zoeken">${ICON_ZOEK}</button>
+      </form>
+      <a class="home-buurt" href="/in-de-buurt/?locatie=1" aria-label="In de buurt: zoek vanaf mijn locatie">${ICON.locatie}<span>In de buurt</span></a>
+    </div>`;
   }
+  // Tegels zonder "In de buurt": die knop staat naast de zoekbalk (verzoek van de eigenaar, november 2026).
   function snelkoppelingen() {
     const nOudejaars = up.filter((g) => heeftGenre(g, "oudejaarsconference")).length;
     const snel = [
       ["Vanavond", "/vanavond/", up.filter((g) => g.datum === vandaagDag).length],
       ["Dit weekend", "/dit-weekend/", weekendLijst(up).length],
-      ["In de buurt", "/in-de-buurt/?locatie=1", "met je locatie"],
       ["Oudejaars", genrePad("oudejaarsconference"), GENRES.oudejaarsconference ? nOudejaars : 0],
       ["Try-outs", "/agenda/try-outs/", tryoutLijst.length],
       ["Premières", "/agenda/premieres/", premiereLijst.length],
     ].filter(([, , n]) => n).map(([t, u, n]) => [t, u, typeof n === "number" ? plural(n, "voorstelling", "voorstellingen") : n]);
-    return `<nav class="month-nav home-snel" aria-label="Snel naar">${snel.map(([t, u, n]) => `<a href="${u}"><b>${u.startsWith("/in-de-buurt/") ? ICON.locatie : ""}${t}</b><span>${n}</span></a>`).join("")}</nav>`;
+    return `<nav class="month-nav home-snel" aria-label="Snel naar">${snel.map(([t, u, n]) => `<a href="${u}"><b>${t}</b><span>${n}</span></a>`).join("")}</nav>`;
   }
 
   function home() {
@@ -1214,7 +1218,6 @@ ${kopKleur}
       <div><dt>theaters</dt><dd>${tellers.zalen}</dd></div>
     </dl>
   </div>
-  ${snelkoppelingen()}
 </section>
 ${nu ? `<section class="wall" aria-labelledby="nu-title">
   <div class="wrap wall-head">
@@ -1224,6 +1227,7 @@ ${nu ? `<section class="wall" aria-labelledby="nu-title">
   ${strip("strip-nu", "Voorstellingen die nu in het theater staan", nu)}
 </section>` : ""}
 </div>
+<div class="wrap home-snel-blok">${snelkoppelingen()}</div>
 ${oudejaars ? `
 <section class="wall wall-oudejaars" aria-labelledby="oudejaars-title">
   <div class="wrap wall-head">
