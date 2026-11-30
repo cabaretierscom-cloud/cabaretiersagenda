@@ -645,7 +645,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
       </details>
     </div>`;
   }
-  function filters(list, { maand = false, waar = false, genre = true, afstand = false, icoon = false, voorbeeld = null } = {}) {
+  function filters(list, { maand = false, waar = false, genre = true, afstand = false, icoon = false, voorbeeld = null, datum = false } = {}) {
     // Kindervoorstellingen (hoofdgenre) die standaard uit staan; 0 als de lijst alleen kindervoorstellingen heeft.
     const kinder = list.some((x) => !heeftGenre(x, "kindervoorstellingen")) ? list.filter((x) => V.get(x.voorstelling).genre === "kindervoorstellingen").length : 0;
     const months = [...new Set(list.map((g) => g.datum.slice(0, 7)))].sort();
@@ -665,6 +665,9 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     ${afstand ? `<div class="field afstand-veld">
       <label for="f-km">Afstand</label>
       <span class="afstand-kies">${ICON.locatie}<select id="f-km" name="km" data-geo="/agenda/alles.js?v=${allesVersie()}"><option value="">Overal</option>${[10, 25, 50].map((km) => `<option value="${km}">Binnen ${km} km van mij</option>`).join("")}</select></span>
+    </div>` : ""}
+    ${datum && list.length ? `<div class="field datum-veld" id="f-datum" data-laatste="${list.reduce((m, g) => (g.datum > m ? g.datum : m), "")}">
+      <span class="label" id="f-datum-label">Datum</span>
     </div>` : ""}
     ${uitverkocht ? `<div class="field toggle-veld">
       <label class="toggle"><input type="checkbox" id="f-uitverkocht" name="uitverkocht" value="1"> Uitverkocht verbergen</label>
@@ -1332,7 +1335,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     <div class="home-kop agenda-kop">
     <section class="wrap" aria-labelledby="t">
       <div class="block-head"><h1 id="t">Agenda</h1><p>${plural(tellers.speeldata, "voorstelling", "voorstellingen")} in ${plural(tellers.zalen, "zaal", "zalen")}</p></div>
-      ${filters(up, { afstand: true, icoon: true })}
+      ${filters(up, { afstand: true, icoon: true, datum: true })}
       ${periodeNav()}
     </section>
     </div>

@@ -369,6 +369,101 @@
     el.addEventListener("keydown", (e) => { if (e.key === "Escape" && el.open) { el.open = false; el.querySelector("summary").focus(); } });
     bij();
   }
+  // ---------- Datumkeuze (#f-datum, /agenda/) ----------
+  // Optie A (verzoek van de eigenaar, november 2026): een uitklapvak zoals het genrevak met snelkeuzes (Vanavond,
+  // Dit weekend, Volgende week, Deze maand), één maand om een begin- en einddag te tikken en onderaan "Toon
+  // voorstellingen". In het adres als ?van=2026-12-04&tot=2026-12-13. Op de telefoon schuift het vak van onderen in.
+  const ISO = /^\d{4}-\d{2}-\d{2}$/;
+  const isoPlus = (iso, n) => new Date(Date.parse(iso + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+  const weekdag = (iso) => new Date(iso + "T12:00:00Z").getUTCDay(); // 0 = zondag
+  const MAANDNAMEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
+  const kortDatum = (iso) => `${+iso.slice(8)} ${MAANDNAMEN[+iso.slice(5, 7) - 1].slice(0, 3)}`;
+  const datumLabel = (van, tot) => (!van ? "Alle datums" : !tot || tot === van ? kortDatum(van) : `${kortDatum(van)} – ${kortDatum(tot)}`);
+  function snelkeuzes() {
+    const wd = weekdag(today);
+    const zondag = isoPlus(today, (7 - wd) % 7);
+    const vrijdag = wd === 0 || wd === 6 ? today : isoPlus(today, 5 - wd);
+    const volgendeMa = isoPlus(today, wd === 0 ? 1 : 8 - wd);
+    const eindMaand = new Date(Date.UTC(+today.slice(0, 4), +today.slice(5, 7), 0, 12)).toISOString().slice(0, 10);
+    return [["Vanavond", today, today], ["Dit weekend", vrijdag, zondag], ["Volgende week", volgendeMa, isoPlus(volgendeMa, 6)], ["Deze maand", today, eindMaand]];
+  }
+  function datumKeuze(bijWijziging) {
+    const veld = document.getElementById("f-datum");
+    if (!veld) return null;
+    const laatste = ISO.test(veld.dataset.laatste || "") ? veld.dataset.laatste : isoPlus(today, 365);
+    const el = document.createElement("details");
+    el.className = "keuze keuze-datum";
+    el.innerHTML = `<summary aria-describedby="f-datum-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="keuze-tekst">Alle datums</span></summary>
+      <div class="datum-vak" role="dialog" aria-label="Kies een datum of periode">
+        <div class="datum-snel"></div>
+        <div class="datum-maandkop"><button type="button" class="datum-pijl" data-stap="-1" aria-label="Vorige maand">‹</button><b aria-live="polite"></b><button type="button" class="datum-pijl" data-stap="1" aria-label="Volgende maand">›</button></div>
+        <div class="datum-raster" role="grid"></div>
+        <div class="datum-voet"><span class="datum-stand"></span><span class="datum-knoppen"><button type="button" class="datum-wissen">Wissen</button><button type="button" class="datum-toon">Toon voorstellingen</button></span></div>
+      </div>`;
+    const wis = document.createElement("button");
+    wis.type = "button"; wis.className = "datum-wis"; wis.setAttribute("aria-label", "Datums wissen"); wis.textContent = "×"; wis.hidden = true;
+    veld.append(el, wis);
+    const tekst = el.querySelector(".keuze-tekst"), snel = el.querySelector(".datum-snel"), raster = el.querySelector(".datum-raster");
+    const kop = el.querySelector(".datum-maandkop b"), stand = el.querySelector(".datum-stand");
+    let gekozen = { van: "", tot: "" }, concept = { van: "", tot: "" }, maand = today.slice(0, 7);
+    const SNEL = snelkeuzes();
+    const teken = () => {
+      snel.innerHTML = SNEL.map(([t, v, e], i) => `<button type="button" data-i="${i}" class="${concept.van === v && concept.tot === e ? "aan" : ""}">${t}</button>`).join("");
+      const [j, m] = maand.split("-").map(Number);
+      kop.textContent = `${MAANDNAMEN[m - 1]} ${j}`;
+      el.querySelector('[data-stap="-1"]').disabled = maand <= today.slice(0, 7);
+      el.querySelector('[data-stap="1"]').disabled = maand >= laatste.slice(0, 7);
+      const eerste = `${maand}-01`, start = (weekdag(eerste) + 6) % 7, dagen = new Date(Date.UTC(j, m, 0)).getUTCDate();
+      let h = ["ma", "di", "wo", "do", "vr", "za", "zo"].map((w) => `<span class="datum-wd" aria-hidden="true">${w}</span>`).join("") + "<span></span>".repeat(start);
+      const tot = concept.tot || concept.van;
+      for (let d = 1; d <= dagen; d++) {
+        const iso = `${maand}-${String(d).padStart(2, "0")}`;
+        const k = [iso === today ? "vandaag" : "", concept.van && iso >= concept.van && iso <= tot ? "in" : "", iso === concept.van ? "begin" : "", iso === tot && concept.van ? "eind" : ""].filter(Boolean).join(" ");
+        h += `<button type="button" class="datum-dag ${k}" data-iso="${iso}"${iso < today || iso > laatste ? " disabled" : ""} aria-pressed="${k.includes("in")}" aria-label="${d} ${MAANDNAMEN[m - 1]}"><span>${d}</span></button>`;
+      }
+      raster.innerHTML = h;
+      stand.textContent = !concept.van ? "Kies een begindag" : !concept.tot ? `${kortDatum(concept.van)} – kies een einddag` : datumLabel(concept.van, concept.tot);
+    };
+    const label = () => {
+      tekst.textContent = datumLabel(gekozen.van, gekozen.tot);
+      el.classList.toggle("gekozen", Boolean(gekozen.van));
+      wis.hidden = !gekozen.van;
+    };
+    const kies = (van, tot) => { gekozen = { van, tot: van ? tot || van : "" }; label(); el.open = false; bijWijziging(gekozen.van, gekozen.tot); };
+    snel.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { const [, v, t] = SNEL[+b.dataset.i]; kies(v, t); } });
+    raster.addEventListener("click", (e) => {
+      const b = e.target.closest(".datum-dag");
+      if (!b || b.disabled) return;
+      const iso = b.dataset.iso;
+      if (!concept.van || concept.tot) concept = { van: iso, tot: "" };
+      else concept = iso < concept.van ? { van: iso, tot: concept.van } : { van: concept.van, tot: iso };
+      teken();
+    });
+    el.querySelectorAll(".datum-pijl").forEach((b) => b.addEventListener("click", () => {
+      const [j, m] = maand.split("-").map(Number), n = new Date(Date.UTC(j, m - 1 + +b.dataset.stap, 1));
+      maand = n.toISOString().slice(0, 7); teken();
+    }));
+    el.querySelector(".datum-toon").addEventListener("click", () => kies(concept.van, concept.tot));
+    el.querySelector(".datum-wissen").addEventListener("click", () => kies("", ""));
+    wis.addEventListener("click", () => kies("", ""));
+    el.addEventListener("toggle", () => {
+      if (!el.open) return;
+      // Zonder keuze in de laatste week van de maand meteen de volgende maand (anders bijna alleen voorbije dagen).
+      concept = { ...gekozen }; maand = (gekozen.van || (isoPlus(today, 7).slice(0, 7) <= laatste.slice(0, 7) ? isoPlus(today, 7) : today)).slice(0, 7); teken();
+    });
+    // Buiten het vak klikken sluit het; op de telefoon ook een tik op de donkere achtergrond (het vak zelf, ::before).
+    // composedPath: een tik op een dag tekent de maand opnieuw, waarna e.target niet meer in het vak zit.
+    document.addEventListener("click", (e) => { if (el.open && (!e.composedPath().includes(el) || e.target === el)) el.open = false; });
+    el.addEventListener("keydown", (e) => { if (e.key === "Escape" && el.open) { el.open = false; el.querySelector("summary").focus(); } });
+    return {
+      zet(van, tot) {
+        van = ISO.test(van || "") && van >= today ? van : "";
+        tot = van && ISO.test(tot || "") && tot >= van ? tot : van;
+        gekozen = { van, tot }; label(); return gekozen;
+      },
+    };
+  }
+
   const kmSel = document.getElementById("f-km");
   if (kmSel) keuzeVanSelect(kmSel, { klasse: "keuze-afstand", verborgen: kmSel.closest(".afstand-kies"), leeg: "Overal" });
   const maandSel = document.getElementById("f-maand");
@@ -667,7 +762,10 @@
     // Stand van de filters (ook in het webadres, zodat je een zoekopdracht kunt delen).
     const params = new URLSearchParams(location.search);
     // soort (zoals try-out) heeft geen eigen veld: alleen via het adres, vanaf /agenda/try-outs/.
-    const stand = { q: params.get("q") || "", genre: params.get("genre") || "", uitverkocht: params.get("uitverkocht") === "1" ? "1" : "", soort: params.get("soort") || "" };
+    const stand = { q: params.get("q") || "", genre: params.get("genre") || "", uitverkocht: params.get("uitverkocht") === "1" ? "1" : "", soort: params.get("soort") || "", van: "", tot: "" };
+    const datum = datumKeuze((van, tot) => { stand.van = van; stand.tot = tot; pasToe(); });
+    if (datum) Object.assign(stand, datum.zet(params.get("van"), params.get("tot")));
+    const inDatum = (g) => (!stand.van || g.datum >= stand.van) && (!stand.tot || g.datum <= stand.tot);
     if (q) q.value = stand.q;
     // Op een genrepagina of /agenda/try-outs/ zoekt het script alleen binnen dat genre of die soort.
     const vastGenre = alles.dataset.vastGenre, vastSoort = alles.dataset.vastSoort;
@@ -675,7 +773,7 @@
     const genre = genreKeuze((w) => { stand.genre = w.join(","); pasToe(); });
     stand.genre = genre ? genre.zet(leesGenres(stand.genre)).join(",") : "";
     if (vinkUit) vinkUit.checked = stand.uitverkocht === "1";
-    const gefilterd = () => Boolean(stand.q.trim() || stand.genre || stand.uitverkocht || stand.soort || kmGekozen());
+    const gefilterd = () => Boolean(stand.q.trim() || stand.genre || stand.uitverkocht || stand.soort || stand.van || kmGekozen());
 
     // Per keer 50 voorstellingen (PORTIE), met een knop voor de volgende 50; ook bij zoeken en filteren.
     // Zonder filter staan de eerste voorstellingen al in de pagina (zonder JavaScript is dat de lijst);
@@ -723,7 +821,7 @@
       const naald = kaal(stand.q.trim()), kies = new Set(leesGenres(stand.genre));
       const inGenre = (g) => (kies.size ? g.genres.some((x) => kies.has(x)) : !genre || genre.standaard(g.genres));
       if (genre) genre.aantal(kies.size ? data.rijen.filter((g) => g.datum >= today && inVast(g) && inGenre(g)).length : genre.totaal);
-      lijst = data.rijen.filter((g) => g.datum >= today && inVast(g) && (!naald || g.zoek.includes(naald)) && inGenre(g) && (!stand.soort || g.soort === stand.soort) && (!stand.uitverkocht || g.status !== "uitverkocht") && (!kmGekozen() || afstandVan(g) <= kmGekozen()));
+      lijst = data.rijen.filter((g) => g.datum >= today && inVast(g) && inDatum(g) && (!naald || g.zoek.includes(naald)) && inGenre(g) && (!stand.soort || g.soort === stand.soort) && (!stand.uitverkocht || g.status !== "uitverkocht") && (!kmGekozen() || afstandVan(g) <= kmGekozen()));
       uitPagina = false; getoond = 0;
       alles.innerHTML = "";
       toonTot(PORTIE);
@@ -780,7 +878,8 @@
     });
     form?.addEventListener("submit", (e) => e.preventDefault());
     document.getElementById("reset")?.addEventListener("click", () => {
-      stand.q = stand.genre = stand.uitverkocht = stand.soort = "";
+      stand.q = stand.genre = stand.uitverkocht = stand.soort = stand.van = stand.tot = "";
+      if (datum) datum.zet("", "");
       if (q) q.value = ""; if (genre) genre.zet([]); if (vinkUit) vinkUit.checked = false; if (kmVeld) kmVeld.value = "";
       pasToe();
     });
@@ -993,8 +1092,8 @@
 (() => {
   const M = 16;
   const pas = (d) => {
-    const l = d.querySelector(":scope > .keuze-lijst");
-    if (!l) return;
+    const l = d.querySelector(":scope > .keuze-lijst, :scope > .datum-vak");
+    if (!l || getComputedStyle(l).position === "fixed") return;
     l.style.left = l.style.right = "";
     const vw = document.documentElement.clientWidth;
     l.style.maxWidth = `${vw - 2 * M}px`;
