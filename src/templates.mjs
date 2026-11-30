@@ -45,6 +45,8 @@ const ICON_ZOEK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 const ICON = {
   // Wereldbol: de eigen website van een artiest, als rond icoonknopje naast de sociale media.
   web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg>',
+  // Zoeken vanaf je eigen locatie: het vizier (zoals in kaart-apps), niet het speldje van een zaal (verzoek van de eigenaar, november 2026).
+  locatie: '<svg class="ic-pin ic-locatie" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
   pin: '<svg class="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
   sold: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6 18L18 6"/></svg>',
   doubt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v4M12 17.5v.01"/></svg>',
@@ -247,7 +249,7 @@ ${schema ? `<script type="application/ld+json">${JSON.stringify(paginaLd({ title
     <form class="kop-zoek" id="kop-zoek" action="/agenda/" method="get" role="search">
       <label for="kop-q" class="visually-hidden">Zoek op artiest, voorstelling, plaats of theater</label>
       <input id="kop-q" name="q" type="search" autocomplete="off" placeholder="Zoek artiest, plaats of theater" required>
-      <a class="kop-locatie" href="/in-de-buurt/?locatie=1" title="Voorstellingen bij mij in de buurt">${ICON.pin}<span class="visually-hidden">Gebruik mijn locatie</span></a>
+      <a class="kop-locatie" href="/in-de-buurt/?locatie=1" title="Voorstellingen bij mij in de buurt">${ICON.locatie}<span class="visually-hidden">Gebruik mijn locatie</span></a>
       <button type="submit" aria-label="Zoeken">${ICON_ZOEK}</button>
     </form>
     <button type="button" class="zoek-knop" aria-expanded="false" aria-controls="kop-zoek">${ICON_ZOEK}<span class="visually-hidden">Zoeken</span></button>
@@ -662,7 +664,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     ${genre && genres.length > 1 ? genreVeld(list) : ""}
     ${afstand ? `<div class="field afstand-veld">
       <label for="f-km">Afstand</label>
-      <span class="afstand-kies">${ICON.pin}<select id="f-km" name="km" data-geo="/agenda/alles.js?v=${allesVersie()}"><option value="">Overal</option>${[10, 25, 50].map((km) => `<option value="${km}">Binnen ${km} km van mij</option>`).join("")}</select></span>
+      <span class="afstand-kies">${ICON.locatie}<select id="f-km" name="km" data-geo="/agenda/alles.js?v=${allesVersie()}"><option value="">Overal</option>${[10, 25, 50].map((km) => `<option value="${km}">Binnen ${km} km van mij</option>`).join("")}</select></span>
     </div>` : ""}
     ${uitverkocht ? `<div class="field toggle-veld">
       <label class="toggle"><input type="checkbox" id="f-uitverkocht" name="uitverkocht" value="1"> Uitverkocht verbergen</label>
@@ -693,7 +695,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // Zijwaartse rij met de plaatsen met de meeste voorstellingen (/plaatsen/ en de homepage).
   // Met `buurt` (homepage) begint de rij met de tegel "In de buurt" (speldje, met je locatie), zoals bij de snelkoppelingen;
   // die vervangt de blauwe knop "Gebruik mijn locatie" (verzoek van de eigenaar, november 2026).
-  const BUURT_TEGEL = `<a class="buurt-tegel" href="/in-de-buurt/?locatie=1"><b>${ICON.pin}In de buurt</b><span>met je locatie</span></a>`;
+  const BUURT_TEGEL = `<a class="buurt-tegel" href="/in-de-buurt/?locatie=1"><b>${ICON.locatie}In de buurt</b><span>met je locatie</span></a>`;
   function plaatsNav({ buurt = false } = {}) {
     return `<nav class="month-nav stad-nav" aria-label="Plaatsen met de meeste voorstellingen">${buurt ? BUURT_TEGEL : ""}${[...plaatsen].sort((x, y) => perPlaats(y).length - perPlaats(x).length || x.localeCompare(y, "nl")).slice(0, 15).map((p) =>
       `<a href="${plaatsPad(p)}"><b>${esc(p)}</b><span>${plural(perPlaats(p).length, "voorstelling", "voorstellingen")}</span></a>`).join("")}</nav>`;
@@ -981,7 +983,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     <datalist id="buurt-plaatsen">${(() => { const n = new Map(); for (const g of up) { const pl = T.get(g.theater).plaats; n.set(pl, (n.get(pl) || 0) + 1); } return plaatsLijst.map(([p]) => `<option value="${esc(p)}" data-n="${n.get(p) || 0}">`).join(""); })()}</datalist>
   </div>
   <div class="buurt-js buurt-knoppen" hidden>
-    <button type="button" class="buurt-locatie" aria-pressed="false">${ICON.pin}Mijn locatie</button>
+    <button type="button" class="buurt-locatie" aria-pressed="false">${ICON.locatie}Mijn locatie</button>
     <div class="buurt-straal" role="group" aria-labelledby="buurt-afstand"><span class="buurt-afstand-label" id="buurt-afstand">Afstand<span class="km-label"> (km)</span></span>${BUURT_KM.map((km) => `<button type="button" data-km="${km}" aria-pressed="${km === 25}">${km}<span class="km"> km</span></button>`).join("")}</div>
   </div>
 </section>
@@ -1182,7 +1184,7 @@ ${netBinnenBlok({ link: false, klein: true })}
       ["Try-outs", "/agenda/try-outs/", tryoutLijst.length],
       ["Premières", "/agenda/premieres/", premiereLijst.length],
     ].filter(([, , n]) => n).map(([t, u, n]) => [t, u, typeof n === "number" ? plural(n, "voorstelling", "voorstellingen") : n]);
-    return `<nav class="month-nav home-snel" aria-label="Snel naar">${snel.map(([t, u, n]) => `<a href="${u}"><b>${u.startsWith("/in-de-buurt/") ? ICON.pin : ""}${t}</b><span>${n}</span></a>`).join("")}</nav>`;
+    return `<nav class="month-nav home-snel" aria-label="Snel naar">${snel.map(([t, u, n]) => `<a href="${u}"><b>${u.startsWith("/in-de-buurt/") ? ICON.locatie : ""}${t}</b><span>${n}</span></a>`).join("")}</nav>`;
   }
 
   function home() {
@@ -1479,7 +1481,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     <div class="home-kop agenda-kop zalen-kop plaatsen-kop">
     <section class="wrap" aria-labelledby="t">
       <div class="block-head"><h1 id="t">Plaatsen</h1><p>Cabaret en comedy in ${items.length} plaatsen in Nederland en België. Kies je plaats en zie wat er bij jou in de buurt speelt.</p></div>
-      <p class="plaats-buurt"><a class="zalen-buurt" href="/in-de-buurt/?locatie=1">${ICON.pin}In de buurt</a></p>
+      <p class="plaats-buurt"><a class="zalen-buurt" href="/in-de-buurt/?locatie=1">${ICON.locatie}In de buurt</a></p>
     </section>
     </div>
     ${kaart}
@@ -1736,7 +1738,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           <input id="f-artiest" type="search" autocomplete="off" placeholder="Bijvoorbeeld: Carré of Utrecht">
         </div>
         <div class="az-sorteer" role="group" aria-label="Sorteren" hidden><span>Sorteer</span><button type="button" data-sorteer="voorstellingen" aria-pressed="true">Meeste voorstellingen</button><button type="button" data-sorteer="populair" aria-pressed="false">Meest bekeken</button><button type="button" data-sorteer="az" aria-pressed="false">A-Z</button></div>
-        <a class="zalen-buurt" href="/in-de-buurt/?locatie=1">${ICON.pin}In de buurt</a>
+        <a class="zalen-buurt" href="/in-de-buurt/?locatie=1">${ICON.locatie}In de buurt</a>
         <nav class="letters" aria-label="Spring naar letter">${[...groepen.keys()].map((l) => `<a href="#letter-${l === "#" ? "0" : l}">${l}</a>`).join("")}</nav>
       </div>`;
     return { gereedschap, lijst: `<div class="az az-zalen" id="az">${[...groepen].map(([l, lijst]) => `<section class="az-group" id="letter-${l === "#" ? "0" : l}">
