@@ -1527,6 +1527,55 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 /* Op de telefoon groter (verzoek van de eigenaar, november 2026): bijna de hele breedte van het affiche. */
 @media (max-width: 760px) { .gig .stempel.op-foto { font-size: .9rem; padding: 3px 5px 2px; bottom: 14px; letter-spacing: .02em; } }
 
+/* Grotere agendarij (optie B2 op de computer en het voorstel voor mobiel, verzoek van de eigenaar, november 2026):
+   de naam in de kopletter, grotere titel, theater, speldje, plaats, affiche en knoppen. Geldt voor alle lijsten,
+   ook de rijen die agenda.js maakt (dezelfde classes). */
+.gig .artist { font-family: var(--font-display); font-weight: 900; font-size: 2.2rem; line-height: 1; letter-spacing: -.01em; }
+.gig .show { font-size: 1.28rem; margin-top: 8px; }
+.gig .show :is(.label-genre, .label-soort) { font-size: .8rem; }
+.gig .venue > a { gap: 9px; font-size: 1.4rem; }
+.gig .venue .ic-pin { width: 21px; height: 21px; }
+.gig .venue > span { padding-left: 30px; margin-top: 3px; font-size: 1.2rem; }
+.gig .venue > span * { font-size: inherit; }
+.gig .knoppen .btn.tickets { min-height: 58px; min-width: 11rem; font-size: 1.08rem; padding-left: 20px; }
+.gig .btn.in-agenda { min-height: 55px; width: 55px; }
+.gig .btn.in-agenda svg { width: 24px; height: 24px; }
+@media (min-width: 1024px) {
+  .gig { grid-template-columns: 262px minmax(0, 1fr) minmax(0, 20rem) auto; padding-block: 22px; }
+  .gig.zonder-beeld { grid-template-columns: 96px minmax(0, 1fr) minmax(0, 20rem) auto; }
+  .gig .gig-foto { width: 152px; height: 190px; border-radius: 8px; }
+  .gig .date { grid-template-columns: 66px auto; }
+  .gig .date b { font-size: 3.6rem; }
+  .gig .date small { font-size: 1rem; }
+}
+@media (min-width: 1200px) { .gig .side { grid-template-columns: 8.4rem auto; } }
+@media (min-width: 761px) and (max-width: 1023px) {
+  .gig { grid-template-columns: 132px minmax(0, 1fr) minmax(0, 15rem) auto; }
+  .gig .gig-foto { width: 112px; height: 140px; border-radius: 8px; }
+  .gig .artist { font-size: 1.9rem; }
+  .gig .show { font-size: 1.12rem; }
+  .gig .venue > a { font-size: 1.2rem; }
+  .gig .venue > span { font-size: 1.05rem; padding-left: 28px; }
+  .gig .knoppen .btn.tickets { min-height: 52px; min-width: 9.5rem; font-size: 1rem; }
+  .gig .btn.in-agenda { min-height: 50px; width: 50px; }
+}
+@media (max-width: 760px) {
+  .gig { grid-template-columns: 118px minmax(0, 1fr); gap: 8px 14px; padding-block: 18px; }
+  .gig .date b { font-size: 2.6rem; }
+  .gig .date small { font-size: .9rem; max-width: none; }
+  .gig .date .gig-beeld { margin-top: 10px; }
+  .gig .gig-foto { width: 104px; height: 130px; border-radius: 8px; }
+  .gig .artist { font-size: 1.75rem; }
+  .gig .show { font-size: 1.05rem; margin-top: 6px; }
+  .gig .venue > a { font-size: 1.12rem; }
+  .gig .venue .ic-pin { width: 18px; height: 18px; }
+  .gig .venue > span { padding-left: 25px; font-size: 1rem; }
+  .gig .knoppen .btn.tickets { min-height: 50px; min-width: 9.5rem; font-size: 1rem; padding-left: 16px; }
+  .gig .btn.in-agenda { min-height: 50px; width: 50px; }
+  .gig .btn.in-agenda svg { width: 22px; height: 22px; }
+  .gig.zonder-beeld { grid-template-columns: 76px minmax(0, 1fr); }
+}
+
 /* Knop Nachtmodus/Dagmodus in de voet, onder de sociale media; toont de andere weergave dan de huidige. */
 .weergave { display: inline-flex; align-self: flex-start; padding: 8px 0; border: 0; background: none; color: #fff; font: 500 var(--step-0)/1 var(--font-body); cursor: pointer; }
 .weergave[hidden] { display: none; }
