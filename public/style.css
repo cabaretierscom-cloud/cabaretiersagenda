@@ -1914,3 +1914,20 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .zaal-locatie:has(.zaal-bereik) .zaal-adres p { line-height: 1.6; }
   .bereik-rij li { min-height: calc(1.6em); }
 }
+
+/* Voorstel (november 2026): de zalen van een theater met het aantal stoelen, in drie varianten. */
+/* A: ronde knopjes in de kop. */
+.zalen-knoppen { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.zalen-knoppen li { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 6px 0 15px; border: 1.5px solid currentColor; border-radius: 999px; font-weight: 600; }
+.zalen-knoppen .zk-n { background: var(--kop-inkt, #121212); color: var(--kop-vlak, #fff); border-radius: 999px; padding: 3px 10px; font-size: .82rem; }
+/* B: eigen blok met een kaart per zaal en een balk naar grootte. */
+.zalen-blok { margin: 0 0 36px; }
+.zalen-blok ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.zalen-blok li { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 2px 8px; padding: 16px 18px 18px; border: 1.5px solid var(--ink); border-radius: 16px; }
+.zb-naam { grid-column: 1 / -1; font-family: var(--font-display); font-weight: 800; font-size: var(--step-1); }
+.zb-n { font-family: var(--font-display); font-weight: 900; font-size: 2.6rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.zb-eenheid { font-weight: 600; color: var(--ink-2); }
+.zb-balk { grid-column: 1 / -1; height: 8px; margin-top: 10px; border-radius: 999px; background: linear-gradient(to right, var(--ink) calc(var(--deel) * 100%), var(--rule) 0); }
+/* C: rijtje in het locatieblok onder het adres. */
+.zalen-kop-c { margin-top: 18px !important; }
+.zalen-rij svg { fill: none; }
