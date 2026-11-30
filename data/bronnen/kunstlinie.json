@@ -1,7 +1,7 @@
 {
   "bron": "kunstlinie",
   "naam": "Kunstlinie",
-  "opgehaald": "2026-11-29",
+  "opgehaald": "2026-11-30",
   "theaters": [
     {
       "id": "kunstlinie",
@@ -55,6 +55,19 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
+        "Deng Boy"
+      ],
+      "titel": "Deng Boy",
+      "genre": "cabaret",
+      "datum": "2027-05-28",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/deng-boy-5/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
         "Roué Verveer"
       ],
       "titel": "Roué Verveer",
@@ -77,19 +90,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/de-musical-zonder-billen-4/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Deng Boy"
-      ],
-      "titel": "Deng Boy",
-      "genre": "cabaret",
-      "datum": "2027-05-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/deng-boy-5/"
     },
     {
       "theater": "kunstlinie",
@@ -224,19 +224,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Joep van Deudekom & Rob Urgert"
-      ],
-      "titel": "Joep van Deudekom & Rob Urgert",
-      "genre": "cabaret",
-      "datum": "2026-12-19",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/joep-van-deudekom-rob-urgert/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "Bro’s"
       ],
       "titel": "Bro’s",
@@ -246,6 +233,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/bros/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Joep van Deudekom & Rob Urgert"
+      ],
+      "titel": "Joep van Deudekom & Rob Urgert",
+      "genre": "cabaret",
+      "datum": "2026-12-19",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/joep-van-deudekom-rob-urgert/"
     },
     {
       "theater": "kunstlinie",
@@ -952,19 +952,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "BRRRothers (6+)"
-      ],
-      "titel": "BRRRothers (6+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-07",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/brrrothers-6/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "Aai Poesje, Aai Poesje"
       ],
       "titel": "Aai Poesje, Aai Poesje",
@@ -974,6 +961,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/blind-date-14/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "BRRRothers (6+)"
+      ],
+      "titel": "BRRRothers (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-07",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/brrrothers-6/"
     }
   ],
   "recensies": {
@@ -1199,9 +1199,9 @@
         "citaat": "De koppeling broederliefde aan broedertwist als metaforen voor maatschappelijke ontwikkelingen in deze bellicose tijden verleent een interessante ondertoon aan deze aanvankelijk amusante dans/mime-voorstelling."
       },
       {
-        "medium": "Kinderreporter Jolie, Kidsproof",
+        "medium": "Het Parool",
         "sterren": null,
-        "citaat": "Ze poseerden de hele tijd alsof ze héél sterk waren in die pakken, dat vond ik echt grappig!"
+        "citaat": "BRRRothers is een heerlijke voorstelling om met kinderen te gaan zien. Choreograaf Ryan Djojokarso en zijn drie dansers laten het stille spel volkomen natuurlijk overvloeien in dans. Het lijkt bijna een nieuwe tussenvorm tussen dansen en acteren."
       }
     ]
   }

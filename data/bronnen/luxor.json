@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-11-29",
+  "opgehaald": "2026-11-30",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -1525,7 +1525,7 @@
       "genre": "cabaret",
       "datum": "2026-12-16",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://luxortheater.nl/agenda/plien-bianca-57558/"
     },
@@ -1853,19 +1853,6 @@
       "status": "gepland",
       "soort": "reprise",
       "bron": "https://luxortheater.nl/agenda/merijn-scholten-61389/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "Srefidensi Comedyshow 2026"
-      ],
-      "titel": "(geannuleerd)",
-      "genre": "cabaret",
-      "datum": "2026-11-29",
-      "tijd": "14:30",
-      "status": "geannuleerd",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/srefidensi-comedyshow-58404/"
     },
     {
       "theater": "oude-luxor",

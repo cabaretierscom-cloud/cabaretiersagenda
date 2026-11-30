@@ -1,7 +1,7 @@
 {
   "bron": "zwolle",
   "naam": "Zwolse Theaters",
-  "opgehaald": "2026-11-29",
+  "opgehaald": "2026-11-30",
   "theaters": [
     {
       "id": "theater-de-spiegel",
@@ -43,7 +43,7 @@
       "genre": "cabaret",
       "datum": "2026-12-05",
       "tijd": "21:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/jimmy-carr"
     },
@@ -930,6 +930,19 @@
       "status": "gepland",
       "soort": "reprise",
       "bron": "https://www.zwolsetheaters.nl/programma/2027-2028/esther-van-der-voort"
+    },
+    {
+      "theater": "theater-de-spiegel",
+      "artiesten": [
+        "Kor Hoebe"
+      ],
+      "titel": "Korrelatie",
+      "genre": "cabaret",
+      "datum": "2027-10-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.zwolsetheaters.nl/programma/2027-2028/kor-hoebe"
     }
   ],
   "recensies": {

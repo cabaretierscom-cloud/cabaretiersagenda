@@ -1,7 +1,7 @@
 {
   "bron": "cultura",
   "naam": "Cultura Ede",
-  "opgehaald": "2026-11-29",
+  "opgehaald": "2026-11-30",
   "theaters": [
     {
       "id": "cultura-ede",
@@ -25,19 +25,6 @@
       "status": "geannuleerd",
       "soort": null,
       "bron": "https://cultura-ede.nl/agenda/hokjesdenker-277101/"
-    },
-    {
-      "theater": "cultura-ede",
-      "artiesten": [
-        "Nienke Plas"
-      ],
-      "titel": "Appeltje Eitje",
-      "genre": "cabaret",
-      "datum": "2026-12-02",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://cultura-ede.nl/agenda/nienke-plas-276874/"
     },
     {
       "theater": "cultura-ede",
@@ -428,6 +415,19 @@
       "status": "gepland",
       "soort": "try-out",
       "bron": "https://cultura-ede.nl/agenda/remy-evers-277643/"
+    },
+    {
+      "theater": "cultura-ede",
+      "artiesten": [
+        "Nienke Plas"
+      ],
+      "titel": "Appeltje Eitje",
+      "genre": "cabaret",
+      "datum": "2026-12-02",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://cultura-ede.nl/agenda/nienke-plas-276874/"
     }
   ],
   "recensies": {}

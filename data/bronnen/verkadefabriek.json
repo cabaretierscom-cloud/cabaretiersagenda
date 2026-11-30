@@ -1,7 +1,7 @@
 {
   "bron": "verkadefabriek",
   "naam": "Verkadefabriek",
-  "opgehaald": "2026-11-29",
+  "opgehaald": "2026-11-30",
   "theaters": [
     {
       "id": "verkadefabriek-s-hertogenbosch",
@@ -22,7 +22,7 @@
       "genre": "cabaret",
       "datum": "2027-01-30",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.verkadefabriek.nl/agenda/jade-mintjens-bedankt-om-te-komen-159554"
     },
@@ -126,7 +126,7 @@
       "genre": "cabaret",
       "datum": "2026-12-11",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "geannuleerd",
       "soort": "try-out",
       "bron": "https://www.verkadefabriek.nl/agenda/marie-koet-eindspel-try-out-162255"
     },
@@ -139,7 +139,7 @@
       "genre": "cabaret",
       "datum": "2026-12-12",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "geannuleerd",
       "soort": "try-out",
       "bron": "https://www.verkadefabriek.nl/agenda/marie-koet-eindspel-try-out-162255"
     },
@@ -1058,28 +1058,6 @@
       "artiesten": [],
       "titel": "Wild Horse Nine",
       "genre": "komedie",
-      "datum": "2026-11-29",
-      "tijd": "13:50",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.verkadefabriek.nl/agenda/wild-horse-nine-167112"
-    },
-    {
-      "theater": "verkadefabriek-s-hertogenbosch",
-      "artiesten": [],
-      "titel": "Wild Horse Nine",
-      "genre": "komedie",
-      "datum": "2026-11-29",
-      "tijd": "19:40",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.verkadefabriek.nl/agenda/wild-horse-nine-167112"
-    },
-    {
-      "theater": "verkadefabriek-s-hertogenbosch",
-      "artiesten": [],
-      "titel": "Wild Horse Nine",
-      "genre": "komedie",
       "datum": "2026-11-30",
       "tijd": "16:40",
       "status": "gepland",
@@ -1093,7 +1071,7 @@
       "genre": "komedie",
       "datum": "2026-11-30",
       "tijd": "16:40",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.verkadefabriek.nl/agenda/wild-horse-nine-167112"
     },

@@ -1,7 +1,7 @@
 {
   "bron": "arenberg",
   "naam": "Arenberg",
-  "opgehaald": "2026-11-29",
+  "opgehaald": "2026-11-30",
   "theaters": [
     {
       "id": "arenberg",
@@ -16,32 +16,6 @@
     {
       "theater": "arenberg",
       "artiesten": [
-        "Simon Godecharle"
-      ],
-      "titel": "Vonk",
-      "genre": "stand-up",
-      "datum": "2026-11-29",
-      "tijd": "18:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.arenberg.be/nl/programma/simon-godecharle/a0NP500000MgoOkMAJ"
-    },
-    {
-      "theater": "arenberg",
-      "artiesten": [
-        "Grof Geschud"
-      ],
-      "titel": "Vieren",
-      "genre": "stand-up",
-      "datum": "2026-11-29",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.arenberg.be/nl/programma/grof-geschud/a0NP500000EuwhBMAR"
-    },
-    {
-      "theater": "arenberg",
-      "artiesten": [
         "'nuff Said - Words, Beats & Jokes"
       ],
       "titel": "Esther Manito (VK), Jessica Care Moore (VS), Swatkins & Moorea Masa (VS), Rogier Bak (NL) & Alexander Peeters (BE)",
@@ -51,6 +25,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/nuff-said-words-beats-jokes/a0NP500000WVWNlMAP"
+    },
+    {
+      "theater": "arenberg",
+      "artiesten": [
+        "Grof Geschud"
+      ],
+      "titel": "Vieren",
+      "genre": "stand-up",
+      "datum": "2026-12-06",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.arenberg.be/nl/programma/grof-geschud/a0NP500000EuwhBMAR"
     },
     {
       "theater": "arenberg",

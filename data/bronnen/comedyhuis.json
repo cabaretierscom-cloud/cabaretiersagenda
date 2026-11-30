@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-11-29",
+  "opgehaald": "2026-11-30",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -13,60 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Kartoffel",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": null
-      },
-      "artiesten": [],
-      "titel": "International Comedy Showcase",
-      "genre": "stand-up",
-      "datum": "2026-11-29",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/international-comedy-showcase-29-november-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [
-        "Roel C. Verburg"
-      ],
-      "titel": "Roel C. Verburg",
-      "genre": "stand-up",
-      "datum": "2026-11-29",
-      "tijd": "16:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/roel-c-verburg-solo-29-november-2026-16-00/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [
-        "Roel C. Verburg"
-      ],
-      "titel": "Roel C. Verburg",
-      "genre": "stand-up",
-      "datum": "2026-11-29",
-      "tijd": "19:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/roel-c-verburg-solo/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "LUBACH and friends",
-      "genre": "stand-up",
-      "datum": "2026-11-29",
-      "tijd": "21:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/lubach-and-friends-29-november-2026/"
-    },
     {
       "theater": "comedyhuis-utrecht",
       "artiesten": [],
@@ -98,7 +44,7 @@
       "genre": "stand-up",
       "datum": "2026-12-03",
       "tijd": "19:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/comedy-special-tobi-kooiman/"
     },
@@ -845,6 +791,178 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/eindshow-wintercourse-3-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Comedy Talent Award – Kwartfinale 1",
+      "genre": "stand-up",
+      "datum": "2027-01-04",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedy-talent-award-kwartfinale-1-4-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Comedy Talent Award – Kwartfinale 2",
+      "genre": "stand-up",
+      "datum": "2027-01-05",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedy-talent-award-kwartfinale-2-5-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Open Mic Comedyhuis Regulars",
+      "genre": "open-mic",
+      "datum": "2027-01-06",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/open-mic-comedyhuis-regulars-6-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Comedy Talent Award – Kwartfinale 3",
+      "genre": "stand-up",
+      "datum": "2027-01-06",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedy-talent-award-kwartfinale-3-6-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Comedy Talent Award – Kwartfinale 4",
+      "genre": "stand-up",
+      "datum": "2027-01-07",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedy-talent-award-kwartfinale-4-7-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Vroege vrijdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-08",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/vroege-vrijdagavondshow-8-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Vrijdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-08",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedyhuis-vrijdagavondshow-8-januari-2027/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Kargadoor",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.kargadoor.nl"
+      },
+      "artiesten": [],
+      "titel": "All English Comedy Night",
+      "genre": "stand-up",
+      "datum": "2027-01-08",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/all-english-comedy-night-utrecht-8-january-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Vroege zaterdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-09",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/vroege-zaterdagavondshow-9-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Zaterdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-09",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedyhuis-zaterdagavondshow-9-januari-2027/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Kargadoor",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.kargadoor.nl"
+      },
+      "artiesten": [],
+      "titel": "All English Comedy Night",
+      "genre": "stand-up",
+      "datum": "2027-01-09",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/all-english-comedy-night-utrecht-9-january-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Writers Room Open Mic",
+      "genre": "open-mic",
+      "datum": "2027-01-10",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/writers-room-open-mic-utrecht-10-januari/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Kartoffel",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": null
+      },
+      "artiesten": [],
+      "titel": "International Comedy Showcase",
+      "genre": "stand-up",
+      "datum": "2027-01-10",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/international-comedy-showcase-10-january-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "NL Talentenpoule",
+      "genre": "stand-up",
+      "datum": "2027-01-10",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/nl-talentenpoule-10-januari-2027/"
     }
   ],
   "recensies": {}

@@ -189,6 +189,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "alex-ploeg",
+    "titel": "",
+    "artiesten": [
+      "alex-ploeg"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "alex-ploeg-emilio-guzman-dubbel",
     "titel": "Dubbel",
     "artiesten": [
@@ -543,6 +551,22 @@
       "actueel",
       "cabaret",
       "improvisatie"
+    ]
+  },
+  {
+    "id": "andries-tunru-het-gaat-goed-met-andries-tunru-zijn-vorige-voorstelling-marmer-we",
+    "titel": "Het gaat goed met Andries Tunru! Zijn vorige voorstelling Marmer werd genomineerd voor een Poelifinario (de prijs voor het beste cabaretprogramma van het seizoen); hij is niet van de TV af te slaan (van De Slimste Mens tot Beat the Champions tot S.",
+    "artiesten": [
+      "andries-tunru"
+    ],
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "I Love Theater",
+        "sterren": 4,
+        "citaat": "Scherp, intelligent en bijzonder grappig… Hier staat een cabaretier die volledig vertrouwt op zijn vakmanschap",
+        "bron": "https://kunstlinie.nl/programma/andries-tunru/"
+      }
     ]
   },
   {
@@ -1168,6 +1192,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "bing-komt-naar-het-theater-bing-is-de-grote-hit-voor-jonge-kinderen-die-wereldwi",
+    "titel": "Bing is jarig",
+    "artiesten": [
+      "bing-komt-naar-het-theater-bing-is-de-grote-hit-voor-jonge-kinderen-die-wereldwi"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "black-pencil-schokgolf",
     "titel": "Schokgolf",
     "artiesten": [
@@ -1216,6 +1248,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "bob-koomen",
+    "titel": "",
+    "artiesten": [
+      "bob-koomen"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "bob-koomen-peer",
     "titel": "Peer",
     "artiesten": [
@@ -1224,8 +1264,16 @@
     "genre": "cabaret"
   },
   {
-    "id": "boban-braspenning-bruto",
-    "titel": "Bruto",
+    "id": "boban-braspenning",
+    "titel": "",
+    "artiesten": [
+      "boban-braspenning"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "boban-braspenning-boban-braspenning",
+    "titel": "Boban Braspenning",
     "artiesten": [
       "boban-braspenning"
     ],
@@ -1238,6 +1286,28 @@
         "bron": "https://kunstlinie.nl/programma/boban-braspenning/"
       },
       {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Razend knap verpakt Boban een persoonlijk verhaal in fiscale adviezen. (…) Een Annie M.G. Schmidtprijs-waardig liefdeslied.",
+        "bron": "https://kunstlinie.nl/programma/boban-braspenning/"
+      }
+    ]
+  },
+  {
+    "id": "boban-braspenning-bruto",
+    "titel": "Bruto",
+    "artiesten": [
+      "boban-braspenning"
+    ],
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Het lukt hem om aan zijn sterke debuut een minstens zo sterk vervolg toe te voegen",
+        "bron": "https://denieuwekolk.nl/theater/agenda/boban-braspenning"
+      },
+      {
         "medium": "de Volkskrant",
         "sterren": null,
         "citaat": "Braspenning heeft een aansprekende manier van vertellen, hij bespeelt de zaal vaardig en zijn nummers zijn geestig.",
@@ -1247,7 +1317,7 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Razend knap verpakt Boban een persoonlijk verhaal in fiscale adviezen. (…) Een Annie M.G. Schmidtprijs-waardig liefdeslied.",
-        "bron": "https://kunstlinie.nl/programma/boban-braspenning/"
+        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/bruto-boban-benjamin-braspenning"
       }
     ]
   },
@@ -1475,6 +1545,12 @@
     ],
     "genre": "kindervoorstellingen",
     "recensies": [
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "BRRRothers is een heerlijke voorstelling om met kinderen te gaan zien. Choreograaf Ryan Djojokarso en zijn drie dansers laten het stille spel volkomen natuurlijk overvloeien in dans. Het lijkt bijna een nieuwe tussenvorm tussen dansen en acteren.",
+        "bron": "https://kunstlinie.nl/programma/brrrothers-6/"
+      },
       {
         "medium": "Javier López Piñón, Theaterkrant",
         "sterren": null,
@@ -2124,6 +2200,13 @@
     "theater": "amai-comedy-club-gent"
   },
   {
+    "id": "comedy-talent-award-kwartfinale-1-comedyhuis-utrecht",
+    "titel": "Comedy Talent Award – Kwartfinale 1",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedyhuis-utrecht"
+  },
+  {
     "id": "comedy-talent-award-try-out-kwartfinalisten-de-kargadoor-utrecht",
     "titel": "Comedy Talent Award – try-out kwartfinalisten",
     "artiesten": [],
@@ -2339,6 +2422,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "daan-van-der-hoeven",
+    "titel": "",
+    "artiesten": [
+      "daan-van-der-hoeven"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "daan-van-der-hoeven-mensenmens",
     "titel": "Mensenmens",
     "artiesten": [
@@ -2523,6 +2614,30 @@
   {
     "id": "david-van-rosmalen-als-ik-jou-was",
     "titel": "Als ik jou was",
+    "artiesten": [
+      "david-van-rosmalen"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "david-van-rosmalen-david-van-rosmalen",
+    "titel": "David van Rosmalen",
+    "artiesten": [
+      "david-van-rosmalen"
+    ],
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "David van Rosmalen speelde de Leidse Schouwburg plat met een intelligente mengeling van (woord)grappen, spoken word, pianoliedjes en nederhiphop.",
+        "bron": "https://kunstlinie.nl/programma/david-van-rosmalen/"
+      }
+    ]
+  },
+  {
+    "id": "david-van-rosmalen-ruim-16-miljoen-minuten-vragen-david-werd-ruim-16-miljoen-min",
+    "titel": "Ruim 16 miljoen minuten vragen David werd ruim 16 miljoen minuten geleden geboren. Sindsdien heeft hij vragen en zoekt hij overal naar antwoorden. Hij studeert psychologie om antwoord te vinden op de vraag: “Wat is er mis met mij?” Daarnaast verdi.",
     "artiesten": [
       "david-van-rosmalen"
     ],
@@ -3156,14 +3271,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "de-wind-en-wij-tg-winterberg",
-    "titel": "TG. Winterberg",
-    "artiesten": [
-      "de-wind-en-wij"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "de-zaak-a-joeptube",
     "titel": "JoepTube",
     "artiesten": [
@@ -3211,8 +3318,8 @@
     "genre": "cabaret"
   },
   {
-    "id": "derek-otte-landverrader",
-    "titel": "Landverrader",
+    "id": "derek-otte",
+    "titel": "",
     "artiesten": [
       "derek-otte"
     ],
@@ -3943,6 +4050,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "esther-van-der-voort-hilarisch-en-herkenbaar-cabaret-voor-ouders-op-een-pijnlijk",
+    "titel": "Hilarisch en herkenbaar cabaret voor ouders Op een pijnlijk humoristische manier ontdekte comédienne Esther van der Voort (tevens single mom en ex-ambtenaar) wat nou écht belangrijk is in het leven. Maar maakte Esther zelf altijd de juiste keuzes,.",
+    "artiesten": [
+      "esther-van-der-voort"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "esther-van-der-voort-mama-is-boos",
     "titel": "Mama is Boos",
     "artiesten": [
@@ -4124,6 +4239,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "fimme-bakker",
+    "titel": "",
+    "artiesten": [
+      "fimme-bakker"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "fimme-bakker-zwaargewicht",
     "titel": "Zwaargewicht",
     "artiesten": [
@@ -4146,11 +4269,12 @@
     "theater": "schouwburg-het-park"
   },
   {
-    "id": "finalistentournee-cameretten-60-jaar-schouwburg-het-park",
-    "titel": "Finalistentournee Cameretten 60 jaar",
-    "artiesten": [],
-    "genre": "cabaret",
-    "theater": "schouwburg-het-park"
+    "id": "finalistentournee-cameretten-60-jaar-60-jaar-cameretten-wie-wordt-de-volgende-gr",
+    "titel": "60 jaar Cameretten: wie wordt de volgende grote naam? Cameretten ontdekt al 60 jaar de grootste cabarettalenten uit Nederland en Vlaanderen en begeleidt hen naar een bloeiende carrière op het podium. En dat begint met meters maken voor een publiek.",
+    "artiesten": [
+      "finalistentournee-cameretten-60-jaar"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "firma-frictie-i-ll-be-your-daddy",
@@ -4345,6 +4469,14 @@
     ]
   },
   {
+    "id": "gavin-reijnders-showgirl-of-activist-gavin-reijnders-kiest-voor-het-feestje-in-z",
+    "titel": "Showgirl of activist — Gavin Reijnders kiest voor het feestje In zijn tweede cabaretprogramma Jazzebelle probeert Gavin Reijnders vooral positief te blijven. Hoewel dat moeilijker dan ooit blijkt, heeft de ‘Ik Ga Stuk!’-winnaar zijn zinnen gezet o.",
+    "artiesten": [
+      "gavin-reijnders"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "geheimen-van-parkstad-theater-heerlen",
     "titel": "Geheimen van Parkstad",
     "artiesten": [],
@@ -4502,6 +4634,22 @@
       "glijbaan"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "glodi-lugungu",
+    "titel": "",
+    "artiesten": [
+      "glodi-lugungu"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "glodi-lugungu-glodi-lugungu",
+    "titel": "Glodi Lugungu",
+    "artiesten": [
+      "glodi-lugungu"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "glodi-lugungu-in-de-hemel-ken-ik-jullie-niet",
@@ -4977,6 +5125,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "het-houten-huis-muziek-uit-de-diepte-ik-geloof-dat-ik-een-beetje-verdwaald-ben-i",
+    "titel": "Muziek uit de diepte Ik geloof dat ik een beetje verdwaald ben. In ons huis groeit een bos. De muren zijn al verdwenen tussen de bomen en onze meubels zakken steeds dieper de grond in. Mama kan niet meer dansen. Door haar bed steken takken. Ze kom.",
+    "artiesten": [
+      "het-houten-huis"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "het-houten-huis-nordlan-visual-tryater-club-guy-en-roni-grondtonen",
     "titel": "Grondtonen",
     "artiesten": [
@@ -5368,6 +5524,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "huub-stapel",
+    "titel": "",
+    "artiesten": [
+      "huub-stapel"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "huub-stapel-mannen-komen-van-mars-vrouwen-van-venus",
     "titel": "Mannen komen van Mars, Vrouwen van Venus",
     "artiesten": [
@@ -5577,6 +5741,16 @@
     "genre": "cabaret"
   },
   {
+    "id": "jandino-20-jaar-twintig-jaar-op-het-podium-twintig-jaar-lachen-ontroeren-onverge",
+    "titel": "Jandino",
+    "artiesten": [
+      "jandino-20-jaar-twintig-jaar-op-het-podium-twintig-jaar-lachen",
+      "ontroeren",
+      "onvergetelijke-momenten-en-dat-viert-jandino-groots"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "jandino-asporaat-de-grote-jubileumshow-20-jaar-jandino",
     "titel": "De Grote Jubileumshow - 20 Jaar Jandino",
     "artiesten": [
@@ -5697,6 +5871,22 @@
         "bron": "https://kunstlinie.nl/programma/jawad-es-soufi-4/"
       }
     ]
+  },
+  {
+    "id": "jay-francis-belangrijk-helaas-is-de-lift-in-de-foyer-momenteel-defect-de-achterz",
+    "titel": "Belangrijk: helaas is de lift in de foyer momenteel defect. De achterzaal en het balkon zijn daardoor alleen via de trap bereikbaar. Bezoekers ontvangen hierover 19 juni een mail. Jay Francis neemt je mee in zijn tunnelvisie Het thema van deze vo.",
+    "artiesten": [
+      "jay-francis"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "jay-francis-jay-francis",
+    "titel": "Jay Francis",
+    "artiesten": [
+      "jay-francis"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "jay-francis-tunnelvisie",
@@ -6581,20 +6771,19 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "klassiek-voor-kleintjes-peuters-kleutersconcert",
-    "titel": "Peuters/kleutersconcert",
-    "artiesten": [
-      "klassiek-voor-kleintjes"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "klassiek-voor-peuters-en-kleuters-krulmuziek",
     "titel": "Krulmuziek",
     "artiesten": [
       "klassiek-voor-peuters-en-kleuters"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "klassieke-muziek-voor-de-allerjongsten-deze-sfeervolle-concerten-betoveren-de-jo-schouwburg-het-park",
+    "titel": "Klassieke muziek voor de allerjongsten Deze sfeervolle concerten betoveren de jongste kinderen met klassieke klanken! Je baby speelt met een rammelaar mee op de vrolijke vioolmuziek en mag tijdens het concert dichtbij de muzikanten kruipen of geni.",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "schouwburg-het-park"
   },
   {
     "id": "klein-amsterdam-producties-de-ridder-zonder-billen",
@@ -7264,6 +7453,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "luuk-weggemans",
+    "titel": "",
+    "artiesten": [
+      "luuk-weggemans"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "luuk-weggemans-lach-maar-om-mij",
     "titel": "Lach maar om mij",
     "artiesten": [
@@ -7278,6 +7475,14 @@
       "maaike-dirkje-hop"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "maar-wat-kan-kikker-eigenlijk-vanaf-september-2026-brengt-theater-terra-de-vroli",
+    "titel": "Kikker is Kikker",
+    "artiesten": [
+      "maar-wat-kan-kikker-eigenlijk-vanaf-september-2026-brengt-theater-terra-de-vroli"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "maarten-heijmans-en-xander-vrienten-wachtend-op-de-dood",
@@ -8459,6 +8664,14 @@
     "genre": "kleinkunst"
   },
   {
+    "id": "nienke-plas",
+    "titel": "",
+    "artiesten": [
+      "nienke-plas"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "nienke-plas-appeltje-eitje",
     "titel": "Appeltje eitje",
     "artiesten": [
@@ -8489,14 +8702,6 @@
         "bron": "https://www.kampanje.nl/voorstellingen/nigel-otermans-qyvj"
       }
     ]
-  },
-  {
-    "id": "nijntje-op-de-fiets-peuterkleuterfestival",
-    "titel": "Peuterkleuterfestival",
-    "artiesten": [
-      "nijntje-op-de-fiets"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "niki-jacobs-ja",
@@ -8814,6 +9019,14 @@
     "artiesten": [],
     "genre": "kindervoorstellingen",
     "theater": "zaantheater"
+  },
+  {
+    "id": "over-hoe-je-als-kind-je-grens-aangeeft-wanneer-zelfs-de-allerliefste-panters-te",
+    "titel": "Prins Panter",
+    "artiesten": [
+      "over-hoe-je-als-kind-je-grens-aangeeft-wanneer-zelfs-de-allerliefste-panters-te"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "ozgur-turhan-ozgur-turhan",
@@ -9364,14 +9577,6 @@
     ]
   },
   {
-    "id": "pip-en-pelle-wintershow-de-winterkomedie-voor-de-hele-familie",
-    "titel": "Dé winterkomedie voor de hele familie!",
-    "artiesten": [
-      "pip-en-pelle-wintershow"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "plan-d-andreas-denk-nl-de-bout",
     "titel": "Bout!",
     "artiesten": [
@@ -9625,6 +9830,22 @@
     "genre": "stand-up"
   },
   {
+    "id": "rayen-panday-en-friends-rayen-keert-terug-in-de-theaters-met-een-sprankelende-ni",
+    "titel": "Rayen keert terug in de theaters met een sprankelende nieuwe kerstvoorstelling! Kom samen in de donkerste dagen van het jaar en laat je verwarmen door een avond vol comedy, muziek en hoogstaande gezelligheid. Na het succes van zijn kerstshow All W.",
+    "artiesten": [
+      "rayen-panday-en-friends"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "rayen-panday-en-friends-rayen-panday-en-friends",
+    "titel": "Rayen Panday & Friends",
+    "artiesten": [
+      "rayen-panday-en-friends"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "rayen-panday-en-friends-wonderful-christmastime",
     "titel": "Wonderful Christmastime",
     "artiesten": [
@@ -9687,6 +9908,14 @@
   {
     "id": "remko-vrijdag-marko-maandag",
     "titel": "Marko Maandag",
+    "artiesten": [
+      "remko-vrijdag"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "remko-vrijdag-remko-vrijdag-gaat-opnieuw-alleen-het-toneel-op-dat-belooft-weer-e",
+    "titel": "Remko Vrijdag gaat opnieuw alleen het toneel op Dat belooft weer een onvoorspelbare avond vol absurde wendingen. Zijn eerste soloprogramma Vrijdag, Doemsdag werd unaniem lovend ontvangen. NRC gaf de voorstelling vijf ballen en de show werd genomin.",
     "artiesten": [
       "remko-vrijdag"
     ],
@@ -9825,6 +10054,14 @@
       "drummer-cyril-directie-nl"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "rob-en-emiel",
+    "titel": "",
+    "artiesten": [
+      "rob-en-emiel"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "rob-en-emiel-thinking-like-sherlock",
@@ -10082,6 +10319,14 @@
     ]
   },
   {
+    "id": "ronald-snijders",
+    "titel": "",
+    "artiesten": [
+      "ronald-snijders"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "ronald-snijders-leven-met-humor",
     "titel": "Leven met humor",
     "artiesten": [
@@ -10193,6 +10438,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "ruud-smulders",
+    "titel": "",
+    "artiesten": [
+      "ruud-smulders"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "ruud-smulders-rudsichtslos",
     "titel": "Rüdsichtslos",
     "artiesten": [
@@ -10203,8 +10456,8 @@
       {
         "medium": "NRC",
         "sterren": 5,
-        "citaat": "Kijk anders naar die vijf sterren en ga het zelf zien.",
-        "bron": "https://kunstlinie.nl/programma/ruud-smulders-2/"
+        "citaat": "Smulders verrast met uitermate gedurfd en intelligent cabaret.",
+        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/ruud-smulders-rudsichtslos/"
       },
       {
         "medium": "Scènes",
@@ -10216,7 +10469,7 @@
         "medium": "Trouw",
         "sterren": 4,
         "citaat": "Knap, hoe comedian Ruud Smulders steeds drie stappen verder is dan zijn publiek.",
-        "bron": "https://kunstlinie.nl/programma/ruud-smulders-2/"
+        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/ruud-smulders-rudsichtslos/"
       },
       {
         "medium": "de Volkskrant",
@@ -10229,6 +10482,34 @@
         "sterren": null,
         "citaat": "Ruud Smulders’ sketch over ChatGPT is een van de beste van het jaar.",
         "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/rudsichtslos-ruud-smulders"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Smulders maakt indruk met slim en ambitieus programma",
+        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/ruud-smulders-rudsichtslos/"
+      }
+    ]
+  },
+  {
+    "id": "ruud-smulders-ruud-smulders",
+    "titel": "Ruud Smulders",
+    "artiesten": [
+      "ruud-smulders"
+    ],
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "NRC",
+        "sterren": 5,
+        "citaat": "Kijk anders naar die vijf sterren en ga het zelf zien.",
+        "bron": "https://kunstlinie.nl/programma/ruud-smulders-2/"
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Knap, hoe comedian Ruud Smulders steeds drie stappen verder is dan zijn publiek.",
+        "bron": "https://kunstlinie.nl/programma/ruud-smulders-2/"
       },
       {
         "medium": "Theaterkrant",
@@ -10427,6 +10708,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "selma-visscher-selma-visscher",
+    "titel": "Selma Visscher",
+    "artiesten": [
+      "selma-visscher"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "selma-visscher-trekvogel",
     "titel": "Trekvogel",
     "artiesten": [
@@ -10441,6 +10730,14 @@
         "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/selma-visscher/"
       }
     ]
+  },
+  {
+    "id": "selma-visscher-tussen-jan-beuving-en-nathalie-baartman-op-het-cabaretspectrum-zi",
+    "titel": "Tussen Jan Beuving en Nathalie Baartman Op het cabaretspectrum zit ze volgens het NRC ergens tussen Jan Beuving (de taalgevoeligheid) en Nathalie Baartman (het ongrijpbare). Haar debuut werd lovend ontvangen, met vier ballen in zowel het NRC als o.",
+    "artiesten": [
+      "selma-visscher"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "sem-konijn-populisme-de-musical",
@@ -11909,8 +12206,24 @@
     "genre": "cabaret"
   },
   {
+    "id": "tineke-schouten",
+    "titel": "",
+    "artiesten": [
+      "tineke-schouten"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "tineke-schouten-femme-vitaal",
     "titel": "Femme Vitaal",
+    "artiesten": [
+      "tineke-schouten"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "tineke-schouten-tineke-schouten",
+    "titel": "Tineke Schouten",
     "artiesten": [
       "tineke-schouten"
     ],
@@ -12187,6 +12500,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "van-der-laan-en-woe-een-absurd-spannende-theatershow-vol-twijfel-en-humor-dit-is",
+    "titel": "Een absurd spannende theatershow vol twijfel en humor Dit is de verplaatste voorstelling van 20 februari 2026. Van der Laan en Woe zijn weer terug in het theater! Dinsdagmiddag. Een absurd spannende theaterervaring over het nadeel van de twij.",
+    "artiesten": [
+      "van-der-laan-en-woe"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "van-hoorne-studios-fien-en-teun-het-geheim-van-sinterklaas",
     "titel": "Fien & Teun - Het Geheim van Sinterklaas",
     "artiesten": [
@@ -12280,6 +12601,14 @@
     "theater": "theater-lampegiet"
   },
   {
+    "id": "veldeke-theater-aajdjaorscabberet-eve-oonder-us",
+    "titel": "Aajdjaorscabberèt: Eve oonder us",
+    "artiesten": [
+      "veldeke-theater"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "veldhuis-en-kemper-nieuw-programma",
     "titel": "Nieuw programma",
     "artiesten": [
@@ -12308,6 +12637,16 @@
     "titel": "Eigenlijk",
     "artiesten": [
       "viggo-en-eddie"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "viggo-waas-eddie-b-wahr-kees-van-der-vooren-een-brief-een-koffer-en-nergens-veil",
+    "titel": "Een brief, een koffer en nergens veilig Twee mannen, Viggo en Eddie, krijgen een brief in de bus. Ze lezen hem. Er staat dat ze zich moeten melden bij de instanties. Ze moeten een koffer met benodigdheden meenemen naar ‘het bureau voor Veiligheid..",
+    "artiesten": [
+      "viggo-waas",
+      "eddie-b-wahr",
+      "kees-van-der-vooren"
     ],
     "genre": "cabaret"
   },
@@ -12679,14 +13018,6 @@
     ]
   },
   {
-    "id": "wina-ricardo-nationaal-theaterweekend-2027",
-    "titel": "Nationaal Theaterweekend 2027",
-    "artiesten": [
-      "wina-ricardo"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "wina-ricardo-wina-ricardo",
     "titel": "Wina Ricardo",
     "artiesten": [
@@ -12799,6 +13130,14 @@
   {
     "id": "woordgrapf-de-nationale-avond-van-de-woordgrap",
     "titel": "De nationale avond van de woordgrap",
+    "artiesten": [
+      "woordgrapf"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "woordgrapf-vic-en-mic-komen-eraan-met-meer-dan-150-woordgrappen-en-een-onverbidd",
+    "titel": "Vic & Mic komen eraan! Met meer dan 150 woordgrappen en één onverbiddelijke shredder – de shredder in nood. Woordgrappen worden vaak beschouwd als de laagste vorm van humor, maar deze avond staan ze op een voetstuk. Tijdens de Nationale Avond van .",
     "artiesten": [
       "woordgrapf"
     ],
@@ -13005,6 +13344,14 @@
     "titel": "Zeg Maar Dag",
     "artiesten": [
       "zeg-maar-dag"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "zet-je-muts-op-pip-en-pelle-brengen-de-knotsgekke-wintershow-naar-hoorn-zet-je-m",
+    "titel": "Pip & Pelle – Wintershow",
+    "artiesten": [
+      "zet-je-muts-op-pip-en-pelle-brengen-de-knotsgekke-wintershow-naar-hoorn-zet-je-m"
     ],
     "genre": "kindervoorstellingen"
   },

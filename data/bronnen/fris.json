@@ -2,7 +2,7 @@
   "bron": "fris",
   "naam": "Agenda van Theaterbureau Fr!S",
   "soort": "speellijst",
-  "opgehaald": "2026-11-27",
+  "opgehaald": "2026-11-30",
   "theaters": [],
   "speeldata": [
     {
@@ -426,25 +426,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Poort - Atrium",
-        "plaats": "Sneek",
-        "land": "NL",
-        "website": "https://ontdekpoort.nl"
-      },
-      "artiesten": [
-        "Kiki Schippers"
-      ],
-      "titel": "Praktische bezwaren",
-      "genre": "cabaret",
-      "datum": "2026-11-28",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://ontdekpoort.nl/programma/2919/kiki-schippers/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Cool Kunst en Cultuur",
         "plaats": "Heerhugowaard",
         "land": "NL",
@@ -498,25 +479,6 @@
       "status": "gepland",
       "soort": "dernière",
       "bron": "https://www.westlandtheater.nl/programma/kiki-schippers-1hbc"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Theater de Richel",
-        "plaats": "Amsterdam",
-        "land": "NL",
-        "website": "https://theaterderichel.nl"
-      },
-      "artiesten": [
-        "Kiki Schippers"
-      ],
-      "titel": "De Grote Hoop – Oudejaarsconference",
-      "genre": "oudejaarsconference",
-      "datum": "2026-11-27",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://theaterderichel.nl/evenementen/kiki-schippers-de-grote-hoop/"
     },
     {
       "theater": {
@@ -590,7 +552,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-16",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://theaterdeliefde.nl/events/kiki-schippers-2/"
     },
@@ -702,11 +664,30 @@
       ],
       "titel": "Nieuw programma",
       "genre": "cabaret",
-      "datum": "2027-04-15",
+      "datum": "2027-04-09",
       "tijd": "20:30",
       "status": "gepland",
       "soort": "try-out",
-      "bron": "https://www.werftheater.nl/product/kiki-schippers-2/"
+      "bron": "https://www.werftheater.nl"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Het Werftheater",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.werftheater.nl"
+      },
+      "artiesten": [
+        "Kiki Schippers"
+      ],
+      "titel": "Nieuw programma",
+      "genre": "cabaret",
+      "datum": "2027-04-10",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.werftheater.nl"
     },
     {
       "theater": {
@@ -878,25 +859,6 @@
       "status": "gepland",
       "soort": "try-out",
       "bron": "https://podiumvlieland.nl/bezoek/nieuw-programma-try-out/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Munttheater Weert",
-        "plaats": "Weert",
-        "land": "NL",
-        "website": "https://www.munttheater.nl"
-      },
-      "artiesten": [
-        "Pieter Jouke"
-      ],
-      "titel": "Uit Stilstand",
-      "genre": "cabaret",
-      "datum": "2026-11-27",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.munttheater.nl/agenda/uit-stilstand-pieter-jouke"
     },
     {
       "theater": {
@@ -2345,25 +2307,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "De Blauwe Kei",
-        "plaats": "Veghel",
-        "land": "NL",
-        "website": "https://www.blauwekei.nl"
-      },
-      "artiesten": [
-        "Andries Tunru & Stefan Hendrikx"
-      ],
-      "titel": "De nogal hyperbijzondere oudejaars-improvisatie-extravaganza",
-      "genre": "improvisatie",
-      "datum": "2026-11-27",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.blauwekei.nl/agenda/andries-tunru-stefan-hendrikx-6t3g"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Rabo Theater De Meenthe",
         "plaats": "Steenwijk",
         "land": "NL",
@@ -2930,25 +2873,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.kampanje.nl/voorstellingen/andries-tunru-stefan-hendrikx-rz5x"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Posttheater",
-        "plaats": "Arnhem",
-        "land": "NL",
-        "website": "https://www.posttheater.nl"
-      },
-      "artiesten": [
-        "Amsterdams Studenten Cabaret Festival"
-      ],
-      "titel": "Finalistentournee",
-      "genre": "cabaret",
-      "datum": "2026-11-27",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.posttheater.nl/activiteit/11868/2026-11-27/amsterdams-studenten-cabaret-festival"
     },
     {
       "theater": {
