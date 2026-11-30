@@ -1167,13 +1167,14 @@ ${netBinnenBlok({ link: false, klein: true })}
   // Elk bezoek een andere kleur voor het kopvlak (homepage en /agenda/), nooit twee keer achter elkaar dezelfde
   // (verzoek van de eigenaar, november 2026). Het script staat vóór het vlak, zodat de kleur er meteen is.
   const KOP_KLEUR = `<script>(function(){var r=document.documentElement,o=[];try{o=(localStorage.getItem("cabaretiers-kopkleur")||"").split(",")}catch(e){}function k(n,v){var x;do{x=Math.floor(Math.random()*n)}while(String(x)===v);return x}var d=k(4,o[0]),n=k(3,o[1]);r.dataset.kopDag=d;r.dataset.kopNacht=n;try{localStorage.setItem("cabaretiers-kopkleur",d+","+n)}catch(e){}})()</script>`;
-  // Zoekveld met de zoekknop erin (verzoek van de eigenaar, november 2026; de knop In de buurt ernaast is weer weg).
+  // Zoekveld met het vergrootglas vooraan en de knop "zoeken" achter een stippellijn (optie C, verzoek van de eigenaar, november 2026).
   function zoekFormulier(id = "home-q", voorbeeld = "Jochem Myjer, Eindhoven of Carré") {
     return `<div class="home-zoek-rij">
       <form class="home-zoek" action="/agenda/" method="get" role="search">
         <label for="${id}" class="visually-hidden">Zoek op artiest, voorstelling, plaats of theater</label>
+        <span class="vg">${ICON_ZOEK}</span>
         <input id="${id}" name="q" type="search" autocomplete="off" placeholder="${esc(voorbeeld)}" required>
-        <button type="submit" aria-label="Zoeken">${ICON_ZOEK}</button>
+        <button type="submit">zoeken</button>
       </form>
     </div>`;
   }
