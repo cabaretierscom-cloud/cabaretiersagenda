@@ -1167,7 +1167,7 @@ ${netBinnenBlok({ link: false, klein: true })}
   // Elk bezoek een andere kleur voor het kopvlak (homepage en /agenda/), nooit twee keer achter elkaar dezelfde
   // (verzoek van de eigenaar, november 2026). Het script staat vóór het vlak, zodat de kleur er meteen is.
   const KOP_KLEUR = `<script>(function(){var r=document.documentElement,o=[];try{o=(localStorage.getItem("cabaretiers-kopkleur")||"").split(",")}catch(e){}function k(n,v){var x;do{x=Math.floor(Math.random()*n)}while(String(x)===v);return x}var d=k(4,o[0]),n=k(3,o[1]);r.dataset.kopDag=d;r.dataset.kopNacht=n;try{localStorage.setItem("cabaretiers-kopkleur",d+","+n)}catch(e){}})()</script>`;
-  // Zoekveld met de zoekknop erin en daarnaast de knop In de buurt met het vizier (verzoek van de eigenaar, november 2026).
+  // Zoekveld met de zoekknop erin (verzoek van de eigenaar, november 2026; de knop In de buurt ernaast is weer weg).
   function zoekFormulier(id = "home-q", voorbeeld = "Jochem Myjer, Eindhoven of Carré") {
     return `<div class="home-zoek-rij">
       <form class="home-zoek" action="/agenda/" method="get" role="search">
@@ -1175,7 +1175,6 @@ ${netBinnenBlok({ link: false, klein: true })}
         <input id="${id}" name="q" type="search" autocomplete="off" placeholder="${esc(voorbeeld)}" required>
         <button type="submit" aria-label="Zoeken">${ICON_ZOEK}</button>
       </form>
-      <a class="home-buurt" href="/in-de-buurt/?locatie=1" aria-label="In de buurt: zoek vanaf mijn locatie">${ICON.locatie}<span><b>In de buurt</b><small>gebruik mijn locatie</small></span></a>
     </div>`;
   }
   // Tegels zonder "In de buurt": die knop staat naast de zoekbalk (verzoek van de eigenaar, november 2026).
@@ -1227,7 +1226,10 @@ ${nu ? `<section class="wall" aria-labelledby="nu-title">
   ${strip("strip-nu", "Voorstellingen die nu in het theater staan", nu)}
 </section>` : ""}
 </div>
-<div class="wrap home-snel-blok">${snelkoppelingen()}</div>
+<section class="wrap home-snel-blok" aria-labelledby="snel-title">
+  <div class="wall-head"><h2 id="snel-title">Voorstellingen</h2></div>
+  ${snelkoppelingen()}
+</section>
 ${oudejaars ? `
 <section class="wall wall-oudejaars" aria-labelledby="oudejaars-title">
   <div class="wrap wall-head">
