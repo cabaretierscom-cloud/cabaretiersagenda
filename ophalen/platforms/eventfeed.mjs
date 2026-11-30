@@ -39,6 +39,9 @@ export function eventfeed(o) {
         const genre = herkenGenre(Object.values({ ...(e.tags?.genre || {}), ...(e.tags?.interests || {}) }));
         if (!genre) continue;
         let boven = schoon(e.title), onder = schoon(e.storyline || "");
+        // Sinds november 2026 zet Het Park in storyline een hele wervende tekst ("Remko Vrijdag gaat opnieuw
+        // alleen het toneel op …"), geen titel: een lange storyline telt dan niet, de subtitle is de titel.
+        if (onder.length > 60 || /[\n.!?] /.test(onder)) onder = "";
         // "Martijn Koning – Overprikkeld": artiest en titel in de kop. Een subtitle is dan een slogan
         // ("Winnaar Neerlands Hoop"); zonder streep in de kop is de subtitle de titel.
         if (!onder && / [–-] /.test(boven) && !AVOND.test(boven)) [boven, onder] = boven.split(/ [–-] /, 2);

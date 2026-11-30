@@ -3,10 +3,10 @@
   "totaal": {
     "speeldata": 9932,
     "komend": 8142,
-    "artiesten": 1011,
+    "artiesten": 1008,
     "zalen": 768,
     "plaatsen": 518,
-    "voorstellingen": 1471
+    "voorstellingen": 1440
   },
   "bronnen": [
     {
@@ -38,7 +38,7 @@
       "naam": "Arenberg",
       "opgehaald": "2026-11-30",
       "speeldata": 58,
-      "vorige": 57,
+      "vorige": 58,
       "dubbel": 0
     },
     {
@@ -86,7 +86,7 @@
       "naam": "Comedyhuis Utrecht",
       "opgehaald": "2026-11-30",
       "speeldata": 74,
-      "vorige": 60,
+      "vorige": 74,
       "dubbel": 0
     },
     {
@@ -494,7 +494,7 @@
       "naam": "Theater aan het Vrijthof",
       "opgehaald": "2026-11-30",
       "speeldata": 39,
-      "vorige": 37,
+      "vorige": 39,
       "dubbel": 0
     },
     {
@@ -534,7 +534,7 @@
       "naam": "Zaantheater",
       "opgehaald": "2026-11-30",
       "speeldata": 81,
-      "vorige": 80,
+      "vorige": 81,
       "dubbel": 0
     },
     {
@@ -558,7 +558,7 @@
       "naam": "Zwolse Theaters",
       "opgehaald": "2026-11-30",
       "speeldata": 71,
-      "vorige": 70,
+      "vorige": 71,
       "dubbel": 0
     },
     {
@@ -630,7 +630,7 @@
       "naam": "Agenda van Theaterbureau Fr!S",
       "opgehaald": "2026-11-30",
       "speeldata": 98,
-      "vorige": 97,
+      "vorige": 98,
       "dubbel": 59
     },
     {
@@ -638,7 +638,7 @@
       "naam": "Speellijst van Grof Geschud",
       "opgehaald": "2026-11-30",
       "speeldata": 65,
-      "vorige": 66,
+      "vorige": 65,
       "dubbel": 9
     },
     {
@@ -710,7 +710,7 @@
       "naam": "Speellijsten van artiesten",
       "opgehaald": "2026-11-30",
       "speeldata": 2266,
-      "vorige": 2264,
+      "vorige": 2266,
       "dubbel": 1257
     },
     {
@@ -733,51 +733,32 @@
   "nieuw": {
     "artiesten": [
       {
-        "id": "bing-komt-naar-het-theater-bing-is-de-grote-hit-voor-jonge-kinderen-die-wereldwi",
-        "naam": "Bing komt naar het theater! Bing is dé grote hit voor jonge kinderen die wereldwijd harten heeft veroverd en ook in Nederland razend populair is. De geliefde animatieserie komt nu naar het theater met een vrolijke en interactieve voorstelling vol ."
-      },
-      {
         "id": "finalistentournee-cameretten-60-jaar",
         "naam": "Finalistentournee Cameretten 60 jaar"
-      },
-      {
-        "id": "jandino-20-jaar-twintig-jaar-op-het-podium-twintig-jaar-lachen",
-        "naam": "Jandino 20 jaar! Twintig jaar op het podium. Twintig jaar lachen"
-      },
-      {
-        "id": "maar-wat-kan-kikker-eigenlijk-vanaf-september-2026-brengt-theater-terra-de-vroli",
-        "naam": "Maar wat kan Kikker eigenlijk? Vanaf september 2026 brengt Theater Terra de vrolijke familievoorstelling Kikker is Kikker. Wanneer Kikker op een zonnige dag luistert naar de spannende reisverhalen van Rat, begint hij te twijfelen aan zichzelf. Rat."
-      },
-      {
-        "id": "ontroeren",
-        "naam": "ontroeren"
-      },
-      {
-        "id": "onvergetelijke-momenten-en-dat-viert-jandino-groots",
-        "naam": "onvergetelijke momenten. En dat viert Jandino groots"
-      },
-      {
-        "id": "over-hoe-je-als-kind-je-grens-aangeeft-wanneer-zelfs-de-allerliefste-panters-te",
-        "naam": "Over hoe je als kind je grens aangeeft, wanneer zelfs de allerliefste panters te ver gaan Prins Panter is een opzwepende muziektheatervoorstelling van DIEHELEDING en Theater Sonnevanck. De voorstelling, geïnspireerd door de beeldtaal van strips, b."
       },
       {
         "id": "veldeke-theater",
         "naam": "Veldeke Theater"
       },
       {
-        "id": "zet-je-muts-op-pip-en-pelle-brengen-de-knotsgekke-wintershow-naar-hoorn-zet-je-m",
-        "naam": "Zet je muts op: Pip & Pelle brengen de knotsgekke wintershow naar Hoorn Zet je muts op, trek je wanten aan en kom je verwarmen aan de meest knotsgekke wintervoorstelling van het jaar! Pip & Pelle staan weer te trappelen om het theater op z’n kop t."
+        "id": "nijntje-op-de-fiets",
+        "naam": "Nijntje op de fiets"
+      },
+      {
+        "id": "pip-en-pelle",
+        "naam": "Pip & Pelle"
+      },
+      {
+        "id": "pip-en-pelle-wintershow",
+        "naam": "Pip & Pelle Wintershow"
+      },
+      {
+        "id": "titus-en-fien",
+        "naam": "Titus & Fien"
       }
     ],
     "zalen": [],
     "voorstellingen": [
-      {
-        "id": "alex-ploeg",
-        "titel": "",
-        "artiesten": [
-          "alex-ploeg"
-        ]
-      },
       {
         "id": "andries-tunru-het-gaat-goed-met-andries-tunru-zijn-vorige-voorstelling-marmer-we",
         "titel": "Het gaat goed met Andries Tunru! Zijn vorige voorstelling Marmer werd genomineerd voor een Poelifinario (de prijs voor het beste cabaretprogramma van het seizoen); hij is niet van de TV af te slaan (van De Slimste Mens tot Beat the Champions tot S.",
@@ -786,261 +767,9 @@
         ]
       },
       {
-        "id": "bing-komt-naar-het-theater-bing-is-de-grote-hit-voor-jonge-kinderen-die-wereldwi",
-        "titel": "Bing is jarig",
-        "artiesten": [
-          "bing-komt-naar-het-theater-bing-is-de-grote-hit-voor-jonge-kinderen-die-wereldwi"
-        ]
-      },
-      {
-        "id": "bob-koomen",
-        "titel": "",
-        "artiesten": [
-          "bob-koomen"
-        ]
-      },
-      {
-        "id": "boban-braspenning",
-        "titel": "",
-        "artiesten": [
-          "boban-braspenning"
-        ]
-      },
-      {
-        "id": "boban-braspenning-boban-braspenning",
-        "titel": "Boban Braspenning",
-        "artiesten": [
-          "boban-braspenning"
-        ]
-      },
-      {
         "id": "comedy-talent-award-kwartfinale-1-comedyhuis-utrecht",
         "titel": "Comedy Talent Award – Kwartfinale 1",
         "artiesten": []
-      },
-      {
-        "id": "daan-van-der-hoeven",
-        "titel": "",
-        "artiesten": [
-          "daan-van-der-hoeven"
-        ]
-      },
-      {
-        "id": "david-van-rosmalen-david-van-rosmalen",
-        "titel": "David van Rosmalen",
-        "artiesten": [
-          "david-van-rosmalen"
-        ]
-      },
-      {
-        "id": "david-van-rosmalen-ruim-16-miljoen-minuten-vragen-david-werd-ruim-16-miljoen-min",
-        "titel": "Ruim 16 miljoen minuten vragen David werd ruim 16 miljoen minuten geleden geboren. Sindsdien heeft hij vragen en zoekt hij overal naar antwoorden. Hij studeert psychologie om antwoord te vinden op de vraag: “Wat is er mis met mij?” Daarnaast verdi.",
-        "artiesten": [
-          "david-van-rosmalen"
-        ]
-      },
-      {
-        "id": "derek-otte",
-        "titel": "",
-        "artiesten": [
-          "derek-otte"
-        ]
-      },
-      {
-        "id": "esther-van-der-voort-hilarisch-en-herkenbaar-cabaret-voor-ouders-op-een-pijnlijk",
-        "titel": "Hilarisch en herkenbaar cabaret voor ouders Op een pijnlijk humoristische manier ontdekte comédienne Esther van der Voort (tevens single mom en ex-ambtenaar) wat nou écht belangrijk is in het leven. Maar maakte Esther zelf altijd de juiste keuzes,.",
-        "artiesten": [
-          "esther-van-der-voort"
-        ]
-      },
-      {
-        "id": "fimme-bakker",
-        "titel": "",
-        "artiesten": [
-          "fimme-bakker"
-        ]
-      },
-      {
-        "id": "finalistentournee-cameretten-60-jaar-60-jaar-cameretten-wie-wordt-de-volgende-gr",
-        "titel": "60 jaar Cameretten: wie wordt de volgende grote naam? Cameretten ontdekt al 60 jaar de grootste cabarettalenten uit Nederland en Vlaanderen en begeleidt hen naar een bloeiende carrière op het podium. En dat begint met meters maken voor een publiek.",
-        "artiesten": [
-          "finalistentournee-cameretten-60-jaar"
-        ]
-      },
-      {
-        "id": "gavin-reijnders-showgirl-of-activist-gavin-reijnders-kiest-voor-het-feestje-in-z",
-        "titel": "Showgirl of activist — Gavin Reijnders kiest voor het feestje In zijn tweede cabaretprogramma Jazzebelle probeert Gavin Reijnders vooral positief te blijven. Hoewel dat moeilijker dan ooit blijkt, heeft de ‘Ik Ga Stuk!’-winnaar zijn zinnen gezet o.",
-        "artiesten": [
-          "gavin-reijnders"
-        ]
-      },
-      {
-        "id": "glodi-lugungu",
-        "titel": "",
-        "artiesten": [
-          "glodi-lugungu"
-        ]
-      },
-      {
-        "id": "glodi-lugungu-glodi-lugungu",
-        "titel": "Glodi Lugungu",
-        "artiesten": [
-          "glodi-lugungu"
-        ]
-      },
-      {
-        "id": "het-houten-huis-muziek-uit-de-diepte-ik-geloof-dat-ik-een-beetje-verdwaald-ben-i",
-        "titel": "Muziek uit de diepte Ik geloof dat ik een beetje verdwaald ben. In ons huis groeit een bos. De muren zijn al verdwenen tussen de bomen en onze meubels zakken steeds dieper de grond in. Mama kan niet meer dansen. Door haar bed steken takken. Ze kom.",
-        "artiesten": [
-          "het-houten-huis"
-        ]
-      },
-      {
-        "id": "huub-stapel",
-        "titel": "",
-        "artiesten": [
-          "huub-stapel"
-        ]
-      },
-      {
-        "id": "jandino-20-jaar-twintig-jaar-op-het-podium-twintig-jaar-lachen-ontroeren-onverge",
-        "titel": "Jandino",
-        "artiesten": [
-          "jandino-20-jaar-twintig-jaar-op-het-podium-twintig-jaar-lachen",
-          "ontroeren",
-          "onvergetelijke-momenten-en-dat-viert-jandino-groots"
-        ]
-      },
-      {
-        "id": "jay-francis-belangrijk-helaas-is-de-lift-in-de-foyer-momenteel-defect-de-achterz",
-        "titel": "Belangrijk: helaas is de lift in de foyer momenteel defect. De achterzaal en het balkon zijn daardoor alleen via de trap bereikbaar. Bezoekers ontvangen hierover 19 juni een mail. Jay Francis neemt je mee in zijn tunnelvisie Het thema van deze vo.",
-        "artiesten": [
-          "jay-francis"
-        ]
-      },
-      {
-        "id": "jay-francis-jay-francis",
-        "titel": "Jay Francis",
-        "artiesten": [
-          "jay-francis"
-        ]
-      },
-      {
-        "id": "klassieke-muziek-voor-de-allerjongsten-deze-sfeervolle-concerten-betoveren-de-jo-schouwburg-het-park",
-        "titel": "Klassieke muziek voor de allerjongsten Deze sfeervolle concerten betoveren de jongste kinderen met klassieke klanken! Je baby speelt met een rammelaar mee op de vrolijke vioolmuziek en mag tijdens het concert dichtbij de muzikanten kruipen of geni.",
-        "artiesten": []
-      },
-      {
-        "id": "luuk-weggemans",
-        "titel": "",
-        "artiesten": [
-          "luuk-weggemans"
-        ]
-      },
-      {
-        "id": "maar-wat-kan-kikker-eigenlijk-vanaf-september-2026-brengt-theater-terra-de-vroli",
-        "titel": "Kikker is Kikker",
-        "artiesten": [
-          "maar-wat-kan-kikker-eigenlijk-vanaf-september-2026-brengt-theater-terra-de-vroli"
-        ]
-      },
-      {
-        "id": "nienke-plas",
-        "titel": "",
-        "artiesten": [
-          "nienke-plas"
-        ]
-      },
-      {
-        "id": "over-hoe-je-als-kind-je-grens-aangeeft-wanneer-zelfs-de-allerliefste-panters-te",
-        "titel": "Prins Panter",
-        "artiesten": [
-          "over-hoe-je-als-kind-je-grens-aangeeft-wanneer-zelfs-de-allerliefste-panters-te"
-        ]
-      },
-      {
-        "id": "rayen-panday-en-friends-rayen-keert-terug-in-de-theaters-met-een-sprankelende-ni",
-        "titel": "Rayen keert terug in de theaters met een sprankelende nieuwe kerstvoorstelling! Kom samen in de donkerste dagen van het jaar en laat je verwarmen door een avond vol comedy, muziek en hoogstaande gezelligheid. Na het succes van zijn kerstshow All W.",
-        "artiesten": [
-          "rayen-panday-en-friends"
-        ]
-      },
-      {
-        "id": "rayen-panday-en-friends-rayen-panday-en-friends",
-        "titel": "Rayen Panday & Friends",
-        "artiesten": [
-          "rayen-panday-en-friends"
-        ]
-      },
-      {
-        "id": "remko-vrijdag-remko-vrijdag-gaat-opnieuw-alleen-het-toneel-op-dat-belooft-weer-e",
-        "titel": "Remko Vrijdag gaat opnieuw alleen het toneel op Dat belooft weer een onvoorspelbare avond vol absurde wendingen. Zijn eerste soloprogramma Vrijdag, Doemsdag werd unaniem lovend ontvangen. NRC gaf de voorstelling vijf ballen en de show werd genomin.",
-        "artiesten": [
-          "remko-vrijdag"
-        ]
-      },
-      {
-        "id": "rob-en-emiel",
-        "titel": "",
-        "artiesten": [
-          "rob-en-emiel"
-        ]
-      },
-      {
-        "id": "ronald-snijders",
-        "titel": "",
-        "artiesten": [
-          "ronald-snijders"
-        ]
-      },
-      {
-        "id": "ruud-smulders",
-        "titel": "",
-        "artiesten": [
-          "ruud-smulders"
-        ]
-      },
-      {
-        "id": "ruud-smulders-ruud-smulders",
-        "titel": "Ruud Smulders",
-        "artiesten": [
-          "ruud-smulders"
-        ]
-      },
-      {
-        "id": "selma-visscher-selma-visscher",
-        "titel": "Selma Visscher",
-        "artiesten": [
-          "selma-visscher"
-        ]
-      },
-      {
-        "id": "selma-visscher-tussen-jan-beuving-en-nathalie-baartman-op-het-cabaretspectrum-zi",
-        "titel": "Tussen Jan Beuving en Nathalie Baartman Op het cabaretspectrum zit ze volgens het NRC ergens tussen Jan Beuving (de taalgevoeligheid) en Nathalie Baartman (het ongrijpbare). Haar debuut werd lovend ontvangen, met vier ballen in zowel het NRC als o.",
-        "artiesten": [
-          "selma-visscher"
-        ]
-      },
-      {
-        "id": "tineke-schouten",
-        "titel": "",
-        "artiesten": [
-          "tineke-schouten"
-        ]
-      },
-      {
-        "id": "tineke-schouten-tineke-schouten",
-        "titel": "Tineke Schouten",
-        "artiesten": [
-          "tineke-schouten"
-        ]
-      },
-      {
-        "id": "van-der-laan-en-woe-een-absurd-spannende-theatershow-vol-twijfel-en-humor-dit-is",
-        "titel": "Een absurd spannende theatershow vol twijfel en humor Dit is de verplaatste voorstelling van 20 februari 2026. Van der Laan en Woe zijn weer terug in het theater! Dinsdagmiddag. Een absurd spannende theaterervaring over het nadeel van de twij.",
-        "artiesten": [
-          "van-der-laan-en-woe"
-        ]
       },
       {
         "id": "veldeke-theater-aajdjaorscabberet-eve-oonder-us",
@@ -1050,26 +779,73 @@
         ]
       },
       {
-        "id": "viggo-waas-eddie-b-wahr-kees-van-der-vooren-een-brief-een-koffer-en-nergens-veil",
-        "titel": "Een brief, een koffer en nergens veilig Twee mannen, Viggo en Eddie, krijgen een brief in de bus. Ze lezen hem. Er staat dat ze zich moeten melden bij de instanties. Ze moeten een koffer met benodigdheden meenemen naar ‘het bureau voor Veiligheid..",
+        "id": "derek-otte-landverrader",
+        "titel": "Landverrader",
         "artiesten": [
-          "viggo-waas",
-          "eddie-b-wahr",
-          "kees-van-der-vooren"
+          "derek-otte"
         ]
       },
       {
-        "id": "woordgrapf-vic-en-mic-komen-eraan-met-meer-dan-150-woordgrappen-en-een-onverbidd",
-        "titel": "Vic & Mic komen eraan! Met meer dan 150 woordgrappen en één onverbiddelijke shredder – de shredder in nood. Woordgrappen worden vaak beschouwd als de laagste vorm van humor, maar deze avond staan ze op een voetstuk. Tijdens de Nationale Avond van .",
+        "id": "finalistentournee-cameretten-60-jaar",
+        "titel": "",
         "artiesten": [
-          "woordgrapf"
+          "finalistentournee-cameretten-60-jaar"
         ]
       },
       {
-        "id": "zet-je-muts-op-pip-en-pelle-brengen-de-knotsgekke-wintershow-naar-hoorn-zet-je-m",
-        "titel": "Pip & Pelle – Wintershow",
+        "id": "klassiek-voor-kleintjes-peuters-kleutersconcert",
+        "titel": "Peuters/kleutersconcert",
         "artiesten": [
-          "zet-je-muts-op-pip-en-pelle-brengen-de-knotsgekke-wintershow-naar-hoorn-zet-je-m"
+          "klassiek-voor-kleintjes"
+        ]
+      },
+      {
+        "id": "nijntje-op-de-fiets-peuterkleuterfestival",
+        "titel": "Peuterkleuterfestival",
+        "artiesten": [
+          "nijntje-op-de-fiets"
+        ]
+      },
+      {
+        "id": "pip-en-pelle-wintershow",
+        "titel": "Wintershow",
+        "artiesten": [
+          "pip-en-pelle"
+        ]
+      },
+      {
+        "id": "pip-en-pelle-wintershow-de-winterkomedie-voor-de-hele-familie",
+        "titel": "Dé winterkomedie voor de hele familie!",
+        "artiesten": [
+          "pip-en-pelle-wintershow"
+        ]
+      },
+      {
+        "id": "titus-en-fien-de-revue",
+        "titel": "De Revue",
+        "artiesten": [
+          "titus-en-fien"
+        ]
+      },
+      {
+        "id": "wina-ricardo-nationaal-theaterweekend-2027",
+        "titel": "Nationaal Theaterweekend 2027",
+        "artiesten": [
+          "wina-ricardo"
+        ]
+      },
+      {
+        "id": "andries-tunru-andries-tunru",
+        "titel": "Andries Tunru",
+        "artiesten": [
+          "andries-tunru"
+        ]
+      },
+      {
+        "id": "remko-vrijdag-remko-vrijdag",
+        "titel": "Remko Vrijdag",
+        "artiesten": [
+          "remko-vrijdag"
         ]
       }
     ]
@@ -1386,10 +1162,10 @@
       "datum": "2026-11-30",
       "speeldata": 9932,
       "komend": 8142,
-      "artiesten": 1011,
+      "artiesten": 1008,
       "zalen": 768,
       "plaatsen": 518,
-      "voorstellingen": 1471
+      "voorstellingen": 1440
     }
   ]
 }

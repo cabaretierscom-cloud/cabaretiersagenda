@@ -275,7 +275,7 @@ h1, h2, h3 { text-wrap: balance; margin: 0; }
 .wall-head p { color: var(--ink-2); max-width: 34ch; margin: 0; }
 .strip-wrap { position: relative; }
 .strip {
-  display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+  display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
   scrollbar-width: none; padding-block: 12px 22px;
 }
 .strip::-webkit-scrollbar { display: none; }
@@ -404,6 +404,8 @@ h1, h2, h3 { text-wrap: balance; margin: 0; }
 .poster-foto .ftitel.xlong { font-size: 1.3rem; }
 .poster-foto .fartiest { display: block; font-weight: 700; font-size: 1.15rem; line-height: 1.2; margin-top: 6px; text-wrap: balance; }
 .poster-foto .where { display: block; font-size: .95rem; line-height: 1.35; margin: 8px 0 10px; }
+/* Hooguit drie regels "Volgende voorstelling", ook als een bron een hele alinea als titel geeft (november 2026). */
+.poster-foto.poster-zaal .where { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .poster-foto .where .wanneer { display: block; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; opacity: .8; }
 .poster-foto .tag { font-size: .85rem; padding: 2px 9px; }
 .poster-foto .tag { align-self: flex-start; margin-top: auto; }
