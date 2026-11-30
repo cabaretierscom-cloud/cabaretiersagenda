@@ -14,3 +14,7 @@ De CSS per optie staat in `varianten.cjs`.
 - **Mobiel**: affiche 104 x 130 px (nu 96 x 120), de naam in de kopletter zoals optie B, grotere theaternaam, speldje en plaats, Tickets-knop 50 px hoog.
 
 De CSS staat in `varianten-2.cjs`.
+
+## Derde ronde: iets kleiner (eind november 2026)
+
+Op verzoek van de eigenaar: B2 was te groot. Computer: affiche 112 x 140 px, naam 1,7 rem, titel 1,08 rem, theater 1,15 rem, knop 48 px; rij 152 px hoog (was 212), vijf rijen per scherm (was drie). Telefoon: affiche 88 x 110 px, naam 1,45 rem, knop 44 px, minder ruimte boven de knoppen; rij 197 px (was 244). CSS in `varianten-3-kleiner.cjs`.
