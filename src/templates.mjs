@@ -1228,7 +1228,7 @@ ${nu ? `<section class="wall" aria-labelledby="nu-title">
   ${strip("strip-nu", "Voorstellingen die nu in het theater staan", nu)}
 </section>` : ""}
 </div>
-<section class="wrap home-snel-blok" aria-labelledby="snel-title">
+<section class="wrap home-snel-blok kleine-kop" aria-labelledby="snel-title">
   <div class="wall-head"><h2 id="snel-title">Voorstellingen</h2></div>
   ${snelkoppelingen()}
 </section>
