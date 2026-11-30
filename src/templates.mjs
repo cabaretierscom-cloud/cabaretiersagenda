@@ -1175,7 +1175,7 @@ ${netBinnenBlok({ link: false, klein: true })}
         <input id="${id}" name="q" type="search" autocomplete="off" placeholder="${esc(voorbeeld)}" required>
         <button type="submit" aria-label="Zoeken">${ICON_ZOEK}</button>
       </form>
-      <a class="home-buurt" href="/in-de-buurt/?locatie=1" aria-label="In de buurt: zoek vanaf mijn locatie">${ICON.locatie}<span>In de buurt</span></a>
+      <a class="home-buurt" href="/in-de-buurt/?locatie=1" aria-label="In de buurt: zoek vanaf mijn locatie">${ICON.locatie}<span><b>In de buurt</b><small>gebruik mijn locatie</small></span></a>
     </div>`;
   }
   // Tegels zonder "In de buurt": die knop staat naast de zoekbalk (verzoek van de eigenaar, november 2026).
