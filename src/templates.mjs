@@ -1177,17 +1177,18 @@ ${netBinnenBlok({ link: false, klein: true })}
       </form>
     </div>`;
   }
-  // Tegels zonder "In de buurt": die knop staat naast de zoekbalk (verzoek van de eigenaar, november 2026).
+  // Tegels met "in de buurt" vooraan, met het vizier (verzoek van de eigenaar, november 2026).
   function snelkoppelingen() {
     const nOudejaars = up.filter((g) => heeftGenre(g, "oudejaarsconference")).length;
     const snel = [
+      ["In de buurt", "/in-de-buurt/?locatie=1", "met je locatie"],
       ["Vanavond", "/vanavond/", up.filter((g) => g.datum === vandaagDag).length],
       ["Dit weekend", "/dit-weekend/", weekendLijst(up).length],
       ["Oudejaars", genrePad("oudejaarsconference"), GENRES.oudejaarsconference ? nOudejaars : 0],
       ["Try-outs", "/agenda/try-outs/", tryoutLijst.length],
       ["Premières", "/agenda/premieres/", premiereLijst.length],
     ].filter(([, , n]) => n).map(([t, u, n]) => [t, u, typeof n === "number" ? plural(n, "voorstelling", "voorstellingen") : n]);
-    return `<nav class="month-nav home-snel" aria-label="Snel naar">${snel.map(([t, u, n]) => `<a href="${u}"><b>${t}</b><span>${n}</span></a>`).join("")}</nav>`;
+    return `<nav class="month-nav home-snel" aria-label="Snel naar">${snel.map(([t, u, n]) => `<a href="${u}"><b>${u.startsWith("/in-de-buurt/") ? ICON.locatie : ""}${t}</b><span>${n}</span></a>`).join("")}</nav>`;
   }
 
   function home() {
