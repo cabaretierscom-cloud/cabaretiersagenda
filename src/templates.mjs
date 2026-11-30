@@ -840,6 +840,18 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   const THEATER_BEREIK = (() => {
     try { const d = JSON.parse(readFileSync(new globalThis.URL("../data/theater-bereikbaarheid.json", import.meta.url), "utf8")); return Object.fromEntries(Object.entries(d).filter(([, v]) => !v.fout)); } catch { return {}; }
   })();
+  // Zalen per theater met het aantal stoelen, van de eigen website (data/theater-zalen.json, met de hand nagelopen).
+  const THEATER_ZALEN = (() => {
+    try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-zalen.json", import.meta.url), "utf8")); } catch { return {}; }
+  })();
+  // In het locatieblok onder het adres: de zalen met het aantal stoelen (optie C, verzoek van de eigenaar november 2026).
+  const stoelTal = (n) => n.toLocaleString("nl-NL");
+  const STOEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v5M5 11h14v4H5zM7 15v5M17 15v5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function zalenRijtje(t) {
+    const z = THEATER_ZALEN[t.id]?.zalen;
+    if (!z?.length) return "";
+    return `<h2 class="zalen-kop-c">Zalen</h2><ul class="bereik-rij zalen-rij">${z.map((x) => `<li>${STOEL}<span>${esc(x.naam)}</span><span class="bereik-m">${stoelTal(x.stoelen)} stoelen</span></li>`).join("")}</ul>`;
+  }
   const THEATER_BIOS = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-bios.json", import.meta.url), "utf8")); } catch { return {}; }
   })();
@@ -3270,6 +3282,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           <div class="zaal-adres">
             <h2 id="locatie-titel">Adres</h2>
             <p>${esc(t.naam)}<br>${esc(a.straat)}<br>${a.postcode ? `${esc(a.postcode)} ` : ""}${esc(a.plaats)}${t.land === "BE" ? ", België" : ""}</p>
+            ${zalenRijtje(t)}
           </div>
           ${bereikRijtje(t)}
         </section>`;

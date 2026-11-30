@@ -1914,3 +1914,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .zaal-locatie:has(.zaal-bereik) .zaal-adres p { line-height: 1.6; }
   .bereik-rij li { min-height: calc(1.6em); }
 }
+
+/* Zalen met het aantal stoelen in het locatieblok onder het adres (optie C, verzoek van de eigenaar november 2026). */
+.zalen-kop-c { margin-top: 18px !important; }
+.zalen-rij svg { fill: none; }
