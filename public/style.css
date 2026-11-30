@@ -1535,7 +1535,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .weergave:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; border-radius: 6px; }
 
 /* Smalle telefoons: de voorbeeldtekst in de zoekvelden past dan nog net. */
-@media (max-width: 374px) { .home-zoek input::placeholder, .field input[type=search]::placeholder { font-size: .8rem; } .home-zoek input { padding: 0 96px 0 42px; } .home-zoek .vg { left: 13px; } .home-zoek button { padding: 0 13px; } 
+@media (max-width: 374px) { .home-zoek input::placeholder, .field input[type=search]::placeholder { font-size: .8rem; } .home-zoek input { padding: 0 96px 0 42px; } .home-zoek .vg { left: 13px; } .home-zoek button { padding: 0 13px; } }
 /* ---------- /agenda/: kop in het gekleurde vlak van de homepage ----------
    Zelfde kleur per bezoek en bolletjesraster (.home-kop), met de titel, de zoekbalk, de filters als knopjes en de
    periodes erin; onderaan de stippellijn van de affiches, waarna de lijst begint (verzoek van de eigenaar, november 2026).

@@ -99,7 +99,7 @@ Cabaret- en comedyagenda voor Nederland en België. Statische site, gebouwd door
 
 ## Controleren
 
-`npm run check` en `npm run build` moeten zonder fouten draaien voor een commit.
+`npm run check` en `npm run build` moeten zonder fouten draaien voor een commit. `npm run check` telt ook de accolades in `public/style.css` (november 2026 maakte één ontbrekende } de opmaak van de hele site stuk).
 
 ## Vormgeving
 
