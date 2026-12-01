@@ -1,3 +1,4 @@
+import { appendFileSync } from "node:fs";
 // Zet ruwe brongegevens om naar ons formaat: datum en tijd in Nederlandse tijd,
 // artiest en titel gescheiden, genre herkend.
 
@@ -70,8 +71,11 @@ const REGELS = [
 ];
 export function herkenGenre(...teksten) {
   const t = teksten.flat().filter(Boolean).join(" | ").toLowerCase();
-  for (const [genre, re] of REGELS) if (re.test(t)) return genre;
-  return null;
+  let uit = null;
+  for (const [genre, re] of REGELS) if (re.test(t)) { uit = genre; break; }
+  // Alleen voor de genreverrijking: met GENRE_LOG=<bestand> komt elk label met het herkende genre in een logboek.
+  if (process.env.GENRE_LOG && t) appendFileSync(process.env.GENRE_LOG, JSON.stringify({ t: t.slice(0, 300), uit }) + "\n");
+  return uit;
 }
 
 const SOORTEN = [["try-out", /try[ -]?out/], ["première", /premi[eè]re/], ["dernière", /derni[eè]re/], ["reprise", /\breprise\b/], ["extra voorstelling", /extra voorstelling/]];

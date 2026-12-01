@@ -714,6 +714,18 @@ for (const c of correcties.genres || []) {
   }
 }
 
+// 2d-2b. Genreverrijking (data/genre-verrijking.json, december 2026, verzoek van de eigenaar): extra genres die een bron
+// met zoveel woorden noemt ("muzikaal cabaret", "satirisch"), voorgesteld door scripts/genre-verrijking.mjs en met het oog
+// nagelopen. Alleen erbij als ookGenres; het hoofdgenre blijft. Op id, en anders op artiest en titel (een id kan veranderen).
+const verrijking = existsSync(join(dataDir, "genre-verrijking.json")) ? read("genre-verrijking.json") : [];
+for (const r of verrijking) {
+  const aId = artiesten.find((a) => slug(a.naam) === slug(r.artiest))?.id;
+  const v = voorstellingen.find((x) => x.id === r.voorstelling) || voorstellingen.find((x) => aId && x.artiesten.includes(aId) && zelfdeTitel(x.titel, r.titel));
+  if (!v) continue;
+  const erbij = [...new Set([...(v.ookGenres || []), ...r.ookGenres])].filter((g) => g !== v.genre).sort();
+  if (JSON.stringify(erbij) !== JSON.stringify(v.ookGenres || [])) { v.ookGenres = erbij; genreGewijzigd++; }
+}
+
 // 2d-3. Elke oudejaarsconference is ook actueel cabaret (verzoek van de eigenaar, november 2026), ook in latere seizoenen.
 for (const v of voorstellingen) {
   const genres = [v.genre, ...(v.ookGenres || [])];

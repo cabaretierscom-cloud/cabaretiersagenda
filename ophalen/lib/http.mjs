@@ -1,3 +1,4 @@
+import { appendFileSync } from "node:fs";
 // Beleefd ophalen: herkenbare user-agent, robots.txt respecteren, één verzoek tegelijk
 // per site met een pauze ertussen, en cookies onthouden (sommige sites zetten eerst
 // een cookie en sturen je dan door).
@@ -147,7 +148,18 @@ export async function getText(url, opts) {
   const { text, url: eind } = await get(url, opts);
   const gevonden = vindRecensies(text);
   if (gevonden.length) for (const u of new Set([url, eind])) recensies.set(u, gevonden);
+  if (process.env.TEKST_LOG) logTekst(url, eind, text);
   return text;
+}
+
+// Alleen voor de genreverrijking (scripts/genre-verrijking.mjs): met TEKST_LOG=<bestand> bewaart elke opgehaalde
+// HTML-pagina de omschrijving en de leesbare tekst, zodat er geen extra bezoeken aan de sites nodig zijn.
+function logTekst(url, eind, html) {
+  if (!/<html|<body/i.test(String(html).slice(0, 5000))) return;
+  const meta = (naam) => String(html).match(new RegExp(`<meta[^>]+(?:name|property)=["']${naam}["'][^>]*content=["']([^"']*)`, "i"))?.[1] || "";
+  const tekst = String(html).replace(/<(script|style|noscript|svg|header|footer|nav|form)\b[\s\S]*?<\/\1>/gi, " ")
+    .replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim().slice(0, 6000);
+  appendFileSync(process.env.TEKST_LOG, JSON.stringify({ url, eind, beschrijving: meta("description") || meta("og:description"), tekst }) + "\n");
 }
 
 // Een formulier versturen zoals de eigen pagina van de site dat doet (bijv. een agenda-filter).
