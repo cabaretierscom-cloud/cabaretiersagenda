@@ -1,7 +1,7 @@
 {
   "bron": "plt",
   "naam": "PLT (Parkstad Limburg Theaters)",
-  "opgehaald": "2026-11-30",
+  "opgehaald": "2026-12-01",
   "theaters": [
     {
       "id": "theater-heerlen",
@@ -728,19 +728,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/een-vis-kan-niet-vallen-stichting-nyxland-2/16-02-2027-19-30"
-    },
-    {
-      "theater": "theater-kerkrade",
-      "artiesten": [
-        "Jandino"
-      ],
-      "titel": "De grote jubileumshow",
-      "genre": "cabaret",
-      "datum": "2026-11-30",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/jandino-de-grote-jubileumshow/30-11-2026-20-00"
     },
     {
       "theater": "theater-sittard",
@@ -3159,6 +3146,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/saman-aminis-integratieplan-2-alles-is-perspectief-nederlands-theater-festival-heerlen/23-01-2027-20-30"
+    },
+    {
+      "theater": "theater-kerkrade",
+      "artiesten": [
+        "Kor Hoebe"
+      ],
+      "titel": "Korrelatie",
+      "genre": "stand-up",
+      "datum": "2027-10-07",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.plt.nl/programma/kor-hoebe-korrelatie/07-10-2027-20-00"
+    },
+    {
+      "theater": "theater-kerkrade",
+      "artiesten": [
+        "Kor Hoebe"
+      ],
+      "titel": "Korrelatie",
+      "genre": "stand-up",
+      "datum": "2027-10-08",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.plt.nl/programma/kor-hoebe-korrelatie/08-10-2027-20-00"
     }
   ],
   "recensies": {

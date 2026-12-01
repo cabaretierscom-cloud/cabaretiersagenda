@@ -1633,6 +1633,14 @@
     "website": "http://ccmaasmechelen.be"
   },
   {
+    "id": "guldepoort-machelen",
+    "naam": "Guldepoort",
+    "plaats": "Machelen",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "den-hoogen-pad-maldegem",
     "naam": "Den Hoogen Pad",
     "plaats": "Maldegem",
@@ -3168,6 +3176,14 @@
     }
   },
   {
+    "id": "de-meervaart-amsterdam",
+    "naam": "De Meervaart",
+    "plaats": "Amsterdam",
+    "land": "NL",
+    "soort": "theater",
+    "website": "https://meervaart.nl"
+  },
+  {
     "id": "delamar",
     "naam": "DeLaMar Theater",
     "plaats": "Amsterdam",
@@ -3311,6 +3327,14 @@
       },
       "datum": "2020-02-23"
     }
+  },
+  {
+    "id": "theater-de-krakeling-amsterdam",
+    "naam": "Theater De Krakeling",
+    "plaats": "Amsterdam",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "theater-de-richel-amsterdam",
@@ -3820,6 +3844,14 @@
     ]
   },
   {
+    "id": "chasse-theater-breda",
+    "naam": "Chassé Theater",
+    "plaats": "Breda",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "de-avenue-breda",
     "naam": "De Avenue",
     "plaats": "Breda",
@@ -4063,6 +4095,22 @@
     "website": "https://www.amare.nl"
   },
   {
+    "id": "bijlmer-parktheater-den-haag",
+    "naam": "Bijlmer Parktheater",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
+    "id": "de-oosterpoort-den-haag",
+    "naam": "De Oosterpoort",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "diligentia-den-haag",
     "naam": "Diligentia",
     "plaats": "Den Haag",
@@ -4095,6 +4143,14 @@
     "website": "https://www.hnt.nl"
   },
   {
+    "id": "icoontheater-den-haag",
+    "naam": "ICOONtheater",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "koninklijke-schouwburg",
     "naam": "Koninklijke Schouwburg",
     "plaats": "Den Haag",
@@ -4119,6 +4175,30 @@
     }
   },
   {
+    "id": "lindenberg-den-haag",
+    "naam": "Lindenberg",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
+    "id": "maaspodium-den-haag",
+    "naam": "Maaspodium",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
+    "id": "musis-stadstheater-den-haag",
+    "naam": "Musis Stadstheater",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "pepijn-den-haag",
     "naam": "Pepijn",
     "plaats": "Den Haag",
@@ -4139,6 +4219,22 @@
   {
     "id": "plt-den-haag",
     "naam": "PLT",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
+    "id": "podium-hoge-woerd-den-haag",
+    "naam": "Podium Hoge Woerd",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
+    "id": "schouwburg-kunstmin-den-haag",
+    "naam": "Schouwburg Kunstmin",
     "plaats": "Den Haag",
     "land": "NL",
     "soort": "theater",
@@ -4175,6 +4271,30 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.theaterdakota.nl"
+  },
+  {
+    "id": "theater-de-nieuwe-kolk-den-haag",
+    "naam": "Theater De Nieuwe Kolk",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
+    "id": "theater-kikker-den-haag",
+    "naam": "Theater Kikker",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
+    "id": "theater-speelhuis-den-haag",
+    "naam": "Theater Speelhuis",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "theater-de-kampanje",
@@ -4896,6 +5016,14 @@
     "soort": "theater",
     "website": "https://philhaarlem.nl",
     "foto": null
+  },
+  {
+    "id": "schuur-haarlem",
+    "naam": "Schuur",
+    "plaats": "Haarlem",
+    "land": "NL",
+    "soort": "theater",
+    "website": "https://www.schuur.nl"
   },
   {
     "id": "stadsschouwburg-haarlem",
@@ -7702,6 +7830,14 @@
     "website": "https://zaantheater.nl"
   },
   {
+    "id": "zaantheater-zaandam",
+    "naam": "Zaantheater",
+    "plaats": "Zaandam",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "de-poorterij-zaltbommel",
     "naam": "De Poorterij",
     "plaats": "Zaltbommel",
@@ -7847,5 +7983,13 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.zwolsetheaters.nl"
+  },
+  {
+    "id": "zwolse-theaters-zwolle",
+    "naam": "Zwolse Theaters",
+    "plaats": "Zwolle",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
   }
 ]

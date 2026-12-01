@@ -3,7 +3,7 @@
   "naam": "Agenda van Bunker Theaterzaken",
   "soort": "speellijst",
   "leidend": true,
-  "opgehaald": "2026-11-30",
+  "opgehaald": "2026-12-01",
   "theaters": [],
   "speeldata": [
     {
@@ -1681,25 +1681,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Koninklijk Theater Carré",
-        "plaats": "Amsterdam",
-        "land": "NL",
-        "website": "https://carre.nl"
-      },
-      "artiesten": [
-        "Patrick Laureij"
-      ],
-      "titel": "Kintsugi",
-      "genre": "cabaret",
-      "datum": "2026-11-30",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://carre.nl/voorstelling/patrick-laureij-kintsugi"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Flint",
         "plaats": "Amersfoort",
         "land": "NL",
@@ -2966,7 +2947,7 @@
       "genre": "cabaret",
       "datum": "2027-03-05",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/kasper-van-der-laan"
     },
@@ -4512,25 +4493,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Stadsschouwburg Groningen",
-        "plaats": "Groningen",
-        "land": "NL",
-        "website": "https://www.spotgroningen.nl"
-      },
-      "artiesten": [
-        "David Linszen"
-      ],
-      "titel": "Striptease Van De Dood",
-      "genre": "cabaret",
-      "datum": "2026-11-30",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.spotgroningen.nl/programma/david-linszen-2/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Stadstheater Zoetermeer",
         "plaats": "Zoetermeer",
         "land": "NL",
@@ -5439,25 +5401,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.dekleinekomedie.nl/agenda/wim-helsen-zvks"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Theater aan de Slinger",
-        "plaats": "Houten",
-        "land": "NL",
-        "website": "https://www.aandeslinger.nl"
-      },
-      "artiesten": [
-        "Micha Wertheim"
-      ],
-      "titel": "Micha Wertheim Voor Iedereen",
-      "genre": "cabaret",
-      "datum": "2026-11-30",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.aandeslinger.nl/programma/micha-wertheim-voor-iedereen"
     },
     {
       "theater": {
@@ -12317,6 +12260,23 @@
         "sterren": 5,
         "citaat": "Kasper van der Laan is een natuurtalent.",
         "over": "Kasper van der Laan"
+      }
+    ],
+    "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/lemming-merijn-scholten": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 5,
+        "citaat": "De virtuoze komiek Merijn Scholten speelt in Lemming op de toppen van zijn kunnen."
+      },
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Een flitsende voorstelling, vol leuk en expressief acteerwerk."
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Cabaret met inhoud, dat scherp reflecteert op de wereld van nu, en weet daarbij steeds de juiste vorm te vinden; het woord, beeld of personage waarin veel besloten ligt."
       }
     ],
     "https://theaterdestoep.nl/voorstelling/merijn-scholten-2627": [

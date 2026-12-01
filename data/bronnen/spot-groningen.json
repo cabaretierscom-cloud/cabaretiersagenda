@@ -1,7 +1,7 @@
 {
   "bron": "spot-groningen",
   "naam": "SPOT Groningen",
-  "opgehaald": "2026-11-30",
+  "opgehaald": "2026-12-01",
   "theaters": [
     {
       "id": "de-oosterpoort",
@@ -54,19 +54,6 @@
   ],
   "speeldata": [
     {
-      "theater": "stadsschouwburg-groningen",
-      "artiesten": [
-        "David Linszen"
-      ],
-      "titel": "Striptease Van De Dood",
-      "genre": "stand-up",
-      "datum": "2026-11-30",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": "reprise",
-      "bron": "https://www.spotgroningen.nl/programma/david-linszen-2/"
-    },
-    {
       "theater": "de-oosterpoort",
       "artiesten": [
         "Jimmy Carr - Laughs funny"
@@ -88,7 +75,7 @@
       "genre": "cabaret",
       "datum": "2026-12-02",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.spotgroningen.nl/programma/luuk-weggemans/"
     },
