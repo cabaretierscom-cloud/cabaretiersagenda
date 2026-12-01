@@ -1602,12 +1602,12 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   .gig .artist { font-size: 1.55rem; }
 }
 @media (max-width: 760px) {
-  .gig { grid-template-columns: 100px minmax(0, 1fr); gap: 6px 12px; padding-block: 14px; }
+  .gig { grid-template-columns: 124px minmax(0, 1fr); gap: 6px 12px; padding-block: 14px; }
   .gig.zonder-beeld { grid-template-columns: 76px minmax(0, 1fr); }
   .gig .date b { font-size: 2.3rem; }
   .gig .date small { font-size: .85rem; max-width: none; }
   .gig .date .gig-beeld { margin-top: 8px; }
-  .gig .gig-foto { width: 88px; height: 110px; }
+  .gig .gig-foto { width: 112px; height: 140px; }
   .gig .artist { font-size: 1.45rem; }
   .gig .show { font-size: .98rem; margin-top: 4px; }
   .gig .venue > a { font-size: 1.02rem; }
