@@ -1667,6 +1667,29 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   /* Telefoon: de periodes in één rij om opzij te vegen, tot de rand van het scherm. */
   .periode { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter, 16px)); padding-inline: var(--gutter, 16px); }
   .periode::-webkit-scrollbar { display: none; }
+  /* Telefoon: datum, genre en afstand naast elkaar, in die volgorde (verzoek van de eigenaar, december 2026);
+     zoeken en Uitverkocht verbergen op een eigen regel. Het aantal bij "Alle genres" valt weg, lange tekst krijgt … */
+  .agenda-kop .filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 6px; }
+  .agenda-kop .filters .search, .agenda-kop .filters .toggle-veld { grid-column: 1 / -1; }
+  .agenda-kop .filters .search { order: 0; }
+  .agenda-kop .filters .datum-veld { order: 1; }
+  .agenda-kop .filters .field:has(#f-genre) { order: 2; }
+  .agenda-kop .filters .afstand-veld { order: 3; }
+  .agenda-kop .filters .toggle-veld { order: 4; justify-self: start; }
+  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) { min-width: 0; }
+  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) .keuze { width: 100%; }
+  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary { padding: 0 24px 0 10px; gap: 5px; font-size: .9rem; min-width: 0; }
+  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary::after { right: 9px; }
+  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary svg { width: 16px; height: 16px; }
+  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary > span:not(.keuze-n) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .agenda-kop .filters #f-genre summary .keuze-n { display: none; }
+  .agenda-kop .filters .keuze-datum.gekozen summary { padding-right: 30px; }
+  .agenda-kop .filters .keuze-datum.gekozen summary svg:first-child { display: none; }
+  /* Korte namen zolang er niets gekozen is: "Datum" en "Genre" in plaats van "Alle datums" en "Alle genres". */
+  .agenda-kop .filters :is(#f-genre, .keuze-datum):not(.gekozen) .keuze-tekst { font-size: 0; }
+  .agenda-kop .filters :is(#f-genre, .keuze-datum):not(.gekozen) .keuze-tekst::before { font-size: .9rem; }
+  .agenda-kop .filters #f-genre:not(.gekozen) .keuze-tekst::before { content: "Genre"; }
+  .agenda-kop .filters .keuze-datum:not(.gekozen) .keuze-tekst::before { content: "Datum"; }
 }
 /* De keuzelijsten zijn hier smalle knopjes: het uitklapvak krijgt zijn eigen breedte. */
 .agenda-kop .filters .keuze-lijst { width: max-content; min-width: max(100%, 260px); max-width: calc(100vw - 32px); }
