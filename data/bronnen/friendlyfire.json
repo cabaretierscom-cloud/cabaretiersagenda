@@ -530,6 +530,24 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Amphion Theater",
+        "plaats": "Doetinchem",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Bettina Holwerda"
+      ],
+      "titel": "Laat Maar",
+      "genre": "cabaret",
+      "datum": "2027-03-27",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.amphion.nl/theater/bettina-holwerda-laat-maar"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "Theater De Meenthe",
         "plaats": "Steenwijk",
         "land": "NL"

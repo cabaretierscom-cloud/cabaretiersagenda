@@ -26,6 +26,24 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Arenberg",
+        "plaats": "Antwerpen",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Jawad Es Soufi"
+      ],
+      "titel": "Tnawies",
+      "genre": "cabaret",
+      "datum": "2027-01-06",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.arenberg.be/nl/programma/jawad-es-soufi/a0NP500000Z8msvMAB"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "De Kleine Komedie",
         "plaats": "Amsterdam",
         "land": "NL"

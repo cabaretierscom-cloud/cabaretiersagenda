@@ -368,7 +368,7 @@
       "genre": "cabaret",
       "datum": "2027-06-27",
       "tijd": "14:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/richard-groenendijk-55919/"
     },
@@ -1582,19 +1582,6 @@
       "bron": "https://luxortheater.nl/agenda/huisgenoten-58142/"
     },
     {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "De Verleiders"
-      ],
-      "titel": "Zoek Dekking! – over pensioenen en verzekeringen",
-      "genre": "komedie",
-      "datum": "2027-03-31",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/de-verleiders-58032/"
-    },
-    {
       "theater": "oude-luxor",
       "artiesten": [
         "De Grote Oudejaars Kwis 2026"
@@ -2152,6 +2139,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/paw-patrol-61527/"
+    },
+    {
+      "theater": "nieuwe-luxor",
+      "artiesten": [
+        "De Verleiders"
+      ],
+      "titel": "Zoek Dekking! – over pensioenen en verzekeringen",
+      "genre": "komedie",
+      "datum": "2027-03-31",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/de-verleiders-58032/"
     }
   ],
   "recensies": {}

@@ -219,6 +219,24 @@
     "genre": "cabaret"
   },
   {
+    "id": "alex-ploeg-rayen-panday-dubbel",
+    "titel": "Dubbel",
+    "artiesten": [
+      "alex-ploeg",
+      "rayen-panday"
+    ],
+    "genre": "stand-up"
+  },
+  {
+    "id": "alex-ploeg-teun-de-vries-dubbel",
+    "titel": "Dubbel",
+    "artiesten": [
+      "alex-ploeg",
+      "teun-de-vries"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "alex-ploeg-tim-fransen-dubbel",
     "titel": "Dubbel",
     "artiesten": [
@@ -903,6 +921,14 @@
     ]
   },
   {
+    "id": "aziz-ansari-hypothetical-tour",
+    "titel": "Hypothetical Tour",
+    "artiesten": [
+      "aziz-ansari"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "baas-en-adriani-de-leukste-cabaretvoorstelling-2027",
     "titel": "De leukste cabaretvoorstelling 2027",
     "artiesten": [
@@ -923,14 +949,6 @@
     "titel": "Neverlike",
     "artiesten": [
       "balballoona"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "banger-dan-ik-hntjong-regie-dimphna-van-kempen",
-    "titel": "HNTjong | regie Dimphna van Kempen",
-    "artiesten": [
-      "banger-dan-ik"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -1432,7 +1450,10 @@
     "artiesten": [
       "borrelnootjez"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "ookGenres": [
+      "stand-up"
+    ]
   },
   {
     "id": "boys-won-t-be-boys-oudejaars-met-rikkert",
@@ -1757,6 +1778,14 @@
       "cafe-komedie"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "cafe-peuter-lejo-hands-up",
+    "titel": "Lejo - Hands up!",
+    "artiesten": [
+      "cafe-peuter"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "cameretten-cameretten",
@@ -2262,6 +2291,13 @@
     "theater": "amai-comedy-club-gent"
   },
   {
+    "id": "comedy-performance-reeks-amai-comedy-club-gent",
+    "titel": "Comedy-performance reeks",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "amai-comedy-club-gent"
+  },
+  {
     "id": "comedy-showcase-amai-comedy-club-gent",
     "titel": "Comedy Showcase",
     "artiesten": [],
@@ -2290,23 +2326,22 @@
     "theater": "comedyhuis-utrecht"
   },
   {
+    "id": "comedy-vibe-met-howard-komproe-jorgen-raymann-steven-brunswijk-srefidensi-vibe",
+    "titel": "Srefidensi vibe",
+    "artiesten": [
+      "comedy-vibe-met-howard-komproe",
+      "jorgen-raymann",
+      "steven-brunswijk"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "comedy-vibe-srefidensi-dey",
     "titel": "Srefidensi dey",
     "artiesten": [
       "comedy-vibe"
     ],
     "genre": "cabaret"
-  },
-  {
-    "id": "comedy-vibe-srefidensi-vibe",
-    "titel": "Srefidensi vibe",
-    "artiesten": [
-      "comedy-vibe"
-    ],
-    "genre": "cabaret",
-    "ookGenres": [
-      "stand-up"
-    ]
   },
   {
     "id": "comedyavond-met-marco-lopes-piet-als-mc-piet-en-zijn-matties",
@@ -2854,17 +2889,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "de-geopolitieke-eindejaarsshow-haagsch-college",
-    "titel": "Haagsch College",
-    "artiesten": [
-      "de-geopolitieke-eindejaarsshow"
-    ],
-    "genre": "oudejaarsconference",
-    "ookGenres": [
-      "actueel"
-    ]
-  },
-  {
     "id": "de-gestampte-meisjes-strot",
     "titel": "Strot",
     "artiesten": [
@@ -2960,14 +2984,6 @@
     "artiesten": [],
     "genre": "kindervoorstellingen",
     "theater": "stadsgehoorzaal-vlaardingen"
-  },
-  {
-    "id": "de-kleine-ijsbeer-peuterpret",
-    "titel": "Peuterpret",
-    "artiesten": [
-      "de-kleine-ijsbeer"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "de-kleine-zeemeermin-de-musical-cpunt",
@@ -3396,14 +3412,6 @@
     "artiesten": [],
     "genre": "kleinkunst",
     "theater": "theater-bellevue"
-  },
-  {
-    "id": "derek-mitchell-double-dutch-3",
-    "titel": "Double Dutch 3",
-    "artiesten": [
-      "derek-mitchell"
-    ],
-    "genre": "cabaret"
   },
   {
     "id": "derek-mitchell-double-dutch-two",
@@ -4268,14 +4276,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "familie-voor-beginners-mylou-frencken-en-gitarist",
-    "titel": "Mylou Frencken & gitarist",
-    "artiesten": [
-      "familie-voor-beginners"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "familiecarrousel-4-6-stadsschouwburg-nijmegen",
     "titel": "Familiecarrousel | 4+ / 6+ /",
     "artiesten": [],
@@ -4722,14 +4722,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "gilian-de-vries-wat-wil-ik",
-    "titel": "Wat wil ik",
-    "artiesten": [
-      "gilian-de-vries"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "gillion-slory-kijk-pap-een-oempaloempa",
     "titel": "‘Kijk pap, een oempaloempa’",
     "artiesten": [
@@ -5040,14 +5032,6 @@
     "artiesten": [],
     "genre": "cabaret",
     "theater": "theater-aan-de-parade"
-  },
-  {
-    "id": "harimau-peuterpret",
-    "titel": "Peuterpret",
-    "artiesten": [
-      "harimau"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "harry-potter-dag-cpunt",
@@ -6438,14 +6422,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "jul-en-julia-chaos-in-het-pretpark-kinderpretpark-julianatoren",
-    "titel": "Kinderpretpark Julianatoren",
-    "artiesten": [
-      "jul-en-julia-chaos-in-het-pretpark"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "jules-keeris-knegsel-zuid",
     "titel": "Knegsel-Zuid",
     "artiesten": [
@@ -7341,14 +7317,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "lejo-kerstshow-peuterpret",
-    "titel": "Peuterpret",
-    "artiesten": [
-      "lejo-kerstshow"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "leo-en-marius-blokhuis-father-en-son",
     "titel": "Father & Son",
     "artiesten": [
@@ -7882,14 +7850,6 @@
         "bron": "https://www.wilminktheater.nl/nl/agenda/ik-mag-niet-klagen-57jm"
       }
     ]
-  },
-  {
-    "id": "marco-lopes-piet-en-matties",
-    "titel": "Piet & matties",
-    "artiesten": [
-      "marco-lopes"
-    ],
-    "genre": "cabaret"
   },
   {
     "id": "margreet-dolman-brengt-warmte-en-dominee-gremdaat-wijst-de-weg-paul-haenen-en-da",
@@ -9106,14 +9066,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "onderdeel-van-het-prentenboekjesfestival-orpheus",
-    "titel": "Onderdeel van het Prentenboekjesfestival",
-    "artiesten": [
-      "de-gruffalo"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "oneliner-extravaganza-oudejaars-editie-2026-in-oneliners-comedyhuis-utrecht",
     "titel": "Oneliner Extravaganza, oudejaars editie: 2026 In Oneliners",
     "artiesten": [],
@@ -10036,6 +9988,14 @@
     "theater": "maaspoort"
   },
   {
+    "id": "pretty-poison-cabaret-motel-bed-a-pillow-princess-fantasy",
+    "titel": "Motel Bed - A Pillow Princess Fantasy",
+    "artiesten": [
+      "pretty-poison-cabaret"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "preuteleute-v",
     "titel": "V",
     "artiesten": [
@@ -10202,7 +10162,27 @@
     "artiesten": [
       "remko-vrijdag"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Een mooie metareflectie op de rol van theater in het hedendaagse politieke en maatschappelijke klimaat",
+        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/remko-vrijdag-marko-maandag/"
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Vrijdag heeft het intellectueel fantastisch in elkaar getimmerd",
+        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/remko-vrijdag-marko-maandag/"
+      },
+      {
+        "medium": "Perool",
+        "sterren": null,
+        "citaat": "Vrijdag heeft het intellectueel fantastisch in elkaar getimmerd.",
+        "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/remko-vrijdag"
+      }
+    ]
   },
   {
     "id": "remy-evers-graag-gedaan",
@@ -10283,14 +10263,6 @@
     "titel": "4Hoog & Het Scheldeoffensief",
     "artiesten": [
       "reuskleuter"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "rhythm-en-flow-ish",
-    "titel": "Ish",
-    "artiesten": [
-      "rhythm-en-flow"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -10960,14 +10932,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "schater-cabaretfestival-schater-cabaretfestival",
-    "titel": "SCHATER Cabaretfestival",
-    "artiesten": [
-      "schater-cabaretfestival"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "seda-yuz-seda-yuz",
     "titel": "Seda Yüz",
     "artiesten": [
@@ -11575,14 +11539,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "stel-the-show-goes-on",
-    "titel": "The Show Goes On",
-    "artiesten": [
-      "stel"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "steven-brunswijk-navigatie-is-stuk",
     "titel": "Navigatie is stuk",
     "artiesten": [
@@ -11804,17 +11760,6 @@
       "taal-op-zijn-kop"
     ],
     "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "tafkal-most-wanted",
-    "titel": "Most Wanted",
-    "artiesten": [
-      "tafkal"
-    ],
-    "genre": "cabaret",
-    "ookGenres": [
-      "improvisatie"
-    ]
   },
   {
     "id": "tafkal-serieus-grappig",
@@ -12913,14 +12858,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "van-mij-peuterpret",
-    "titel": "Peuterpret",
-    "artiesten": [
-      "van-mij"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "van-vleuten-en-van-muiswinkel-alles-onder-controle",
     "titel": "Alles Onder Controle",
     "artiesten": [
@@ -12964,14 +12901,6 @@
     "artiesten": [],
     "genre": "cabaret",
     "theater": "theater-lampegiet"
-  },
-  {
-    "id": "veldeke-theater-aajdjaorscabberet-eve-oonder-us",
-    "titel": "Aajdjaorscabberèt: Eve oonder us",
-    "artiesten": [
-      "veldeke-theater"
-    ],
-    "genre": "cabaret"
   },
   {
     "id": "veldhuis-en-kemper-nieuw-programma",
@@ -13130,14 +13059,6 @@
       "cabaret",
       "stand-up"
     ]
-  },
-  {
-    "id": "vuile-huichelaar-ik-zit-hier-heel-alleen-kerstfeest-te-vieren-2",
-    "titel": "Ik zit hier heel alleen kerstfeest te vieren 2",
-    "artiesten": [
-      "vuile-huichelaar"
-    ],
-    "genre": "cabaret"
   },
   {
     "id": "waar-je-uitkomt-als-je-weggaat-the100hands",
@@ -13652,6 +13573,7 @@
       }
     ],
     "ookGenres": [
+      "kleinkunst",
       "muzikaal"
     ]
   },

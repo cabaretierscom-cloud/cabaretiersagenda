@@ -15,6 +15,45 @@
   "speeldata": [
     {
       "theater": "comedytrain",
+      "artiesten": [
+        "Alex Ploeg",
+        "Rayen Panday"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2027-01-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-rayen-panday-2027-01-25/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Echt Gebeurd",
+      "genre": "stand-up",
+      "datum": "2026-12-20",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/echt-gebeurd-2026-12-20/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Alex Ploeg",
+        "Teun de Vries"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2027-01-06",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-teun-de-vries-2027-01-06/"
+    },
+    {
+      "theater": "comedytrain",
       "artiesten": [],
       "titel": "Spoor Bijster",
       "genre": "stand-up",
