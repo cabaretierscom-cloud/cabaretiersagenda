@@ -1191,6 +1191,8 @@ ${netBinnenBlok({ link: false, klein: true })}
       ["Oudejaars", genrePad("oudejaarsconference"), GENRES.oudejaarsconference ? nOudejaars : 0],
       ["Try-outs", "/agenda/try-outs/", tryoutLijst.length],
       ["Premières", "/agenda/premieres/", premiereLijst.length],
+      // De maanden van de maandenbalk erachter (verzoek van de eigenaar, december 2026; tot dan een eigen blok).
+      ...balkMaanden.map((m) => [`${kortMaand(m)} ${m.slice(0, 4)}`, `/agenda/${maandId(m)}/`, perMaand(m).length]),
     ].filter(([, , n]) => n).map(([t, u, n]) => [t, u, typeof n === "number" ? plural(n, "voorstelling", "voorstellingen") : n]);
     return `<nav class="month-nav home-snel" aria-label="Snel naar">${snel.map(([t, u, n]) => `<a href="${u}"><b>${u.startsWith("/in-de-buurt/") ? ICON.locatie : ""}${t}</b><span>${n}</span></a>`).join("")}</nav>`;
   }
@@ -1278,10 +1280,6 @@ ${festivalsMetData.length ? `
   ${strip("strip-festivals", "Cabaretfestivals, de eerstvolgende voorop", kaartenRij(festivalsMetData, ({ f }) => festivalKleur(f), festivalKaart))}
 </section>` : ""}
 ${netBinnenBlok()}
-<section class="block wrap kies-blok kleine-kop" aria-labelledby="maand-title">
-  <div class="wall-head"><h2 id="maand-title">Voorstellingen per maand</h2></div>
-  ${maandNav(null)}
-</section>
 
 ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` : ""}
 
