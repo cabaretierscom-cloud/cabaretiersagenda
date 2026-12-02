@@ -1,0 +1,30 @@
+{
+  "bron": "aanmeldingen",
+  "naam": "Aanmeldingen per mail (import)",
+  "soort": "speellijst",
+  "opgehaald": "2026-12-02",
+  "theaters": [],
+  "speeldata": [
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Comedy Club Uitgeest",
+        "plaats": "Uitgeest",
+        "land": "NL",
+        "website": null,
+        "soort": "comedyclub"
+      },
+      "artiesten": [
+        "Kees Meerman"
+      ],
+      "titel": "De Kracht van Zacht",
+      "genre": "cabaret",
+      "datum": "2027-02-13",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ticketkantoor.nl/shop/ComedyClubUitgeest"
+    }
+  ],
+  "recensies": {}
+}
