@@ -31,6 +31,12 @@
         pagina_type: (location.pathname.split("/")[1] || "home").replace(/^theaters-in-.*/, "plaatsen"), link_domain: domein,
       });
     }, true);
+    // Klikmeting van de advertentiekaart van bol (bolBlok()): welk product, vanaf welke pagina.
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest?.("a.bol-knop");
+      if (!a || !window.gtag) return;
+      window.gtag("event", "bol_klik", { product: a.dataset.bol, pagina: location.pathname });
+    }, true);
   }
 
   // Na "Liever niet" de cookies van Analytics weghalen (voor wie eerder akkoord gaf).

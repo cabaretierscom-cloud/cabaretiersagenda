@@ -835,6 +835,25 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   const ARTIEST_LINKS = (() => {
     try { const d = JSON.parse(readFileSync(new globalThis.URL("../data/artiest-links.json", import.meta.url), "utf8")); return Object.fromEntries(Object.entries(d).filter(([, v]) => !v.fout)); } catch { return {}; }
   })();
+  // Affiliate van bol (data/bol.json, partnernummer BOL_PARTNER): een eigen advertentiekaart (optie B, verzoek van de
+  // eigenaar december 2026) op de artiestpagina en de voorstellingspagina, een gewone partnerlink met rel="sponsored",
+  // geen script van bol (dus geen extra cookies). Label "AD".
+  const BOL = (() => {
+    try { return JSON.parse(readFileSync(new globalThis.URL("../data/bol.json", import.meta.url), "utf8")); } catch { return []; }
+  })();
+  const BOL_PARTNER = "1336381";
+  function bolBlok({ artiest, voorstelling }) {
+    const items = BOL.filter((b) => (voorstelling ? b.voorstelling === voorstelling : b.artiest === artiest));
+    return items.map((b) => {
+      const url = `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_PARTNER}&f=TXL&url=${encodeURIComponent(`https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
+      const wie = b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "";
+      const wat = b.soort === "boek" ? "Het boek" : b.soort === "dvd" ? "De dvd" : "";
+      return `<aside class="bol-kaart" aria-label="Advertentie"><p class="bol-ad" aria-hidden="true">AD</p>
+        <img src="${esc(b.afbeelding)}" alt="${esc(`Omslag van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="130" height="201" loading="lazy">
+        <div><h2 class="bol-titel">${esc(b.titel)}</h2>${wat && wie ? `<p class="bol-wie">${wat} van ${esc(wie)}</p>` : ""}${b.ondertitel ? `<p class="bol-zin">${esc(b.ondertitel)}</p>` : ""}
+        <a class="bol-knop" href="${esc(url)}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}">${b.soort === "boek" ? "Koop het boek" : "Bekijk bij bol"}<span>bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a></div></aside>`;
+    }).join("");
+  }
   // Bereikbaarheid per zaal (data/theater-buurt.json, scripts/theaterbuurt.mjs, uit OpenStreetMap): station, halte,
   // parkeren, rolstoel en capaciteit voor de tekst en de veelgestelde vragen (verzoek van de eigenaar, november 2026).
   const THEATER_BUURT = (() => {
@@ -2398,6 +2417,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${a.foto ? kopFoto(a) : ""}
       </div></div>
       <div class="wrap detail-body zaal-lijst">
+        ${bolBlok({ artiest: a.id })}
         ${list.length ? `<h2 class="sub-head speellijst-kop">Speellijst ${jaren}</h2>` : ""}
         ${list.length > 12 ? filters(list, { maand: true, waar: true, icoon: true, voorbeeld: "Zoek op plaats of theater", afstand: new Set(list.map((g) => T.get(g.theater).plaats)).size > 1 }) : ""}
         <div id="gigs">${monthGroups(list, { showArtist: false, geenBeeld: true })}</div>
@@ -2496,6 +2516,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       <div class="wrap detail-body zaal-lijst">
         ${promotekstHtml(v)}
         ${recensiesHtml(v, list)}
+        ${bolBlok({ voorstelling: vid })}
         <div id="gigs">${monthGroups(list, { showArtist: false, geenBeeld: true })}</div>
         ${voorstellingTekst(vid, list)}
         ${v.foto ? fotoCredit(v.foto) : ""}
@@ -3349,6 +3370,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <p>Cabaretiers.com is een agenda: je hoeft geen account te maken en we vragen je geen gegevens. Wat we wel doen, staat hieronder.</p>
         <h2 id="analytics">Bezoekersstatistieken (Google Analytics)</h2>
         <p>Alleen als je in de cookiemelding op <em>Akkoord</em> klikt, meten we met Google Analytics hoe de site wordt gebruikt: welke pagina's je bekijkt, via welke site of zoekterm je binnenkomt, het soort apparaat en browser, en ongeveer in welk land of welke plaats je bent. We tellen ook op welke knop <em>Tickets</em> of <em>Meer info</em> je klikt (bij welk theater, welke artiest en welke voorstelling), zodat we theaters en artiesten kunnen laten zien hoeveel bezoekers we naar hun kaartverkoop sturen. Google Analytics zet daarvoor cookies (<code>_ga</code>). Klik je op <em>Liever niet</em>, dan laden we Google Analytics niet en worden er geen cookies gezet.</p>
+        <h2 id="bol">Advertenties van bol</h2>
+        <p>Op sommige artiest- en voorstellingspagina's staat een kaartje met <em>AD</em> voor een boek of ander product bij bol. Dat is een gewone link: we laden niets van bol op onze pagina's en zetten er geen cookies voor. Klik je erop, dan ga je naar bol.com; bol ziet dan dat je via Cabaretiers.com komt, en koop je iets, dan krijgen wij een kleine vergoeding. Wat bol op zijn eigen site doet, staat in de privacyverklaring van bol. Heb je op <em>Akkoord</em> geklikt, dan tellen we met Google Analytics ook hoe vaak er op zo'n kaartje wordt geklikt.</p>
         <p>Google bewaart de gegevens maximaal 14 maanden. Google kan gegevens verwerken in de Verenigde Staten, onder het EU-VS-gegevensprivacykader.</p>
         <p><button type="button" class="knop-secundair" data-cookies-wijzig hidden>Cookiekeuze wijzigen</button></p>
         <h2 id="opslag">Wat er in je browser blijft staan</h2>
