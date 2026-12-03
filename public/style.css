@@ -257,6 +257,14 @@ h1, h2, h3 { text-wrap: balance; margin: 0; }
   .zoek-open .kop-locatie svg { width: 22px; height: 22px; }
   .zoek-open .site-header { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--paper); }
 }
+/* Heel smalle telefoons (320 px): het woordmerk iets kleiner, anders duwt het de menuknop buiten beeld. */
+@media (max-width: 359px) {
+  .brand { gap: 8px; }
+  .wordmark { font-size: 1.6rem; }
+  .ondertitel { font-size: .54rem; letter-spacing: .2em; }
+}
+/* Een dicht uitklapvak (genre, afstand) telt niet mee voor de breedte van de pagina. */
+details.keuze:not([open]) .keuze-lijst { display: none; }
 @media (prefers-reduced-motion: reduce) { .menu-icoon span, .js .nav, .menu-achtergrond { transition: none !important; } }
 
 .btn {
@@ -2120,3 +2128,17 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .bol-wand .bol-knop > span:not(.visually-hidden) { padding-left: 8px; }
 }
 @container (max-width: 323px) { .bol-wand .bol-knop > span:not(.visually-hidden) { display: none; } }
+/* Heel smalle telefoons (tot 359 px, zoals een iPhone SE van de eerste generatie): niets mag breder worden dan het scherm. */
+@media (max-width: 359px) {
+  .wall-head, .home-kop > .wall .wall-head { flex-wrap: wrap; }
+  .wall-head p { white-space: normal; }
+  .gig { grid-template-columns: 96px minmax(0, 1fr); gap: 6px 10px; }
+  .gig .gig-foto { width: 88px; height: 110px; }
+  .gig .artist { font-size: 1.3rem; overflow-wrap: anywhere; }
+  .gig .show :is(.label-genre, .label-soort) { max-width: 100%; letter-spacing: .02em; overflow-wrap: anywhere; }
+  .gig .knoppen .btn.tickets { min-width: 0; }
+  .az-sorteer button { padding: 0 7px; font-size: .8rem; }
+}
+/* Lange plaatsnamen (Roelofarendsveen) en genretitels (Oudejaarsconference) op smalle telefoons. */
+.plaats-letter .pn { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 379px) { .agenda-kop .block-head h1 { font-size: 2.1rem; } }
