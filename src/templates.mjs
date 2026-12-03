@@ -837,7 +837,8 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   })();
   // Affiliate van bol (data/bol.json, partnernummer BOL_PARTNER): een eigen advertentiekaart (optie B, verzoek van de
   // eigenaar december 2026) op de artiestpagina en de voorstellingspagina, een gewone partnerlink met rel="sponsored",
-  // geen script van bol (dus geen extra cookies). Label "AD".
+  // geen script van bol (dus geen extra cookies). Label "AD". Een product zonder `voorstelling` staat ook op alle
+  // voorstellingspagina's van die artiest.
   const BOL = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/bol.json", import.meta.url), "utf8")); } catch { return []; }
   })();
@@ -846,7 +847,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // op de telefoon) de producten met `homepage: true`, compact en met de titel niet als kop (verzoek van de eigenaar,
   // december 2026, optie A).
   function bolBlok({ artiest, voorstelling, thuis }) {
-    const items = BOL.filter((b) => (thuis ? b.homepage : voorstelling ? b.voorstelling === voorstelling : b.artiest === artiest)).slice(0, thuis ? 1 : undefined);
+    const items = BOL.filter((b) => (thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest)).slice(0, thuis ? 1 : undefined);
     const kop = thuis ? "p" : "h2";
     return items.map((b) => {
       const url = `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_PARTNER}&f=TXL&url=${encodeURIComponent(`https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
