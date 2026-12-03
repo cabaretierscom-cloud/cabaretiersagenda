@@ -2142,3 +2142,13 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Lange plaatsnamen (Roelofarendsveen) en genretitels (Oudejaarsconference) op smalle telefoons. */
 .plaats-letter .pn { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 379px) { .agenda-kop .block-head h1 { font-size: 2.1rem; } }
+/* Telefoon: minder witruimte op /alle-cabaretiers/ en /artiesten/ (verzoek van de eigenaar, december 2026): onder de
+   intro, tussen de affiches en het zoeken, en tussen de letters en de stippellijn. */
+@media (max-width: 760px) {
+  main > .block:first-child:has(+ .wall-sub) .block-head { margin-bottom: 8px; }
+  .wall-sub { padding-top: 14px; }
+  .az-blok { padding-top: 0; }
+  .az-blok .az-tools { margin-bottom: 0; }
+  .az-blok .az-group.az-populair { padding-top: 16px; }
+  .az-blok .az-group:not(.az-populair) { padding-top: 18px; }
+}
