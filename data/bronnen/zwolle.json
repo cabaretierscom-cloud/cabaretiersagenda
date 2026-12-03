@@ -1,7 +1,7 @@
 {
   "bron": "zwolle",
   "naam": "Zwolse Theaters",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-03",
   "theaters": [
     {
       "id": "theater-de-spiegel",
@@ -163,19 +163,6 @@
       "status": "uitverkocht",
       "soort": "reprise",
       "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/patrick-laureij"
-    },
-    {
-      "theater": "odeon-zwolle",
-      "artiesten": [
-        "Roel & Jos Maalderink | Plakshot"
-      ],
-      "titel": "Verbroedering",
-      "genre": "cabaret",
-      "datum": "2026-12-02",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/roel-jos-maalderink"
     },
     {
       "theater": "odeon-zwolle",
@@ -867,19 +854,6 @@
       "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/hokjesdenker"
     },
     {
-      "theater": "theater-de-spiegel",
-      "artiesten": [
-        "Timzingt"
-      ],
-      "titel": "Grijs",
-      "genre": "cabaret",
-      "datum": "2026-12-02",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/timzingt"
-    },
-    {
       "theater": "odeon-zwolle",
       "artiesten": [
         "Double Dutch 3"
@@ -984,23 +958,6 @@
         "medium": "Het Parool",
         "sterren": null,
         "citaat": "Kintsugi is een grappenkanon dat ook tranen afschiet."
-      }
-    ],
-    "https://www.zwolsetheaters.nl/programma/2026-2027/roel-jos-maalderink": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": 4,
-        "citaat": "Een grappige, erg mooie voorstelling"
-      },
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "De Plakshot-broers hebben ook in het theater een hoge gunfactor"
-      },
-      {
-        "medium": "Trouw",
-        "sterren": null,
-        "citaat": "vertrouwde mix van droge humor en maatschappijkritiek"
       }
     ],
     "https://www.zwolsetheaters.nl/programma/2026-2027/vlamousse": [

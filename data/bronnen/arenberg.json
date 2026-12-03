@@ -1,7 +1,7 @@
 {
   "bron": "arenberg",
   "naam": "Arenberg",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-03",
   "theaters": [
     {
       "id": "arenberg",
@@ -296,19 +296,6 @@
     {
       "theater": "arenberg",
       "artiesten": [
-        "The Lunatics"
-      ],
-      "titel": "Impro Comedy Team + MC Yannick Joos (BE)",
-      "genre": "stand-up",
-      "datum": "2027-02-06",
-      "tijd": "20:45",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.arenberg.be/nl/programma/the-lunatics/a0NP500000YsjPeMAJ"
-    },
-    {
-      "theater": "arenberg",
-      "artiesten": [
         "To Be (funny) Or Not To Be (funny)"
       ],
       "titel": "Maud Vanhauwaert (BE) & Johan Petit (BE) + MC Kelia Kaniki Masengo (BE)",
@@ -318,6 +305,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/to-be-funny-or-not-to-be-funny/a0NP500000YsMpZMAV"
+    },
+    {
+      "theater": "arenberg",
+      "artiesten": [
+        "The Lunatics"
+      ],
+      "titel": "Impro Comedy Team + MC Yannick Joos (BE)",
+      "genre": "stand-up",
+      "datum": "2027-02-06",
+      "tijd": "20:45",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.arenberg.be/nl/programma/the-lunatics/a0NP500000YsjPeMAJ"
     },
     {
       "theater": "arenberg",
@@ -357,6 +357,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/bas-birker/a0NP500000MyIa9MAF"
+    },
+    {
+      "theater": "arenberg",
+      "artiesten": [
+        "Bas Birker"
+      ],
+      "titel": "Twee Procent",
+      "genre": "stand-up",
+      "datum": "2027-02-09",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.arenberg.be/nl/programma/bas-birker/a0NP500000FRlztMAD"
     },
     {
       "theater": "arenberg",
@@ -445,7 +458,7 @@
       "genre": "stand-up",
       "datum": "2027-03-05",
       "tijd": "21:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/philippe-geubels/a0NP500000Yvk5lMAB"
     },
@@ -484,7 +497,7 @@
       "genre": "stand-up",
       "datum": "2027-03-07",
       "tijd": "21:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/philippe-geubels/a0NP500000YvkDpMAJ"
     },
@@ -638,7 +651,7 @@
       "genre": "stand-up",
       "datum": "2027-05-12",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/wim-helsen/a0NP500000FKykOMAT"
     },
@@ -802,6 +815,23 @@
         "medium": "De Morgen",
         "sterren": 4,
         "citaat": "In blijde verachting’ “In zijn slot onderstreept Birker andermaal dat hij zijn plaats aan de top van de Vlaamse en Nederlandse podiumhumor verdient."
+      }
+    ],
+    "https://www.arenberg.be/nl/programma/bas-birker/a0NP500000FRlztMAD": [
+      {
+        "medium": "De Morgen",
+        "sterren": 4,
+        "citaat": "In blijde verachting\" “In zijn slot onderstreept Birker andermaal dat hij zijn plaats aan de top van de Vlaamse en Nederlandse podiumhumor verdient."
+      },
+      {
+        "medium": "Knack",
+        "sterren": 4,
+        "citaat": "Hoe hij zijn Afghaanse chirurg, zijn Bulgaarse buur in het ziekenhuisbed naast hem of de “zelfscanzeur” van de supermarkt vertolkt, is ronduit goddelijk goed."
+      },
+      {
+        "medium": "De Standaard",
+        "sterren": 4,
+        "citaat": "Birker blijft kwistig met grappen strooien.” en “Scherpe stand-up comedy"
       }
     ],
     "https://www.arenberg.be/nl/programma/kim-karssen/a0NP500000Ly0ttMAB": [

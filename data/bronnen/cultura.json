@@ -1,7 +1,7 @@
 {
   "bron": "cultura",
   "naam": "Cultura Ede",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-03",
   "theaters": [
     {
       "id": "cultura-ede",
@@ -250,19 +250,6 @@
     {
       "theater": "cultura-ede",
       "artiesten": [
-        "Thijs van de Meeberg"
-      ],
-      "titel": "Baby Reindeer",
-      "genre": "cabaret",
-      "datum": "2027-02-27",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://cultura-ede.nl/agenda/thijs-van-de-meeberg-baby-reindeer-277314/"
-    },
-    {
-      "theater": "cultura-ede",
-      "artiesten": [
         "Marie Koet"
       ],
       "titel": "Eindspel",
@@ -419,15 +406,15 @@
     {
       "theater": "cultura-ede",
       "artiesten": [
-        "Nienke Plas"
+        "Thijs van de Meeberg"
       ],
-      "titel": "Appeltje Eitje",
+      "titel": "Baby Reindeer",
       "genre": "cabaret",
-      "datum": "2026-12-02",
+      "datum": "2027-02-27",
       "tijd": "20:15",
       "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://cultura-ede.nl/agenda/nienke-plas-276874/"
+      "soort": null,
+      "bron": "https://cultura-ede.nl/agenda/thijs-van-de-meeberg-baby-reindeer-277314/"
     }
   ],
   "recensies": {}

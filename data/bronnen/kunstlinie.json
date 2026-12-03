@@ -1,7 +1,7 @@
 {
   "bron": "kunstlinie",
   "naam": "Kunstlinie",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-03",
   "theaters": [
     {
       "id": "kunstlinie",
@@ -259,19 +259,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/selma-visscher/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Piet en matties live"
-      ],
-      "titel": "Piet en matties live",
-      "genre": "cabaret",
-      "datum": "2026-12-02",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/piet-en-matties-live/"
     },
     {
       "theater": "kunstlinie",
@@ -926,19 +913,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Aai Poesje, Aai Poesje"
-      ],
-      "titel": "Aai Poesje, Aai Poesje",
-      "genre": "cabaret",
-      "datum": "2027-01-29",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/blind-date-14/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "BRRRothers (6+)"
       ],
       "titel": "BRRRothers (6+)",
@@ -948,6 +922,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/brrrothers-6/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "De Koka Kola Rivier (9+)"
+      ],
+      "titel": "De Koka Kola Rivier (9+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-04",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/de-koka-kola-rivier-9/"
     },
     {
       "theater": "kunstlinie",
@@ -965,15 +952,15 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "De Koka Kola Rivier (9+)"
+        "Aai Poesje, Aai Poesje"
       ],
-      "titel": "De Koka Kola Rivier (9+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-04-04",
-      "tijd": "15:00",
+      "titel": "Aai Poesje, Aai Poesje",
+      "genre": "cabaret",
+      "datum": "2027-01-29",
+      "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://kunstlinie.nl/programma/de-koka-kola-rivier-9/"
+      "bron": "https://kunstlinie.nl/programma/blind-date-14/"
     }
   ],
   "recensies": {
@@ -1202,6 +1189,30 @@
         "medium": "Het Parool",
         "sterren": null,
         "citaat": "BRRRothers is een heerlijke voorstelling om met kinderen te gaan zien. Choreograaf Ryan Djojokarso en zijn drie dansers laten het stille spel volkomen natuurlijk overvloeien in dans. Het lijkt bijna een nieuwe tussenvorm tussen dansen en acteren."
+      }
+    ],
+    "https://kunstlinie.nl/programma/remko-vrijdag-2/": [
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Een mooie metareflectie op de rol van theater in het hedendaagse politieke en maatschappelijke klimaat"
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Vrijdag heeft het intellectueel fantastisch in elkaar getimmerd"
+      }
+    ],
+    "https://kunstlinie.nl/programma/blind-date-14/": [
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Met haar prettige vertelstem, energiek, ernstig, emotioneel, doordrenkt van ironie, houdt Tromp haar publiek geboeid."
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Theatermaker Elfie Tromp stelt het lot van vrouwen aan de kaak met humor in een intrigerende monoloog"
       }
     ]
   }

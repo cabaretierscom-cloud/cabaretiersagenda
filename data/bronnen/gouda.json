@@ -1,7 +1,7 @@
 {
   "bron": "gouda",
   "naam": "Goudse Schouwburg",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-03",
   "theaters": [
     {
       "id": "goudse-schouwburg",
@@ -183,7 +183,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2027-01-03",
       "tijd": "16:00",
-      "status": "gepland",
+      "status": "geannuleerd",
       "soort": null,
       "bron": "https://goudseschouwburg.nl/agenda/de-nog-grotere-slijmmusical-6-10025484/"
     },
@@ -791,6 +791,17 @@
     },
     {
       "theater": "goudse-schouwburg",
+      "artiesten": [],
+      "titel": "Comedy Night in Cinema Gouda",
+      "genre": "cabaret",
+      "datum": "2027-04-15",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://goudseschouwburg.nl/agenda/comedy-night-in-cinema-gouda-7/"
+    },
+    {
+      "theater": "goudse-schouwburg",
       "artiesten": [
         "Zij & Aron Elstak"
       ],
@@ -801,17 +812,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://goudseschouwburg.nl/agenda/zij-aron-elstak-match-10025268/"
-    },
-    {
-      "theater": "goudse-schouwburg",
-      "artiesten": [],
-      "titel": "Comedy Night in Cinema Gouda",
-      "genre": "cabaret",
-      "datum": "2027-04-15",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://goudseschouwburg.nl/agenda/comedy-night-in-cinema-gouda-7/"
     },
     {
       "theater": "goudse-schouwburg",

@@ -2,7 +2,7 @@
   "bron": "grofgeschud",
   "naam": "Speellijst van Grof Geschud",
   "soort": "speellijst",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-03",
   "theaters": [],
   "speeldata": [
     {
@@ -400,6 +400,24 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://ledeltheater.nl/bestel-kaarten/?id=273828"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Munttheater",
+        "plaats": "Weert",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Grof Geschud"
+      ],
+      "titel": "Vieren",
+      "genre": "cabaret",
+      "datum": "2027-01-30",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.munttheater.nl/agenda/vieren-grof-geschud"
     },
     {
       "theater": {

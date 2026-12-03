@@ -1,7 +1,7 @@
 {
   "bron": "spot-groningen",
   "naam": "SPOT Groningen",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-03",
   "theaters": [
     {
       "id": "de-oosterpoort",
@@ -54,45 +54,6 @@
   ],
   "speeldata": [
     {
-      "theater": "de-oosterpoort",
-      "artiesten": [
-        "Jimmy Carr - Laughs funny"
-      ],
-      "titel": "Chambers Touring presents",
-      "genre": "stand-up",
-      "datum": "2026-12-02",
-      "tijd": "19:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.spotgroningen.nl/programma/jimmy-carr-laughs-funny/"
-    },
-    {
-      "theater": "usva-groningen",
-      "artiesten": [
-        "Luuk Weggemans"
-      ],
-      "titel": "Lach maar om mij",
-      "genre": "cabaret",
-      "datum": "2026-12-02",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://www.spotgroningen.nl/programma/luuk-weggemans/"
-    },
-    {
-      "theater": "de-oosterpoort",
-      "artiesten": [
-        "Jimmy Carr - Laughs funny"
-      ],
-      "titel": "Chambers Touring presents",
-      "genre": "stand-up",
-      "datum": "2026-12-02",
-      "tijd": "21:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.spotgroningen.nl/programma/jimmy-carr-4/"
-    },
-    {
       "theater": "usva-groningen",
       "artiesten": [
         "Luuk Weggemans"
@@ -127,7 +88,7 @@
       "genre": "kleinkunst",
       "datum": "2026-12-06",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.spotgroningen.nl/programma/yentl-de-boer-4/"
     },
@@ -504,7 +465,7 @@
       "genre": "stand-up",
       "datum": "2027-02-18",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.spotgroningen.nl/programma/teun-van-den-elzen-7/"
     },

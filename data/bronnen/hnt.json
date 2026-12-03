@@ -1,7 +1,7 @@
 {
   "bron": "hnt",
   "naam": "Het Nationale Theater",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-03",
   "theaters": [
     {
       "id": "koninklijke-schouwburg",
@@ -14,59 +14,6 @@
   ],
   "speeldata": [
     {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Sinterklaas in Theater aan het Spui"
-      ],
-      "titel": "Het Nationale Theater",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-02",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/sinterklaas-in-theater-aan-het-spui-smkx"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Sinterklaas in Theater aan het Spui"
-      ],
-      "titel": "Het Nationale Theater",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-02",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/sinterklaas-in-theater-aan-het-spui-smkx"
-    },
-    {
-      "theater": "koninklijke-schouwburg",
-      "artiesten": [
-        "Sara Kroos"
-      ],
-      "titel": "Prikkelarme kermis",
-      "genre": "cabaret",
-      "datum": "2026-12-02",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/sara-kroos-jx88"
-    },
-    {
       "theater": "koninklijke-schouwburg",
       "artiesten": [
         "Rayen Panday"
@@ -78,26 +25,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.hnt.nl/nl/voorstellingen/rayen-panday-y6s2"
-    },
-    {
-      "theater": {
-        "id": "plt-den-haag",
-        "naam": "PLT",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "HNTjong & Theater Utrecht | regie Noël Fischer"
-      ],
-      "titel": "Time Machine",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-02",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/time-machine-z5hb"
     },
     {
       "theater": {
@@ -180,25 +107,571 @@
       "bron": "https://www.hnt.nl/nl/voorstellingen/time-machine-z5hb"
     },
     {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "De Geopolitieke Eindejaarsshow"
+      ],
+      "titel": "Haagsch College",
+      "genre": "oudejaarsconference",
+      "datum": "2026-12-15",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/de-geopolitieke-eindejaarsshow-h531"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Yentl en de Boer"
+      ],
+      "titel": "Rekhalzen",
+      "genre": "cabaret",
+      "datum": "2026-12-16",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/yentl-en-de-boer-9j2d"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Yentl en de Boer"
+      ],
+      "titel": "Rekhalzen",
+      "genre": "cabaret",
+      "datum": "2026-12-17",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/yentl-en-de-boer-9j2d"
+    },
+    {
       "theater": {
-        "id": "plt-den-haag",
-        "naam": "PLT",
+        "id": "theater-aan-het-spui-den-haag",
+        "naam": "Theater aan het Spui",
         "plaats": "Den Haag",
         "land": "NL",
         "soort": "theater",
         "website": null
       },
       "artiesten": [
-        "HNTjong & Theater Utrecht | regie Noël Fischer"
+        "Banger dan ik (7+)"
       ],
-      "titel": "Time Machine",
+      "titel": "HNTjong | regie Dimphna van Kempen",
       "genre": "kindervoorstellingen",
-      "datum": "2026-12-01",
-      "tijd": "19:30",
+      "datum": "2026-12-19",
+      "tijd": "15:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/time-machine-z5hb"
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "theater-aan-het-spui-den-haag",
+        "naam": "Theater aan het Spui",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-20",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "theater-rotterdam",
+        "naam": "Theater Rotterdam",
+        "plaats": "Rotterdam",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-23",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "schuur-haarlem",
+        "naam": "Schuur",
+        "plaats": "Haarlem",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-28",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "schuur-haarlem",
+        "naam": "Schuur",
+        "plaats": "Haarlem",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-28",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "chasse-theater-breda",
+        "naam": "Chassé Theater",
+        "plaats": "Breda",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-29",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "zwolse-theaters-zwolle",
+        "naam": "Zwolse Theaters",
+        "plaats": "Zwolle",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-02",
+      "tijd": "13:45",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "theater-de-nieuwe-kolk-den-haag",
+        "naam": "Theater De Nieuwe Kolk",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-03",
+      "tijd": "15:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "maaspodium-den-haag",
+        "naam": "Maaspodium",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-09",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "theater-speelhuis-den-haag",
+        "naam": "Theater Speelhuis",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-10",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "icoontheater-den-haag",
+        "naam": "ICOONtheater",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-16",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "de-nieuwe-vorst-tilburg",
+        "naam": "De Nieuwe Vorst",
+        "plaats": "Tilburg",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-17",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "de-meervaart-amsterdam",
+        "naam": "De Meervaart",
+        "plaats": "Amsterdam",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-24",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "de-oosterpoort-den-haag",
+        "naam": "De Oosterpoort",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "bijlmer-parktheater-den-haag",
+        "naam": "Bijlmer Parktheater",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-07",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "lindenberg-den-haag",
+        "naam": "Lindenberg",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-10",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "schouwburg-kunstmin-den-haag",
+        "naam": "Schouwburg Kunstmin",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-13",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "zaantheater-zaandam",
+        "naam": "Zaantheater",
+        "plaats": "Zaandam",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-14",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "theater-kikker-den-haag",
+        "naam": "Theater Kikker",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-21",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "theater-kikker-den-haag",
+        "naam": "Theater Kikker",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-22",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "podium-hoge-woerd-den-haag",
+        "naam": "Podium Hoge Woerd",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-24",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "theater-de-krakeling-amsterdam",
+        "naam": "Theater De Krakeling",
+        "plaats": "Amsterdam",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-26",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "musis-stadstheater-den-haag",
+        "naam": "Musis Stadstheater",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-27",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": {
+        "id": "theater-aan-het-spui-den-haag",
+        "naam": "Theater aan het Spui",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Banger dan ik (7+)"
+      ],
+      "titel": "HNTjong | regie Dimphna van Kempen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-28",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Theatergroep De Horde"
+      ],
+      "titel": "Het koffertje (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-20",
+      "tijd": "11:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/het-koffertje-4-tztf"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Theatergroep De Horde"
+      ],
+      "titel": "Het koffertje (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-20",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/het-koffertje-4-tztf"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Theatergroep De Horde"
+      ],
+      "titel": "Het koffertje (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-20",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/het-koffertje-4-tztf"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://www.hnt.nl/nl/voorstellingen/yentl-en-de-boer-9j2d": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Het is een groot, goed verzorgd feest van het begin tot het eind.’ Keuze van de criticus"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "bron": "castellum",
   "naam": "Castellum",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-03",
   "theaters": [
     {
       "id": "castellum",
@@ -392,6 +392,19 @@
     {
       "theater": "castellum",
       "artiesten": [
+        "Buurman en Buurman"
+      ],
+      "titel": "bouwen een feestje",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "15:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://castellum.nl/theater/buurman-en-buurman-bouwen-een-feestje-50-jaar"
+    },
+    {
+      "theater": "castellum",
+      "artiesten": [
         "Cameretten"
       ],
       "titel": "Finalistentour 60e editie",
@@ -488,7 +501,7 @@
       "titel": "Slechtste liedjes van de straat",
       "genre": "cabaret",
       "datum": "2027-03-25",
-      "tijd": "20:30",
+      "tijd": "17:30",
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://castellum.nl/theater/roel-c-verburg-slechtste-liedjes-van-de-straat"
