@@ -843,6 +843,8 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/bol.json", import.meta.url), "utf8")); } catch { return []; }
   })();
   const BOL_PARTNER = "1336381";
+  // Per soort product de zin onder de titel en de tekst op de knop.
+  const BOL_SOORT = { boek: ["Het boek", "Koop het boek"], dvd: ["De dvd", "Koop de dvd"], lp: ["De lp", "Koop de lp"], cd: ["De cd", "Koop de cd"] };
   // Op de homepage (`thuis`: "home" in het kleurvlak naast de cijfers op de computer, "home-mob" onder Nu in het theater
   // op de telefoon) de producten met `homepage: true`, compact en met de titel niet als kop (verzoek van de eigenaar,
   // december 2026, optie A).
@@ -852,11 +854,11 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     return items.map((b) => {
       const url = `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
       const wie = b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "";
-      const wat = b.soort === "boek" ? "Het boek" : b.soort === "dvd" ? "De dvd" : "";
+      const [wat, koop] = BOL_SOORT[b.soort] || ["", "Bekijk bij bol"];
       return `<aside class="bol-kaart${thuis ? " bol-compact" : ""}" aria-label="Advertentie"><p class="bol-ad" aria-hidden="true">AD</p>
-        <img src="${esc(b.afbeelding)}" alt="${esc(`Omslag van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="130" height="201"${thuis === "home" ? "" : ' loading="lazy"'}>
+        <img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}"${thuis === "home" ? "" : ' loading="lazy"'}>
         <div><${kop} class="bol-titel">${esc(b.titel)}</${kop}>${wat && wie ? `<p class="bol-wie">${wat} van ${esc(wie)}</p>` : ""}${b.ondertitel ? `<p class="bol-zin">${esc(b.ondertitel)}</p>` : ""}
-        <a class="bol-knop" href="${esc(url)}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}">${b.soort === "boek" ? "Koop het boek" : "Bekijk bij bol"}<span>bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a></div></aside>`;
+        <a class="bol-knop" href="${esc(url)}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}">${koop}<span>bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a></div></aside>`;
     }).join("");
   }
   // Bereikbaarheid per zaal (data/theater-buurt.json, scripts/theaterbuurt.mjs, uit OpenStreetMap): station, halte,

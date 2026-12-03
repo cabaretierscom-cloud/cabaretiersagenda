@@ -2063,7 +2063,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
    wit kaartje met dikke rand en harde schaduw zoals de zoekbalk, omslag, titel in de kopletter en een gele
    kaartjesknop. Label "AD" in de rand. */
 .bol-kaart { position: relative; display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 20px; align-items: center; max-width: 640px; margin: 28px 0 36px; padding: 16px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 6px 6px 0 var(--ink); }
-.bol-kaart img { display: block; width: 130px; height: auto; aspect-ratio: 400 / 618; object-fit: cover; border-radius: 4px; box-shadow: 4px 4px 0 var(--ink); }
+.bol-kaart img { display: block; width: 130px; height: auto; border-radius: 4px; box-shadow: 4px 4px 0 var(--ink); }
 .bol-kaart .bol-ad { position: absolute; top: -11px; left: 14px; margin: 0; padding: 0 6px; background: var(--paper); color: var(--ink-2); font-size: .75rem; font-weight: 600; letter-spacing: .08em; }
 .bol-kaart .bol-titel { margin: 0 0 4px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1; text-transform: uppercase; }
 .bol-kaart .bol-wie { margin: 0 0 10px; font-size: 1.05rem; }
