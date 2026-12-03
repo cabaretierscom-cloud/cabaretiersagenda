@@ -842,15 +842,19 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/bol.json", import.meta.url), "utf8")); } catch { return []; }
   })();
   const BOL_PARTNER = "1336381";
-  function bolBlok({ artiest, voorstelling }) {
-    const items = BOL.filter((b) => (voorstelling ? b.voorstelling === voorstelling : b.artiest === artiest));
+  // Op de homepage (`thuis`: "home" in het kleurvlak naast de cijfers op de computer, "home-mob" onder Nu in het theater
+  // op de telefoon) de producten met `homepage: true`, compact en met de titel niet als kop (verzoek van de eigenaar,
+  // december 2026, optie A).
+  function bolBlok({ artiest, voorstelling, thuis }) {
+    const items = BOL.filter((b) => (thuis ? b.homepage : voorstelling ? b.voorstelling === voorstelling : b.artiest === artiest)).slice(0, thuis ? 1 : undefined);
+    const kop = thuis ? "p" : "h2";
     return items.map((b) => {
       const url = `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_PARTNER}&f=TXL&url=${encodeURIComponent(`https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
       const wie = b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "";
       const wat = b.soort === "boek" ? "Het boek" : b.soort === "dvd" ? "De dvd" : "";
-      return `<aside class="bol-kaart" aria-label="Advertentie"><p class="bol-ad" aria-hidden="true">AD</p>
-        <img src="${esc(b.afbeelding)}" alt="${esc(`Omslag van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="130" height="201" loading="lazy">
-        <div><h2 class="bol-titel">${esc(b.titel)}</h2>${wat && wie ? `<p class="bol-wie">${wat} van ${esc(wie)}</p>` : ""}${b.ondertitel ? `<p class="bol-zin">${esc(b.ondertitel)}</p>` : ""}
+      return `<aside class="bol-kaart${thuis ? " bol-compact" : ""}" aria-label="Advertentie"><p class="bol-ad" aria-hidden="true">AD</p>
+        <img src="${esc(b.afbeelding)}" alt="${esc(`Omslag van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="130" height="201"${thuis === "home" ? "" : ' loading="lazy"'}>
+        <div><${kop} class="bol-titel">${esc(b.titel)}</${kop}>${wat && wie ? `<p class="bol-wie">${wat} van ${esc(wie)}</p>` : ""}${b.ondertitel ? `<p class="bol-zin">${esc(b.ondertitel)}</p>` : ""}
         <a class="bol-knop" href="${esc(url)}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}">${b.soort === "boek" ? "Koop het boek" : "Bekijk bij bol"}<span>bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a></div></aside>`;
     }).join("");
   }
@@ -1242,6 +1246,7 @@ ${kopKleur}
       <div><dt>artiesten</dt><dd>${tellers.artiesten}</dd></div>
       <div><dt>theaters</dt><dd>${tellers.zalen}</dd></div>
     </dl>
+    ${BOL.some((b) => b.homepage) ? `<div class="home-bol">${bolBlok({ thuis: "home" })}</div>` : ""}
   </div>
 </section>
 ${nu ? `<section class="wall" aria-labelledby="nu-title">
@@ -1252,6 +1257,7 @@ ${nu ? `<section class="wall" aria-labelledby="nu-title">
   ${strip("strip-nu", "Voorstellingen die nu in het theater staan", nu)}
 </section>` : ""}
 </div>
+${BOL.some((b) => b.homepage) ? `<div class="wrap home-bol-mob">${bolBlok({ thuis: "home-mob" })}</div>` : ""}
 <section class="wrap home-snel-blok kleine-kop" aria-labelledby="snel-title">
   <div class="wall-head"><h2 id="snel-title">Voorstellingen</h2></div>
   ${snelkoppelingen()}
