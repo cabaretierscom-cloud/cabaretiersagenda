@@ -837,7 +837,8 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   })();
   // Affiliate van bol (data/bol.json, partnernummer BOL_PARTNER): een eigen advertentiekaart (optie B, verzoek van de
   // eigenaar december 2026) op de artiestpagina en de voorstellingspagina, een gewone partnerlink met rel="sponsored",
-  // geen script van bol (dus geen extra cookies). Label "AD". Een product zonder `voorstelling` staat ook op alle
+  // geen script van bol (dus geen extra cookies). Zonder zichtbaar label (de uitleg staat op /privacy/); de hele
+  // kaart is de link (het ::after-vlak van de knop). Een product zonder `voorstelling` staat ook op alle
   // voorstellingspagina's van die artiest.
   const BOL = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/bol.json", import.meta.url), "utf8")); } catch { return []; }
@@ -856,8 +857,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
       const url = `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
       const wie = b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "";
       const [wat, koop] = BOL_SOORT[b.soort] || ["", "Bekijk bij bol"];
-      return `<aside class="bol-kaart${thuis ? " bol-compact" : ""}" aria-label="Advertentie"><p class="bol-ad" aria-hidden="true">AD</p>
-        <img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}"${thuis === "home" ? "" : ' loading="lazy"'}>
+      return `<aside class="bol-kaart${thuis ? " bol-compact" : ""}" aria-label="Advertentie">        <img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}"${thuis === "home" ? "" : ' loading="lazy"'}>
         <div><${kop} class="bol-titel">${esc(b.titel)}</${kop}>${thuis && b.ondertitel ? `<p class="bol-wie">${esc(b.ondertitel.replace(/\.$/, ""))}</p>` : `${wat && wie ? `<p class="bol-wie">${wat} van ${esc(wie)}</p>` : ""}${b.ondertitel ? `<p class="bol-zin">${esc(b.ondertitel)}</p>` : ""}`}
         <a class="bol-knop" href="${esc(url)}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}">${koop}<span>bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a></div></aside>`;
     }).join("");

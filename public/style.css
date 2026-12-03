@@ -2061,16 +2061,17 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 
 /* Advertentiekaart van bol (bolBlok() in src/templates.mjs, optie B, verzoek van de eigenaar december 2026):
    wit kaartje met dikke rand en harde schaduw zoals de zoekbalk, omslag, titel in de kopletter en een gele
-   kaartjesknop. Label "AD" in de rand. */
+   kaartjesknop. */
 .bol-kaart { position: relative; display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 20px; align-items: center; max-width: 640px; margin: 28px 0 36px; padding: 16px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 6px 6px 0 var(--ink); }
 .bol-kaart img { display: block; width: 130px; height: auto; border-radius: 4px; box-shadow: 4px 4px 0 var(--ink); }
-.bol-kaart .bol-ad { position: absolute; top: -11px; left: 14px; margin: 0; padding: 0 6px; background: var(--paper); color: var(--ink-2); font-size: .75rem; font-weight: 600; letter-spacing: .08em; }
 .bol-kaart .bol-titel { margin: 0 0 4px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1; text-transform: uppercase; }
 .bol-kaart .bol-wie { margin: 0 0 10px; font-size: 1.05rem; }
 .bol-kaart .bol-zin { margin: 0 0 14px; color: var(--ink-2); }
 .bol-knop { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 18px; border: 2px solid #121212; border-radius: 10px; background: var(--riso-yellow); color: #121212; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.25rem; text-transform: uppercase; text-decoration: none; }
 .bol-knop > span:not(.visually-hidden) { padding-left: 12px; border-left: 2px dashed #121212; font-family: "Instrument Sans", sans-serif; font-size: .85rem; font-weight: 600; text-transform: none; }
-.bol-knop:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+/* De hele kaart is klikbaar: het lege vlak van de knop ligt over de kaart (verzoek van de eigenaar, december 2026). */
+.bol-kaart .bol-knop::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
+.bol-kaart:has(.bol-knop:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
 @media (max-width: 760px) {
   .bol-kaart { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; padding: 14px; margin: 24px 6px 32px 0; }
   .bol-kaart img { width: 96px; }
@@ -2096,4 +2097,3 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .bol-compact .bol-wie { font-size: .95rem; }
 .bol-compact .bol-zin { display: none; }
 .bol-compact .bol-knop { min-height: 42px; padding: 0 12px; font-size: 1.05rem; }
-.home-bol .bol-ad { top: -20px; left: 2px; padding: 0; background: transparent; color: var(--kop-inkt); opacity: .8; }
