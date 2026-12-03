@@ -850,17 +850,17 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // eigenaar, december 2026). Op de homepage (`thuis`: "home" in het kleurvlak naast de cijfers op de computer, "home-mob" onder Nu in het theater
   // op de telefoon) de producten met `homepage: true`, compact en met de titel niet als kop (verzoek van de eigenaar,
   // december 2026, optie A).
-  // Op /alle-cabaretiers/ (`strook`) de producten met `alleCabaretiers: true` als brede roze strook boven het zoeken,
-  // op de telefoon met de ondertitel in plaats van "Het boek van …" (verzoek van de eigenaar, december 2026, optie C).
-  function bolBlok({ artiest, voorstelling, thuis, strook }) {
-    const items = BOL.filter((b) => (strook ? b.alleCabaretiers : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest)).slice(0, thuis ? 1 : undefined);
+  // Op /alle-cabaretiers/ (`wand`) het eerste product met `alleCabaretiers: true` als tegel van twee breed in de
+  // affichewand, met de ondertitel in plaats van "Het boek van …" (verzoek van de eigenaar, december 2026, optie D).
+  function bolBlok({ artiest, voorstelling, thuis, wand }) {
+    const items = BOL.filter((b) => (wand ? b.alleCabaretiers : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest)).slice(0, thuis || wand ? 1 : undefined);
     const kop = thuis ? "p" : "h2";
     return items.map((b) => {
       const url = `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
       const wie = b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "";
       const [wat, koop] = BOL_SOORT[b.soort] || ["", "Bekijk bij bol"];
-      return `<aside class="bol-kaart${thuis ? " bol-compact" : strook ? " bol-strook" : ""}" aria-label="Advertentie">        <img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}"${thuis === "home" ? "" : ' loading="lazy"'}>
-        <div><${kop} class="bol-titel">${esc(b.titel)}</${kop}>${thuis && b.ondertitel ? `<p class="bol-wie">${esc(b.ondertitel.replace(/\.$/, ""))}</p>` : `${wat && wie ? `<p class="bol-wie">${wat} van ${esc(wie)}</p>` : ""}${b.ondertitel ? `<p class="bol-zin">${esc(strook ? b.ondertitel.replace(/\.$/, "") : b.ondertitel)}</p>` : ""}`}
+      return `<aside class="bol-kaart${thuis ? " bol-compact" : wand ? " bol-wand" : ""}" aria-label="Advertentie">        <img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}"${thuis === "home" ? "" : ' loading="lazy"'}>
+        <div><${kop} class="bol-titel">${esc(b.titel)}</${kop}>${(thuis || wand) && b.ondertitel ? `<p class="bol-wie">${esc(b.ondertitel.replace(/\.$/, ""))}</p>` : `${wat && wie ? `<p class="bol-wie">${wat} van ${esc(wie)}</p>` : ""}${b.ondertitel ? `<p class="bol-zin">${esc(b.ondertitel)}</p>` : ""}`}
         <a class="bol-knop" href="${esc(url)}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}">${koop}<span>bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a></div></aside>`;
     }).join("");
   }
@@ -1716,7 +1716,9 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       : `<span class="az-letter">${esc(a.naam.replace(/^[^\p{L}\p{N}]+/u, "").replace(/^(de|het|the)\s+/i, "").charAt(0).toUpperCase() || "#")}</span>`;
     return `<span class="az-foto${f?.bestand ? "" : " leeg"}" style="${ink(a.kleur)}" aria-hidden="true">${binnen}</span>`;
   };
-  function azLijst(items, { zoekLabel = "Zoek een artiest", voorbeeld = "Bijvoorbeeld: Kroos" } = {}) {
+  // `advertentie` (bolBlok({ wand })) staat als tegel van twee breed na de tiende artiest van de eerste letter met minstens
+  // tien; agenda.js zet hem na sorteren of zoeken op de tweede rij en verbergt hem bij minder dan tien artiesten.
+  function azLijst(items, { zoekLabel = "Zoek een artiest", voorbeeld = "Bijvoorbeeld: Kroos", advertentie = "" } = {}) {
     const opNaam = [...items].sort((x, y) => x.a.naam.localeCompare(y.a.naam, "nl", { sensitivity: "base" }));
     const letter = (n) => { const c = n.normalize("NFD")[0].toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
     const groepen = new Map();
@@ -1739,7 +1741,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div>
       <div class="az" id="az">${[...groepen].map(([l, items]) => `<section class="az-group" id="letter-${l === "#" ? "0" : l}">
         <h3>${l}</h3>
-        <ul>${items.map(({ a, list }) => `<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}<span class="ac">${plural(list.length, "datum", "data")}</span><span class="an">${esc(a.naam)}</span><span class="ad">Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}</span></a></li>`).join("")}</ul>
+        <ul>${items.map(({ a, list }, i) => `${advertentie && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${advertentie}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}<span class="ac">${plural(list.length, "datum", "data")}</span><span class="an">${esc(a.naam)}</span><span class="ad">Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}</span></a></li>`).join("")}</ul>
       </section>`).join("")}</div>
       <p class="empty" id="az-leeg" hidden>Geen artiest gevonden met deze naam.</p>`;
   }
@@ -1958,8 +1960,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     </section>` : ""}
     <section class="block wrap az-blok" aria-labelledby="az-titel">
       <h2 class="${soort === "alle" ? "visually-hidden" : "sub-head"}" id="az-titel">${esc(P.naam)} van A tot Z</h2>
-      ${soort === "alle" ? bolBlok({ strook: true }) : ""}
-      ${azLijst(items, { zoekLabel: soort === "vrouw" ? "Zoek een cabaretière of comedian" : "Zoek een cabaretier of comedian", ...(soort === "alle" ? { voorbeeld: "Peter Pannekoek of Kim Schuddeboom" } : {}) })}
+      ${azLijst(items, { zoekLabel: soort === "vrouw" ? "Zoek een cabaretière of comedian" : "Zoek een cabaretier of comedian", ...(soort === "alle" ? { voorbeeld: "Peter Pannekoek of Kim Schuddeboom", advertentie: bolBlok({ wand: true }) } : {}) })}
       <div class="seo-tekst prose">
         ${tekst.join("\n        ")}
       </div>

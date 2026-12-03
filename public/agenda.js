@@ -130,6 +130,29 @@
         }
       });
     }
+    // Advertentie in de wand (/alle-cabaretiers/, bolBlok({ wand })): na sorteren, zoeken of draaien altijd op de
+    // tweede rij (de twee rechtse plekken), in de eerste zichtbare groep met minstens tien artiesten; anders verborgen.
+    const adv = az?.querySelector("li.az-bol-li");
+    if (adv) {
+      const plaats = () => {
+        adv.hidden = true;
+        const zichtbaar = (ul) => [...ul.querySelectorAll("li[data-naam]:not([hidden])")];
+        const ul = [...az.querySelectorAll(".az-group:not([hidden]) ul")].find((u) => zichtbaar(u).length >= 10);
+        if (ul) {
+          const kolommen = getComputedStyle(ul).gridTemplateColumns.split(" ").filter(Boolean).length || 2;
+          const n = Math.max(1, Math.min(2 * kolommen - 2, 10));
+          zichtbaar(ul)[n - 1].after(adv);
+          adv.hidden = false;
+        }
+        az.querySelectorAll(".az-group").forEach((g) => { if (!g.querySelector("li[data-naam]:not([hidden])")) g.hidden = true; });
+      };
+      plaats();
+      zoekArtiest.addEventListener("input", plaats);
+      knoppen?.addEventListener("click", () => requestAnimationFrame(plaats));
+      document.querySelectorAll(".letters a").forEach((a) => a.addEventListener("click", () => requestAnimationFrame(plaats)));
+      let wacht;
+      addEventListener("resize", () => { clearTimeout(wacht); wacht = setTimeout(plaats, 150); });
+    }
   }
 
   // ---------- Plaatsen en theaters: zoeken op plaats of zaal ----------

@@ -2097,11 +2097,26 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .bol-compact .bol-wie { font-size: .95rem; }
 .bol-compact .bol-zin { display: none; }
 .bol-compact .bol-knop { min-height: 42px; padding: 0 12px; font-size: 1.05rem; }
-/* Advertentie van bol als brede strook op /alle-cabaretiers/ (bolBlok({ strook }), optie C, december 2026). */
-.bol-strook.bol-kaart { max-width: none; margin: 8px 0 28px; grid-template-columns: 96px minmax(0, 1fr); background: color-mix(in srgb, var(--riso-pink) 16%, var(--paper)); }
-.bol-strook.bol-kaart img { width: 96px; }
-@media (max-width: 760px) {
-  .bol-strook.bol-kaart { margin: 4px 6px 24px 0; }
-  .bol-strook .bol-wie { display: none; }
-  .bol-strook.bol-kaart .bol-zin { display: block; margin: 0 0 10px; color: var(--ink); }
+/* Advertentie van bol als tegel van twee breed in de affichewand van /alle-cabaretiers/ (bolBlok({ wand }), optie D,
+   december 2026); agenda.js zet hem op de tweede rij. */
+.az-group li.az-bol-li { grid-column: span 2; display: flex; }
+.bol-wand.bol-kaart { flex: 1; margin: 0; max-width: none; align-content: center; grid-template-columns: minmax(0, .55fr) minmax(0, 1fr); gap: 22px; padding: 22px; border-radius: 16px; background: color-mix(in srgb, var(--riso-pink) 16%, var(--paper)); }
+.bol-wand.bol-kaart img { width: 100%; }
+.bol-wand .bol-titel { font-size: 2.4rem; }
+.bol-wand .bol-wie { font-size: 1.1rem; margin: 4px 0 18px; }
+.az-group li a.bol-knop { display: inline-flex; flex-direction: row; color: #121212; white-space: nowrap; }
+/* Naar de breedte van de tegel zelf, want die hangt af van het aantal kolommen. */
+.az-group li.az-bol-li { container-type: inline-size; }
+@container (max-width: 429px) {
+  .bol-wand.bol-kaart { grid-template-columns: 110px minmax(0, 1fr); gap: 14px; padding: 14px; margin-right: 6px; }
+  .bol-wand.bol-kaart img { width: 110px; }
+  .bol-wand .bol-titel { font-size: 1.7rem; }
+  .bol-wand .bol-wie { font-size: 1rem; margin: 2px 0 12px; }
 }
+@container (max-width: 383px) {
+  .bol-wand.bol-kaart { grid-template-columns: 84px minmax(0, 1fr); }
+  .bol-wand.bol-kaart img { width: 84px; }
+  .bol-wand .bol-knop { gap: 8px; padding: 0 10px; font-size: .95rem; }
+  .bol-wand .bol-knop > span:not(.visually-hidden) { padding-left: 8px; }
+}
+@container (max-width: 323px) { .bol-wand .bol-knop > span:not(.visually-hidden) { display: none; } }
