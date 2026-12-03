@@ -2097,3 +2097,11 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .bol-compact .bol-wie { font-size: .95rem; }
 .bol-compact .bol-zin { display: none; }
 .bol-compact .bol-knop { min-height: 42px; padding: 0 12px; font-size: 1.05rem; }
+/* Advertentie van bol als brede strook op /alle-cabaretiers/ (bolBlok({ strook }), optie C, december 2026). */
+.bol-strook.bol-kaart { max-width: none; margin: 8px 0 28px; grid-template-columns: 96px minmax(0, 1fr); background: color-mix(in srgb, var(--riso-pink) 16%, var(--paper)); }
+.bol-strook.bol-kaart img { width: 96px; }
+@media (max-width: 760px) {
+  .bol-strook.bol-kaart { margin: 4px 6px 24px 0; }
+  .bol-strook .bol-wie { display: none; }
+  .bol-strook.bol-kaart .bol-zin { display: block; margin: 0 0 10px; color: var(--ink); }
+}
