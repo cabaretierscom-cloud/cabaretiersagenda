@@ -131,7 +131,8 @@
       });
     }
     // Advertentie in de wand (/alle-cabaretiers/, bolBlok({ wand })): na sorteren, zoeken of draaien altijd op de
-    // tweede rij (de twee rechtse plekken), in de eerste zichtbare groep met minstens tien artiesten; anders verborgen.
+    // tweede rij (de twee rechtse plekken), in de eerste zichtbare groep met minstens tien artiesten; is die er niet (kleine lijst), aan het eind van de eerste
+    // zichtbare groep; bij minder dan tien zichtbare artiesten verborgen.
     const adv = az?.querySelector("li.az-bol-li");
     if (adv) {
       const plaats = () => {
@@ -143,6 +144,11 @@
           const n = Math.max(1, Math.min(2 * kolommen - 2, 10));
           zichtbaar(ul)[n - 1].after(adv);
           adv.hidden = false;
+        } else {
+          // Kleine lijst (vrouwelijke cabaretiers bij A-Z): geen letter met tien artiesten, dan aan het eind van de
+          // eerste zichtbare letter, zolang er in totaal minstens tien artiesten te zien zijn.
+          const uls = [...az.querySelectorAll(".az-group:not([hidden]) ul")].filter((u) => zichtbaar(u).length);
+          if (uls.reduce((n, u) => n + zichtbaar(u).length, 0) >= 10) { uls[0].append(adv); adv.hidden = false; }
         }
         az.querySelectorAll(".az-group").forEach((g) => { if (!g.querySelector("li[data-naam]:not([hidden])")) g.hidden = true; });
       };

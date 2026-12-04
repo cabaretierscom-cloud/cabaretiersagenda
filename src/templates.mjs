@@ -850,10 +850,11 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // eigenaar, december 2026). Op de homepage (`thuis`: "home" in het kleurvlak naast de cijfers op de computer, "home-mob" onder Nu in het theater
   // op de telefoon) de producten met `homepage: true`, compact en met de titel niet als kop (verzoek van de eigenaar,
   // december 2026, optie A).
-  // Op /alle-cabaretiers/ (`wand`) het eerste product met `alleCabaretiers: true` als tegel van twee breed in de
+  // Op /alle-cabaretiers/ (`wand: "alleCabaretiers"`) het eerste product met `alleCabaretiers: true`, op /alle-cabaretiers/vrouwen/
+  // (`wand: "vrouwen"`) het eerste met `vrouwen: true`, als tegel van twee breed in de
   // affichewand, met de ondertitel in plaats van "Het boek van …" (verzoek van de eigenaar, december 2026, optie D).
   function bolBlok({ artiest, voorstelling, thuis, wand }) {
-    const items = BOL.filter((b) => (wand ? b.alleCabaretiers : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest)).slice(0, thuis || wand ? 1 : undefined);
+    const items = BOL.filter((b) => (wand ? b[wand] : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest)).slice(0, thuis || wand ? 1 : undefined);
     const kop = thuis ? "p" : "h2";
     return items.map((b) => {
       const url = `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
@@ -1741,7 +1742,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div>
       <div class="az" id="az">${[...groepen].map(([l, items]) => `<section class="az-group" id="letter-${l === "#" ? "0" : l}">
         <h3>${l}</h3>
-        <ul>${items.map(({ a, list }, i) => `${advertentie && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${advertentie}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}<span class="ac">${plural(list.length, "datum", "data")}</span><span class="an">${esc(a.naam)}</span><span class="ad">Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}</span></a></li>`).join("")}</ul>
+        <ul>${items.map(({ a, list }, i) => `${advertentie && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${advertentie}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}<span class="ac">${plural(list.length, "datum", "data")}</span><span class="an">${esc(a.naam)}</span><span class="ad">Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}</span></a></li>`).join("")}${advertentie && l === [...groepen][0][0] && ![...groepen].some(([, g]) => g.length > 10) ? `<li class="az-bol-li">${advertentie}</li>` : ""}</ul>
       </section>`).join("")}</div>
       <p class="empty" id="az-leeg" hidden>Geen artiest gevonden met deze naam.</p>`;
   }
@@ -1960,7 +1961,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     </section>` : ""}
     <section class="block wrap az-blok" aria-labelledby="az-titel">
       <h2 class="${soort === "alle" ? "visually-hidden" : "sub-head"}" id="az-titel">${esc(P.naam)} van A tot Z</h2>
-      ${azLijst(items, { zoekLabel: soort === "vrouw" ? "Zoek een cabaretière of comedian" : "Zoek een cabaretier of comedian", ...(soort === "alle" ? { voorbeeld: "Peter Pannekoek of Kim Schuddeboom", advertentie: bolBlok({ wand: true }) } : {}) })}
+      ${azLijst(items, { zoekLabel: soort === "vrouw" ? "Zoek een cabaretière of comedian" : "Zoek een cabaretier of comedian", ...(soort === "alle" ? { voorbeeld: "Peter Pannekoek of Kim Schuddeboom", advertentie: bolBlok({ wand: "alleCabaretiers" }) } : soort === "vrouw" ? { advertentie: bolBlok({ wand: "vrouwen" }) } : {}) })}
       <div class="seo-tekst prose">
         ${tekst.join("\n        ")}
       </div>
