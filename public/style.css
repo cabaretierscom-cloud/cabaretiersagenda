@@ -1687,8 +1687,13 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   .agenda-kop .filters .toggle-veld { order: 4; justify-self: start; }
   .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) { min-width: 0; }
   .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) .keuze { width: 100%; }
-  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary { padding: 0 24px 0 10px; gap: 5px; font-size: .9rem; min-width: 0; }
-  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary::after { right: 9px; }
+  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary { padding: 0 28px 0 10px; gap: 5px; font-size: .9rem; min-width: 0; }
+  .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary::after { right: 13px; }
+  /* Smalle telefoons: het pijltje iets dichter bij de rand, zodat "Datum" en "Genre" heel blijven. */
+  @media (max-width: 379px) {
+    .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary { padding: 0 22px 0 8px; gap: 4px; }
+    .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary::after { right: 10px; }
+  }
   .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary svg { width: 16px; height: 16px; }
   .agenda-kop .filters :is(.datum-veld, .afstand-veld, .field:has(#f-genre)) summary > span:not(.keuze-n) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .agenda-kop .filters #f-genre summary .keuze-n { display: none; }
