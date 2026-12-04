@@ -1949,7 +1949,6 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const kopTournee = soort === "alle" ? "Bekende cabaretiers op tournee" : `Bekende ${esc(P.wie)} op tournee`;
     const body = `<section class="block wrap" aria-labelledby="t">
       <div class="block-head"><h1 id="t">${esc(P.kop)}</h1><p>${intro}</p></div>
-      ${soort === "alle" ? "" : `<p class="zie-ook">Bekijk ook de ${andere.join(", de ")} of <a href="/artiesten/">alle artiesten</a>.</p>`}
       ${affiches ? "" : `<h2 class="sub-head">${kopTournee}</h2>
       <div class="artists">${artiestKaarten(top)}</div>`}
     </section>
@@ -1962,6 +1961,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     <section class="block wrap az-blok" aria-labelledby="az-titel">
       <h2 class="${soort === "alle" ? "visually-hidden" : "sub-head"}" id="az-titel">${esc(P.naam)} van A tot Z</h2>
       ${azLijst(items, { zoekLabel: soort === "vrouw" ? "Zoek een cabaretière of comedian" : "Zoek een cabaretier of comedian", ...(soort === "alle" ? { voorbeeld: "Peter Pannekoek of Kim Schuddeboom", advertentie: bolBlok({ wand: "alleCabaretiers" }) } : soort === "vrouw" ? { advertentie: bolBlok({ wand: "vrouwen" }) } : {}) })}
+      ${soort === "alle" ? "" : `<p class="zie-ook az-zie-ook">Bekijk ook ${andere.join(", ")} of <a href="/artiesten/">alle artiesten</a>.</p>`}
       <div class="seo-tekst prose">
         ${tekst.join("\n        ")}
       </div>
