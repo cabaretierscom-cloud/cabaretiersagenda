@@ -2186,7 +2186,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     // Bereikbaarheid: adres, openbaar vervoer, parkeren en rolstoel (alleen wat bekend is).
     const eigen = THEATER_BEREIK[t.id];
     const bereik = [adres ? `Het adres is ${esc(adres.straat)}, ${esc([adres.postcode, adres.plaats].filter(Boolean).join(" "))}.` : "", eigenOv(t), eigenParkeren(t), eigenRolstoel(t, naam)].filter(Boolean);
-    if (bereik.length) delen.push(`<h2 id="bereikbaarheid">Bereikbaarheid</h2>
+    if (bereik.length) delen.push(`<h2 id="bereikbaarheid">Bereikbaarheid en parkeren ${esc(t.naam)}</h2>
         <p>${bereik.join(" ")}${eigen ? ` Dit is een samenvatting van ${bereikBron(t, naam)}; kijk daar voor actuele informatie over route, parkeren en toegankelijkheid.` : t.website ? ` Actuele informatie over route, parkeren en toegankelijkheid staat op <a href="${esc(metUtm(t.website))}" rel="noopener">de website van ${naam}</a>.` : ""}</p>`);
     const buren = zalenMetData.filter((x) => x.plaats === t.plaats && x.id !== t.id);
     delen.push(`<p>${buren.length
