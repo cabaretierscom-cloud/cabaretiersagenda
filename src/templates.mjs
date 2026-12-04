@@ -42,6 +42,7 @@ export const SITE = {
 
 // Vergrootglas voor de zoekknop op de homepage.
 const ICON_ZOEK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>';
+const ICON_MASKERS = '<svg class="ic-maskers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs><mask id="genre-masker"><rect width="24" height="24" fill="#fff"/><path d="M2 7c3-1.4 10-1.4 13 0 0 7.5-2.7 13-6.5 13S2 14.5 2 7z" fill="#000" stroke="#000" stroke-width="5"/><path d="M15 7.5h2M19 7.5h1.5M15.5 12.5q2-1.8 4 0" stroke="#000" stroke-width="1.6"/></mask></defs><path mask="url(#genre-masker)" d="M9 3c3-1.4 10-1.4 13 0 0 7.5-2.7 13-6.5 13S9 10.5 9 3z" fill="currentColor"/><path d="M2 7c3-1.4 10-1.4 13 0 0 7.5-2.7 13-6.5 13S2 14.5 2 7z"/><path d="M5 10.5h1.6M10.4 10.5H12M5.5 14q3 2.6 6 0"/></svg>';
 const ICON = {
   // Wereldbol: de eigen website van een artiest, als rond icoonknopje naast de sociale media.
   web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg>',
@@ -636,7 +637,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     return `<div class="field">
       <span class="label" id="f-genre-label">Genre</span>
       <details class="keuze" id="f-genre" data-totaal="${list.length}" data-kinder="${kinder}">
-        <summary aria-describedby="f-genre-label"><span class="keuze-tekst">Alle genres</span><span class="keuze-n">${list.length.toLocaleString("nl-NL")}</span></summary>
+        <summary aria-describedby="f-genre-label">${ICON_MASKERS}<span class="keuze-tekst">Alle genres</span><span class="keuze-n">${list.length.toLocaleString("nl-NL")}</span></summary>
         <div class="keuze-lijst" role="group" aria-labelledby="f-genre-label">${genres.map((g) => [g, list.filter((x) => heeftGenre(x, g)).length]).sort((a, b) => (kinder && (a[0] === "kindervoorstellingen") - (b[0] === "kindervoorstellingen")) || b[1] - a[1] || a[0].localeCompare(b[0])).map(([g, n]) => {
           // Kindervoorstellingen staan standaard uit (agenda.js): onderaan, apart, met "standaard uit" erbij.
           const kind = kinder && g === "kindervoorstellingen";

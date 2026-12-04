@@ -1540,6 +1540,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .datum-veld { position: relative; }
 .keuze-datum { min-width: 0; }
 .keuze-datum summary svg { flex: none; width: 18px; height: 18px; }
+#f-genre summary .ic-maskers { flex: none; width: 18px; height: 18px; }
 .keuze-datum.gekozen summary { background: var(--ink); color: var(--paper); }
 .keuze-datum.gekozen summary::after { display: none; }
 .agenda-kop .filters .keuze-datum.gekozen summary { padding-right: 40px; }
