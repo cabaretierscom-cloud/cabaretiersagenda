@@ -714,13 +714,6 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // 2026: een maand ver vooruit met één of twee data oogt leeg). De pagina's zelf bestaan wel, ook via vorige/volgende.
   const MAAND_DREMPEL = 5;
   const balkMaanden = maanden.filter((m) => perMaand(m).length > MAAND_DREMPEL);
-  // Bovenaan /agenda/: de hele agenda, vanavond, dit weekend, try-outs en de maanden als één rij knopjes.
-  function periodeNav() {
-    const snel = [["Vanavond", "/vanavond/"], ["Dit weekend", "/dit-weekend/"], ...(tryoutLijst.length ? [["Try-outs", "/agenda/try-outs/"]] : []), ...(premiereLijst.length ? [["Premières", "/agenda/premieres/"]] : [])];
-    const jaar = db.today.slice(0, 4);
-    return `<nav class="periode" aria-label="Periode"><a href="/agenda/" aria-current="page">Alles</a>${snel.map(([t, u]) => `<a href="${u}">${t}</a>`).join("")}${maanden.filter((m) => balkMaanden.includes(m)).map((m) =>
-      `<a href="/agenda/${maandId(m)}/">${kortMaand(m)}${m.slice(0, 4) === jaar ? "" : ` ’${m.slice(2, 4)}`}</a>`).join("")}</nav>`;
-  }
   function maandNav(huidig) {
     return `<nav class="month-nav" aria-label="Maanden">${maanden.filter((m) => balkMaanden.includes(m) || m === huidig).map((m) =>
       `<a href="/agenda/${maandId(m)}/"${m === huidig ? ' aria-current="page"' : ""}><b>${kortMaand(m)}</b><span>${m.slice(0, 4)}</span></a>`).join("")}</nav>`;
@@ -1359,14 +1352,13 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     if ((new Date(tot) - new Date(db.today)) / 864e5 < 2) tot = new Date(new Date(tot + "T12:00:00Z").getTime() + 7 * 864e5).toISOString().slice(0, 10);
     const eerste = up.filter((g) => g.datum <= tot);
     const overzicht = agendaOverzicht();
-    // Kop in een gekleurd vlak zoals op de homepage (andere kleur per bezoek, bolletjesraster), met zoeken, filters
-    // en periodes erin; de stippellijn eronder gaat over in de lijst (verzoek van de eigenaar, november 2026).
+    // Kop in een gekleurd vlak zoals op de homepage (andere kleur per bezoek, bolletjesraster), met zoeken en filters
+    // erin (de rij periodes is in december 2026 op verzoek van de eigenaar weggehaald); de stippellijn eronder gaat over in de lijst (verzoek van de eigenaar, november 2026).
     const body = `${KOP_KLEUR}
     <div class="home-kop agenda-kop">
     <section class="wrap" aria-labelledby="t">
       <div class="block-head"><h1 id="t">Agenda</h1><p>${plural(tellers.speeldata, "voorstelling", "voorstellingen")} in ${plural(tellers.zalen, "zaal", "zalen")}</p></div>
       ${filters(up, { afstand: true, icoon: true, datum: true })}
-      ${periodeNav()}
     </section>
     </div>
     <section class="block wrap agenda-lijst">
