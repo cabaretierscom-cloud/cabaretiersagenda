@@ -21,6 +21,7 @@ Cabaret- en comedyagenda voor Nederland en België. Statische site, gebouwd door
 
 ## Gegevens
 
+- Afgemelde zalen (december 2026): een zaal die vraagt om uit de agenda te gaan, krijgt `afgemeld` (`datum`, `opmerking`) in `data/theaters.json`. De zaal zelf blijft in het bestand staan, zodat speellijsten haar blijven herkennen en er geen nieuwe zaal van maken, maar `samenvoegen.mjs` en `src/data.mjs` laten al haar speeldata weg (ook die van artiesten), er is geen theaterpagina meer, en `build.mjs` stuurt `/theaters/<id>/` met een 301 naar /theaters/ (en de plaatspagina naar /plaatsen/ als daar verder niets speelt). Adres, bio en bereikbaarheid gaan uit de andere bestanden. Eerste: De Heerd in Heerde (mail aan de eigenaar, 4 december 2026: "Afmelden en ons uit jullie overzicht verwijderen graag").
 - Elke speeldatum heeft een `bron`-URL. Voeg nooit data toe zonder bron, en verzin geen speeldata.
 - Een speeldatum is uniek op voorstelling + theater + datum + tijd.
 - Bij tegenstrijdige bronnen: `status: "onzeker"` met een `opmerking`.

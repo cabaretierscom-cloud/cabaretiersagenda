@@ -125,7 +125,7 @@ write("/404.html", t.notFound());
   const lees = (f) => (existsSync(join(root, "data", f)) ? JSON.parse(readFileSync(join(root, "data", f), "utf8")) : {});
   const bronDir = join(root, "data", "bronnen");
   const vanTheaterbron = new Set(readdirSync(bronDir).filter((f) => f.endsWith(".json")).flatMap((f) => (JSON.parse(readFileSync(join(bronDir, f), "utf8")).theaters || []).map((th) => th.id)));
-  const alleenSpeellijst = [...db.theaters.values()].filter((th) => !vanTheaterbron.has(th.id))
+  const alleenSpeellijst = [...db.theaters.values()].filter((th) => !th.afgemeld && !vanTheaterbron.has(th.id))
     .sort((a, b) => a.plaats.localeCompare(b.plaats, "nl") || a.naam.localeCompare(b.naam, "nl"));
   write("/controle/", t.controlePagina({ rapport: lees("rapport.json"), log: lees("ophaal-log.json"), alleenSpeellijst }));
   pages.pop(); // niet in de sitemap
@@ -170,6 +170,13 @@ writeFileSync(join(out, "sitemap.xml"),
   for (const [id, f] of [...t.festivalVan].sort()) regels.push(`RedirectMatch 301 ^/artiesten/${id.replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}(/.*)?$ ${SITE.url}/festivals/${f}/`);
   // Een theater met een nieuw id (comedytrain-nieuwe-toomler-amsterdam -> comedytrain): het oude adres gaat mee.
   for (const th of db.theaters.values()) for (const o of th.oudeIds || []) regels.push(`RedirectMatch 301 ^/theaters/${o.replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}/?$ ${SITE.url}/theaters/${th.id}/`);
+  // Een zaal die zich heeft afgemeld (afgemeld in theaters.json): de theaterpagina gaat naar /theaters/,
+  // en de plaatspagina naar /plaatsen/ als daar verder niets meer speelt.
+  for (const th of db.theaters.values()) if (th.afgemeld) {
+    regels.push(`RedirectMatch 301 ^/theaters/${th.id}/?$ ${SITE.url}/theaters/`);
+    const pp = t.plaatsPad(th.plaats);
+    if (!bestaat.has(pp)) regels.push(`RedirectMatch 301 ^${pp.replace(/\/$/, "").replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}/?$ ${SITE.url}/plaatsen/`);
+  }
   const ht = join(out, ".htaccess");
   writeFileSync(ht, readFileSync(ht, "utf8") + `\n# Oude adressen (gemaakt door build.mjs, niet met de hand aanpassen)\n<IfModule mod_alias.c>\n${regels.join("\n")}\n</IfModule>\n`);
 }

@@ -82,7 +82,9 @@ export function loadData(dir, { today }) {
   const artiesten = read(dir, "artiesten.json");
   const theaters = read(dir, "theaters.json");
   const voorstellingen = read(dir, "voorstellingen.json");
-  const speeldata = read(dir, "speeldata.json");
+  // Een zaal die zich heeft afgemeld (afgemeld in theaters.json) staat nergens meer in de agenda, ook niet via speellijsten.
+  const afgemeld = new Set(theaters.filter((t) => t.afgemeld).map((t) => t.id));
+  const speeldata = read(dir, "speeldata.json").filter((s) => !afgemeld.has(s.theater));
   // Festivals bundelen voorstellingen: via hun "artiest" (Cameretten) of een stuk van de titel.
   const festivals = existsSync(join(dir, "festivals.json")) ? read(dir, "festivals.json") : [];
   // Uitgelicht: betaalde vermeldingen van een theater, artiest of festival, van-tot (zie README).
@@ -201,6 +203,7 @@ export function loadData(dir, { today }) {
     if (t.foto?.bestand && !existsSync(join(dir, "..", "public", t.foto.bestand))) errors.push(`theater ${t.id}: fotobestand ${t.foto.bestand} ontbreekt`);
     // Een vroegere naam (Comedytrain was Toomler): met uitleg en bron.
     if (t.voorheen && !(t.voorheen.naam && t.voorheen.alineas?.length && /^https?:\/\//.test(t.voorheen.bron || ""))) errors.push(`theater ${t.id}: voorheen zonder naam, alineas of bron`);
+    if (t.afgemeld !== undefined && !(t.afgemeld && /^\d{4}-\d{2}-\d{2}$/.test(t.afgemeld.datum) && t.afgemeld.opmerking)) errors.push(`theater ${t.id}: afgemeld heeft datum (JJJJ-MM-DD) en opmerking nodig`);
     if (t.oudeIds !== undefined && !(Array.isArray(t.oudeIds) && t.oudeIds.every((x) => typeof x === "string" && x !== t.id))) errors.push(`theater ${t.id}: oudeIds moet een lijst oude ids zijn`);
   }
   const N = byId(nieuws, "nieuws.json");

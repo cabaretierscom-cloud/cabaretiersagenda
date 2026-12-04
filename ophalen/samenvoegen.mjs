@@ -758,6 +758,11 @@ artiesten.splice(0, artiesten.length, ...blijvendeArtiesten);
 
 // ---------- Wegschrijven ----------
 
+// Een zaal die zich heeft afgemeld (afgemeld in theaters.json, zoals De Heerd in Heerde) gaat er helemaal uit,
+// ook de avonden die via speellijsten van artiesten binnenkomen.
+const afgemeld = new Set(theaters.filter((t) => t.afgemeld).map((t) => t.id));
+speeldata = speeldata.filter((s) => !afgemeld.has(s.theater));
+
 speeldata.sort((a, b) => a.datum.localeCompare(b.datum) || (a.tijd || "").localeCompare(b.tijd || "") || a.theater.localeCompare(b.theater) || a.voorstelling.localeCompare(b.voorstelling));
 const opNaam = (a, b) => a.naam.localeCompare(b.naam, "nl");
 artiesten.sort(opNaam);
