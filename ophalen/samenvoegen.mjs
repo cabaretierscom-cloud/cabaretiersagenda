@@ -745,6 +745,15 @@ for (const c of correcties.reprise || []) {
 }
 if (herschikt || reprises || soortOvergenomen) console.log(`Verbeteringen: ${herschikt} avonden naar de titel van een leidende speellijst, ${soortOvergenomen} keer try-out/première uit die speellijst, ${reprises} avonden als reprise.`);
 
+// 2f. Zalen met `weglaten` in theaters.json (de zaal vroeg zelf om van de site af te gaan): hun speeldata vallen weg.
+// De zaal zelf blijft in theaters.json, zodat speellijsten haar herkennen en er geen nieuwe zaal van maken.
+{
+  const weg = new Set(theaters.filter((t) => t.weglaten).map((t) => t.id));
+  const voor = speeldata.length;
+  speeldata = speeldata.filter((s) => !weg.has(s.theater));
+  if (voor !== speeldata.length) console.log(`Weggelaten zalen: ${voor - speeldata.length} speeldata niet opgenomen.`);
+}
+
 // 3. Alles zonder speeldata weg. Artiesten met een handmatig ingevuld land of ookBekendAls blijven,
 // net als artiesten die bij een festival horen (data/festivals.json).
 const festivalArtiesten = new Set((existsSync(join(dataDir, "festivals.json")) ? read("festivals.json") : []).flatMap((f) => f.artiesten || []));

@@ -24,6 +24,7 @@ Cabaret- en comedyagenda voor Nederland en België. Statische site, gebouwd door
 - Elke speeldatum heeft een `bron`-URL. Voeg nooit data toe zonder bron, en verzin geen speeldata.
 - Een speeldatum is uniek op voorstelling + theater + datum + tijd.
 - Bij tegenstrijdige bronnen: `status: "onzeker"` met een `opmerking`.
+- Een zaal die zelf vraagt om van de site af te gaan, krijgt `weglaten: { datum, reden }` in `data/theaters.json` (De Heerd in Heerde, december 2026): `loadData()` in `src/data.mjs` laat de zaal en haar speeldata weg (geen theaterpagina, niet bij de artiesten), en `samenvoegen.mjs` (stap 2f) neemt haar speeldata niet meer op. Het record blijft staan, zodat speellijsten de zaal herkennen en er geen nieuwe zaal van maken. Zet het adres van zo'n zaal ook nooit op een maillijst.
 
 ## Ophalen
 

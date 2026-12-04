@@ -80,9 +80,13 @@ const read = (dir, name) => JSON.parse(readFileSync(join(dir, name), "utf8"));
 
 export function loadData(dir, { today }) {
   const artiesten = read(dir, "artiesten.json");
-  const theaters = read(dir, "theaters.json");
+  // Een zaal met `weglaten` (verzoek van de zaal zelf) staat niet op de site: geen theaterpagina en geen speeldata,
+  // ook niet bij de artiesten. Het record blijft in theaters.json, zodat speellijsten de zaal blijven herkennen.
+  const alleTheaters = read(dir, "theaters.json");
+  const weggelaten = new Set(alleTheaters.filter((t) => t.weglaten).map((t) => t.id));
+  const theaters = alleTheaters.filter((t) => !weggelaten.has(t.id));
   const voorstellingen = read(dir, "voorstellingen.json");
-  const speeldata = read(dir, "speeldata.json");
+  const speeldata = read(dir, "speeldata.json").filter((s) => !weggelaten.has(s.theater));
   // Festivals bundelen voorstellingen: via hun "artiest" (Cameretten) of een stuk van de titel.
   const festivals = existsSync(join(dir, "festivals.json")) ? read(dir, "festivals.json") : [];
   // Uitgelicht: betaalde vermeldingen van een theater, artiest of festival, van-tot (zie README).
@@ -104,6 +108,7 @@ export function loadData(dir, { today }) {
     }
     return map;
   };
+  for (const t of alleTheaters) if (t.weglaten && !(t.weglaten.datum && t.weglaten.reden)) errors.push(`theater ${t.id}: weglaten zonder datum en reden`);
   const A = byId(artiesten, "artiesten.json");
   const T = byId(theaters, "theaters.json");
   const V = byId(voorstellingen, "voorstellingen.json");
