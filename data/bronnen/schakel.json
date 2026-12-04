@@ -1,7 +1,7 @@
 {
   "bron": "schakel",
   "naam": "CC De Schakel",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "cc-de-schakel",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "cc-de-schakel",
-      "artiesten": [
-        "Seppe Toremans"
-      ],
-      "titel": "Storemans",
-      "genre": "comedy",
-      "datum": "2026-12-03",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.ccdeschakel.be/voorstellingen/seppe-toremans-bn65"
-    },
     {
       "theater": "cc-de-schakel",
       "artiesten": [
@@ -185,6 +172,295 @@
     },
     {
       "theater": "cc-de-schakel",
+      "artiesten": [],
+      "titel": "Dikkie Dik krijgt bezoek",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-10",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/dikkie-dik-krijgt-bezoek-m991"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [],
+      "titel": "Yugly",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-10",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/yugly-t88g"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [],
+      "titel": "Racing Johnny",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-10",
+      "tijd": "16:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/racing-johnny-jzzx"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [],
+      "titel": "Wat Als in Concert",
+      "genre": "comedy",
+      "datum": "2027-02-11",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/wat-als-in-concert-r21x"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [],
+      "titel": "Wat Als in Concert",
+      "genre": "comedy",
+      "datum": "2027-02-12",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/wat-als-in-concert-r21x"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Zoe Bizoe"
+      ],
+      "titel": "Cabaresque",
+      "genre": "comedy",
+      "datum": "2027-02-19",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/zoe-bizoe-qrfm"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Gunter Lamoot"
+      ],
+      "titel": "Protpourri",
+      "genre": "comedy",
+      "datum": "2027-02-20",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/gunter-lamoot-l4y1"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Be Flat"
+      ],
+      "titel": "Living",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-21",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/be-flat-1sc9"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Be Flat"
+      ],
+      "titel": "Living",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-21",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/be-flat-1sc9"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Be Flat"
+      ],
+      "titel": "Living",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-21",
+      "tijd": "17:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/be-flat-1sc9"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Frisse Oren"
+      ],
+      "titel": "Tuimelaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-28",
+      "tijd": "09:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/frisse-oren-jh7z"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Frisse Oren"
+      ],
+      "titel": "Tuimelaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-28",
+      "tijd": "11:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/frisse-oren-jh7z"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Henk Rijckaert"
+      ],
+      "titel": "Belachelijk!",
+      "genre": "comedy",
+      "datum": "2027-03-10",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/henk-rijckaert-hpgj"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "William Boeva"
+      ],
+      "titel": "Drift",
+      "genre": "comedy",
+      "datum": "2027-03-18",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/william-boeva-r21r"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "De Laatste Boom"
+      ],
+      "titel": "Laika",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-20",
+      "tijd": "19:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/laika-yzsp"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Jeroen Leenders"
+      ],
+      "titel": "Heiden",
+      "genre": "comedy",
+      "datum": "2027-03-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/jeroen-leenders-5cfz"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Kamal Kharmach"
+      ],
+      "titel": "Homo Economicus",
+      "genre": "comedy",
+      "datum": "2027-03-26",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/kamal-kharmach-bnbn"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Voor Normale Mensen",
+      "genre": "comedy",
+      "datum": "2027-04-07",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/dries-heyneman-c8c2"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Voor Normale Mensen",
+      "genre": "comedy",
+      "datum": "2027-04-08",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/dries-heyneman-c8c2"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Voor Normale Mensen",
+      "genre": "comedy",
+      "datum": "2027-04-09",
+      "tijd": "20:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/dries-heyneman-c8c2"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "de Roovers"
+      ],
+      "titel": "Wat alleen wij weten",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-16",
+      "tijd": "19:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/de-roovers-7jch"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "BRONKS & Not Standing/Alexander Vantournhout"
+      ],
+      "titel": "Souvenirshop",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-17",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/bronks-not-standing-alexander-vantournhout-x9kt"
+    },
+    {
+      "theater": "cc-de-schakel",
+      "artiesten": [
+        "Mohsin Abbas"
+      ],
+      "titel": "Moh?!",
+      "genre": "comedy",
+      "datum": "2027-04-17",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.ccdeschakel.be/voorstellingen/mohsin-abbas-bfnt"
+    },
+    {
+      "theater": "cc-de-schakel",
       "artiesten": [
         "Rosalie Custers"
       ],
@@ -301,5 +577,13 @@
       "bron": "https://www.ccdeschakel.be/voorstellingen/bronks-bos-dfxb"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://www.ccdeschakel.be/voorstellingen/bronks-not-standing-alexander-vantournhout-x9kt": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "... lekker raar."
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "bron": "amai",
   "naam": "Amai Comedy Club",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "amai-comedy-club-gent",
@@ -13,17 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "amai-comedy-club-gent",
-      "artiesten": [],
-      "titel": "Gent en Español #2 - Comedia stand-up en tu idioma",
-      "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": "19:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.amaicomedyclub.com/event-details/gent-en-espanol-2-comedia-stand-up-en-tu-idioma-2"
-    },
     {
       "theater": "amai-comedy-club-gent",
       "artiesten": [],
@@ -188,6 +177,28 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.amaicomedyclub.com/event-details/comedy-performance-reeks"
+    },
+    {
+      "theater": "amai-comedy-club-gent",
+      "artiesten": [],
+      "titel": "Sunday Improv toast- Improv jam & improv show",
+      "genre": "improvisatie",
+      "datum": "2026-12-20",
+      "tijd": "19:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.amaicomedyclub.com/event-details/sunday-improv-toast-improv-jam-improv-show-2026-12-20-19-00"
+    },
+    {
+      "theater": "amai-comedy-club-gent",
+      "artiesten": [],
+      "titel": "Pitch Your Friend - comedy & dating",
+      "genre": "stand-up",
+      "datum": "2026-12-18",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.amaicomedyclub.com/event-details/pitch-your-friend-comedy-dating-2026-12-18-20-00"
     }
   ],
   "recensies": {}

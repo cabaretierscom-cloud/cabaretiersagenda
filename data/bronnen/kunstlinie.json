@@ -1,7 +1,7 @@
 {
   "bron": "kunstlinie",
   "naam": "Kunstlinie",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "kunstlinie",
@@ -42,19 +42,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Steven Brunswijk"
-      ],
-      "titel": "Steven Brunswijk",
-      "genre": "cabaret",
-      "datum": "2027-04-23",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/steven-brunswijk-2/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "Deng Boy"
       ],
       "titel": "Deng Boy",
@@ -90,6 +77,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/cameretten/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Steven Brunswijk"
+      ],
+      "titel": "Steven Brunswijk",
+      "genre": "cabaret",
+      "datum": "2027-04-23",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/steven-brunswijk-2/"
     },
     {
       "theater": "kunstlinie",
@@ -961,6 +961,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/blind-date-14/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Première: Wie is hier nou gek (10+)"
+      ],
+      "titel": "Première: Wie is hier nou gek (10+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-14",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/premiere-wie-is-hier-nou-gek-10/"
     }
   ],
   "recensies": {

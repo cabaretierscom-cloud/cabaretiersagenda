@@ -1,7 +1,7 @@
 {
   "bron": "comedytrain",
   "naam": "Comedytrain",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "comedytrain",
@@ -16,16 +16,136 @@
     {
       "theater": "comedytrain",
       "artiesten": [
-        "Alex Ploeg",
-        "Rayen Panday"
+        "Ed Night"
       ],
-      "titel": "Dubbel",
+      "titel": "Ed Night",
       "genre": "stand-up",
-      "datum": "2027-01-25",
+      "datum": "2027-04-14",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-presents-ed-night-2027-04-14/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Sophie Duker"
+      ],
+      "titel": "Sophie Duker",
+      "genre": "stand-up",
+      "datum": "2027-03-12",
+      "tijd": "18:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-presents-sophie-duker-2027-03-12/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Try-Out",
+      "genre": "stand-up",
+      "datum": "2026-12-23",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2026-12-23/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Try-Out",
+      "genre": "stand-up",
+      "datum": "2026-12-16",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2026-12-16/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Try-Out",
+      "genre": "stand-up",
+      "datum": "2026-12-09",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2026-12-09/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Open Podium",
+      "genre": "open-mic",
+      "datum": "2026-12-17",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-rayen-panday-2027-01-25/"
+      "bron": "https://www.comedytrain.nl/shows/open-podium-2026-12-17/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Open Podium",
+      "genre": "open-mic",
+      "datum": "2026-12-10",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/open-podium-2026-12-10/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Siegfried & Ralph (oftewel Howard Komproe & Murth Mossel)",
+      "genre": "stand-up",
+      "datum": "2027-02-07",
+      "tijd": "15:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/siegfried-ralph-oftewel-howard-komproe-murth-mossel-2027-02-07/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Tijmen van Barneveld",
+        "Stephen Bell"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2027-02-11",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-tijmen-van-barneveld-en-stephen-bell-2027-02-11/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Alex Ploeg",
+        "Emilio Guzman"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2026-12-13",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-emilio-guzman-2026-12-13/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Teun de Vries",
+        "Tim Fransen"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2026-12-13",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-teun-de-vries-tim-fransen-2026-12-13/"
     },
     {
       "theater": "comedytrain",
@@ -41,6 +161,33 @@
     {
       "theater": "comedytrain",
       "artiesten": [
+        "Mark Waumans"
+      ],
+      "titel": "Mark Waumans",
+      "genre": "stand-up",
+      "datum": "2027-01-23",
+      "tijd": "21:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/solo-mark-waumans-2027-01-23/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Alex Ploeg",
+        "Tim Fransen"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2026-12-09",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-tim-fransen-2026-12-09/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
         "Alex Ploeg",
         "Teun de Vries"
       ],
@@ -51,6 +198,20 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-teun-de-vries-2027-01-06/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Alex Ploeg",
+        "Rayen Panday"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2027-01-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-rayen-panday-2027-01-25/"
     },
     {
       "theater": "comedytrain",
@@ -399,17 +560,6 @@
     {
       "theater": "comedytrain",
       "artiesten": [],
-      "titel": "Comedytrain Try-Out",
-      "genre": "stand-up",
-      "datum": "2026-12-16",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2026-12-16/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
       "titel": "Comedytrain Line-up",
       "genre": "stand-up",
       "datum": "2027-01-15",
@@ -582,17 +732,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-01-09/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Try-Out",
-      "genre": "stand-up",
-      "datum": "2026-12-09",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2026-12-09/"
     },
     {
       "theater": "comedytrain",
@@ -794,44 +933,6 @@
     },
     {
       "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Siegfried & Ralph (oftewel Howard Komproe & Murth Mossel)",
-      "genre": "stand-up",
-      "datum": "2027-02-07",
-      "tijd": "15:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/siegfried-ralph-oftewel-howard-komproe-murth-mossel-2027-02-07/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Ivo Graham"
-      ],
-      "titel": "Ivo Graham",
-      "genre": "stand-up",
-      "datum": "2027-04-25",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-presents-ivo-graham-2027-04-25/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Tijmen van Barneveld",
-        "Stephen Bell"
-      ],
-      "titel": "Dubbel",
-      "genre": "stand-up",
-      "datum": "2027-02-11",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/dubbel-tijmen-van-barneveld-en-stephen-bell-2027-02-11/"
-    },
-    {
-      "theater": "comedytrain",
       "artiesten": [
         "Dave Felida",
         "René van Meurs"
@@ -843,30 +944,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/dubbel-dave-felida-rene-van-meurs-2027-03-23/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Mark Waumans"
-      ],
-      "titel": "Mark Waumans",
-      "genre": "stand-up",
-      "datum": "2027-01-23",
-      "tijd": "21:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/solo-mark-waumans-2027-01-23/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Try-Out",
-      "genre": "stand-up",
-      "datum": "2026-12-23",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2026-12-23/"
     },
     {
       "theater": "comedytrain",
@@ -903,20 +980,6 @@
     },
     {
       "theater": "comedytrain",
-      "artiesten": [
-        "Alex Ploeg",
-        "Emilio Guzman"
-      ],
-      "titel": "Dubbel",
-      "genre": "stand-up",
-      "datum": "2026-12-13",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-emilio-guzman-2026-12-13/"
-    },
-    {
-      "theater": "comedytrain",
       "artiesten": [],
       "titel": "Comedytrain Comedy op zolder",
       "genre": "stand-up",
@@ -929,31 +992,6 @@
     {
       "theater": "comedytrain",
       "artiesten": [],
-      "titel": "Comedytrain Open Podium",
-      "genre": "open-mic",
-      "datum": "2026-12-17",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-open-podium-2026-12-17/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Teun de Vries",
-        "Tim Fransen"
-      ],
-      "titel": "Dubbel",
-      "genre": "stand-up",
-      "datum": "2026-12-13",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/dubbel-teun-de-vries-tim-fransen-2026-12-13/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
       "titel": "Comedytrain Comedy op zolder",
       "genre": "stand-up",
       "datum": "2026-12-19",
@@ -961,17 +999,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-comedy-op-zolder-2026-12-19-2/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Open Podium",
-      "genre": "open-mic",
-      "datum": "2026-12-10",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-open-podium-2026-12-10/"
     },
     {
       "theater": "comedytrain",
@@ -994,20 +1021,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-comedy-op-zolder-2026-12-05-2/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Alex Ploeg",
-        "Tim Fransen"
-      ],
-      "titel": "Dubbel",
-      "genre": "stand-up",
-      "datum": "2026-12-09",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-tim-fransen-2026-12-09/"
     },
     {
       "theater": "comedytrain",
@@ -1135,17 +1148,6 @@
       "artiesten": [],
       "titel": "Comedytrain Line-up",
       "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2026-12-03/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Line-up",
-      "genre": "stand-up",
       "datum": "2026-12-04",
       "tijd": "22:00",
       "status": "gepland",
@@ -1206,43 +1208,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2026-12-05/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Ed Night"
-      ],
-      "titel": "Ed Night",
-      "genre": "stand-up",
-      "datum": "2027-04-14",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-presents-ed-night-2027-04-14/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Sophie Duker"
-      ],
-      "titel": "Sophie Duker",
-      "genre": "stand-up",
-      "datum": "2027-03-12",
-      "tijd": "18:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-presents-sophie-duker-2027-03-12/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Open Podium",
-      "genre": "open-mic",
-      "datum": "2026-12-03",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/open-podium-2026-12-03/"
     }
   ],
   "recensies": {}

@@ -1,7 +1,7 @@
 {
   "bron": "verkadefabriek",
   "naam": "Verkadefabriek",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "verkadefabriek-s-hertogenbosch",
@@ -178,7 +178,7 @@
       "genre": "cabaret",
       "datum": "2027-01-07",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://www.verkadefabriek.nl/agenda/jan-beuving-dekpuntreprise-162260"
     },
@@ -399,7 +399,7 @@
       "genre": "cabaret",
       "datum": "2027-03-05",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "try-out",
       "bron": "https://www.verkadefabriek.nl/agenda/kamagurka-u-vraagt-ik-niet-try-out-162278"
     },
@@ -1010,7 +1010,7 @@
       "genre": "cabaret",
       "datum": "2027-02-14",
       "tijd": "15:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "try-out",
       "bron": "https://www.verkadefabriek.nl/agenda/remy-evers-graag-gedaan-try-out-162272"
     },
@@ -1039,6 +1039,45 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.verkadefabriek.nl/agenda/cameretten-comedy-masterclass-166573"
+    },
+    {
+      "theater": "verkadefabriek-s-hertogenbosch",
+      "artiesten": [
+        "Open Studio: SCHRALE TROOST"
+      ],
+      "titel": "De Nieuwjaarsvoorstelling",
+      "genre": "cabaret",
+      "datum": "2027-01-08",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.verkadefabriek.nl/agenda/schrale-troost-de-nieuwjaarsvoorstelling-167826"
+    },
+    {
+      "theater": "verkadefabriek-s-hertogenbosch",
+      "artiesten": [
+        "Open Studio: SCHRALE TROOST"
+      ],
+      "titel": "De Nieuwjaarsvoorstelling",
+      "genre": "cabaret",
+      "datum": "2027-01-09",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.verkadefabriek.nl/agenda/schrale-troost-de-nieuwjaarsvoorstelling-167826"
+    },
+    {
+      "theater": "verkadefabriek-s-hertogenbosch",
+      "artiesten": [
+        "Open Studio: SCHRALE TROOST"
+      ],
+      "titel": "De Nieuwjaarsvoorstelling",
+      "genre": "cabaret",
+      "datum": "2027-01-10",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.verkadefabriek.nl/agenda/schrale-troost-de-nieuwjaarsvoorstelling-167826"
     }
   ],
   "recensies": {}

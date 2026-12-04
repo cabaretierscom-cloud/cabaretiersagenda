@@ -1,7 +1,7 @@
 {
   "bron": "wilminktheater",
   "naam": "Wilminktheater en Muziekcentrum Enschede",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "wilminktheater",
@@ -21,39 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "wilminktheater",
-      "artiesten": [
-        "Arie & Silvester"
-      ],
-      "titel": "Breken de tent af",
-      "genre": "comedy",
-      "datum": "2026-12-03",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.wilminktheater.nl/nl/agenda/breken-de-tent-af-cywv"
-    },
-    {
-      "theater": {
-        "id": "de-kleine-willem-enschede",
-        "naam": "De Kleine Willem",
-        "plaats": "Enschede",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Margriet van der Linden"
-      ],
-      "titel": "Annie, are you ok?",
-      "genre": "cabaret",
-      "datum": "2026-12-03",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.wilminktheater.nl/nl/agenda/annie-are-you-ok-7h36"
-    },
     {
       "theater": "wilminktheater",
       "artiesten": [
@@ -362,6 +329,338 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.wilminktheater.nl/nl/agenda/de-kersthaas-4-n8wt"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Selma Visscher"
+      ],
+      "titel": "Trekvogel",
+      "genre": "comedy",
+      "datum": "2027-01-21",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/trekvogel-mfsl"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Roel C. Verburg"
+      ],
+      "titel": "Slechtste Liedjes van de Straat",
+      "genre": "cabaret",
+      "datum": "2027-01-22",
+      "tijd": "20:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/slechtste-liedjes-van-de-straat-n8hb"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Jörgen Raymann"
+      ],
+      "titel": "BIGI YARI: Welkom thuis, waar niemand op je zit te wachten",
+      "genre": "comedy",
+      "datum": "2027-01-23",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/bigi-yari-welkom-thuis-waar-niemand-op-je-zit-te-wachten-q2p7"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Silas Neumann en Joeso Peters"
+      ],
+      "titel": "Graven (8+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-24",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/graven-8-7hbt"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Comedytunes"
+      ],
+      "titel": "Comedy Night @ De Kleine Willem",
+      "genre": "comedy",
+      "datum": "2027-01-28",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/comedy-night-de-kleine-willem-lknp"
+    },
+    {
+      "theater": "wilminktheater",
+      "artiesten": [
+        "Opera Rebels Collective en Opera2Day"
+      ],
+      "titel": "Hans en Grietje op de vlucht! (8+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-29",
+      "tijd": "19:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/hans-en-grietje-op-de-vlucht-8-57pr"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "David van Rosmalen"
+      ],
+      "titel": "Als ik jou was",
+      "genre": "cabaret",
+      "datum": "2027-02-03",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/als-ik-jou-was-46qb"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Joosen en de Jager"
+      ],
+      "titel": "Niks aan het handje",
+      "genre": "comedy",
+      "datum": "2027-02-05",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/niks-aan-het-handje-1lvy"
+    },
+    {
+      "theater": "wilminktheater",
+      "artiesten": [
+        "Sander van Voorst tot Voorst, Suzanna Pleiter e.a."
+      ],
+      "titel": "Juf Braaksel - De Musical (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-07",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/juf-braaksel-de-musical-6-tjwm"
+    },
+    {
+      "theater": "wilminktheater",
+      "artiesten": [
+        "Sander van Voorst tot Voorst, Suzanna Pleiter e.a."
+      ],
+      "titel": "Juf Braaksel - De Musical (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-07",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/juf-braaksel-de-musical-6-tjwm"
+    },
+    {
+      "theater": "wilminktheater",
+      "artiesten": [
+        "Kasper van der Laan"
+      ],
+      "titel": "Ruim",
+      "genre": "cabaret",
+      "datum": "2027-02-09",
+      "tijd": "20:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/ruim-5786"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Cabarestafette presenteert"
+      ],
+      "titel": "Nieuw geluid!",
+      "genre": "comedy",
+      "datum": "2027-02-10",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/nieuw-geluid-q2j5"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Elfie Tromp"
+      ],
+      "titel": "Aai Poesje Aai Poesje",
+      "genre": "cabaret",
+      "datum": "2027-02-11",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/aai-poesje-aai-poesje-1lzb"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Peter Heerschop"
+      ],
+      "titel": "Lieve Marianne",
+      "genre": "cabaret",
+      "datum": "2027-02-12",
+      "tijd": "20:30",
+      "status": "uitverkocht",
+      "soort": "try-out",
+      "bron": "https://www.wilminktheater.nl/nl/agenda/lieve-marianne-try-out-lkfw"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Soraya de Bakker"
+      ],
+      "titel": "Help, ik ga trouwen",
+      "genre": "comedy",
+      "datum": "2027-02-13",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/help-ik-ga-trouwen-q2p2"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Comedytunes"
+      ],
+      "titel": "Comedy Night @ De Kleine Willem",
+      "genre": "comedy",
+      "datum": "2027-02-18",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/comedy-night-de-kleine-willem-9rh7"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Tim Kroezen"
+      ],
+      "titel": "550",
+      "genre": "comedy",
+      "datum": "2027-02-26",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wilminktheater.nl/nl/agenda/550-n8h9"
+    },
+    {
+      "theater": {
+        "id": "de-kleine-willem-enschede",
+        "naam": "De Kleine Willem",
+        "plaats": "Enschede",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Nathalie Baartman"
+      ],
+      "titel": "De Bössels van Baartman II",
+      "genre": "comedy",
+      "datum": "2027-02-27",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "première",
+      "bron": "https://www.wilminktheater.nl/nl/agenda/de-bossels-van-baartman-ii-premiere-fszn"
     },
     {
       "theater": "muziekcentrum-enschede",
@@ -1392,6 +1691,13 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Een vrolijke estafette aan typetjes"
+      }
+    ],
+    "https://www.wilminktheater.nl/nl/agenda/als-ik-jou-was-46qb": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "David van Rosmalen speelde de Leidse Schouwburg plat met een intelligente mengeling van (woord)grappen, spoken word, pianoliedjes en nederhiphop."
       }
     ],
     "https://www.wilminktheater.nl/nl/agenda/zei-ik-dat-hardop-lkxl": [

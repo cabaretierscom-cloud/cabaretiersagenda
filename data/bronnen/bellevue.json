@@ -1,7 +1,7 @@
 {
   "bron": "bellevue",
   "naam": "Theater Bellevue",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "theater-bellevue",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-bellevue",
-      "artiesten": [
-        "Ramon Chatrer"
-      ],
-      "titel": "Volk",
-      "genre": "cabaret",
-      "datum": "2026-12-03",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theaterbellevue.nl/agenda/volk-fs5x"
-    },
     {
       "theater": "theater-bellevue",
       "artiesten": [
@@ -238,7 +225,7 @@
       "genre": "cabaret",
       "datum": "2026-12-19",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterbellevue.nl/agenda/eindspel-tjfq"
     },
@@ -384,6 +371,496 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterbellevue.nl/agenda/daydreamer-1g25"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Fimme Bakker"
+      ],
+      "titel": "Zwaargewicht",
+      "genre": "cabaret",
+      "datum": "2027-01-15",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/zwaargewicht-xqmf"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Fimme Bakker"
+      ],
+      "titel": "Zwaargewicht",
+      "genre": "cabaret",
+      "datum": "2027-01-16",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/zwaargewicht-xqmf"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Peter Heerschop"
+      ],
+      "titel": "Lieve Marianne",
+      "genre": "cabaret",
+      "datum": "2027-01-17",
+      "tijd": "15:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/lieve-marianne-s484"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Peter Heerschop"
+      ],
+      "titel": "Lieve Marianne",
+      "genre": "cabaret",
+      "datum": "2027-01-19",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/lieve-marianne-s484"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Comedy Club Haug Presents",
+      "genre": "stand-up",
+      "datum": "2027-01-20",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/comedy-club-haug-presents-n852"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Comedy Club Haug Presents",
+      "genre": "stand-up",
+      "datum": "2027-03-10",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/comedy-club-haug-presents-n852"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Comedy Club Haug Presents",
+      "genre": "stand-up",
+      "datum": "2027-04-18",
+      "tijd": "15:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/comedy-club-haug-presents-n852"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Comedy Club Haug Presents",
+      "genre": "stand-up",
+      "datum": "2027-05-26",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/comedy-club-haug-presents-n852"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Comedy Club Haug Presents",
+      "genre": "stand-up",
+      "datum": "2027-06-11",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/comedy-club-haug-presents-n852"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Comedy Club Haug Presents",
+      "genre": "stand-up",
+      "datum": "2027-06-12",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/comedy-club-haug-presents-n852"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Comedy Club Haug Presents",
+      "genre": "stand-up",
+      "datum": "2027-06-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/comedy-club-haug-presents-n852"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Comedy Club Haug Presents",
+      "genre": "stand-up",
+      "datum": "2027-06-26",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/comedy-club-haug-presents-n852"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Hermes Ahmadi"
+      ],
+      "titel": "Welkom",
+      "genre": "cabaret",
+      "datum": "2027-01-21",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/welkom-5792"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Oscar Smit"
+      ],
+      "titel": "€ 472.000,-",
+      "genre": "cabaret",
+      "datum": "2027-01-22",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/eur-472-000-n85y"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Oscar Smit"
+      ],
+      "titel": "€ 472.000,-",
+      "genre": "cabaret",
+      "datum": "2027-01-23",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/eur-472-000-n85y"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Tobi Kooiman"
+      ],
+      "titel": "Best of 4",
+      "genre": "cabaret",
+      "datum": "2027-01-26",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/best-of-4-fsng"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Tobi Kooiman"
+      ],
+      "titel": "Best of 4",
+      "genre": "cabaret",
+      "datum": "2027-01-27",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/best-of-4-fsng"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Kiem",
+      "genre": "kleinkunst",
+      "datum": "2027-01-28",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/kiem-q25w"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Kiem",
+      "genre": "kleinkunst",
+      "datum": "2027-02-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/kiem-q25w"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Kiem",
+      "genre": "kleinkunst",
+      "datum": "2027-03-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/kiem-q25w"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Kiem",
+      "genre": "kleinkunst",
+      "datum": "2027-04-22",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/kiem-q25w"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Kiem",
+      "genre": "kleinkunst",
+      "datum": "2027-05-27",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/kiem-q25w"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Kees van Amstel"
+      ],
+      "titel": "Mogen We Eerder Weg?",
+      "genre": "cabaret",
+      "datum": "2027-01-29",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/mogen-we-eerder-weg-rg1w"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Kees van Amstel"
+      ],
+      "titel": "Mogen We Eerder Weg?",
+      "genre": "cabaret",
+      "datum": "2027-01-30",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/mogen-we-eerder-weg-rg1w"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Kees van Amstel"
+      ],
+      "titel": "Mogen We Eerder Weg?",
+      "genre": "cabaret",
+      "datum": "2027-01-31",
+      "tijd": "15:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/mogen-we-eerder-weg-rg1w"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Sem Konijn"
+      ],
+      "titel": "Populisme de Musical",
+      "genre": "kleinkunst",
+      "datum": "2027-02-03",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/populisme-de-musical-579h"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Cameretten"
+      ],
+      "titel": "Finalistentournee",
+      "genre": "cabaret",
+      "datum": "2027-02-04",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/finalistentournee-q2fp"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Cameretten"
+      ],
+      "titel": "Finalistentournee",
+      "genre": "cabaret",
+      "datum": "2027-02-05",
+      "tijd": "20:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/finalistentournee-q2fp"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Cameretten"
+      ],
+      "titel": "Finalistentournee",
+      "genre": "cabaret",
+      "datum": "2027-02-06",
+      "tijd": "20:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/finalistentournee-q2fp"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Pretty Poison Cabaret"
+      ],
+      "titel": "Motel Bed - A Pillow Princess Fantasy",
+      "genre": "cabaret",
+      "datum": "2027-02-09",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/motel-bed-a-pillow-princess-fantasy-lkyf"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Marjolijn van Kooten"
+      ],
+      "titel": "Aan mij zal het niet liggen",
+      "genre": "cabaret",
+      "datum": "2027-02-10",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/aan-mij-zal-het-niet-liggen-1lcx"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Mohamed Abd El Hafeez & Mika Peeters"
+      ],
+      "titel": "Habibi & NOTHING TASTES AS GOOD AS SKINNY FEELS",
+      "genre": "cabaret",
+      "datum": "2027-02-12",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/habibi-nothing-tastes-as-good-as-skinny-feels-drcf"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Femilicious",
+      "genre": "cabaret",
+      "datum": "2027-02-13",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/femilicious-q2fv"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [],
+      "titel": "Femilicious",
+      "genre": "cabaret",
+      "datum": "2027-05-29",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/femilicious-q2fv"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Viggo & Eddie"
+      ],
+      "titel": "Eigenlijk",
+      "genre": "cabaret",
+      "datum": "2027-02-16",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/eigenlijk-9rdp"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Alex Ploeg"
+      ],
+      "titel": "Niks Persoonlijks",
+      "genre": "cabaret",
+      "datum": "2027-02-17",
+      "tijd": "20:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/niks-persoonlijks-46z2"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Alex Ploeg"
+      ],
+      "titel": "Niks Persoonlijks",
+      "genre": "cabaret",
+      "datum": "2027-02-18",
+      "tijd": "20:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/niks-persoonlijks-46z2"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Alex Ploeg"
+      ],
+      "titel": "Niks Persoonlijks",
+      "genre": "cabaret",
+      "datum": "2027-02-19",
+      "tijd": "20:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/niks-persoonlijks-46z2"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Niki Jacobs"
+      ],
+      "titel": "Ja!",
+      "genre": "kleinkunst",
+      "datum": "2027-02-20",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/ja-fsn6"
+    },
+    {
+      "theater": "theater-bellevue",
+      "artiesten": [
+        "Niki Jacobs"
+      ],
+      "titel": "Ja!",
+      "genre": "kleinkunst",
+      "datum": "2027-02-21",
+      "tijd": "15:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterbellevue.nl/agenda/ja-fsn6"
     },
     {
       "theater": "theater-bellevue",
@@ -1049,5 +1526,13 @@
       "bron": "https://www.theaterbellevue.nl/agenda/hoplalaan-4bmz"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://www.theaterbellevue.nl/agenda/best-of-4-fsng": [
+      {
+        "medium": "I Love Theater",
+        "sterren": 4,
+        "citaat": "Zijn vermogen om het publiek te laten lachen om de absurditeiten van het dagelijks leven maakt hem een opvallende verschijning in het cabaretlandschap. Een aanrader voor wie houdt van intelligente humor met een luchtige twist."
+      }
+    ]
+  }
 }

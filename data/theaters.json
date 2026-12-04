@@ -1,5 +1,13 @@
 [
   {
+    "id": "oc-aalbeke",
+    "naam": "OC Aalbeke",
+    "plaats": "Aalbeke",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://www.schouwburgkortrijk.be"
+  },
+  {
     "id": "sint-corneliuskerk-aalbeke",
     "naam": "Sint Corneliuskerk",
     "plaats": "Aalbeke",
@@ -1840,6 +1848,14 @@
     "land": "BE",
     "soort": "theater",
     "website": "https://santashouse.be"
+  },
+  {
+    "id": "apres-sports-bar-nieuwpoort",
+    "naam": "Apres Sports Bar",
+    "plaats": "Nieuwpoort",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "centrum-ysara-nieuwpoort",
@@ -5648,6 +5664,14 @@
       },
       "datum": "2020-01-16"
     }
+  },
+  {
+    "id": "ketelhuis-comedy-night",
+    "naam": "Ketelhuis Comedy Night",
+    "plaats": "Ketelhuis",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "de-tuyter-krimpen-aan-den-ijssel",

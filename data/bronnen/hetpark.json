@@ -1,7 +1,7 @@
 {
   "bron": "hetpark",
   "naam": "Schouwburg Het Park",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "schouwburg-het-park",
@@ -21,19 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [
-        "Esther van der Voort"
-      ],
-      "titel": "Mama is Boos!",
-      "genre": "cabaret",
-      "datum": "2026-12-03",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://hetpark.nl/agenda/esther-van-der-voort-10368942/"
-    },
     {
       "theater": "schouwburg-het-park",
       "artiesten": [
@@ -115,7 +102,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2026-12-13",
       "tijd": "11:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://hetpark.nl/agenda/klassiek-voor-kleintjes-peuters-kleutersconcert-25-10363091/"
     },
@@ -330,13 +317,52 @@
     {
       "theater": "schouwburg-het-park",
       "artiesten": [
+        "JoepTube 8+"
+      ],
+      "titel": "Nationaal Theaterweekend 2027",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://hetpark.nl/agenda/joeptube-8-10386097/"
+    },
+    {
+      "theater": "schouwburg-het-park",
+      "artiesten": [
+        "GRRR… ik ben een boze dino! (4+)"
+      ],
+      "titel": "Nationaal Theaterweekend 2027",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://hetpark.nl/agenda/grrr-ik-ben-een-boze-dino-4-10386098/"
+    },
+    {
+      "theater": "schouwburg-het-park",
+      "artiesten": [
+        "GRRR… ik ben een boze dino! (4+)"
+      ],
+      "titel": "Nationaal Theaterweekend 2027",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://hetpark.nl/agenda/grrr-ik-ben-een-boze-dino-4-10386099/"
+    },
+    {
+      "theater": "schouwburg-het-park",
+      "artiesten": [
         "Lebbis"
       ],
       "titel": "Satan is moe",
       "genre": "cabaret",
       "datum": "2027-02-04",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://hetpark.nl/agenda/lebbis-10354245/"
     },

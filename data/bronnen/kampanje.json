@@ -1,7 +1,7 @@
 {
   "bron": "kampanje",
   "naam": "Theater de Kampanje",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "theater-de-kampanje",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-de-kampanje",
-      "artiesten": [
-        "Hokjesdenker"
-      ],
-      "titel": "We zien het wel even",
-      "genre": "cabaret",
-      "datum": "2026-12-03",
-      "tijd": "20:30",
-      "status": "geannuleerd",
-      "soort": null,
-      "bron": "https://www.kampanje.nl/voorstellingen/hokjesdenker-jknt"
-    },
     {
       "theater": "theater-de-kampanje",
       "artiesten": [
@@ -191,7 +178,7 @@
       "genre": "cabaret",
       "datum": "2027-01-21",
       "tijd": "20:15",
-      "status": "geannuleerd",
+      "status": "uitverkocht",
       "soort": "reprise",
       "bron": "https://www.kampanje.nl/voorstellingen/rene-van-meurs-reprise-h6c6"
     },
@@ -367,6 +354,225 @@
     {
       "theater": "theater-de-kampanje",
       "artiesten": [
+        "Daniël Arends"
+      ],
+      "titel": "High Class Bitch",
+      "genre": "cabaret",
+      "datum": "2027-02-17",
+      "tijd": "19:15",
+      "status": "uitverkocht",
+      "soort": "reprise",
+      "bron": "https://www.kampanje.nl/voorstellingen/daniel-arends-reprise-qywr"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Daniël Arends"
+      ],
+      "titel": "Had ik maar nooit zo aardig gedaan",
+      "genre": "cabaret",
+      "datum": "2027-02-17",
+      "tijd": "21:15",
+      "status": "uitverkocht",
+      "soort": "reprise",
+      "bron": "https://www.kampanje.nl/voorstellingen/daniel-arends-reprise-lmf3"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Daniël Arends"
+      ],
+      "titel": "High Class Bitch",
+      "genre": "cabaret",
+      "datum": "2027-02-18",
+      "tijd": "19:15",
+      "status": "uitverkocht",
+      "soort": "reprise",
+      "bron": "https://www.kampanje.nl/voorstellingen/daniel-arends-reprise-zbc3"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Daniël Arends"
+      ],
+      "titel": "Had ik maar nooit zo aardig gedaan",
+      "genre": "cabaret",
+      "datum": "2027-02-18",
+      "tijd": "21:15",
+      "status": "uitverkocht",
+      "soort": "reprise",
+      "bron": "https://www.kampanje.nl/voorstellingen/daniel-arends-reprise-5s4q"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [],
+      "titel": "Sederginne’s Feestelijke Cabaret B.I.N.G.O. Show (18+)",
+      "genre": "cabaret",
+      "datum": "2027-02-26",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/sederginne-s-feestelijke-cabaret-b-i-n-g-o-show-18-5sm8"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Tineke Schouten"
+      ],
+      "titel": "Femme Vitaal",
+      "genre": "cabaret",
+      "datum": "2027-03-05",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": "reprise",
+      "bron": "https://www.kampanje.nl/voorstellingen/tineke-schouten-reprise-cgmm"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Max van den Burg"
+      ],
+      "titel": "Maxikozi",
+      "genre": "cabaret",
+      "datum": "2027-03-05",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/max-van-den-burg-lmrm"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Ricky Risolles 3"
+      ],
+      "titel": "Niet zo Indiscreet…",
+      "genre": "cabaret",
+      "datum": "2027-03-06",
+      "tijd": "20:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/ricky-risolles-3-1h9z"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "David van Rosmalen"
+      ],
+      "titel": "Als ik jou was",
+      "genre": "cabaret",
+      "datum": "2027-03-13",
+      "tijd": "20:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/david-van-rosmalen-d7ph"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Arie & Silvester"
+      ],
+      "titel": "Breken de tent af!",
+      "genre": "cabaret",
+      "datum": "2027-03-18",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/arie-silvester-n2p9"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "De musical zonder billen (4+)"
+      ],
+      "titel": "Jaski & Groenteman (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-21",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/de-musical-zonder-billen-4-n2pn"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Kees van Amstel"
+      ],
+      "titel": "Mogen we eerder weg?",
+      "genre": "cabaret",
+      "datum": "2027-03-26",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/kees-van-amstel-qy6g"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Juf Braaksel - De Musical"
+      ],
+      "titel": "Een swingend en spannend avontuur voor het hele gezin (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-27",
+      "tijd": "19:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/juf-braaksel-de-musical-lmqp"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Joosen en de Jager"
+      ],
+      "titel": "Niks aan het handje",
+      "genre": "cabaret",
+      "datum": "2027-03-27",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/joosen-en-de-jager-98kj"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Ronald Goedemondt"
+      ],
+      "titel": "Mijn Lieve Achterdocht",
+      "genre": "cabaret",
+      "datum": "2027-04-01",
+      "tijd": "20:15",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/ronald-goedemondt-n24b"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Marie Koet"
+      ],
+      "titel": "Eindspel",
+      "genre": "cabaret",
+      "datum": "2027-04-09",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/marie-koet-cgxx"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
+        "Huub Smit en Gürkan Küçüksentürk"
+      ],
+      "titel": "Zei je dat echt?",
+      "genre": "cabaret",
+      "datum": "2027-04-10",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/huub-smit-en-gurkan-kucuksenturk-83nd"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
         "Richard Groenendijk"
       ],
       "titel": "Gelukkig heb je mij nog",
@@ -464,7 +670,7 @@
       "genre": "cabaret",
       "datum": "2027-04-24",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.kampanje.nl/voorstellingen/jandino-qyv8"
     },
@@ -665,13 +871,6 @@
     }
   ],
   "recensies": {
-    "https://www.kampanje.nl/voorstellingen/hokjesdenker-jknt": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": 4,
-        "citaat": "Wie wil er nou drie uur lang naar Zomergasten kijken? Een half uur Hokjesdenker verzadigt meer."
-      }
-    ],
     "https://www.kampanje.nl/voorstellingen/lisa-ostermann-yvnc": [
       {
         "medium": "Trouw",
@@ -761,6 +960,47 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Op de liedjes van Janneke de Bijl zou Hans Dorrestijn waarschijnlijk stikjaloers zijn"
+      }
+    ],
+    "https://www.kampanje.nl/voorstellingen/max-van-den-burg-lmrm": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Een feest der herkenning in een unieke comedystijl"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Een belofte is opgestaan"
+      },
+      {
+        "medium": "De Stentor",
+        "sterren": null,
+        "citaat": "Max schoffelt heerlijk in een politiek correcte wereld"
+      }
+    ],
+    "https://www.kampanje.nl/voorstellingen/david-van-rosmalen-d7ph": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "David van Rosmalen speelde de Leidse Schouwburg plat met een intelligente mengeling van (woord)grappen, spoken word, pianoliedjes en nederhiphop."
+      }
+    ],
+    "https://www.kampanje.nl/voorstellingen/ronald-goedemondt-n24b": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Goedemondt uit zijn onvermogen in prachtig geformuleerde zinnen en levert uitmuntend fysiek spel."
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Goedemondt is een meester in het vinden van humor in het alledaagse."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Ronald Goedemondt overdondert zijn publiek met een tornado aan superieur geacteerde onzin."
       }
     ],
     "https://www.kampanje.nl/voorstellingen/luuk-weggemans-br3z": [

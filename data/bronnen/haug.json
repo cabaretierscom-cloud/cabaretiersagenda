@@ -1,7 +1,7 @@
 {
   "bron": "haug",
   "naam": "Comedy Club Haug",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "comedy-club-haug-rotterdam",
@@ -13,6 +13,20 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "Raoul Heertje",
+        "Martijn Crins"
+      ],
+      "titel": "Raoul Heertje & Martijn Crins",
+      "genre": "stand-up",
+      "datum": "2027-02-26",
+      "tijd": "19:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/raoul-heertje-martijn-crins-111727868"
+    },
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [],
@@ -1047,30 +1061,6 @@
     },
     {
       "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [],
-      "titel": "Best of Stand-Up",
-      "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/best-of-stand-up-111709931"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [
-        "Sara Pascoe"
-      ],
-      "titel": "Sara Pascoe",
-      "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": "18:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/sara-pascoe-111709019"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
       "artiesten": [
         "Earl Okin"
       ],
@@ -1130,19 +1120,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyclubhaug.com/shows/uurtje-finn-111703396"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [
-        "Seda Yüz"
-      ],
-      "titel": "Seda Yüz",
-      "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/seda-yuz-111703283"
     },
     {
       "theater": "comedy-club-haug-rotterdam",

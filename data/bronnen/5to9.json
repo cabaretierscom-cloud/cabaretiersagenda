@@ -2,228 +2,9 @@
   "bron": "5to9",
   "naam": "Agenda van 5to9",
   "soort": "speellijst",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-04",
   "theaters": [],
   "speeldata": [
-    {
-      "theater": "kasteel-hof-de-bist-ekeren",
-      "artiesten": [
-        "Bregje Iding",
-        "Jeroen Dyck",
-        "Peter Kluppels",
-        "MC Jarno Boone"
-      ],
-      "titel": "Humo's Comedy Cup Finalistentour",
-      "genre": "stand-up",
-      "datum": "2026-12-01",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://hofdebist.antwerpen.be/humos-comedy-cup-finalistentour"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Studio 't Stalleke",
-        "plaats": "Reet",
-        "land": "BE",
-        "website": "https://www.studiotstalleke.be"
-      },
-      "artiesten": [
-        "Amelie Albrecht"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2026-12-01",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.studiotstalleke.be/swaree-akoestiek"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "GC 't Gasthuis",
-        "plaats": "Wijnegem",
-        "land": "BE",
-        "website": "https://gasthuis.wijnegem.be"
-      },
-      "artiesten": [
-        "Dries Heyneman"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2026-12-01",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://gasthuis.wijnegem.be/programma/voorstellingen/dries-heyneman/?lid=887"
-    },
-    {
-      "theater": "cc-t-schaliken-herentals",
-      "artiesten": [
-        "Bregje Iding",
-        "Jeroen Dyck",
-        "Peter Kluppels",
-        "MC Jarno Boone"
-      ],
-      "titel": "Humo's Comedy Cup Finalistentour",
-      "genre": "stand-up",
-      "datum": "2026-12-02",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.schaliken.be/programma/finalistentour-humos-comedy-cup"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "GC 't Heilaar",
-        "plaats": "Beerse",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Bert Gabriëls"
-      ],
-      "titel": "Live vanuit de Wetstraat",
-      "genre": "stand-up",
-      "datum": "2026-12-02",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedyshows.be/kalender/bert-gabriels/2026-12-02/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "CC De Steiger",
-        "plaats": "Menen",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Hans Cools"
-      ],
-      "titel": "Zolang de voorraad strekt",
-      "genre": "stand-up",
-      "datum": "2026-12-02",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://shop.stamhoofd.be/comedy-night-hans-cools"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Snuffel Hostel",
-        "plaats": "Brugge",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Amelie Albrecht"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2026-12-02",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.eventbrite.be/e/amelie-albrecht-stijn-vandermeeren-naomie-thielens-snuffel-comedy-club-tickets-1994144700480"
-    },
-    {
-      "theater": "lux-kapellen",
-      "artiesten": [
-        "Bregje Iding",
-        "Jeroen Dyck",
-        "Peter Kluppels",
-        "MC Jarno Boone"
-      ],
-      "titel": "Humo's Comedy Cup Finalistentour",
-      "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.cckapellen.be/humos-comedy-cup-finalistentour"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "CC Casino",
-        "plaats": "Koksijde",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Steven Mahieu"
-      ],
-      "titel": "STABIELER",
-      "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.comedyshows.be/kalender/steven-mahieu/2026-12-03/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Capitole",
-        "plaats": "Gent",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Hans Cools"
-      ],
-      "titel": "Zolang de voorraad strekt",
-      "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedyshows.be/kalender/hans-cools/2026-12-03/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Theater Heerlen",
-        "plaats": "Heerlen",
-        "land": "NL",
-        "website": "https://www.plt.nl"
-      },
-      "artiesten": [
-        "Jade Mintjens"
-      ],
-      "titel": "Bedankt om te komen",
-      "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/jade-mintjens-be-bedankt-om-te-komen/03-12-2026-20-30?srsltid=AfmBOoqqpx6Alfr7vI_Wls7fHPSIny7vwMDJgpkKRUdIxrcEHDA5O2UY"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "CC De Schakel",
-        "plaats": "Waregem",
-        "land": "BE",
-        "website": "https://www.ccdeschakel.be"
-      },
-      "artiesten": [
-        "Seppe Toremans"
-      ],
-      "titel": "STOREMANS",
-      "genre": "stand-up",
-      "datum": "2026-12-03",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.ccdeschakel.be/voorstellingen/seppe-toremans-bn65"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -398,7 +179,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Cultuurcentrum",
+        "naam": "CC Leopoldsburg",
         "plaats": "Leopoldsburg",
         "land": "BE",
         "website": "https://www.ccleopoldsburg.be"
@@ -1114,25 +895,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Spiegeltent Miroir",
-        "plaats": "Edegem",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Gunter Lamoot"
-      ],
-      "titel": "Protpourri",
-      "genre": "stand-up",
-      "datum": "2026-12-17",
-      "tijd": null,
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://gunter-lamoot-miroir.eventsquare.store/nl/sbgvls8xshnr/gmijddhjbmyf"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "GC 't Heilaar",
         "plaats": "Beerse",
         "land": "BE",
@@ -1282,7 +1044,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Biekorf",
+        "naam": "Theaterzaal Biekorf",
         "plaats": "Brugge",
         "land": "BE",
         "website": null
@@ -1548,7 +1310,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Minard",
+        "naam": "Minardschouwburg",
         "plaats": "Gent",
         "land": "BE",
         "website": "https://minard.be"
@@ -2289,7 +2051,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Minard",
+        "naam": "Minardschouwburg",
         "plaats": "Gent",
         "land": "BE",
         "website": "https://minard.be"
@@ -2422,7 +2184,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Cultuurhuis De Herbakker",
+        "naam": "Cultuurhuis Herbakker",
         "plaats": "Eeklo",
         "land": "BE",
         "website": "https://www.cultuurhuisherbakker.be"
@@ -2494,6 +2256,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedyshows.be/kalender/bas-birker/2027-01-23/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Apres Sports Bar",
+        "plaats": "Nieuwpoort",
+        "land": "BE",
+        "website": null
+      },
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-01-23",
+      "tijd": null,
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.instagram.com/p/Df7e3_UM2V8/"
     },
     {
       "theater": {
@@ -3068,7 +2849,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Cultuurhuis De Herbakker",
+        "naam": "Cultuurhuis Herbakker",
         "plaats": "Eeklo",
         "land": "BE",
         "website": "https://www.cultuurhuisherbakker.be"
@@ -3106,7 +2887,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Trixxo",
+        "naam": "Trixxo Theater",
         "plaats": "Hasselt",
         "land": "BE",
         "website": null
@@ -3315,7 +3096,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "CC Den Hoogen Pad",
+        "naam": "Den Hoogen Pad",
         "plaats": "Maldegem",
         "land": "BE",
         "website": null
@@ -3638,7 +3419,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Emotia",
+        "naam": "EMotia",
         "plaats": "Erpe-Mere",
         "land": "BE",
         "website": null
@@ -3695,7 +3476,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Den Amer",
+        "naam": "CC Den Amer",
         "plaats": "Diest",
         "land": "BE",
         "website": "https://www.ccdiest.be"
@@ -3923,7 +3704,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "CC Den Hoogen Pad",
+        "naam": "Den Hoogen Pad",
         "plaats": "Maldegem",
         "land": "BE",
         "website": null
@@ -4133,7 +3914,7 @@
       "theater": {
         "zoeken": true,
         "naam": "OC Aalbeke",
-        "plaats": "Kortrijk",
+        "plaats": "Aalbeke",
         "land": "BE",
         "website": "https://www.schouwburgkortrijk.be"
       },
@@ -5462,7 +5243,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "De Biekorf",
+        "naam": "Theaterzaal Biekorf",
         "plaats": "Brugge",
         "land": "BE",
         "website": null
@@ -5538,7 +5319,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "CC Adelberg",
+        "naam": "CC De Adelberg",
         "plaats": "Lommel",
         "land": "BE",
         "website": "https://www.ccdeadelberg.be"
@@ -5614,7 +5395,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "CC De Schakel - PREMIRE",
+        "naam": "CC De Schakel",
         "plaats": "Waregem",
         "land": "BE",
         "website": "https://www.ccdeschakel.be"
@@ -5748,7 +5529,7 @@
       "theater": {
         "zoeken": true,
         "naam": "De Kimpel",
-        "plaats": "Bilzen",
+        "plaats": "Bilzen-Hoeselt",
         "land": "BE",
         "website": "https://www.cultuurhuisbilzenhoeselt.be"
       },
@@ -5937,7 +5718,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Lux",
+        "naam": "LUX",
         "plaats": "Kapellen",
         "land": "BE",
         "website": null
@@ -6165,7 +5946,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Minard",
+        "naam": "Minardschouwburg",
         "plaats": "Gent",
         "land": "BE",
         "website": "https://minard.be"
@@ -6203,7 +5984,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "CC De Brouckre",
+        "naam": "CC De Brouckere",
         "plaats": "Torhout",
         "land": "BE",
         "website": "https://www.ccdebrouckere.be"
@@ -6963,7 +6744,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Emotia",
+        "naam": "EMotia",
         "plaats": "Erpe-Mere",
         "land": "BE",
         "website": null
@@ -7032,7 +6813,7 @@
       "genre": "stand-up",
       "datum": "2027-05-13",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.gildhof.be/voor-normale-mensen-dries-heyneman"
     },
@@ -7191,7 +6972,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Minard",
+        "naam": "Minardschouwburg",
         "plaats": "Gent",
         "land": "BE",
         "website": "https://minard.be"
@@ -7552,6 +7333,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "CC De Brouckere",
+        "plaats": "Torhout",
+        "land": "BE",
+        "website": "https://www.torhout.be"
+      },
+      "artiesten": [
+        "Hans Cools"
+      ],
+      "titel": "Zolang de voorraad strekt",
+      "genre": "stand-up",
+      "datum": "2027-05-27",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.torhout.be/rotary-torhout-houtland"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "Natlab",
         "plaats": "Eindhoven",
         "land": "NL",
@@ -7571,7 +7371,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Cultuurhuis De Brouckere",
+        "naam": "CC De Brouckere",
         "plaats": "Torhout",
         "land": "BE",
         "website": "https://www.torhout.be"
@@ -8046,7 +7846,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Schouwburg Kortrijk",
+        "naam": "Schouwburg",
         "plaats": "Kortrijk",
         "land": "BE",
         "website": "https://www.schouwburgkortrijk.be"
@@ -8103,7 +7903,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Schouwburg Kortrijk",
+        "naam": "Schouwburg",
         "plaats": "Kortrijk",
         "land": "BE",
         "website": "https://www.schouwburgkortrijk.be"
@@ -8179,7 +7979,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "De Spil",
+        "naam": "CC De Spil",
         "plaats": "Roeselare",
         "land": "BE",
         "website": "https://www.despil.be"
@@ -8236,7 +8036,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "De Spil",
+        "naam": "CC De Spil",
         "plaats": "Roeselare",
         "land": "BE",
         "website": "https://www.despil.be"
@@ -8293,7 +8093,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Cultuurhuis EMotia",
+        "naam": "EMotia",
         "plaats": "Erpe-Mere",
         "land": "BE",
         "website": null

@@ -1,7 +1,7 @@
 {
   "bron": "walhalla",
   "naam": "Theater Walhalla",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "theater-walhalla",
@@ -192,7 +192,7 @@
       "genre": "cabaret",
       "datum": "2027-01-16",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "try-out",
       "bron": "https://www.theaterwalhalla.nl/voorstelling/peter-heerschop-lieve-marianne-try-out/"
     },
@@ -948,13 +948,24 @@
       "bron": "https://www.theaterwalhalla.nl/voorstelling/bolder-van-santen-looprat-try-out/"
     },
     {
+      "theater": "kleine-walhalla",
+      "artiesten": [],
+      "titel": "Dubbel: Jochen Otten x Alina Sharipova",
+      "genre": "cabaret",
+      "datum": "2027-04-10",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/dubbel-jochen-otten-x-alina-sharipova/"
+    },
+    {
       "theater": "theater-walhalla",
       "artiesten": [],
       "titel": "Finalistentour Leids Cabaret Festival",
       "genre": "cabaret",
       "datum": "2027-04-15",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/finalistentour-leids-cabaret-festival/"
     },
@@ -967,7 +978,7 @@
       "genre": "cabaret",
       "datum": "2027-04-15",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/bugra-gedik-gelukkig-geboren/"
     },
@@ -1045,7 +1056,7 @@
       "genre": "cabaret",
       "datum": "2027-04-22",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/fabian-franciscus-is-het-leven-al-begonnen/"
     },
@@ -1058,7 +1069,7 @@
       "genre": "cabaret",
       "datum": "2027-04-23",
       "tijd": "14:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/marja-van-katendrecht-heel-holland-hoopt-2/"
     },
@@ -1173,7 +1184,7 @@
       "genre": "cabaret",
       "datum": "2027-06-06",
       "tijd": "15:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/de-tunes-versnaperingen-17/"
     },
@@ -1186,7 +1197,7 @@
       "genre": "cabaret",
       "datum": "2027-06-10",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/stefan-hendikx-in-perspectief/"
     },

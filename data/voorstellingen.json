@@ -86,6 +86,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "achref-adhadi-wonder",
+    "titel": "Wonder",
+    "artiesten": [
+      "achref-adhadi"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "adi-parmar-adi-parmar",
     "titel": "Adi Parmar",
     "artiesten": [
@@ -492,6 +500,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "andre-kuipers-en-kamerata-zuid-stadsschouwburg-nijmegen",
+    "titel": "André Kuipers & Kamerata Zuid",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "stadsschouwburg-nijmegen"
+  },
+  {
     "id": "andre-kuipers-space-academy-missie-maan-astronauten-gezocht",
     "titel": "Missie Maan: Astronauten gezocht",
     "artiesten": [
@@ -619,6 +634,14 @@
       "andy-peelman"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "angelina-sibran-sampers",
+    "titel": "Sibran Sampers",
+    "artiesten": [
+      "angelina"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "anne-en-bas-de-natte-dromen-revue",
@@ -930,14 +953,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "banger-dan-ik-hntjong-regie-dimphna-van-kempen",
-    "titel": "HNTjong | regie Dimphna van Kempen",
-    "artiesten": [
-      "banger-dan-ik"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "barbara-sloesen-en-joost-hofman-ouder-worden",
     "titel": "Ouder Worden",
     "artiesten": [
@@ -988,12 +1003,28 @@
     ]
   },
   {
+    "id": "be-flat-living",
+    "titel": "Living",
+    "artiesten": [
+      "be-flat"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "behoorlijk-boos-oortwolk",
     "titel": "Oortwolk",
     "artiesten": [
       "behoorlijk-boos"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "belachelijk-henk-rijckaert",
+    "titel": "Henk Rijckaert",
+    "artiesten": [
+      "belachelijk"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "berit-companjen-en-het-comedy-talent-van-het-moment-lachen-met-volle-mond-2",
@@ -1373,6 +1404,16 @@
     "theater": "stadsschouwburg-nijmegen"
   },
   {
+    "id": "bonte-avonden-de-spil",
+    "titel": "Bonte Avonden",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "de-spil",
+    "ookGenres": [
+      "muzikaal"
+    ]
+  },
+  {
     "id": "bonte-hond-wauw",
     "titel": "Wauw",
     "artiesten": [
@@ -1432,7 +1473,10 @@
     "artiesten": [
       "borrelnootjez"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "ookGenres": [
+      "stand-up"
+    ]
   },
   {
     "id": "boys-won-t-be-boys-oudejaars-met-rikkert",
@@ -1537,6 +1581,22 @@
       "bronks-en-compagnie-tea-tree"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "bronks-en-not-standing-alexander-vantournhout-souvenirshop",
+    "titel": "Souvenirshop",
+    "artiesten": [
+      "bronks-en-not-standing-alexander-vantournhout"
+    ],
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "... lekker raar.",
+        "bron": "https://www.ccdeschakel.be/voorstellingen/bronks-not-standing-alexander-vantournhout-x9kt"
+      }
+    ]
   },
   {
     "id": "brrrothers-danstheater-aya",
@@ -1992,6 +2052,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "claudette-6-106-cie-balancetoi",
+    "titel": "Cie Balancetoi",
+    "artiesten": [
+      "claudette-6-106"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "claudia-de-breij-oudejaarsconference-2026",
     "titel": "Oudejaarsconference 2026",
     "artiesten": [
@@ -2075,6 +2143,14 @@
     "theater": "hertz-tivoli-vredenburg-utrecht"
   },
   {
+    "id": "comedy-club-2-met-joost-van-hyfte",
+    "titel": "met Joost Van Hyfte",
+    "artiesten": [
+      "comedy-club-2"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "comedy-club-2-met-kjen-descheemaecker",
     "titel": "met Kjen Descheemaecker",
     "artiesten": [
@@ -2114,6 +2190,13 @@
     "artiesten": [],
     "genre": "cabaret",
     "theater": "goudse-schouwburg"
+  },
+  {
+    "id": "comedy-club-haug-presents-theater-bellevue",
+    "titel": "Comedy Club Haug Presents",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "theater-bellevue"
   },
   {
     "id": "comedy-club-haug-the-stand-up-club",
@@ -2742,6 +2825,14 @@
     "artiesten": [],
     "genre": "cabaret",
     "theater": "theater-het-speelhuis"
+  },
+  {
+    "id": "de-canadeise-meur-brussels-volkstejoeter",
+    "titel": "Brussels Volkstejoêter",
+    "artiesten": [
+      "de-canadeise-meur"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "de-circusbroers-delamar",
@@ -3423,6 +3514,13 @@
     "theater": "schouwburg-amstelveen"
   },
   {
+    "id": "dikkie-dik-krijgt-bezoek-cc-de-schakel",
+    "titel": "Dikkie Dik krijgt bezoek",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "cc-de-schakel"
+  },
+  {
     "id": "dirk-scheele-dikkie-dik-theater-walhalla",
     "titel": "Dirk Scheele Dikkie Dik",
     "artiesten": [],
@@ -3480,6 +3578,14 @@
       "kim-schuddeboom"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "djumabala-oorkaan-en-vernon-chatlein",
+    "titel": "Oorkaan & Vernon Chatlein",
+    "artiesten": [
+      "djumabala"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "djumbala-oorkaan-en-podium-mozaiek",
@@ -3564,6 +3670,13 @@
       "donnie-wil-de-hoofdrol"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "dood-hoezo-dood-westrand-dilbeek",
+    "titel": "DOOD hoezo DOOD",
+    "artiesten": [],
+    "genre": "cabaret",
+    "theater": "westrand-dilbeek"
   },
   {
     "id": "dorine-wiersma-gaandeweg",
@@ -3677,6 +3790,13 @@
       "drumdrumdrum"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "dubbel-jochen-otten-x-alina-sharipova-kleine-walhalla",
+    "titel": "Dubbel: Jochen Otten x Alina Sharipova",
+    "artiesten": [],
+    "genre": "cabaret",
+    "theater": "kleine-walhalla"
   },
   {
     "id": "dubbel-troef-yannick-noben-en-maarten-d-haene",
@@ -3819,6 +3939,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "editie-54-kerstwintercircus-2026",
+    "titel": "Kerstwintercircus 2026",
+    "artiesten": [
+      "editie-54"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "edouard-de-prez-9-jaar-palaver-live",
     "titel": "9 jaar palaver live",
     "artiesten": [
@@ -3850,6 +3978,14 @@
     "titel": "Musical4daagse: Zomervakantie",
     "artiesten": [
       "een-unieke-ervaring-in-theater-aan-de-parade"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "efteling-efteling-vertelt-baron-1898",
+    "titel": "Efteling vertelt… Baron 1898",
+    "artiesten": [
+      "efteling"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -4152,6 +4288,14 @@
     "theater": "comedy-cafe-amsterdam"
   },
   {
+    "id": "fa-sol-la-ti-doos-ontdek-een-magische-muzikale-uitvinding",
+    "titel": "Ontdek een magische muzikale uitvinding!",
+    "artiesten": [
+      "fa-sol-la-ti-doos"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "fabian-franciscus-best-of",
     "titel": "Best Of",
     "artiesten": [
@@ -4166,6 +4310,13 @@
       "fabian-franciscus"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "familiecarrousel-4-6-stadsschouwburg-nijmegen",
+    "titel": "Familiecarrousel | 4+ / 6+ /",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "stadsschouwburg-nijmegen"
   },
   {
     "id": "familieconcert-rhythmix-philzuid-en-percossa",
@@ -4495,6 +4646,14 @@
     "theater": "theater-heerlen"
   },
   {
+    "id": "gen-z-han-solo-s-comedy-cafe",
+    "titel": "Han Solo's Comedy Café",
+    "artiesten": [
+      "gen-z"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "gent-en-espanol-2-comedia-stand-up-en-tu-idioma-amai-comedy-club-gent",
     "titel": "Gent en Español #2 - Comedia stand-up en tu idioma",
     "artiesten": [],
@@ -4765,6 +4924,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "grrr-ik-ben-een-boze-dino-nationaal-theaterweekend-2027",
+    "titel": "Nationaal Theaterweekend 2027",
+    "artiesten": [
+      "grrr-ik-ben-een-boze-dino"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "guido-spek-spek-en-span",
     "titel": "Spek en Span",
     "artiesten": [
@@ -4978,6 +5145,14 @@
       "hendrik-kegels-en-thomas-claessens"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "henk-rijckaert-belachelijk",
+    "titel": "Belachelijk!",
+    "artiesten": [
+      "henk-rijckaert"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "henry-van-loon-keanu",
@@ -5511,10 +5686,7 @@
     "artiesten": [
       "huub-smit-en-gurkan-kucuksenturk"
     ],
-    "genre": "cabaret",
-    "ookGenres": [
-      "stand-up"
-    ]
+    "genre": "cabaret"
   },
   {
     "id": "huub-stapel-mannen-komen-van-mars-vrouwen-van-venus",
@@ -5527,6 +5699,14 @@
   {
     "id": "ice-ice",
     "titel": "Ice",
+    "artiesten": [
+      "ice"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "ice-khalid-alterch",
+    "titel": "Khalid Alterch",
     "artiesten": [
       "ice"
     ],
@@ -5562,6 +5742,14 @@
     "artiesten": [],
     "genre": "improvisatie",
     "theater": "amai-comedy-club-gent"
+  },
+  {
+    "id": "in-eigen-nat-blafwaf",
+    "titel": "Blafwaf",
+    "artiesten": [
+      "in-eigen-nat"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "in-t-westvlams-wouter-deprez-en-tcha-limberger",
@@ -5608,24 +5796,21 @@
     "artiesten": [
       "isabelle-kafando"
     ],
-    "genre": "cabaret",
-    "ookGenres": [
-      "stand-up"
-    ]
-  },
-  {
-    "id": "ivo-graham-ivo-graham",
-    "titel": "Ivo Graham",
-    "artiesten": [
-      "ivo-graham"
-    ],
-    "genre": "stand-up"
+    "genre": "cabaret"
   },
   {
     "id": "iwein-segers-het-beste-ooit",
     "titel": "Het Beste Ooit",
     "artiesten": [
       "iwein-segers"
+    ],
+    "genre": "stand-up"
+  },
+  {
+    "id": "jacques-vermeire-comedyshows-presenteert",
+    "titel": "Comedyshows presenteert:",
+    "artiesten": [
+      "jacques-vermeire"
     ],
     "genre": "stand-up"
   },
@@ -5653,7 +5838,6 @@
       }
     ],
     "ookGenres": [
-      "kleinkunst",
       "stand-up"
     ]
   },
@@ -5680,14 +5864,6 @@
       "jan-beuving"
     ],
     "genre": "cabaret",
-    "recensies": [
-      {
-        "medium": "NRC",
-        "sterren": null,
-        "citaat": "Beter was Beuving nooit.",
-        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/dekpunt-jan-beuving"
-      }
-    ],
     "ookGenres": [
       "kleinkunst",
       "muzikaal"
@@ -5895,6 +6071,13 @@
     "genre": "cabaret"
   },
   {
+    "id": "jeritza-toney-parktheater-eindhoven",
+    "titel": "Jeritza Toney",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "parktheater-eindhoven"
+  },
+  {
     "id": "jeroen-leenders-de-jeroen-leenders-experience",
     "titel": "De Jeroen Leenders Experience",
     "artiesten": [
@@ -6076,6 +6259,14 @@
     "theater": "de-harmonie"
   },
   {
+    "id": "joeptube-nationaal-theaterweekend-2027",
+    "titel": "Nationaal Theaterweekend 2027",
+    "artiesten": [
+      "joeptube"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "joey-avery-joey-avery",
     "titel": "Joey Avery",
     "artiesten": [
@@ -6218,6 +6409,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "jorgen-raymann-bigi-yari-welkom-thuis",
+    "titel": "Bigi Yari – Welkom thuis",
+    "artiesten": [
+      "jorgen-raymann"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "jorgen-raymann-jorgen-raymann",
     "titel": "Jörgen Raymann",
     "artiesten": [
@@ -6310,6 +6509,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "jupi-deschonecompanie-en-il-gardellino",
+    "titel": "DESCHONECOMPANIE & Il Gardellino",
+    "artiesten": [
+      "jupi"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "k3-show-superhelden",
     "titel": "Superhelden",
     "artiesten": [
@@ -6374,6 +6581,14 @@
     "ookGenres": [
       "stand-up"
     ]
+  },
+  {
+    "id": "kamal-kharmach-homo-economicus",
+    "titel": "Homo Economicus",
+    "artiesten": [
+      "kamal-kharmach"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "kamal-kharmach-mag-ik-even-2026",
@@ -6471,6 +6686,13 @@
       "kees-van-amstel"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "kensuke-s-kingdom-westrand-dilbeek",
+    "titel": "Kensuke's kingdom",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "westrand-dilbeek"
   },
   {
     "id": "kevin-bridges-here-if-you-need-me",
@@ -6607,21 +6829,7 @@
     "artiesten": [
       "kim-karssen"
     ],
-    "genre": "cabaret",
-    "recensies": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": null,
-        "citaat": "Door de theaterredactie van de Volkskrant verkozen tot de beste voorstelling van het afgelopen seizoen.",
-        "bron": "https://www.arenberg.be/nl/programma/kim-karssen/a0NP500000Ly0ttMAB"
-      },
-      {
-        "medium": "Het Parool",
-        "sterren": null,
-        "citaat": "een prachtig en ingenieus decor dat gedurende de voorstelling een schat aan verrassingen in petto blijkt te hebben.",
-        "bron": "https://www.arenberg.be/nl/programma/kim-karssen/a0NP500000Ly0ttMAB"
-      }
-    ]
+    "genre": "cabaret"
   },
   {
     "id": "kim-karssen-oscar-smit-piet-van-eeghen-cabarestafette-nieuw-geluid",
@@ -7064,6 +7272,13 @@
     "theater": "stadsgehoorzaal-leiden"
   },
   {
+    "id": "lampje-9-99-westrand-dilbeek",
+    "titel": "Lampje (9-99)",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "westrand-dilbeek"
+  },
+  {
     "id": "laros-en-de-jong-beeldmakerij-mis-poes",
     "titel": "Mis Poes",
     "artiesten": [
@@ -7349,8 +7564,8 @@
       {
         "medium": "Het Parool",
         "sterren": null,
-        "citaat": "Met andere woorden: je wil direct haar volgende voorstelling zien.",
-        "bron": "https://www.kampanje.nl/voorstellingen/lisa-ostermann-yvnc"
+        "citaat": "Na het blockbustercabaret van Lisa Ostermann loop je op wolkjes de zaal uit. (…) Grappig én muzikaal. Episch én intiem. Intelligent én ordinair. (…) Met andere woorden: je wilt direct haar volgende voorstelling zien.",
+        "bron": "https://kunstlinie.nl/programma/lisa-ostermann-4/"
       },
       {
         "medium": "Theaterkrant",
@@ -7709,6 +7924,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "marianne-van-houten-kerstvlokjes",
+    "titel": "Kerstvlokjes",
+    "artiesten": [
+      "marianne-van-houten"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "marie-koet-eindspel",
     "titel": "Eindspel",
     "artiesten": [
@@ -7889,6 +8112,14 @@
     ]
   },
   {
+    "id": "mary-anning-marcel-barelli",
+    "titel": "Marcel Barelli",
+    "artiesten": [
+      "mary-anning"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "masters-of-comedy-bij-southend-comedy-club-amsterdam-southend-comedy-club",
     "titel": "Masters of Comedy bij Southend Comedy Club Amsterdam",
     "artiesten": [],
@@ -7941,6 +8172,14 @@
       "matt-en-tamas"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "max-tak-pan",
+    "titel": "Pan",
+    "artiesten": [
+      "max-tak"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "max-van-den-burg-maxikozi",
@@ -8248,6 +8487,7 @@
     ],
     "genre": "kleinkunst",
     "ookGenres": [
+      "cabaret",
       "muzikaal"
     ]
   },
@@ -8284,6 +8524,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "mohamed-abd-el-hafeez-en-mika-peeters-habibi-en-nothing-tastes-as-good-as-skinny",
+    "titel": "Habibi & NOTHING TASTES AS GOOD AS SKINNY FEELS",
+    "artiesten": [
+      "mohamed-abd-el-hafeez-en-mika-peeters"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "mohammed-hussain-shaadi-shud-i-live-in-amsterdam",
     "titel": "Shaadi Shud I? – Live in Amsterdam!",
     "artiesten": [
@@ -8306,6 +8554,14 @@
       "mohsin-abbas"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "moortelvet-premiere-dagmar-verfaillie",
+    "titel": "Dagmar Verfaillie",
+    "artiesten": [
+      "moortelvet-premiere"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "morgan-jay-stadsschouwburg-antwerpen",
@@ -8440,6 +8696,13 @@
     "genre": "cabaret"
   },
   {
+    "id": "nacht-8-108-westrand-dilbeek",
+    "titel": "Nacht (8-108)",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "westrand-dilbeek"
+  },
+  {
     "id": "nacht-schouwburg-kortrijk",
     "titel": "Nacht",
     "artiesten": [],
@@ -8496,6 +8759,14 @@
       "nat-theaterweekend"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "natalia-s-han-solo-s-comedy-cafe",
+    "titel": "Han Solo's Comedy Café",
+    "artiesten": [
+      "natalia-s"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "nathalie-baartman-de-bossels-van-baartman-ii",
@@ -8956,6 +9227,22 @@
     "theater": "comedy-cafe-amsterdam"
   },
   {
+    "id": "open-studio-bas-van-de-ven-dolfijn-met-benen",
+    "titel": "Bas van de Ven | Dolfijn met Benen",
+    "artiesten": [
+      "open-studio"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "open-studio-de-nieuwjaarsvoorstelling",
+    "titel": "De Nieuwjaarsvoorstelling",
+    "artiesten": [
+      "open-studio"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "opera-compact-vrij-lief",
     "titel": "Vrij Lief",
     "artiesten": [
@@ -8992,6 +9279,14 @@
     "titel": "Atman!",
     "artiesten": [
       "opera-zuid"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "orkest-phion-en-oorkaan-romeo-en-julia",
+    "titel": "Romeo & Julia",
+    "artiesten": [
+      "orkest-phion-en-oorkaan"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -9298,6 +9593,13 @@
     "genre": "cabaret"
   },
   {
+    "id": "peter-zonder-wolf-stadsschouwburg-nijmegen",
+    "titel": "Peter zonder Wolf",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "stadsschouwburg-nijmegen"
+  },
+  {
     "id": "pettson-en-findus-filmpje-pakken-en-pannenkoek-versieren",
     "titel": "Filmpje pakken en pannenkoek versieren!",
     "artiesten": [
@@ -9581,6 +9883,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "pitch-your-friend-comedy-en-dating-amai-comedy-club-gent",
+    "titel": "Pitch Your Friend - comedy & dating",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "amai-comedy-club-gent"
+  },
+  {
     "id": "plan-d-andreas-denk-nl-de-bout",
     "titel": "Bout!",
     "artiesten": [
@@ -9685,6 +9994,14 @@
     "theater": "southend-comedy-club"
   },
   {
+    "id": "premiere-wie-is-hier-nou-gek-premiere-wie-is-hier-nou-gek",
+    "titel": "Première: Wie is hier nou gek",
+    "artiesten": [
+      "premiere-wie-is-hier-nou-gek"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "prentenboekjesfestival-anansi-de-spin-en-de-gulzige-tijger",
     "titel": "Anansi de Spin en de Gulzige Tijger",
     "artiesten": [
@@ -9747,6 +10064,14 @@
     "theater": "maaspoort"
   },
   {
+    "id": "pretty-poison-cabaret-motel-bed-a-pillow-princess-fantasy",
+    "titel": "Motel Bed - A Pillow Princess Fantasy",
+    "artiesten": [
+      "pretty-poison-cabaret"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "preuteleute-v",
     "titel": "V",
     "artiesten": [
@@ -9790,6 +10115,13 @@
     ]
   },
   {
+    "id": "racing-johnny-cc-de-schakel",
+    "titel": "Racing Johnny",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "cc-de-schakel"
+  },
+  {
     "id": "ramon-chatrer-rosalie-custers-happen-en-lachen",
     "titel": "Happen & Lachen",
     "artiesten": [
@@ -9823,6 +10155,15 @@
     "artiesten": [
       "raoul-heertje",
       "davine-perik"
+    ],
+    "genre": "stand-up"
+  },
+  {
+    "id": "raoul-heertje-martijn-crins-raoul-heertje-en-martijn-crins",
+    "titel": "Raoul Heertje & Martijn Crins",
+    "artiesten": [
+      "raoul-heertje",
+      "martijn-crins"
     ],
     "genre": "stand-up"
   },
@@ -10545,9 +10886,6 @@
         "citaat": "Je kunt hier echt mensen zien waarvan we nog veel gaan horen, zoals comedian Said El Hassnaoui",
         "bron": "https://www.arenberg.be/nl/programma/said-el-hassnaoui/a0NP500000YaLYbMAN"
       }
-    ],
-    "ookGenres": [
-      "stand-up"
     ]
   },
   {
@@ -10710,6 +11048,13 @@
     "theater": "comedy-cafe-amsterdam"
   },
   {
+    "id": "sederginne-s-feestelijke-cabaret-b-i-n-g-o-show-18-theater-de-kampanje",
+    "titel": "Sederginne’s Feestelijke Cabaret B.I.N.G.O. Show (18+)",
+    "artiesten": [],
+    "genre": "cabaret",
+    "theater": "theater-de-kampanje"
+  },
+  {
     "id": "sederginne-sederginne-s-feestelijke-cabaret-b-i-n-g-o-show",
     "titel": "Sederginne’s Feestelijke Cabaret B.I.N.G.O. Show",
     "artiesten": [
@@ -10808,6 +11153,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "serioos-diep",
+    "titel": "Diep",
+    "artiesten": [
+      "serioos"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "serkan-altunigne-umurumda-degil",
     "titel": "Umurumda Değil",
     "artiesten": [
@@ -10860,6 +11213,14 @@
       "sieber-marly"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "silas-neumann-en-joeso-peters-graven",
+    "titel": "Graven",
+    "artiesten": [
+      "silas-neumann-en-joeso-peters"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "silvesters-comedy-club-comedy-night-in-orpheus",
@@ -11032,6 +11393,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "soraya-de-bakker-help-ik-ga-trouwen",
+    "titel": "Help, ik ga trouwen",
+    "artiesten": [
+      "soraya-de-bakker"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "sourmouth-comedy-club-haug-rotterdam",
     "titel": "Sourmouth",
     "artiesten": [],
@@ -11066,6 +11435,14 @@
     "titel": "Missie Maan",
     "artiesten": [
       "space-academy"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "space-cadet-eric-san-kid-koala",
+    "titel": "Eric San (Kid Koala)",
+    "artiesten": [
+      "space-cadet"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -11341,6 +11718,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "studiebieb-overgang-naar-de-brugklas-maak-je-klaar-voor-de-middelbare-school",
+    "titel": "Maak je klaar voor de middelbare school!",
+    "artiesten": [
+      "studiebieb-overgang-naar-de-brugklas"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "studio-100-k3-show-superhelden",
     "titel": "K3 Show: Superhelden",
     "artiesten": [
@@ -11403,6 +11788,13 @@
       "studio-vavoom-panama-pictures-verkadefabriek"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "sunday-improv-toast-improv-jam-en-improv-show-amai-comedy-club-gent",
+    "titel": "Sunday Improv toast- Improv jam & improv show",
+    "artiesten": [],
+    "genre": "improvisatie",
+    "theater": "amai-comedy-club-gent"
   },
   {
     "id": "sven-de-ridder-fokke-van-der-meulen-een-verrassende-gast-be-de-moppenkoning",
@@ -11529,6 +11921,14 @@
         "bron": "https://www.westrand.be/programma/terrible-tiran-8-108-geannuleerd-mcyl"
       }
     ]
+  },
+  {
+    "id": "terwijl-we-sliepen-judith-nab",
+    "titel": "Judith Nab",
+    "artiesten": [
+      "terwijl-we-sliepen"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "testing-testevent-31",
@@ -11931,14 +12331,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "theatergroep-de-horde-het-koffertje",
-    "titel": "Het koffertje",
-    "artiesten": [
-      "theatergroep-de-horde"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "theatergroep-de-jonge-honden-schouwburg-hengelo",
     "titel": "Theatergroep De Jonge Honden",
     "artiesten": [],
@@ -11956,6 +12348,14 @@
   {
     "id": "theatergroep-knars-stampvoeten-op-tafel",
     "titel": "Stampvoeten op tafel",
+    "artiesten": [
+      "theatergroep-knars"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "theatergroep-knars-uitblinkers",
+    "titel": "Uitblinkers",
     "artiesten": [
       "theatergroep-knars"
     ],
@@ -12339,6 +12739,14 @@
     "theater": "amai-comedy-club-gent"
   },
   {
+    "id": "tout-petit-en-alfredo-zinola-productions-b-d-franje",
+    "titel": "Franje",
+    "artiesten": [
+      "tout-petit-en-alfredo-zinola-productions-b-d"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "tova-leigh-arenberg",
     "titel": "Tova Leigh",
     "artiesten": [],
@@ -12635,6 +13043,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "viggo-en-eddie-eigenlijk",
+    "titel": "Eigenlijk",
+    "artiesten": [
+      "viggo-en-eddie"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "viggo-waas-eddie-b-wahr-kees-van-der-vooren-eigenlijk",
     "titel": "Eigenlijk",
     "artiesten": [
@@ -12700,6 +13116,14 @@
     ]
   },
   {
+    "id": "voice-events-wij-zijn-cabo-kids",
+    "titel": "Wij zijn Cabo Kids",
+    "artiesten": [
+      "voice-events"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "voorstelling-comedy-cafe-amsterdam",
     "titel": "ΤΟΣΟ ΟΣΟ | ΑΜΣΤΕΡΝΤΑΜ",
     "artiesten": [
@@ -12748,8 +13172,7 @@
     "genre": "oudejaarsconference",
     "ookGenres": [
       "actueel",
-      "cabaret",
-      "stand-up"
+      "cabaret"
     ]
   },
   {
@@ -12808,6 +13231,23 @@
     "artiesten": [],
     "genre": "kindervoorstellingen",
     "theater": "westrand-dilbeek"
+  },
+  {
+    "id": "wat-alleen-wij-weten-cc-de-schakel",
+    "titel": "Wat alleen wij weten",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "cc-de-schakel"
+  },
+  {
+    "id": "wat-als-in-concert-cc-de-schakel",
+    "titel": "Wat Als in Concert",
+    "artiesten": [],
+    "genre": "cabaret",
+    "theater": "cc-de-schakel",
+    "ookGenres": [
+      "muzikaal"
+    ]
   },
   {
     "id": "wat-ik-zeker-weet-dean-meert-en-marijn-devalck",
@@ -13258,6 +13698,13 @@
       "yeti"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "yugly-cc-de-schakel",
+    "titel": "Yugly",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "cc-de-schakel"
   },
   {
     "id": "yunus-aktas-nieuw-programma",

@@ -1,7 +1,7 @@
 {
   "bron": "spot-groningen",
   "naam": "SPOT Groningen",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-04",
   "theaters": [
     {
       "id": "de-oosterpoort",
@@ -53,19 +53,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "usva-groningen",
-      "artiesten": [
-        "Luuk Weggemans"
-      ],
-      "titel": "Lach maar om mij",
-      "genre": "cabaret",
-      "datum": "2026-12-03",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://www.spotgroningen.nl/programma/luuk-weggemans-2/"
-    },
     {
       "theater": "stadsschouwburg-groningen",
       "artiesten": [
@@ -452,7 +439,7 @@
       "genre": "stand-up",
       "datum": "2027-02-17",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.spotgroningen.nl/programma/teun-van-den-elzen-6/"
     },
