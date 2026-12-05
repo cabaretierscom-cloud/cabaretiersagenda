@@ -1,7 +1,7 @@
 {
   "bron": "parktheater",
   "naam": "Parktheater Eindhoven",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [
     {
       "id": "parktheater-eindhoven",
@@ -13,45 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "parktheater-eindhoven",
-      "artiesten": [
-        "Ronald Goedemondt"
-      ],
-      "titel": "Mijn Lieve Achterdocht",
-      "genre": "comedy",
-      "datum": "2026-12-04",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.parktheater.nl/programma/mijn-lieve-achterdocht-1m83"
-    },
-    {
-      "theater": "parktheater-eindhoven",
-      "artiesten": [
-        "Ronald Goedemondt"
-      ],
-      "titel": "Mijn Lieve Achterdocht",
-      "genre": "comedy",
-      "datum": "2027-03-11",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.parktheater.nl/programma/mijn-lieve-achterdocht-1m83"
-    },
-    {
-      "theater": "parktheater-eindhoven",
-      "artiesten": [
-        "Juliet"
-      ],
-      "titel": "Ik beloof je eeuwige twijfel",
-      "genre": "comedy",
-      "datum": "2026-12-04",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.parktheater.nl/programma/ik-beloof-je-eeuwige-twijfel-76gj"
-    },
     {
       "theater": "parktheater-eindhoven",
       "artiesten": [
@@ -267,7 +228,7 @@
       "genre": "comedy",
       "datum": "2027-04-23",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.parktheater.nl/programma/comedy-cafe-qwhm"
     },
@@ -326,9 +287,9 @@
     {
       "theater": "parktheater-eindhoven",
       "artiesten": [
-        "Bas van de Ven | Dolfijn met Benen"
+        "Open Studio"
       ],
-      "titel": "Open Studio",
+      "titel": "Bas van de Ven | Dolfijn met Benen",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-20",
       "tijd": "16:00",
@@ -1534,6 +1495,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.parktheater.nl/programma/van-harte-j5wh"
+    },
+    {
+      "theater": "parktheater-eindhoven",
+      "artiesten": [
+        "Ronald Goedemondt"
+      ],
+      "titel": "Mijn Lieve Achterdocht",
+      "genre": "comedy",
+      "datum": "2027-03-11",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.parktheater.nl/programma/mijn-lieve-achterdocht-1m83"
     },
     {
       "theater": "parktheater-eindhoven",

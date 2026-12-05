@@ -3,7 +3,7 @@
   "naam": "Agenda van Bunker Theaterzaken",
   "soort": "speellijst",
   "leidend": true,
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [],
   "speeldata": [
     {
@@ -1035,25 +1035,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Theater De Kampanje",
-        "plaats": "Den Helder",
-        "land": "NL",
-        "website": "https://www.kampanje.nl"
-      },
-      "artiesten": [
-        "Lisa Ostermann"
-      ],
-      "titel": "De Baas",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.kampanje.nl/voorstellingen/lisa-ostermann-yvnc"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Schouwburg Kunstmin",
         "plaats": "Dordrecht",
         "land": "NL",
@@ -1567,6 +1548,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Theater De Kampanje",
+        "plaats": "Den Helder",
+        "land": "NL",
+        "website": "https://www.kampanje.nl"
+      },
+      "artiesten": [
+        "Lisa Ostermann"
+      ],
+      "titel": "De Baas",
+      "genre": "cabaret",
+      "datum": "2027-02-27",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/lisa-ostermann-yvnc"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "Flint",
         "plaats": "Amersfoort",
         "land": "NL",
@@ -1677,25 +1677,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/lisa-ostermann-z9pf"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Deventer Schouwburg",
-        "plaats": "Deventer",
-        "land": "NL",
-        "website": "https://deventerschouwburg.nl"
-      },
-      "artiesten": [
-        "Patrick Laureij"
-      ],
-      "titel": "Kintsugi",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://deventerschouwburg.nl/programma/patrick-laureij-kintsugi-reprise"
     },
     {
       "theater": {
@@ -2282,7 +2263,7 @@
       "genre": "cabaret",
       "datum": "2027-03-14",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.kennemertheater.nl/programma/patrick-laureij-5rbs"
     },
@@ -2361,25 +2342,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.ahoy.nl/agenda/show/patrick-laureij-kintsugi-2027"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Stadsschouwburg Haarlem",
-        "plaats": "Haarlem",
-        "land": "NL",
-        "website": "https://stadsschouwburghaarlem.nl"
-      },
-      "artiesten": [
-        "Kasper van der Laan"
-      ],
-      "titel": "Ruim",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://stadsschouwburghaarlem.nl/agenda/kasper-van-der-laan-ruim"
     },
     {
       "theater": {
@@ -3543,25 +3505,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Theater & Concert Orpheus",
-        "plaats": "Apeldoorn",
-        "land": "NL",
-        "website": "https://www.orpheus.nl"
-      },
-      "artiesten": [
-        "Merijn Scholten"
-      ],
-      "titel": "Lemming",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/merijn-scholten-rhvr"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Atlas Theater",
         "plaats": "Emmen",
         "land": "NL",
@@ -4394,25 +4337,6 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/lemming-merijn-scholten"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Flint",
-        "plaats": "Amersfoort",
-        "land": "NL",
-        "website": "https://flint.nl"
-      },
-      "artiesten": [
-        "David Linszen"
-      ],
-      "titel": "Striptease Van De Dood",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://flint.nl/agenda/david-linszen-striptease-van-de-dood/"
     },
     {
       "theater": {
@@ -8840,25 +8764,6 @@
       "status": "gepland",
       "soort": "try-out",
       "bron": "https://www.posttheater.nl/activiteit/11953/2027-05-21/sezgin-gulec"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "De Kleine Komedie",
-        "plaats": "Amsterdam",
-        "land": "NL",
-        "website": "https://www.dekleinekomedie.nl"
-      },
-      "artiesten": [
-        "Lebbis"
-      ],
-      "titel": "Satan is moe",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.dekleinekomedie.nl/agenda/lebbis-shlx"
     },
     {
       "theater": {

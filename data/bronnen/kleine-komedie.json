@@ -1,7 +1,7 @@
 {
   "bron": "kleine-komedie",
   "naam": "De Kleine Komedie",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [
     {
       "id": "kleine-komedie",
@@ -13,45 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "kleine-komedie",
-      "artiesten": [
-        "Lebbis & Verhallen"
-      ],
-      "titel": "Satan is moe",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.dekleinekomedie.nl/agenda/lebbis-verhallen-shlx"
-    },
-    {
-      "theater": "kleine-komedie",
-      "artiesten": [
-        "Lebbis & Verhallen"
-      ],
-      "titel": "Satan is moe",
-      "genre": "cabaret",
-      "datum": "2027-04-13",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.dekleinekomedie.nl/agenda/lebbis-verhallen-shlx"
-    },
-    {
-      "theater": "kleine-komedie",
-      "artiesten": [
-        "Lebbis & Verhallen"
-      ],
-      "titel": "Satan is moe",
-      "genre": "cabaret",
-      "datum": "2027-04-14",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.dekleinekomedie.nl/agenda/lebbis-verhallen-shlx"
-    },
     {
       "theater": "kleine-komedie",
       "artiesten": [
@@ -1227,7 +1188,7 @@
       "genre": "kleinkunst",
       "datum": "2027-04-03",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.dekleinekomedie.nl/agenda/amsterdams-kleinkunst-festival-m551"
     },
@@ -1256,6 +1217,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.dekleinekomedie.nl/agenda/annie-m-g-schmidtprijs-xnn2"
+    },
+    {
+      "theater": "kleine-komedie",
+      "artiesten": [
+        "Lebbis & Verhallen"
+      ],
+      "titel": "Satan is moe",
+      "genre": "cabaret",
+      "datum": "2027-04-13",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.dekleinekomedie.nl/agenda/lebbis-verhallen-shlx"
+    },
+    {
+      "theater": "kleine-komedie",
+      "artiesten": [
+        "Lebbis & Verhallen"
+      ],
+      "titel": "Satan is moe",
+      "genre": "cabaret",
+      "datum": "2027-04-14",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.dekleinekomedie.nl/agenda/lebbis-verhallen-shlx"
     },
     {
       "theater": "kleine-komedie",

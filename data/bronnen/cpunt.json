@@ -1,7 +1,7 @@
 {
   "bron": "cpunt",
   "naam": "Cpunt",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [
     {
       "id": "cpunt",
@@ -103,19 +103,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.cpunt.nl/agenda/chinees-voorlezen-2"
-    },
-    {
-      "theater": "cpunt",
-      "artiesten": [
-        "Turks voorlezen (2+)"
-      ],
-      "titel": "Türkçe Kitap Okuma Saati",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-05",
-      "tijd": "12:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.cpunt.nl/agenda/turks-voorlezen-2"
     },
     {
       "theater": "cpunt",
@@ -307,19 +294,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.cpunt.nl/agenda/voorlezen-in-het-tamil-2"
-    },
-    {
-      "theater": "cpunt",
-      "artiesten": [
-        "Marjolijn van Kooten"
-      ],
-      "titel": "Aan mij zal het niet liggen",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.cpunt.nl/agenda/marjolijn-van-kooten"
     },
     {
       "theater": "cpunt",
@@ -1919,19 +1893,6 @@
     {
       "theater": "cpunt",
       "artiesten": [
-        "Testing - eus31"
-      ],
-      "titel": "Testevent 31",
-      "genre": "cabaret",
-      "datum": "2028-12-07",
-      "tijd": "08:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.cpunt.nl/agenda/testing-eus31"
-    },
-    {
-      "theater": "cpunt",
-      "artiesten": [
         "Winterwonderfeest: Doornroosje in de bieb! (4+)"
       ],
       "titel": "Een betoverende ontmoeting, kom jij ook?",
@@ -1980,6 +1941,110 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.cpunt.nl/agenda/kids-crea-cafe-kom-maar-kipjes-4"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival workshop Liedjesfeest met de ukelele"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-30",
+      "tijd": "09:45",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-liedjesfeest-met-de-ukelel"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival workshop Liedjesfeest met de ukelele"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-30",
+      "tijd": "10:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-liedjesfeest-met-de-ukelel"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival workshop Liedjesfeest met de ukelele"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-30",
+      "tijd": "11:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-liedjesfeest-met-de-ukelel"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival workshop Muziek voor Peuters"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "09:45",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-muziek-voor-peuters"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival workshop Muziek voor Peuters"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "10:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-muziek-voor-peuters"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival workshop Muziek voor Peuters"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "11:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-muziek-voor-peuters"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival workshop Pre-ballet"
+      ],
+      "titel": "3 en 4 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-pre-ballet"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival workshop Pre-ballet"
+      ],
+      "titel": "3 en 4 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "10:45",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-pre-ballet"
     },
     {
       "theater": "cpunt",
@@ -2058,6 +2123,84 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.cpunt.nl/agenda/overgang-naar-het-voortgezet-onderwijs-bij-studiebieb"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival Workshop Peuterdans 30 januari"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-30",
+      "tijd": "09:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-peuterdans-30-januari"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival Workshop Peuterdans 30 januari"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-30",
+      "tijd": "10:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-peuterdans-30-januari"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival Workshop Peuterdans 30 januari"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-30",
+      "tijd": "11:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-peuterdans-30-januari"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival Workshop Peuterdans 31 januari"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "09:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-peuterdans-31-januari"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival Workshop Peuterdans 31 januari"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "10:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-peuterdans-31-januari"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Peuterfestival Workshop Peuterdans 31 januari"
+      ],
+      "titel": "2 en 3 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "11:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-peuterdans-31-januari"
     }
   ],
   "recensies": {}

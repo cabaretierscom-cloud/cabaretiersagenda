@@ -1,7 +1,7 @@
 {
   "bron": "parade",
   "naam": "Theater aan de Parade",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [
     {
       "id": "theater-aan-de-parade",
@@ -263,19 +263,6 @@
     {
       "theater": "theater-aan-de-parade",
       "artiesten": [
-        "Ricky Risolles 3"
-      ],
-      "titel": "Niet zo Indiscreet..",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraandeparade.nl/nl/programma/ricky-risolles-3-niet-zo-indiscreet"
-    },
-    {
-      "theater": "theater-aan-de-parade",
-      "artiesten": [
         "Jandino"
       ],
       "titel": "De grote jubileumshow - jandino 20 jaar",
@@ -499,7 +486,7 @@
       "artiesten": [
         "Theaterlab: Efteling vertelt…Baron 1898 (6-12 jaar)"
       ],
-      "titel": "Alleen voor kinderen. Ouders zijn deze keer even vrij",
+      "titel": "Alleen voor kinderen. Ouders zijn verboden",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-13",
       "tijd": "14:00",
@@ -512,7 +499,7 @@
       "artiesten": [
         "Theaterlab: EN NOU GAAN WE EVEN HELEMAAL UIT ONZE PLAAT (6-12 jaar)"
       ],
-      "titel": "Alleen voor kinderen. Ouders zijn deze keer even vrij",
+      "titel": "Alleen voor kinderen. Ouders zijn verboden",
       "genre": "kindervoorstellingen",
       "datum": "2027-01-03",
       "tijd": "14:00",
@@ -545,6 +532,45 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theateraandeparade.nl/nl/programma/musical4daagse-zomervakantie"
+    },
+    {
+      "theater": "theater-aan-de-parade",
+      "artiesten": [
+        "Theaterlab: De Proefkeuken en de WC van tijd (8-12 jaar)"
+      ],
+      "titel": "Alleen voor kinderen. Ouders zijn verboden",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-14",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraandeparade.nl/nl/programma/theaterlab-proefkeuken"
+    },
+    {
+      "theater": "theater-aan-de-parade",
+      "artiesten": [
+        "Theaterlab: Grondtonen (9-12 jaar)"
+      ],
+      "titel": "Alleen voor kinderen. Ouders zijn verboden",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-29",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraandeparade.nl/nl/programma/theaterlab-grondtonen"
+    },
+    {
+      "theater": "theater-aan-de-parade",
+      "artiesten": [
+        "Theaterlab: De Waanzinnige Boomhut van 78 Verdiepingen (6 - 12 jaar)"
+      ],
+      "titel": "Alleen voor kinderen. Ouders zijn verboden",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-04",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraandeparade.nl/nl/programma/theaterlab-de-waanzinnige-boomhut"
     }
   ],
   "recensies": {}

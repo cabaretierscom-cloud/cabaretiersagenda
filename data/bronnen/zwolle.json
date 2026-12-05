@@ -1,7 +1,7 @@
 {
   "bron": "zwolle",
   "naam": "Zwolse Theaters",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [
     {
       "id": "theater-de-spiegel",
@@ -186,7 +186,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-08",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/dolf-jansen"
     },
@@ -774,19 +774,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/de-cabaret-club"
-    },
-    {
-      "theater": "theater-de-spiegel",
-      "artiesten": [
-        "We zijn toch familie"
-      ],
-      "titel": "Paul de Leeuw, Annick Boer e.a",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/we-zijn-toch-familie"
     },
     {
       "theater": "theater-de-spiegel",

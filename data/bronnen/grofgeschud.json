@@ -2,27 +2,9 @@
   "bron": "grofgeschud",
   "naam": "Speellijst van Grof Geschud",
   "soort": "speellijst",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Zaal Rex",
-        "plaats": "Essen",
-        "land": "BE"
-      },
-      "artiesten": [
-        "Grof Geschud"
-      ],
-      "titel": "Vieren",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.ticketgang.be/tickets/essen#"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -127,7 +109,7 @@
       "genre": "cabaret",
       "datum": "2026-12-17",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/cc_schoten/addtickets?returnurl=https%3A%2F%2Fwww.ccschoten.be%2Fprogramma%2Fvieren-door-grof-geschud&edit=yes&skinid=1&saleschannelid=2&oncompletion=return&event=11971&flow=basketwithcheckout&extraevents=&extraproducts=&accesskey=3e60d7d9b9a7710611139e9e&signature=f47b7feab44d373df630b5ee8b5f5d81c550d939b5a1e8968f11e717534dc9a1#!/addtickets"
     },
@@ -163,9 +145,9 @@
       "genre": "cabaret",
       "datum": "2026-12-19",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
-      "bron": "https://www.grofgeschud.eu/"
+      "bron": "https://www.puurs-sint-amands.be/activiteiten/vieren-grof-geschud"
     },
     {
       "theater": {
@@ -1338,23 +1320,5 @@
       "bron": "https://apps.ticketmatic.com/widgets/verkadefabriek/addtickets?edit=yes&event=162313&extraevents=&flow=basketwithcheckout&l=nl&returnurl=https%3A%2F%2Fwww.verkadefabriek.nl%2Fagenda&accesskey=a72ed6fb09bf483ba23b9a5e&signature=4D74BC684E0AD0B4C164CD279C3AB60CBB74FED419E05D452B69CEAC79EB8FFF#!/addtickets"
     }
   ],
-  "recensies": {
-    "https://www.grofgeschud.eu/": [
-      {
-        "medium": "De Standaard",
-        "sterren": 5,
-        "citaat": "Hoogst getalenteerd cabaretduo"
-      },
-      {
-        "medium": "Knack",
-        "sterren": null,
-        "citaat": "Bijna perfect cabaret (…) volgroeide kinders voor wie cabaret pure overlevingskunst is"
-      },
-      {
-        "medium": "Het Parool",
-        "sterren": 4,
-        "citaat": "Dit zijn rechtstreekse erfgenamen van Kommil Foo"
-      }
-    ]
-  }
+  "recensies": {}
 }

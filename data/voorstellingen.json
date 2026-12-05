@@ -366,13 +366,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "alleen-voor-kinderen-ouders-zijn-deze-keer-even-vrij-theater-aan-de-parade",
-    "titel": "Alleen voor kinderen. Ouders zijn deze keer even vrij",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "theater-aan-de-parade"
-  },
-  {
     "id": "als-het-ware-het-kado-als-het-ware",
     "titel": "Het kado als het ware",
     "artiesten": [
@@ -1326,14 +1319,6 @@
     ]
   },
   {
-    "id": "bliep-bliep-dender-cartoontheater",
-    "titel": "Dender Cartoontheater",
-    "artiesten": [
-      "bliep-bliep"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "bob-koomen-peer",
     "titel": "Peer",
     "artiesten": [
@@ -1801,6 +1786,14 @@
       "cafe-komedie"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "cafe-peuter-kleur-beweegt-jou",
+    "titel": "Kleur beweegt jou!",
+    "artiesten": [
+      "cafe-peuter"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "cafe-peuter-lejo-hands-up",
@@ -2639,9 +2632,6 @@
         "citaat": "In zijn wonderschone tweeluik scheidt Daniël Arends de authenticiteit van de bullshit",
         "bron": "https://www.wilminktheater.nl/nl/agenda/high-class-bitch-herneming-q2jq"
       }
-    ],
-    "ookGenres": [
-      "stand-up"
     ]
   },
   {
@@ -3519,13 +3509,6 @@
     "artiesten": [],
     "genre": "kindervoorstellingen",
     "theater": "cc-de-schakel"
-  },
-  {
-    "id": "dirk-scheele-dikkie-dik-theater-walhalla",
-    "titel": "Dirk Scheele Dikkie Dik",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "theater-walhalla"
   },
   {
     "id": "dirk-scheele-parktheater-eindhoven",
@@ -4892,14 +4875,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "grote-klokken-zeggen-bim-bam-krulmuziek",
-    "titel": "Krulmuziek",
-    "artiesten": [
-      "grote-klokken-zeggen-bim-bam"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "grote-mensen-boef",
     "titel": "Boef",
     "artiesten": [
@@ -5390,20 +5365,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "het-lievelingseten-van-isai-theater-walhalla",
-    "titel": "Het Lievelingseten van… Isaï",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "theater-walhalla"
-  },
-  {
-    "id": "het-ministerie-van-inwendige-zaken-werkplaats-walhalla",
-    "titel": "Het Ministerie van Inwendige Zaken",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "werkplaats-walhalla"
-  },
-  {
     "id": "het-ministerie-van-onverrichter-zake-houtje",
     "titel": "Houtje",
     "artiesten": [
@@ -5532,13 +5493,6 @@
       "hidde-van-gestel"
     ],
     "genre": "cabaret"
-  },
-  {
-    "id": "hieperdepiep-opera-kleine-walhalla",
-    "titel": "Hieperdepiep Opera",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "kleine-walhalla"
   },
   {
     "id": "hippe-gasten-fan-van-sinterklaas",
@@ -6885,38 +6839,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "klassiek-kerstconcert-voor-babies-krulmuziek",
-    "titel": "Krulmuziek",
-    "artiesten": [
-      "klassiek-kerstconcert-voor-babies"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "klassiek-kerstconcert-voor-dreumesen-krulmuziek",
-    "titel": "Krulmuziek",
-    "artiesten": [
-      "klassiek-kerstconcert-voor-dreumesen"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "klassiek-voor-baby-s-krulmuziek",
-    "titel": "Krulmuziek",
-    "artiesten": [
-      "klassiek-voor-baby-s"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "klassiek-voor-dreumesen-krulmuziek",
-    "titel": "Krulmuziek",
-    "artiesten": [
-      "klassiek-voor-dreumesen"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "klassiek-voor-kleintjes-babyconcert-schouwburg-het-park",
     "titel": "Klassiek voor Kleintjes: Babyconcert",
     "artiesten": [],
@@ -6983,14 +6905,6 @@
     "titel": "Peuters/kleutersconcert",
     "artiesten": [
       "klassiek-voor-kleintjes"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "klassiek-voor-peuters-en-kleuters-krulmuziek",
-    "titel": "Krulmuziek",
-    "artiesten": [
-      "klassiek-voor-peuters-en-kleuters"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -7772,6 +7686,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "maas-theater-en-dans-6-en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow",
+    "titel": "6+ En nou gaan we even helemaal uit onze plaat (een topshow)",
+    "artiesten": [
+      "maas-theater-en-dans"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "maas-theater-en-dans-acteursgroep-wunderbaum-en-nou-gaan-we-even-helemaal-uit-on",
     "titel": "EN NOU GAAN WE EVEN HELEMAAL UIT ONZE PLAAT (een topshow)",
     "artiesten": [
@@ -8417,6 +8339,14 @@
     ]
   },
   {
+    "id": "micha-wertheim-nog-veel-kaartjes-te-koop",
+    "titel": "nog veel kaartjes te koop",
+    "artiesten": [
+      "micha-wertheim"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "michael-shafar-michael-shafar",
     "titel": "Michael Shafar",
     "artiesten": [
@@ -8573,14 +8503,6 @@
       "improvisatie",
       "muzikaal"
     ]
-  },
-  {
-    "id": "murphy-groen-en-van-lien",
-    "titel": "Groen & Van Lien",
-    "artiesten": [
-      "murphy"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "mus-en-kapitein-kwaadbaard-de-harmonie",
@@ -11346,13 +11268,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "so-long-sweetwater-werkplaats-walhalla",
-    "titel": "So Long Sweetwater",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "werkplaats-walhalla"
-  },
-  {
     "id": "sofie-hagen-sofie-hagen",
     "titel": "Sofie Hagen",
     "artiesten": [
@@ -11931,14 +11846,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "testing-testevent-31",
-    "titel": "Testevent 31",
-    "artiesten": [
-      "testing"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "teun-de-vries-tim-fransen-dubbel",
     "titel": "Dubbel",
     "artiesten": [
@@ -12362,11 +12269,28 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "theaterlab-efteling-vertelt-baron-1898-theater-aan-de-parade",
-    "titel": "Theaterlab: Efteling vertelt…Baron 1898",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "theater-aan-de-parade"
+    "id": "theaterlab-de-proefkeuken-en-de-wc-van-tijd-alleen-voor-kinderen-ouders-zijn-ver",
+    "titel": "Alleen voor kinderen. Ouders zijn verboden",
+    "artiesten": [
+      "theaterlab-de-proefkeuken-en-de-wc-van-tijd"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "theaterlab-efteling-vertelt-baron-1898-alleen-voor-kinderen-ouders-zijn-verboden",
+    "titel": "Alleen voor kinderen. Ouders zijn verboden",
+    "artiesten": [
+      "theaterlab-efteling-vertelt-baron-1898"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "theaterlab-grondtonen-alleen-voor-kinderen-ouders-zijn-verboden",
+    "titel": "Alleen voor kinderen. Ouders zijn verboden",
+    "artiesten": [
+      "theaterlab-grondtonen"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "theatertroep-fuck-pakjesavond",
@@ -13786,13 +13710,6 @@
     "ookGenres": [
       "muzikaal"
     ]
-  },
-  {
-    "id": "zingeling-theater-walhalla",
-    "titel": "Zingeling",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "theater-walhalla"
   },
   {
     "id": "zoe-bizoe-cabaresque",

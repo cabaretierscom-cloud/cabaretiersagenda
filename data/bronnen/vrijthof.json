@@ -1,7 +1,7 @@
 {
   "bron": "vrijthof",
   "naam": "Theater aan het Vrijthof",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [
     {
       "id": "theater-aan-het-vrijthof",
@@ -21,32 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
-        "Ayoub"
-      ],
-      "titel": "En verbied de vogels om te fluiten",
-      "genre": "cabaret",
-      "datum": "2026-12-16",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/en-verbied-de-vogels-om-te-fluiten-ayoub"
-    },
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
-        "Merijn Scholten"
-      ],
-      "titel": "Lemming",
-      "genre": "cabaret",
-      "datum": "2026-12-10",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/lemming-merijn-scholten"
-    },
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
@@ -72,6 +46,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/nieuw-programma-kasper-van-der-laan"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "Merijn Scholten"
+      ],
+      "titel": "Lemming",
+      "genre": "cabaret",
+      "datum": "2026-12-10",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/lemming-merijn-scholten"
     },
     {
       "theater": "theater-aan-het-vrijthof",
@@ -479,6 +466,19 @@
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
+        "Ayoub"
+      ],
+      "titel": "En verbied de vogels om te fluiten",
+      "genre": "cabaret",
+      "datum": "2026-12-16",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/en-verbied-de-vogels-om-te-fluiten-ayoub"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
         "Veldeke Theater"
       ],
       "titel": "Aajdjaorscabberèt: Eve oonder us",
@@ -491,13 +491,6 @@
     }
   ],
   "recensies": {
-    "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/en-verbied-de-vogels-om-te-fluiten-ayoub": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": 4,
-        "citaat": "Cabaretier Ayoub Kharkhach lost met zijn debuutvoorstelling de hoge verwachtingen volledig in."
-      }
-    ],
     "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/lemming-merijn-scholten": [
       {
         "medium": "de Volkskrant",
@@ -513,6 +506,13 @@
         "medium": "Trouw",
         "sterren": 4,
         "citaat": "Cabaret met inhoud, dat scherp reflecteert op de wereld van nu, en weet daarbij steeds de juiste vorm te vinden; het woord, beeld of personage waarin veel besloten ligt."
+      }
+    ],
+    "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/en-verbied-de-vogels-om-te-fluiten-ayoub": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Cabaretier Ayoub Kharkhach lost met zijn debuutvoorstelling de hoge verwachtingen volledig in."
       }
     ]
   }

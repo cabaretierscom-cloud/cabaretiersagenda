@@ -1,7 +1,7 @@
 {
   "bron": "kunstmin",
   "naam": "Kunstmin",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [
     {
       "id": "kunstmin",
@@ -614,19 +614,6 @@
     {
       "theater": "kunstmin",
       "artiesten": [
-        "Christel de Laat"
-      ],
-      "titel": "Kende da!?",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.kunstmin.nl/voorstellingen/christel-de-laat-kende-da/"
-    },
-    {
-      "theater": "kunstmin",
-      "artiesten": [
         "Plankton"
       ],
       "titel": "De mens, het duurde maar heel even (8+)",
@@ -727,6 +714,19 @@
       "status": "gepland",
       "soort": "première",
       "bron": "https://www.kunstmin.nl/voorstellingen/de-kleine-prins-vanaf-8-jaar-premiere/"
+    },
+    {
+      "theater": "kunstmin",
+      "artiesten": [
+        "Café Peuter"
+      ],
+      "titel": "Kleur beweegt jou!",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-03",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kunstmin.nl/voorstellingen/cafe-peuter-editie-maart/"
     },
     {
       "theater": "kunstmin",

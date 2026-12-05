@@ -1,7 +1,7 @@
 {
   "bron": "kampanje",
   "naam": "Theater de Kampanje",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [
     {
       "id": "theater-de-kampanje",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-de-kampanje",
-      "artiesten": [
-        "Lisa Ostermann"
-      ],
-      "titel": "De Baas",
-      "genre": "cabaret",
-      "datum": "2026-12-04",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.kampanje.nl/voorstellingen/lisa-ostermann-yvnc"
-    },
     {
       "theater": "theater-de-kampanje",
       "artiesten": [
@@ -74,7 +61,7 @@
       "genre": "cabaret",
       "datum": "2026-12-18",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.kampanje.nl/voorstellingen/wina-ricardo-1hdh"
     },
@@ -417,6 +404,19 @@
     {
       "theater": "theater-de-kampanje",
       "artiesten": [
+        "Lisa Ostermann"
+      ],
+      "titel": "De Baas",
+      "genre": "cabaret",
+      "datum": "2027-02-27",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.kampanje.nl/voorstellingen/lisa-ostermann-yvnc"
+    },
+    {
+      "theater": "theater-de-kampanje",
+      "artiesten": [
         "Tineke Schouten"
       ],
       "titel": "Femme Vitaal",
@@ -462,7 +462,7 @@
       "genre": "cabaret",
       "datum": "2027-03-13",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.kampanje.nl/voorstellingen/david-van-rosmalen-d7ph"
     },
@@ -553,7 +553,7 @@
       "genre": "cabaret",
       "datum": "2027-04-09",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.kampanje.nl/voorstellingen/marie-koet-cgxx"
     },
@@ -871,28 +871,6 @@
     }
   ],
   "recensies": {
-    "https://www.kampanje.nl/voorstellingen/lisa-ostermann-yvnc": [
-      {
-        "medium": "Trouw",
-        "sterren": 5,
-        "citaat": "Ontzettend grappig'."
-      },
-      {
-        "medium": "Het Parool",
-        "sterren": null,
-        "citaat": "Met andere woorden: je wil direct haar volgende voorstelling zien."
-      },
-      {
-        "medium": "NRC",
-        "sterren": 4,
-        "citaat": "Lisa Ostermann heeft een nogal onweerstaanbaar soort energie."
-      },
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "Opnieuw vindt Lisa Ostermann het perfecte snijvlak tussen humor en ontroering."
-      }
-    ],
     "https://www.kampanje.nl/voorstellingen/chris-verlaan-qyxl": [
       {
         "medium": "Theaterkrant",
@@ -960,6 +938,28 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Op de liedjes van Janneke de Bijl zou Hans Dorrestijn waarschijnlijk stikjaloers zijn"
+      }
+    ],
+    "https://www.kampanje.nl/voorstellingen/lisa-ostermann-yvnc": [
+      {
+        "medium": "Trouw",
+        "sterren": 5,
+        "citaat": "Ontzettend grappig'."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Met andere woorden: je wil direct haar volgende voorstelling zien."
+      },
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Lisa Ostermann heeft een nogal onweerstaanbaar soort energie."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Opnieuw vindt Lisa Ostermann het perfecte snijvlak tussen humor en ontroering."
       }
     ],
     "https://www.kampanje.nl/voorstellingen/max-van-den-burg-lmrm": [

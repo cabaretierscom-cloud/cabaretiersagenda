@@ -1,7 +1,7 @@
 {
   "bron": "plt",
   "naam": "PLT (Parkstad Limburg Theaters)",
-  "opgehaald": "2026-12-04",
+  "opgehaald": "2026-12-05",
   "theaters": [
     {
       "id": "theater-heerlen",
@@ -1994,6 +1994,19 @@
     {
       "theater": "theater-heerlen",
       "artiesten": [
+        "De Dinoshow (2+)"
+      ],
+      "titel": "A.vontura Silent Disco Theater",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-21",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.plt.nl/programma/de-dinoshow-/21-03-2027-13-00"
+    },
+    {
+      "theater": "theater-heerlen",
+      "artiesten": [
         "De Bende van de Witte Roos (8+)"
       ],
       "titel": "Het Ministerie van Onverrichter zake & Garage TDI",
@@ -2098,7 +2111,7 @@
     {
       "theater": "theater-sittard",
       "artiesten": [
-        "Bodemvriend (8+)"
+        "Bodemvriend (6+)"
       ],
       "titel": "Boven Water Muziektheater",
       "genre": "kindervoorstellingen",
