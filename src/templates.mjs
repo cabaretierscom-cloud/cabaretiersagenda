@@ -3136,7 +3136,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div></div>
       <div class="wrap detail-body zaal-lijst">
         ${list.length ? `<h2 class="sub-head speellijst-kop">Programma ${jaren}</h2>` : ""}
-        ${list.length > 12 ? filters(list, { maand: true, icoon: true, voorbeeld: "Zoek een artiest, plaats of theater", afstand: steden > 1 }) : ""}
+        ${list.length > 12 ? filters(list, { maand: true, genre: false, icoon: true, voorbeeld: "Zoek een artiest, plaats of theater", afstand: steden > 1 }) : ""}
         <div id="gigs">${monthGroups(list)}</div>
         ${list.length > 12 ? leegBlok : ""}
         ${festivalTekst(f, list)}
