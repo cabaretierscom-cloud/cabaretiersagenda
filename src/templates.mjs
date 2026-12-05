@@ -3118,12 +3118,25 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   function festivalPagina(f) {
     const list = db.gigsForFestival(f.id);
     const steden = new Set(list.map((g) => T.get(g.theater).plaats)).size;
-    const body = `<div class="detail-hero" style="${ink(festivalKleur(f))}"><div class="wrap">
+    // Kop zoals de theater- en artiestpagina's (verzoek van de eigenaar, december 2026): kruimelpad in het vlak, de naam,
+    // plaats en website als ronde knopjes, het aantal als tekst; daaronder "Programma …", zoeken en filters als ronde knopjes.
+    const feiten = [
+      plaatsen.includes(f.plaats) ? `<li><a href="${plaatsPad(f.plaats)}">${ICON.pin}${esc(f.plaats)}</a></li>` : `<li><span>${ICON.pin}${esc(f.plaats)}</span></li>`,
+      f.website ? `<li><a href="${esc(metUtm(f.website))}" rel="noopener">Website${ICON.extern}<span class="visually-hidden"> van ${esc(f.naam)}</span></a></li>` : "",
+    ].join("");
+    const jaren = list.length ? [...new Set([list[0].datum.slice(0, 4), list.at(-1).datum.slice(0, 4)])].join("-") : "";
+    const body = `<div class="detail-hero zaal-kop festival-pagina-kop" style="${ink(festivalKleur(f))}">
+      <!--kruimelpad-->
+      <div class="wrap">
+        <div>
         <h1>${esc(f.naam)}</h1>
-        <p>Cabaretfestival uit ${plaatsen.includes(f.plaats) ? `<a href="${plaatsPad(f.plaats)}">${esc(f.plaats)}</a>` : esc(f.plaats)}. ${list.length ? `${plural(list.length, "speeldatum", "speeldata")} in ${plural(steden, "plaats", "plaatsen")}.` : "Op dit moment staan er geen speeldata in de agenda."}${f.website ? ` <a href="${esc(metUtm(f.website))}" rel="noopener">Website van het festival</a>` : ""}</p>
+        <ul class="zaal-feiten">${feiten}</ul>
+        <p class="zaal-aantal">${list.length ? `Cabaretfestival met ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden, "plaats", "plaatsen")}.` : "Op dit moment staan er geen speeldata in de agenda."}</p>
+        </div>
       </div></div>
-      <div class="wrap detail-body">
-        ${list.length > 12 ? filters(list, { maand: true, afstand: new Set(list.map((g) => T.get(g.theater).plaats)).size > 1 }) : ""}
+      <div class="wrap detail-body zaal-lijst">
+        ${list.length ? `<h2 class="sub-head speellijst-kop">Programma ${jaren}</h2>` : ""}
+        ${list.length > 12 ? filters(list, { maand: true, icoon: true, voorbeeld: "Zoek een artiest, plaats of theater", afstand: steden > 1 }) : ""}
         <div id="gigs">${monthGroups(list)}</div>
         ${list.length > 12 ? leegBlok : ""}
         ${festivalTekst(f, list)}
