@@ -1970,6 +1970,10 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .genre-kop::after { display: none; }
 .genre-kop .block-head { margin-bottom: 0; }
 .genre-kop .periode { margin-top: 16px; }
+/* Het aantal voorstellingen in de genreknopjes (verzoek van de eigenaar, december 2026), zoals bij de zalen op de plaatspagina. */
+.genre-rij a { gap: 7px; }
+.genre-rij .genre-n { font-size: .78rem; padding: 1px 7px; border-radius: 999px; background: var(--ink); color: var(--paper); }
+.genre-rij a[aria-current="page"] .genre-n { background: var(--paper); color: var(--ink); }
 .genre-kop :is(.kruimelpad ol, .kruimelpad a, .kruimelpad [aria-current="page"]) { color: var(--kop-inkt); }
 .genre-kop .kruimelpad ol { padding-block: 8px 10px; }
 .genre-kop > .wall { padding-top: 26px; }
