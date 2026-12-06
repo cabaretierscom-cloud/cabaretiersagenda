@@ -2398,6 +2398,12 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const festival = [...F.values()].find((f) => (f.artiesten || []).includes(a.id));
     // "Speellijst 2026-2027": zo zoeken mensen ("theo maassen speellijst 2027", Search Console november 2026).
     const jaren = list.length ? [...new Set([list[0].datum.slice(0, 4), list.at(-1).datum.slice(0, 4)])].join("-") : "";
+    const eersteJaar = list.length ? Number(list[0].datum.slice(0, 4)) : 0;
+    let laatsteJaar = list.length ? Number(list.at(-1).datum.slice(0, 4)) : 0;
+    if (laatsteJaar > eersteJaar + 1 && list.filter((g) => g.datum.startsWith(String(laatsteJaar))).length < 3) laatsteJaar--;
+    const jarenTitel = laatsteJaar > eersteJaar ? `${eersteJaar}-${laatsteJaar}` : String(eersteJaar);
+    // "Alle data 2026 en 2027", "Alle data van 2026 tot en met 2028" (niet "2026 en 2028", dan lijkt 2027 te ontbreken).
+    const jarenZin = !list.length ? "" : jaren.includes("-") ? (Number(jaren.slice(5)) - Number(jaren.slice(0, 4)) > 1 ? `van ${jaren.replace("-", " tot en met ")}` : jaren.replace("-", " en ")) : jaren;
     // Kop zoals de theaterpagina's (verzoek van de eigenaar, november 2026): kruimelpad in het vlak, de naam, de
     // voorstellingen als ronde knopjes, het aantal als tekst en de foto rechts (zonder foto de beginletter); zoeken en
     // filters onder de stippellijn.
@@ -2444,10 +2450,14 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${a.foto ? fotoCredit(a.foto) : ""}
       </div>`;
     const desc = list.length
-      ? zinnen(`${a.naam} speellijst: ${plural(list.length, "voorstelling", "voorstellingen")}${titles.length === 1 ? ` van ${titles[0]}` : ""} in ${plural(cityCount, "plaats", "plaatsen")}.`, `Alle data ${jaren.replace("-", " en ")} en kaarten via het theater.`, "Bekijk de hele speellijst.")
+      ? zinnen(`${a.naam} speellijst: ${plural(list.length, "voorstelling", "voorstellingen")}${titles.length === 1 ? ` van ${titles[0]}` : ""} in ${plural(cityCount, "plaats", "plaatsen")}.`, `Alle data ${jarenZin} en tickets via het theater.`, "Bekijk de hele speellijst.")
       : a.nietOpTournee ? zinnen(`${a.naam} speellijst: staan er voorstellingen gepland? ${a.nietOpTournee.alineas[0].split(":")[0]}.`, "Lees hoe het zit en wat hij nu doet.") : `${a.naam} op Cabaretiers.com.`;
     // Titel kort genoeg voor Google (met " | Cabaretiers.com" erachter): bij een lange naam zonder het tweede deel.
-    const titel = !list.length ? (a.nietOpTournee ? `${a.naam} speellijst en voorstellingen` : a.naam) : `${a.naam} speellijst ${jaren}: tournee en kaarten`.length <= 47 ? `${a.naam} speellijst ${jaren}: tournee en kaarten` : `${a.naam} speellijst ${jaren}`;
+    // Mensen zoeken op "tickets", niet op "kaarten" (Search Console, december 2026: "christel de laat 2027 tickets",
+    // "jochem myjer show tickets"). De titel noemt de jaren van het seizoen: een los jaar aan het eind met minder dan drie
+    // speeldata ("2026-2028" bij één avond in 2028) laat hij weg, want gezocht wordt op "speellijst 2027".
+    const titel = !list.length ? (a.nietOpTournee ? `${a.naam} speellijst en voorstellingen` : a.naam)
+      : [`${a.naam} speellijst ${jarenTitel}: tournee en tickets`, `${a.naam} speellijst ${jarenTitel} en tickets`].find((t, i) => t.length <= [47, 60][i]) || `${a.naam} speellijst ${jarenTitel}`;
     return layout({ title: titel, description: desc, path: `/artiesten/${a.id}/`, section: "artiesten", body, schema: { type: "ProfilePage", foto: a.foto ? a : null, kruimels: [["Artiesten", "/artiesten/"], [a.naam, `/artiesten/${a.id}/`]], hoofd: { "@id": artiestLd(a.id)["@id"] }, extra: [artiestLd(a.id), ...eventsLd(list), ...(list.length ? [faqLd(artiestVragen(a, list), `/artiesten/${a.id}/`)] : [])] } });
   }
 
@@ -2533,7 +2543,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${v.foto ? fotoCredit(v.foto) : ""}
       </div>`;
     const desc = zinnen(`${v.titel} van ${artistNames(vid)}: ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden, "plaats", "plaatsen")}.`, beste ? `${beste.medium}: ${plural(beste.sterren, "ster", "sterren")}.` : "", "Bekijk de speellijst en koop kaarten via het theater.");
-    return layout({ title: `${v.titel} van ${artistNames(vid)}: speellijst en kaarten`, description: desc, path: voorstellingPad.get(vid), section: "artiesten", body, schema: {
+    return layout({ title: `${v.titel} van ${artistNames(vid)}: speellijst en tickets`, description: desc, path: voorstellingPad.get(vid), section: "artiesten", body, schema: {
       kruimels: [["Artiesten", "/artiesten/"], [a.naam, `/artiesten/${a.id}/`], [v.titel, voorstellingPad.get(vid)]],
       foto: v.foto ? v : fotoArtiest(vid) || null,
       hoofd: { "@id": URL(voorstellingPad.get(vid) + "#voorstelling") },
@@ -2699,7 +2709,9 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     },
     oudejaarsconference: {
       kop: `Oudejaarsconference ${oudejaarsJaar}`, meervoud: "oudejaarsvoorstellingen", wie: "cabaretiers", kleur: "rood",
-      titel: `Oudejaarsconference ${oudejaarsJaar}: wie doen het dit jaar?`,
+      // Google beantwoordt "wie doet de oudejaarsconference" zelf; de titel belooft daarom ook het hele theateraanbod
+      // (Search Console, december 2026: 1.609 vertoningen op positie 5,8 met 2,7% klikken). Met de tv-naam: zie onder GENRE_INFO.
+      titel: `Oudejaarsconference ${oudejaarsJaar}: op tv en alle theatershows`,
       // Beantwoordt "wie doet de oudejaarsconference 2026" (Search Console): de namen in de omschrijving.
       // De landelijke tv-conference (NPO): met de hand bijhouden, met bron. Alleen getoond als `jaar` het oudejaarsjaar is.
       tv: { jaar: 2026, artiest: "claudia-de-breij", naam: "Claudia de Breij", datum: "31 december", zender: "NPO 1", omroep: "BNNVARA", keer: "vierde", vorige: "2022",
@@ -2805,6 +2817,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       ],
     },
   };
+  if (GENRE_INFO.oudejaarsconference.tvNu()) GENRE_INFO.oudejaarsconference.titel = `Oudejaarsconference ${oudejaarsJaar}: ${GENRE_INFO.oudejaarsconference.tvNu().naam} en alle theatershows`;
   const genreLijst = (g) => up.filter((x) => heeftGenre(x, g));
   const GENRE_PAGINAS = Object.keys(GENRE_INFO).filter((g) => GENRES[g] && genreLijst(g).length);
   const genreLink = (g) => `<a href="${genrePad(g)}">${esc(GENRE_INFO[g].kop)}</a>`;
