@@ -116,7 +116,8 @@ const HERKENNERS = [
   // Platte tekst: "'Citaat' – de Volkskrant ★★★★" in één alinea, of het citaat in een kop
   // met daaronder "★★★★ De Volkskrant" (Theater aan het Vrijthof). Alleen bekende media.
   (h) => {
-    const regels = h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, "")
+    // Zonder <head>: de paginatitel "ICE - Khalid Alterch - Live in Theater – Theaterkrant" is geen citaat (december 2026).
+    const regels = h.replace(/<head[\s>][\s\S]*?<\/head>|<title>[\s\S]*?<\/title>|<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, "")
       .split(/<\/(?:p|h\d|li|div|blockquote)>|<br\s*\/?>/i).map((r) => stripTags(r)).filter(Boolean);
     const uit = [];
     regels.forEach((r, i) => {

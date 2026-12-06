@@ -20,6 +20,8 @@ AddType application/manifest+json .webmanifest
   RewriteRule ^artiesten/bert-visscher-en-het-noordpool-strijkkwartet(/.*)?$ https://www.cabaretiers.com/artiesten/bert-visscher/ [L,R=301]
   RewriteRule ^artiesten/comedy-comedians(/.*)?$ https://www.cabaretiers.com/artiesten/martijn-koning/ [L,R=301]
   RewriteRule ^artiesten/ddt-houdt-uitverkoop(/.*)?$ https://www.cabaretiers.com/artiesten/jacques-vermeire/ [L,R=301]
+  RewriteRule ^artiesten/ice(/.*)?$ https://www.cabaretiers.com/artiesten/khalid-alterch/ice-live-in-het-theater/ [L,R=301]
+  RewriteRule ^artiesten/khalid-alterch/live-in(-het)?-theater/?$ https://www.cabaretiers.com/artiesten/khalid-alterch/ice-live-in-het-theater/ [L,R=301]
   RewriteRule ^artiesten/de-vrouwejaars(/.*)?$ https://www.cabaretiers.com/artiesten/vrouwejaars-2026/ [L,R=301]
   RewriteRule ^artiesten/klaas-van-eerden(/.*)?$ https://www.cabaretiers.com/artiesten/klaas-van-der-eerden/ [L,R=301]
   RewriteRule ^artiesten/marja-van-katendrecht-x-theater-zuidplein(/.*)?$ https://www.cabaretiers.com/artiesten/marja-van-katendrecht/ [L,R=301]
