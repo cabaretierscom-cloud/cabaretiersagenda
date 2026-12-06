@@ -1,7 +1,7 @@
 {
   "bron": "kleine-komedie",
   "naam": "De Kleine Komedie",
-  "opgehaald": "2026-12-05",
+  "opgehaald": "2026-12-06",
   "theaters": [
     {
       "id": "kleine-komedie",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "kleine-komedie",
-      "artiesten": [
-        "De Theatertroep"
-      ],
-      "titel": "Fuck pakjesavond",
-      "genre": "komedie",
-      "datum": "2026-12-05",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.dekleinekomedie.nl/agenda/de-theatertroep-1jsk"
-    },
     {
       "theater": "kleine-komedie",
       "artiesten": [
@@ -488,7 +475,7 @@
       "genre": "cabaret",
       "datum": "2027-01-15",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://www.dekleinekomedie.nl/agenda/micha-wertheim-f7tn"
     },

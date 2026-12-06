@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-05",
+  "opgehaald": "2026-12-06",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -1673,19 +1673,6 @@
       "bron": "https://luxortheater.nl/agenda/chinese-stand-up-comedy-show-54866/"
     },
     {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "‘Afrika is geen land’"
-      ],
-      "titel": "Familie Editie: Kameroen met Ntjam Rosie",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-07",
-      "tijd": "14:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/afrika-is-geen-land-61684/"
-    },
-    {
       "theater": "oude-luxor",
       "artiesten": [
         "Luke Kidgell"
@@ -1980,7 +1967,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-19",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
     },
@@ -2152,6 +2139,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/andries-tunru-en-stefan-hendrikx-58129/"
+    },
+    {
+      "theater": "nieuwe-luxor",
+      "artiesten": [
+        "‘Afrika is geen land’"
+      ],
+      "titel": "Familie Editie: Kameroen met Ntjam Rosie",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-07",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/afrika-is-geen-land-61684/"
     }
   ],
   "recensies": {}

@@ -1,7 +1,7 @@
 {
   "bron": "despil",
   "naam": "CC De Spil",
-  "opgehaald": "2026-12-05",
+  "opgehaald": "2026-12-06",
   "theaters": [
     {
       "id": "de-spil",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "de-spil",
-      "artiesten": [
-        "Bas Birker"
-      ],
-      "titel": "Twee Procent",
-      "genre": "stand-up",
-      "datum": "2026-12-05",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.despil.be/agenda/twee-procent-7lgm"
-    },
     {
       "theater": "de-spil",
       "artiesten": [
@@ -408,7 +395,7 @@
       "genre": "stand-up",
       "datum": "2027-06-03",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.despil.be/agenda/babel-y3vn"
     },
@@ -473,7 +460,7 @@
       "genre": "stand-up",
       "datum": "2027-06-18",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.despil.be/agenda/zolang-de-voorraad-strekt-herneming-lpp2"
     },
