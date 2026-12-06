@@ -1698,8 +1698,23 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${plaatsTekst(p, list)}
         ${list.length ? faqHtml(plaatsVragen(p, list), `Veelgestelde vragen over theater in ${p}`) : ""}
       </div>`;
-    const desc = kort(`Theater in ${p}: ${plural(list.length, "voorstelling", "voorstellingen")} in ${zalen.length === 1 ? zalen[0].naam : `${zalen.length} theaters, zoals ${telPer(list, (g) => g.theater).slice(0, 2).map(([id]) => T.get(id).naam).join(" en ")}`}. Cabaret, comedy, komisch theater en kindervoorstellingen.`);
-    return layout({ title: `Theater in ${p}: agenda en voorstellingen`, description: desc, path: plaatsPad(p), section: "plaatsen", body, schema: { type: "CollectionPage", kruimels: [["Plaatsen", "/plaatsen/"], [p, plaatsPad(p)]], over: plaatsLd(p), extra: [...eventsLd(list), ...(list.length ? [faqLd(plaatsVragen(p, list), plaatsPad(p))] : [])] } });
+    // Titel en description zoals mensen zoeken (Search Console, december 2026: "theater zevenaar agenda",
+    // "theater heerenveen programma", "de klinker agenda 2026 2027"): plaats, agenda/programma, seizoen en bij een of
+    // twee zalen hun naam; de description begint met de zalen en de genres, niet met een (vaak klein) aantal.
+    const zaalNamen = zalenOp.map((t) => t.naam);
+    const pTitel = [
+      zalen.length <= 2 ? `Theater ${p} agenda en programma ${SEIZOEN}: ${zaalNamen.join(" en ")}` : "",
+      zalen.length <= 2 ? `Theater ${p} programma ${SEIZOEN}: ${zaalNamen.join(" en ")}` : "",
+      zalen.length > 2 ? `Theater ${p} agenda en programma ${SEIZOEN}: cabaret en comedy` : "",
+      `Theater ${p} agenda en programma ${SEIZOEN}`,
+    ].find((t) => t && t.length <= 62) || `Theater ${p} agenda ${SEIZOEN}`;
+    const pGenres = telPer(list.flatMap((g) => genresVanV(V.get(g.voorstelling))), (x) => x).slice(0, 3).map(([gid]) => GENRES[gid].toLowerCase());
+    const desc = zinnen(
+      zalen.length === 1 ? `Het programma van ${zaalNamen[0]} in ${p}${pGenres.length ? `: ${opsomming(pGenres)}` : ""}.`
+        : zalen.length <= 3 ? `Theater in ${p}: het programma van ${opsomming(zaalNamen)}${pGenres.length ? `, met ${opsomming(pGenres)}` : ""}.`
+        : `Theater in ${p}: het programma van ${zaalNamen.slice(0, 3).join(", ")} en meer${pGenres.length ? `, met ${opsomming(pGenres)}` : ""}.`,
+      list.length > 1 ? `Alle ${list.length} voorstellingen met tickets via het theater.` : "Met tickets via het theater.");
+    return layout({ title: pTitel, description: desc, path: plaatsPad(p), section: "plaatsen", body, schema: { type: "CollectionPage", kruimels: [["Plaatsen", "/plaatsen/"], [p, plaatsPad(p)]], over: plaatsLd(p), extra: [...eventsLd(list), ...(list.length ? [faqLd(plaatsVragen(p, list), plaatsPad(p))] : [])] } });
   }
 
   // Zoekveld, letters en de lijst van A tot Z (public/agenda.js filtert op #f-artiest en #az).

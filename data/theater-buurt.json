@@ -4896,37 +4896,6 @@
     ],
     "opgehaald": "2026-11-29"
   },
-  "musiatheater-zevenaar": {
-    "lat": 51.92443,
-    "lon": 6.07574,
-    "osm": "https://www.openstreetmap.org/node/12735470643",
-    "trein": {
-      "naam": "Zevenaar",
-      "m": 300
-    },
-    "bus": {
-      "naam": "Station",
-      "m": 200
-    },
-    "parkeren": [
-      {
-        "naam": "Melangeurplein",
-        "m": 50,
-        "garage": false
-      },
-      {
-        "naam": "Andreaskerk",
-        "m": 200,
-        "garage": false
-      },
-      {
-        "naam": "Kiss & Ride",
-        "m": 200,
-        "garage": false
-      }
-    ],
-    "opgehaald": "2026-11-29"
-  },
   "musis-arnhem": {
     "lat": 51.9827,
     "lon": 5.9138,

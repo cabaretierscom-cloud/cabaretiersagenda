@@ -993,7 +993,10 @@
       "breedte": 960,
       "beschrijving": null,
       "datum": "2018-05-06"
-    }
+    },
+    "oudeIds": [
+      "minard-gent"
+    ]
   },
   {
     "id": "publika-gent",
@@ -3256,12 +3259,31 @@
     }
   },
   {
-    "id": "de-meervaart-amsterdam",
+    "id": "meervaart-amsterdam",
     "naam": "De Meervaart",
     "plaats": "Amsterdam",
     "land": "NL",
     "soort": "theater",
-    "website": "https://meervaart.nl"
+    "website": "https://meervaart.nl",
+    "foto": {
+      "bestand": "/fotos/theaters/meervaart-amsterdam.jpg",
+      "alt": "voorkant meervaart",
+      "maker": "Meervaart",
+      "licentie": "CC BY-SA 3.0",
+      "licentieUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "bron": "https://commons.wikimedia.org/wiki/File:Meervaart_voorkant.jpg",
+      "wikidata": "Q2515336",
+      "hoogte": 693,
+      "breedte": 960,
+      "beschrijving": {
+        "tekst": "voorkant meervaart",
+        "taal": "nl"
+      },
+      "datum": null
+    },
+    "oudeIds": [
+      "de-meervaart-amsterdam"
+    ]
   },
   {
     "id": "delamar",
@@ -3334,30 +3356,6 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.theatermascini.nl"
-  },
-  {
-    "id": "meervaart-amsterdam",
-    "naam": "Meervaart",
-    "plaats": "Amsterdam",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://meervaart.nl",
-    "foto": {
-      "bestand": "/fotos/theaters/meervaart-amsterdam.jpg",
-      "alt": "voorkant meervaart",
-      "maker": "Meervaart",
-      "licentie": "CC BY-SA 3.0",
-      "licentieUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "bron": "https://commons.wikimedia.org/wiki/File:Meervaart_voorkant.jpg",
-      "wikidata": "Q2515336",
-      "hoogte": 693,
-      "breedte": 960,
-      "beschrijving": {
-        "tekst": "voorkant meervaart",
-        "taal": "nl"
-      },
-      "datum": null
-    }
   },
   {
     "id": "podium-mozaiek-amsterdam",
@@ -3936,16 +3934,9 @@
       "datum": "2009-03-28"
     },
     "oudeIds": [
-      "breda-chasse"
+      "breda-chasse",
+      "chasse-theater-breda"
     ]
-  },
-  {
-    "id": "chasse-theater-breda",
-    "naam": "Chassé Theater",
-    "plaats": "Breda",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
   },
   {
     "id": "de-avenue-breda",
@@ -4835,14 +4826,6 @@
     "website": "https://www.eendracht-gemert.nl"
   },
   {
-    "id": "minard-gent",
-    "naam": "Minard",
-    "plaats": "Gent",
-    "land": "NL",
-    "soort": "comedyclub",
-    "website": "https://minard.be"
-  },
-  {
     "id": "de-schakel-gilze",
     "naam": "De Schakel",
     "plaats": "Gilze",
@@ -5114,14 +5097,6 @@
     "foto": null
   },
   {
-    "id": "schuur-haarlem",
-    "naam": "Schuur",
-    "plaats": "Haarlem",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://www.schuur.nl"
-  },
-  {
     "id": "stadsschouwburg-haarlem",
     "naam": "Stadsschouwburg Haarlem",
     "plaats": "Haarlem",
@@ -5173,7 +5148,10 @@
         "taal": "?"
       },
       "datum": null
-    }
+    },
+    "oudeIds": [
+      "schuur-haarlem"
+    ]
   },
   {
     "id": "cultureel-centrum-concordia-haastrecht",
@@ -7951,15 +7929,10 @@
     "plaats": "Zaandam",
     "land": "NL",
     "soort": "theater",
-    "website": "https://zaantheater.nl"
-  },
-  {
-    "id": "zaantheater-zaandam",
-    "naam": "Zaantheater",
-    "plaats": "Zaandam",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
+    "website": "https://zaantheater.nl",
+    "oudeIds": [
+      "zaantheater-zaandam"
+    ]
   },
   {
     "id": "de-poorterij-zaltbommel",
@@ -8001,15 +7974,10 @@
     "plaats": "Zevenaar",
     "land": "NL",
     "soort": "theater",
-    "website": "https://liemerskunstwerk.nl"
-  },
-  {
-    "id": "musiatheater-zevenaar",
-    "naam": "MusiaTheater",
-    "plaats": "Zevenaar",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://liemerskunstwerk.nl"
+    "website": "https://liemerskunstwerk.nl",
+    "oudeIds": [
+      "musiatheater-zevenaar"
+    ]
   },
   {
     "id": "theater-de-schuur-zevenbergen",
@@ -8074,7 +8042,10 @@
     "plaats": "Zwolle",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.zwolsetheaters.nl"
+    "website": "https://www.zwolsetheaters.nl",
+    "oudeIds": [
+      "zwolse-theaters-zwolle"
+    ]
   },
   {
     "id": "odeon-zwolle",
@@ -8107,13 +8078,5 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.zwolsetheaters.nl"
-  },
-  {
-    "id": "zwolse-theaters-zwolle",
-    "naam": "Zwolse Theaters",
-    "plaats": "Zwolle",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
   }
 ]
