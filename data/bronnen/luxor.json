@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-06",
+  "opgehaald": "2026-12-07",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -511,7 +511,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-29",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
     },
@@ -1861,22 +1861,9 @@
       ],
       "titel": "Net alsof",
       "genre": "cabaret",
-      "datum": "2026-12-06",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/jochem-myjer-57969/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "Jochem Myjer"
-      ],
-      "titel": "Net alsof",
-      "genre": "cabaret",
       "datum": "2026-12-07",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/jochem-myjer-57969/"
     },
@@ -1954,7 +1941,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-18",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
     },

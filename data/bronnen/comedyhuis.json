@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-12-06",
+  "opgehaald": "2026-12-07",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -13,48 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Kartoffel",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": null
-      },
-      "artiesten": [],
-      "titel": "International Comedy Showcase",
-      "genre": "stand-up",
-      "datum": "2026-12-06",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/international-comedy-showcase-6-december-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Writers Room Open Mic",
-      "genre": "open-mic",
-      "datum": "2026-12-06",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/writers-room-open-mic-6-december-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [
-        "Wilko Terwijn",
-        "Jörgen Raymann"
-      ],
-      "titel": "Wilko Terwijn & Jörgen Raymann",
-      "genre": "stand-up",
-      "datum": "2026-12-06",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/wilko-terwijn-jorgen-raymann-dubbelshow-2/"
-    },
     {
       "theater": "comedyhuis-utrecht",
       "artiesten": [],
@@ -861,6 +819,196 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/nl-talentenpoule-10-januari-2027/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Venster",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": null
+      },
+      "artiesten": [],
+      "titel": "Comedy & Diner The Writers Room",
+      "genre": "stand-up",
+      "datum": "2027-01-11",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedy-diner-the-writers-room-venster-utrecht-11-januari/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Comedy Talent Award – Try-out halvefinalisten 1",
+      "genre": "stand-up",
+      "datum": "2027-01-11",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://comedyhuis.nl/shows/comedy-talent-award-try-out-halvefinalisten-1-11-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Comedy Talent Award – Try-out halvefinalisten 2",
+      "genre": "stand-up",
+      "datum": "2027-01-12",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://comedyhuis.nl/shows/comedy-talent-award-try-out-halvefinalisten-2-12-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Open Mic Comedyhuis Regulars",
+      "genre": "open-mic",
+      "datum": "2027-01-13",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/open-mic-comedyhuis-regulars-13-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [
+        "Jeroen Leenders"
+      ],
+      "titel": "Experience - Unieke Live Comedy Show",
+      "genre": "stand-up",
+      "datum": "2027-01-14",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/jeroen-leenders-experience-uicf-14-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Vroege vrijdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-15",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/vroege-vrijdagavondshow-15-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Vrijdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-15",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedyhuis-vrijdagavondshow-15-januari-2027/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Kargadoor",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.kargadoor.nl"
+      },
+      "artiesten": [],
+      "titel": "All English Comedy Night",
+      "genre": "stand-up",
+      "datum": "2027-01-15",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/all-english-comedy-night-utrecht-15-january-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Vroege zaterdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-16",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/vroege-zaterdagavondshow-16-januari-2027/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Moira",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": null
+      },
+      "artiesten": [
+        "De Interventie"
+      ],
+      "titel": "De Interventie",
+      "genre": "improvisatie",
+      "datum": "2027-01-16",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/de-interventie-improvisatie-comedy-utrecht-16-januari/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Zaterdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-16",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedyhuis-zaterdagavondshow-16-januari-2027/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Kargadoor",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.kargadoor.nl"
+      },
+      "artiesten": [],
+      "titel": "All English Comedy Night",
+      "genre": "stand-up",
+      "datum": "2027-01-16",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/all-english-comedy-night-utrecht-16-january-2027/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Kartoffel",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": null
+      },
+      "artiesten": [],
+      "titel": "International Comedy Showcase",
+      "genre": "stand-up",
+      "datum": "2027-01-17",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/international-comedy-showcase-17-january-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [
+        "Kim Schuddeboom"
+      ],
+      "titel": "Hardleers (met Emma van Puffelen)",
+      "genre": "stand-up",
+      "datum": "2027-01-17",
+      "tijd": "21:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/kim-schuddeboom-hardleers-met-emma-van-puffelen/"
     }
   ],
   "recensies": {}

@@ -1,7 +1,7 @@
 {
   "bron": "spot-groningen",
   "naam": "SPOT Groningen",
-  "opgehaald": "2026-12-06",
+  "opgehaald": "2026-12-07",
   "theaters": [
     {
       "id": "de-oosterpoort",
@@ -53,32 +53,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "stadsschouwburg-groningen",
-      "artiesten": [
-        "Yentl & De Boer"
-      ],
-      "titel": "Rekhalzen",
-      "genre": "kleinkunst",
-      "datum": "2026-12-06",
-      "tijd": "14:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.spotgroningen.nl/programma/yentl-de-boer-3/"
-    },
-    {
-      "theater": "stadsschouwburg-groningen",
-      "artiesten": [
-        "Yentl & De Boer"
-      ],
-      "titel": "Rekhalzen",
-      "genre": "kleinkunst",
-      "datum": "2026-12-06",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.spotgroningen.nl/programma/yentl-de-boer-4/"
-    },
     {
       "theater": "stadsschouwburg-groningen",
       "artiesten": [
@@ -257,7 +231,7 @@
       "genre": "cabaret",
       "datum": "2027-01-27",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.spotgroningen.nl/programma/david-van-rosmalen/"
     },

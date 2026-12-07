@@ -1,7 +1,7 @@
 {
   "bron": "verkadefabriek",
   "naam": "Verkadefabriek",
-  "opgehaald": "2026-12-06",
+  "opgehaald": "2026-12-07",
   "theaters": [
     {
       "id": "verkadefabriek-s-hertogenbosch",
@@ -35,7 +35,7 @@
       "genre": "cabaret",
       "datum": "2026-12-15",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.verkadefabriek.nl/agenda/van-muiswinkel-van-vleuten-de-mannen-zijn-teru-161370"
     },
@@ -48,7 +48,7 @@
       "genre": "cabaret",
       "datum": "2026-12-16",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.verkadefabriek.nl/agenda/van-muiswinkel-van-vleuten-de-mannen-zijn-teru-161370"
     },
@@ -753,19 +753,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.verkadefabriek.nl/agenda/grof-geschud-vieren-162313"
-    },
-    {
-      "theater": "verkadefabriek-s-hertogenbosch",
-      "artiesten": [
-        "Studio Figur"
-      ],
-      "titel": "Kakek, Opa en ik (7+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-06",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.verkadefabriek.nl/agenda/studio-figur-kakek-opa-en-ik-7-162874"
     },
     {
       "theater": "verkadefabriek-s-hertogenbosch",

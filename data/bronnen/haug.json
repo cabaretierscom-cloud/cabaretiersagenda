@@ -1,7 +1,7 @@
 {
   "bron": "haug",
   "naam": "Comedy Club Haug",
-  "opgehaald": "2026-12-06",
+  "opgehaald": "2026-12-07",
   "theaters": [
     {
       "id": "comedy-club-haug-rotterdam",
@@ -13,6 +13,20 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "Kaili Smith",
+        "Shaz Memon"
+      ],
+      "titel": "Kaili Smith & Shaz Memon",
+      "genre": "stand-up",
+      "datum": "2027-02-20",
+      "tijd": "19:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/kaili-smith-shaz-memon-111727568"
+    },
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [

@@ -1,7 +1,7 @@
 {
   "bron": "hetpark",
   "naam": "Schouwburg Het Park",
-  "opgehaald": "2026-12-06",
+  "opgehaald": "2026-12-07",
   "theaters": [
     {
       "id": "schouwburg-het-park",
@@ -21,19 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [
-        "Rayen Panday & Friends"
-      ],
-      "titel": "Wonderful Christmas time",
-      "genre": "cabaret",
-      "datum": "2026-12-06",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://hetpark.nl/agenda/rayen-panday-friends-10355783/"
-    },
     {
       "theater": "schouwburg-het-park",
       "artiesten": [],
@@ -65,7 +52,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2026-12-13",
       "tijd": "09:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://hetpark.nl/agenda/klassiek-voor-kleintjes-dreumesconcert-15-10359372/"
     },
@@ -76,7 +63,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2026-12-13",
       "tijd": "10:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://hetpark.nl/agenda/klassiek-voor-kleintjes-babyconcert-6-maanden-10359478/"
     },

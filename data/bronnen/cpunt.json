@@ -1,7 +1,7 @@
 {
   "bron": "cpunt",
   "naam": "Cpunt",
-  "opgehaald": "2026-12-06",
+  "opgehaald": "2026-12-07",
   "theaters": [
     {
       "id": "cpunt",
@@ -359,6 +359,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.cpunt.nl/agenda/max-van-den-burg-uitopdedag"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Remko Vrijdag"
+      ],
+      "titel": "Marko Maandag",
+      "genre": "cabaret",
+      "datum": "2026-12-16",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/remko-vrijdag"
     },
     {
       "theater": "cpunt",
@@ -2188,6 +2201,84 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.cpunt.nl/agenda/peuterfestival-workshop-peuterdans-31-januari"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Workshops peuterfestival 30 januari"
+      ],
+      "titel": "Samen dansen, bewegen en muziek maken",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-30",
+      "tijd": "09:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/workshops-peuterfestival-30-januari"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Workshops peuterfestival 31 januari"
+      ],
+      "titel": "Samen dansen, bewegen en muziek maken",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "09:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/workshops-peuterfestival-31-januari"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Kinderkunstdagen"
+      ],
+      "titel": "Thema: Carnaval",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-23",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/kinderkunstdagen"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Kinderkunstdagen"
+      ],
+      "titel": "Thema: Carnaval",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-24",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/kinderkunstdagen"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Kinderkunstdagen"
+      ],
+      "titel": "Thema: Carnaval",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-25",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/kinderkunstdagen"
+    },
+    {
+      "theater": "cpunt",
+      "artiesten": [
+        "Remko Vrijdag - UitopdeDag"
+      ],
+      "titel": "Marko Maandag",
+      "genre": "cabaret",
+      "datum": "2026-12-15",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.cpunt.nl/agenda/remko-vrijdag-uitopdedag"
     }
   ],
   "recensies": {}

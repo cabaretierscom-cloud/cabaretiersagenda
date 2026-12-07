@@ -2,28 +2,9 @@
   "bron": "5to9",
   "naam": "Agenda van 5to9",
   "soort": "speellijst",
-  "opgehaald": "2026-12-06",
+  "opgehaald": "2026-12-07",
   "theaters": [],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Onyx Boulder",
-        "plaats": "Brugge",
-        "land": "BE",
-        "website": "https://onyxboulder.com"
-      },
-      "artiesten": [
-        "Gunter Lamoot"
-      ],
-      "titel": "Protpourri",
-      "genre": "stand-up",
-      "datum": "2026-12-06",
-      "tijd": null,
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://onyxboulder.com/comedynight/"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -2142,6 +2123,25 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.comedyshows.be/kalender/hans-cools/2027-01-27/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "El Dorado",
+        "plaats": "Zwevegem",
+        "land": "BE",
+        "website": "https://www.eldoradobar.be"
+      },
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-01-28",
+      "tijd": null,
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.eldoradobar.be/agenda/dries-heyneman-2027-01-28"
     },
     {
       "theater": {

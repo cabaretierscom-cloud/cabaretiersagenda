@@ -946,6 +946,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "banger-dan-ik-hntjong-regie-dimphna-van-kempen",
+    "titel": "HNTjong | regie Dimphna van Kempen",
+    "artiesten": [
+      "banger-dan-ik"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "barbara-sloesen-en-joost-hofman-ouder-worden",
     "titel": "Ouder Worden",
     "artiesten": [
@@ -2315,6 +2323,13 @@
   {
     "id": "comedy-talent-award-kwartfinale-1-comedyhuis-utrecht",
     "titel": "Comedy Talent Award – Kwartfinale 1",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedyhuis-utrecht"
+  },
+  {
+    "id": "comedy-talent-award-try-out-halvefinalisten-1-comedyhuis-utrecht",
+    "titel": "Comedy Talent Award – Try-out halvefinalisten 1",
     "artiesten": [],
     "genre": "stand-up",
     "theater": "comedyhuis-utrecht"
@@ -4830,6 +4845,13 @@
     "genre": "cabaret"
   },
   {
+    "id": "greipur-hjaltason-comedytrain",
+    "titel": "Greipur Hjaltason",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedytrain"
+  },
+  {
     "id": "griffioen-de-stoep-cabaret-festival-theater-de-stoep",
     "titel": "Griffioen De Stoep Cabaret Festival",
     "artiesten": [],
@@ -4853,10 +4875,7 @@
     "artiesten": [
       "grof-geschud"
     ],
-    "genre": "cabaret",
-    "ookGenres": [
-      "stand-up"
-    ]
+    "genre": "cabaret"
   },
   {
     "id": "groninger-studenten-cabaret-festival-finalistentour-40e-editie",
@@ -5729,6 +5748,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "ivo-graham-ivo-graham",
+    "titel": "Ivo Graham",
+    "artiesten": [
+      "ivo-graham"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "iwein-segers-het-beste-ooit",
     "titel": "Het Beste Ooit",
     "artiesten": [
@@ -6502,6 +6529,15 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "kaili-smith-shaz-memon-kaili-smith-en-shaz-memon",
+    "titel": "Kaili Smith & Shaz Memon",
+    "artiesten": [
+      "kaili-smith",
+      "shaz-memon"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "kamagurka-op-zekere-dag",
     "titel": "Op zekere dag",
     "artiesten": [
@@ -6781,6 +6817,14 @@
       "kinderen-van-de-molukken"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "kinderkunstdagen-thema-carnaval",
+    "titel": "Thema: Carnaval",
+    "artiesten": [
+      "kinderkunstdagen"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "kinderopera-van-opera-zuid-de-nationale-opera-en-de-nederlandse-reisopera-atman",
@@ -8754,10 +8798,7 @@
     "artiesten": [
       "nesim-el-ahmadi"
     ],
-    "genre": "stand-up",
-    "ookGenres": [
-      "cabaret"
-    ]
+    "genre": "stand-up"
   },
   {
     "id": "nesim-el-ahmadi-je-verzint-het-niet",
