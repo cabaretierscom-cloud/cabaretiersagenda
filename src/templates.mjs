@@ -854,7 +854,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     const items = BOL.filter((b) => (wand ? b[wand] : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest)).slice(0, thuis || wand ? 1 : undefined);
     const kop = thuis ? "p" : "h2";
     return items.map((b) => {
-      const url = `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
+      const url = `https://partner.bol.com/click/click?p=2&t=url&s=${b.partner || BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
       const wie = b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "";
       const [wat, koop] = BOL_SOORT[b.soort] || ["", "Bekijk bij bol"];
       return `<aside class="bol-kaart${thuis ? " bol-compact" : wand ? " bol-wand" : ""}" aria-label="Advertentie">        <img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}"${thuis === "home" ? "" : ' loading="lazy"'}>
