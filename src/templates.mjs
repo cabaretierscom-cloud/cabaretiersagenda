@@ -836,7 +836,8 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // eigenaar december 2026) op de artiestpagina en de voorstellingspagina, een gewone partnerlink met rel="sponsored",
   // geen script van bol (dus geen extra cookies). Zonder zichtbaar label (de uitleg staat op /privacy/); de hele
   // kaart is de link (het ::after-vlak van de knop). Een product zonder `voorstelling` staat ook op alle
-  // voorstellingspagina's van die artiest.
+  // voorstellingspagina's van die artiest. Een boek van iemand anders (`auteur`) kan met `artiesten` op meer
+  // artiestpagina's staan (Al het blauw van de hemel van Mélissa Da Costa bij Buddy Vedder en Shelley Bos).
   const BOL = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/bol.json", import.meta.url), "utf8")); } catch { return []; }
   })();
@@ -851,11 +852,11 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // (`wand: "vrouwen"`) het eerste met `vrouwen: true`, als tegel van twee breed in de
   // affichewand, met de ondertitel in plaats van "Het boek van …" (verzoek van de eigenaar, december 2026, optie D).
   function bolBlok({ artiest, voorstelling, thuis, wand }) {
-    const items = BOL.filter((b) => (wand ? b[wand] : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest)).slice(0, thuis || wand ? 1 : undefined);
+    const items = BOL.filter((b) => (wand ? b[wand] : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest || b.artiesten?.includes(artiest))).slice(0, thuis || wand ? 1 : undefined);
     const kop = thuis ? "p" : "h2";
     return items.map((b) => {
       const url = `https://partner.bol.com/click/click?p=2&t=url&s=${b.partner || BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
-      const wie = b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "";
+      const wie = b.auteur || (b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "");
       const [wat, koop] = BOL_SOORT[b.soort] || ["", "Bekijk bij bol"];
       return `<aside class="bol-kaart${thuis ? " bol-compact" : wand ? " bol-wand" : ""}" aria-label="Advertentie">        <img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}"${thuis === "home" ? "" : ' loading="lazy"'}>
         <div><${kop} class="bol-titel">${esc(b.titel)}</${kop}>${(thuis || wand) && b.ondertitel ? `<p class="bol-wie">${esc(b.ondertitel.replace(/\.$/, ""))}</p>` : `${wat && wie ? `<p class="bol-wie">${wat} van ${esc(wie)}</p>` : ""}${b.ondertitel ? `<p class="bol-zin">${esc(b.ondertitel)}</p>` : ""}`}
