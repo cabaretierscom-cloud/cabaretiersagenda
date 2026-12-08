@@ -105,7 +105,9 @@ const ARTIESTEN = [
   { naam: "Johan Goossens", url: "https://www.johangoossens.nl/speellijst", volgorde: ZP },
   { naam: "Johnny de Mol", url: "https://dgtheater.nl/voorstelling/johnny-de-mol", volgorde: PZ, titel: "Goed dat jij bestaat!", ruis: /data-sales|^\d{9,}$|kaarten reserveren|^uitverkocht!?$|^\d{3,4}-\d{5,}$/i },
   { naam: "Joosen en de Jager", url: "https://www.joosenendejager.nl/speellijst", volgorde: PTZ },
-  { naam: "Joost Spijkers", url: "https://www.joostspijkers.nl/", volgorde: ZP },
+  // Per rij staat de zaal vóór de datum (en de datum twee keer, voor computer en telefoon): zonder herschrijven kreeg
+  // elke zaal de datum van de rij erboven (mail van Het Theater Blaricum, december 2026: 5 in plaats van 6 maart).
+  { naam: "Joost Spijkers", url: "https://www.joostspijkers.nl/", volgorde: ZP, herschrijf: [[/<div[^>]*class="everi hideon640">[\s\S]*?<\/div><\/div>/g, ""], [/(<div class="inevents"[^>]*>)([\s\S]*?)(<div[^>]*class="showon640">[\s\S]*?<\/div>)/g, "$1$3$2"], [/<b>(\d\d:\d\d)<\/b> &nbsp; ([^<]*)/g, "$2 $1"]] },
   { naam: "Jules Keeris", url: "https://www.juleskeeris.nl/speellijst.html", volgorde: PZ, titel: "Knegsel-Zuid", overslaan: /comedy|cabaret ?club|cabaretavond|cabaretcollege|line-up|\(mc\)/i, splits: /\s*\|\s*|\s+[-–—/]\s+|,\s+/, ruis: /^kaarten$|nieuw in verkoop/i },
   { naam: "Kasper van der Laan", url: "https://kaspervanderlaan.nl/speellijst/", volgorde: PTZ },
   { naam: "Klaas van der Eerden", url: "https://www.klaasvandereerden.nl/", volgorde: PZT },
@@ -114,7 +116,8 @@ const ARTIESTEN = [
   { naam: "Leon van der Zanden", url: "https://www.leonvanderzanden.nl/speellijst/", volgorde: ZPT },
   { naam: "Lieven Scheire", url: "https://www.lievenscheire.be/", volgorde: TPZ, land: "BE", overslaan: /kleine nerds|\(\d\+\)\s*$/i },
   { naam: "Lisa Ostermann", url: "https://lisaostermann.nl/", volgorde: PZT },
-  { naam: "Lovella Telesford", url: "https://lovellatelesford.nl/", volgorde: ZPT },
+  // "Shows in het verleden" staan zonder jaar onder de speellijst: niet lezen (24 september 2026 werd 2027).
+  { naam: "Lovella Telesford", url: "https://lovellatelesford.nl/", volgorde: ZPT, deel: [null, /Shows in het verleden/i] },
   { naam: "Luuk Ransijn", url: "https://www.luukransijn.nl/", volgorde: PZ },
   // De Dubieuze Avond staat ook op haar site, maar zij stelt die avond alleen samen (mail van Theater De Liefde,
   // december 2026): die rijen niet bij haar, maar als eigen reeks De Dubieuze Avond (het blok "Speellijst Dubieuze
@@ -215,7 +218,7 @@ export default {
     const werker = async () => { for (let a; (a = rij.shift());) await artiest(a); };
     const artiest = async (a) => {
       let html;
-      try { html = await getText(a.url); if (a.scheiding) html = html.replace(a.scheiding, "<br>"); if (a.jaarUitMaandkop) html = jaarErbij(html); if (a.deel) html = stuk(html, a.deel); } catch (e) {
+      try { html = await getText(a.url); if (a.scheiding) html = html.replace(a.scheiding, "<br>"); if (a.jaarUitMaandkop) html = jaarErbij(html); if (a.deel) html = stuk(html, a.deel); for (const [re, n] of a.herschrijf || []) html = html.replace(re, n); } catch (e) {
         // Site niet bereikbaar: de vorige speeldata van deze artiest (vanaf vandaag) blijven staan,
         // anders verdwijnen ze tot de volgende nacht uit de agenda.
         const oud = vorige.filter((r) => r.artiesten[0] === a.naam && r.datum >= vandaag);

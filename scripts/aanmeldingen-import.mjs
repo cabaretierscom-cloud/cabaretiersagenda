@@ -29,6 +29,34 @@ const AANMELDINGEN = [
       { artiesten: ["Martijn Kardol"], titel: "Voor de vorm", genre: "cabaret", datum: "2027-06-05", bron: "https://theaterdeliefde.nl/" },
     ],
   },
+  {
+    // Mail van Iris Feijen (programmeur Het Theater Blaricum), 8 december 2026: cabaret dat nog ontbrak. De kaartlink
+    // is de voorstellingspagina op hettheater.nl (uit de sitemap van de zaal); Peter Heerschop en Maarten Westra
+    // Hoekzema staan daar nog niet, dus de homepage. Geen tijden (de pagina's laden die met JavaScript). Joost
+    // Spijkers (6 maart) komt van zijn eigen speellijst, die nu goed gelezen wordt; Lovella Telesford was er al.
+    van: "Het Theater Blaricum",
+    theater: { zoeken: true, naam: "Het Theater", plaats: "Blaricum", land: "NL", website: "https://hettheater.nl" },
+    avonden: [
+      { artiesten: ["Keistad Cabaret Festival"], titel: "Finalistentournee", genre: "cabaret", datum: "2026-12-10", bron: "https://hettheater.nl/voorstelling/keistad-cabaret-festival-kcf-10-12-2026-277441" },
+      { artiesten: ["DE MEIDEN van toen"], titel: "Naar de getver", genre: "cabaret", datum: "2027-01-16", bron: "https://hettheater.nl/voorstelling/de-meiden-van-toen-16-01-2027-277653" },
+      { artiesten: ["Anne & Bas"], titel: "De Natte Dromen Revue", genre: "cabaret", datum: "2027-01-21", bron: "https://hettheater.nl/voorstelling/anne-bas-21-01-2027-277755" },
+      { artiesten: ["Peter Heerschop"], titel: "Lieve Marianne", genre: "cabaret", datum: "2027-01-23", soort: "try-out", bron: "https://hettheater.nl/" },
+      { artiesten: ["Mylou Frencken"], titel: "Familie voor beginners", genre: "cabaret", datum: "2027-01-24", bron: "https://hettheater.nl/voorstelling/mylou-frencken-24-01-2027-277843" },
+      { artiesten: ["Gavin Reijnders"], titel: "Jazzebelle", genre: "cabaret", datum: "2027-01-30", bron: "https://hettheater.nl/voorstelling/gavin-reijnders-30-01-2027-277756" },
+      { artiesten: ["ZIJ & Aron Elstak"], titel: "Match", genre: "cabaret", datum: "2027-02-05", bron: "https://hettheater.nl/voorstelling/zij-aron-elstak-05-02-2027-277651" },
+      { artiesten: ["Chris Verlaan"], titel: "Ach, er komen geen kindjes van", genre: "cabaret", datum: "2027-02-12", bron: "https://hettheater.nl/voorstelling/chris-verlaan-12-02-2027-277699" },
+      { artiesten: ["Maartje Mikx"], titel: "Ze vraagt erom", genre: "cabaret", datum: "2027-02-13", soort: "try-out", bron: "https://hettheater.nl/voorstelling/maartje-mikx-13-02-2027-277698" },
+      { artiesten: ["Viggo Waas"], titel: "Eigenlijk", genre: "cabaret", datum: "2027-02-18", bron: "https://hettheater.nl/voorstelling/viggo-waas-18-02-2027-277856" },
+      { artiesten: ["Stefan de Kogel"], titel: "Sloopkogel", genre: "cabaret", datum: "2027-03-05", soort: "try-out", bron: "https://hettheater.nl/voorstelling/stefan-de-kogel-05-03-2027-277661" },
+      { artiesten: ["Luuk Ransijn"], titel: "Uitkijk", genre: "cabaret", datum: "2027-03-11", bron: "https://hettheater.nl/voorstelling/luuk-ransijn-11-03-2027-277710" },
+      { artiesten: ["Guido Spek"], titel: "Spektakel", genre: "cabaret", datum: "2027-03-18", soort: "try-out", bron: "https://hettheater.nl/voorstelling/guido-spek-18-03-2027-277660" },
+      { artiesten: ["Dokter Bart Stuart"], titel: "Ontsteking", genre: "cabaret", datum: "2027-03-25", soort: "try-out", bron: "https://hettheater.nl/voorstelling/dokter-bart-stuart-25-03-2027-277680" },
+      { artiesten: ["Maarten Westra Hoekzema"], titel: "Ik had eigenlijk nee moeten zeggen", genre: "cabaret", datum: "2027-04-01", bron: "https://hettheater.nl/" },
+      { artiesten: ["Yunus Aktaş"], titel: "Nieuw Programma", genre: "cabaret", datum: "2027-04-15", soort: "try-out", bron: "https://hettheater.nl/voorstelling/yunus-aktas-15-04-2027-277871" },
+      { artiesten: ["Bolder & Van Santen"], titel: "Looprat", genre: "cabaret", datum: "2027-04-17", soort: "try-out", bron: "https://hettheater.nl/voorstelling/bolder-van-santen-17-04-2027-277701" },
+      { artiesten: ["Thjum Arts"], titel: "Ja, ik wil", genre: "cabaret", datum: "2027-04-22", soort: "try-out", bron: "https://hettheater.nl/voorstelling/thjum-22-04-2027-277713" },
+    ],
+  },
 ];
 
 const speeldata = AANMELDINGEN.flatMap(({ theater, avonden }) => avonden.map((a) => ({
