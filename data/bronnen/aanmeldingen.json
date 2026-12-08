@@ -2,7 +2,7 @@
   "bron": "aanmeldingen",
   "naam": "Aanmeldingen per mail (import)",
   "soort": "speellijst",
-  "opgehaald": "2026-12-02",
+  "opgehaald": "2026-12-08",
   "theaters": [],
   "speeldata": [
     {
@@ -24,6 +24,101 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.ticketkantoor.nl/shop/ComedyClubUitgeest"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theater De Liefde",
+        "plaats": "Haarlem",
+        "land": "NL",
+        "website": "https://theaterdeliefde.nl"
+      },
+      "artiesten": [
+        "Chris Verlaan"
+      ],
+      "titel": "Ach, er komen geen kindjes van",
+      "genre": "cabaret",
+      "datum": "2027-01-22",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stichtingtheaterdeliefde.stager.co/shop/default/events/111590031"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theater De Liefde",
+        "plaats": "Haarlem",
+        "land": "NL",
+        "website": "https://theaterdeliefde.nl"
+      },
+      "artiesten": [
+        "Maartje Mikx"
+      ],
+      "titel": "Ze vraagt erom",
+      "genre": "cabaret",
+      "datum": "2027-02-26",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stichtingtheaterdeliefde.stager.co/shop/default/events/111594136"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theater De Liefde",
+        "plaats": "Haarlem",
+        "land": "NL",
+        "website": "https://theaterdeliefde.nl"
+      },
+      "artiesten": [
+        "ZIJ & Aron Elstak"
+      ],
+      "titel": "Match",
+      "genre": "cabaret",
+      "datum": "2027-03-20",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stichtingtheaterdeliefde.stager.co/shop/default/events/111590535"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theater De Liefde",
+        "plaats": "Haarlem",
+        "land": "NL",
+        "website": "https://theaterdeliefde.nl"
+      },
+      "artiesten": [
+        "Selma Visscher"
+      ],
+      "titel": "Trekvogel",
+      "genre": "cabaret",
+      "datum": "2027-04-02",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stichtingtheaterdeliefde.stager.co/shop/default/events/111590550"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theater De Liefde",
+        "plaats": "Haarlem",
+        "land": "NL",
+        "website": "https://theaterdeliefde.nl"
+      },
+      "artiesten": [
+        "Martijn Kardol"
+      ],
+      "titel": "Voor de vorm",
+      "genre": "cabaret",
+      "datum": "2027-06-05",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://theaterdeliefde.nl/"
     }
   ],
   "recensies": {}

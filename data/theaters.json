@@ -5148,7 +5148,16 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://theaterdeliefde.nl",
-    "foto": null
+    "foto": {
+      "bestand": "/fotos/theaters/theater-de-liefde-haarlem.jpg",
+      "alt": "Theater de Liefde in Haarlem",
+      "promo": true,
+      "van": "Theater De Liefde",
+      "toestemming": "Foto van de zaal, door het theater zelf gestuurd in een mail aan de redactie (december 2026).",
+      "bron": "https://theaterdeliefde.nl/",
+      "breedte": 533,
+      "hoogte": 800
+    }
   },
   {
     "id": "toneelschuur-haarlem",

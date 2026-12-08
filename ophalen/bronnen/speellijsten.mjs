@@ -41,6 +41,16 @@ const PZT = ["plaats", "zaal", "titel"], ZPT = ["zaal", "plaats", "titel"];
 const TPZ = ["titel", "plaats", "zaal"], TZP = ["titel", "zaal", "plaats"], PTZ = ["plaats", "titel", "zaal"];
 const PROVINCIE = /^(Groningen|Friesland|Fryslân|Drenthe|Overijssel|Flevoland|Gelderland|Utrecht|Noord-Holland|Zuid-Holland|Zeeland|Noord-Brabant|Limburg)$|uitverkocht/i;
 
+// deel: [van, tot] (RegExp of null): alleen het stuk van de pagina tussen die twee plekken, voor een site met twee
+// speellijsten (Maaike Dirkje Hop en De Dubieuze Avond).
+function stuk(html, [van, tot]) {
+  const b = van ? html.search(van) : 0;
+  if (b < 0) return "";
+  const rest = html.slice(b);
+  const e = tot ? rest.slice(1).search(tot) : -1;
+  return e < 0 ? rest : rest.slice(0, e + 1);
+}
+
 const ARTIESTEN = [
   { naam: "Alex Agnew", url: "https://alexagnew.be/tour-data/", volgorde: ["-", "titel", "plaats", "zaal"], land: "BE", alleen: /^Comedy\b/ },
   { naam: "Alex Ploeg", url: "https://www.alexploeg.nl/", volgorde: PZT },
@@ -106,7 +116,11 @@ const ARTIESTEN = [
   { naam: "Lisa Ostermann", url: "https://lisaostermann.nl/", volgorde: PZT },
   { naam: "Lovella Telesford", url: "https://lovellatelesford.nl/", volgorde: ZPT },
   { naam: "Luuk Ransijn", url: "https://www.luukransijn.nl/", volgorde: PZ },
-  { naam: "Maaike Dirkje Hop", url: "https://www.maaikedirkjehop.nl/", volgorde: PZ, vast: true, splits: /\s*-\s+|\s+-\s*/, ruis: /^dubbel met|^dubieuze avond$|^erkenning,? de musical/i },
+  // De Dubieuze Avond staat ook op haar site, maar zij stelt die avond alleen samen (mail van Theater De Liefde,
+  // december 2026): die rijen niet bij haar, maar als eigen reeks De Dubieuze Avond (het blok "Speellijst Dubieuze
+  // Avond"; Comedyhuis heeft de avond zelf al als comedyavond).
+  { naam: "Maaike Dirkje Hop", url: "https://www.maaikedirkjehop.nl/", volgorde: PZ, vast: true, splits: /\s*-\s+|\s+-\s*/, ruis: /^dubbel met|^erkenning,? de musical/i, deel: [null, /<h2>\s*De Dubieuze Avond/i], overslaan: /dubieuze avond/i },
+  { naam: "De Dubieuze Avond", url: "https://www.maaikedirkjehop.nl/", volgorde: PZ, vast: true, genre: "stand-up", deel: [/Speellijst Dubieuze Avond/i, />\s*Zakelijk\s*</i], overslaan: /comedyhuis/i },
   { naam: "Maarten Westra Hoekzema", url: "https://www.maartenwestrahoekzema.com/", volgorde: TPZ, belgisch: /Mortsel|Morstel|Moorsele|Gent|Kortrijk|\b(OC|CC|GC)\s/, ruis: /^(monday|tuesday|wednesday|thursday|friday|saturday|sunday)$/i },
   { naam: "Maartje en Kine", url: "https://www.maartjeenkine.nl/speellijst/", volgorde: PZT },
   { naam: "Marja van Katendrecht", url: "https://marjavankatendrecht.nl/tickets/", volgorde: TZP },
@@ -201,7 +215,7 @@ export default {
     const werker = async () => { for (let a; (a = rij.shift());) await artiest(a); };
     const artiest = async (a) => {
       let html;
-      try { html = await getText(a.url); if (a.scheiding) html = html.replace(a.scheiding, "<br>"); if (a.jaarUitMaandkop) html = jaarErbij(html); } catch (e) {
+      try { html = await getText(a.url); if (a.scheiding) html = html.replace(a.scheiding, "<br>"); if (a.jaarUitMaandkop) html = jaarErbij(html); if (a.deel) html = stuk(html, a.deel); } catch (e) {
         // Site niet bereikbaar: de vorige speeldata van deze artiest (vanaf vandaag) blijven staan,
         // anders verdwijnen ze tot de volgende nacht uit de agenda.
         const oud = vorige.filter((r) => r.artiesten[0] === a.naam && r.datum >= vandaag);
@@ -225,7 +239,7 @@ export default {
           // artiestPerTitel: een voorstelling op de site van de artiest die van een duo of groep is ([regex, naam]).
           artiesten: [a.artiestPerTitel?.find(([re]) => re.test(a.titel || r.titel || ""))?.[1] || a.naam],
           titel: a.titel || r.titel,
-          genre: "cabaret",
+          genre: a.genre || "cabaret",
           datum: r.datum,
           tijd: r.tijd,
           status: r.status,

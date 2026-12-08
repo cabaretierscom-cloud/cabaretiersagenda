@@ -14,6 +14,21 @@ const AANMELDINGEN = [
       { artiesten: ["Kees Meerman"], titel: "De Kracht van Zacht", genre: "cabaret", datum: "2027-02-13", tijd: "20:00", bron: "https://www.ticketkantoor.nl/shop/ComedyClubUitgeest" },
     ],
   },
+  {
+    // Mail van Simone (Theater De Liefde, Haarlem), 8 december 2026, met een foto van de zaal. De titels zijn de
+    // voorstellingen waarmee deze artiesten nu op tournee zijn; zonder tijd als de mail er geen noemt. De Dubieuze
+    // Avond (samengesteld door Maaike Dirkje Hop, maar niet van haar) komt van de speellijst op maaikedirkjehop.nl.
+    // Marijn (Martijn?) Crins, Tobi Kooiman en Arjan Kleton "in april" hebben nog geen datum.
+    van: "Theater De Liefde",
+    theater: { zoeken: true, naam: "Theater De Liefde", plaats: "Haarlem", land: "NL", website: "https://theaterdeliefde.nl" },
+    avonden: [
+      { artiesten: ["Chris Verlaan"], titel: "Ach, er komen geen kindjes van", genre: "cabaret", datum: "2027-01-22", tijd: "20:30", bron: "https://stichtingtheaterdeliefde.stager.co/shop/default/events/111590031" },
+      { artiesten: ["Maartje Mikx"], titel: "Ze vraagt erom", genre: "cabaret", datum: "2027-02-26", tijd: "20:30", bron: "https://stichtingtheaterdeliefde.stager.co/shop/default/events/111594136" },
+      { artiesten: ["ZIJ & Aron Elstak"], titel: "Match", genre: "cabaret", datum: "2027-03-20", bron: "https://stichtingtheaterdeliefde.stager.co/shop/default/events/111590535" },
+      { artiesten: ["Selma Visscher"], titel: "Trekvogel", genre: "cabaret", datum: "2027-04-02", bron: "https://stichtingtheaterdeliefde.stager.co/shop/default/events/111590550" },
+      { artiesten: ["Martijn Kardol"], titel: "Voor de vorm", genre: "cabaret", datum: "2027-06-05", bron: "https://theaterdeliefde.nl/" },
+    ],
+  },
 ];
 
 const speeldata = AANMELDINGEN.flatMap(({ theater, avonden }) => avonden.map((a) => ({
