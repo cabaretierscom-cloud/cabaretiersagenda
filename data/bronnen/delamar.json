@@ -1,7 +1,7 @@
 {
   "bron": "delamar",
   "naam": "DeLaMar",
-  "opgehaald": "2026-12-07",
+  "opgehaald": "2026-12-08",
   "theaters": [
     {
       "id": "delamar",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "Sara Kroos"
-      ],
-      "titel": "Prikkelarme Kermis",
-      "genre": "cabaret",
-      "datum": "2026-12-07",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/sara-kroos/"
-    },
     {
       "theater": "delamar",
       "artiesten": [
@@ -378,7 +365,7 @@
       "genre": "cabaret",
       "datum": "2027-01-09",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/we-zijn-toch-familie/"
     },

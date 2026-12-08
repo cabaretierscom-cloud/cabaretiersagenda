@@ -2,7 +2,7 @@
   "bron": "grofgeschud",
   "naam": "Speellijst van Grof Geschud",
   "soort": "speellijst",
-  "opgehaald": "2026-12-07",
+  "opgehaald": "2026-12-08",
   "theaters": [],
   "speeldata": [
     {
@@ -1187,9 +1187,27 @@
       ],
       "titel": "Vieren",
       "genre": "cabaret",
-      "datum": "2027-05-29",
+      "datum": "2027-05-28",
       "tijd": null,
       "status": "gepland",
+      "soort": null,
+      "bron": "https://www.corso.be/nl/event/vieren#activities"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Corso",
+        "plaats": "Berchem",
+        "land": "BE"
+      },
+      "artiesten": [
+        "Grof Geschud"
+      ],
+      "titel": "Vieren",
+      "genre": "cabaret",
+      "datum": "2027-05-29",
+      "tijd": null,
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/corso/flow/corso?event=802371685216&l=nl#!/addtickets"
     },

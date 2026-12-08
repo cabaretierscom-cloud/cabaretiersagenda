@@ -1,649 +1,644 @@
 {
   "5to9": {
     "naam": "Agenda van 5to9",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 419,
-    "seconden": 16
+    "seconden": 18
   },
   "alhetblauw": {
     "naam": "Al het blauw van de hemel",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 113,
+    "aantal": 117,
     "seconden": 4
   },
   "amai": {
     "naam": "Amai Comedy Club",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 16,
-    "seconden": 5
+    "seconden": 7
   },
   "amphion": {
     "naam": "Amphion",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 61,
-    "seconden": 250
+    "seconden": 261
   },
   "amstelveen": {
     "naam": "Schouwburg Amstelveen",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 41,
-    "seconden": 85
+    "seconden": 90
   },
   "anuar": {
     "naam": "Speellijst van Anuar",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 23,
-    "seconden": 6
+    "seconden": 9
   },
   "arenberg": {
     "naam": "Arenberg",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 57,
-    "seconden": 67
+    "aantal": 58,
+    "seconden": 71
   },
   "beatvenues": {
     "naam": "Stadsschouwburg Antwerpen en Capitole Gent",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 47,
-    "seconden": 341
+    "seconden": 373
   },
   "bellevue": {
     "naam": "Theater Bellevue",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 118,
     "seconden": 49,
-    "fout": "HTTP 403 voor https://www.theaterbellevue.nl/agenda?p54_page=7"
+    "fout": "HTTP 403 voor https://www.theaterbellevue.nl/agenda?p54_page=6"
   },
   "bos": {
     "naam": "Bos Theaterproducties",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 17,
-    "seconden": 5
+    "aantal": 16,
+    "seconden": 3
   },
   "bunker": {
     "naam": "Agenda van Bunker Theaterzaken",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 627,
-    "seconden": 34
+    "seconden": 40
   },
   "carre": {
     "naam": "Koninklijk Theater Carré",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 47,
-    "seconden": 48
+    "seconden": 52
   },
   "castellum": {
     "naam": "Castellum",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 60,
-    "seconden": 133
+    "seconden": 141
   },
   "circustreurdier": {
     "naam": "Circus Treurdier",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 51,
-    "seconden": 4
+    "seconden": 3
   },
   "comedy-cafe": {
     "naam": "Comedy Café Amsterdam",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 142,
-    "seconden": 10,
-    "fout": "HTTP 403 voor https://www.comedycafe.nl/wp-json/tribe/events/v1/events?start_date=2026-12-07&per_page=50&page=1"
+    "seconden": 13,
+    "fout": "HTTP 403 voor https://www.comedycafe.nl/wp-json/tribe/events/v1/events?start_date=2026-12-08&per_page=50&page=1"
   },
   "comedyhuis": {
     "naam": "Comedyhuis Utrecht",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 77,
-    "seconden": 2
+    "aantal": 76,
+    "seconden": 3
   },
   "comedytrain": {
     "naam": "Comedytrain",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 101,
-    "seconden": 279
+    "aantal": 109,
+    "seconden": 278
   },
   "cpunt": {
     "naam": "Cpunt",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 177,
-    "seconden": 323
+    "seconden": 378
   },
   "cultura": {
     "naam": "Cultura Ede",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 30,
-    "seconden": 186
+    "seconden": 175
   },
   "de-veste": {
     "naam": "Theater De Veste",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 31,
-    "seconden": 46,
+    "seconden": 51,
     "fout": "HTTP 403 voor https://www.theaterdeveste.nl/programma?p68_page=6"
   },
   "delamar": {
     "naam": "DeLaMar",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 88,
-    "seconden": 87
+    "aantal": 87,
+    "seconden": 92
   },
   "despil": {
     "naam": "CC De Spil",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 37,
-    "seconden": 45,
+    "seconden": 50,
     "fout": "HTTP 403 voor https://www.despil.be/agenda?p54_page=6"
   },
   "desteiger": {
     "naam": "CC De Steiger",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 11,
-    "seconden": 8
+    "seconden": 6
   },
   "diest": {
     "naam": "CC Den Amer",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 13,
-    "seconden": 5
+    "seconden": 7
   },
   "emotia": {
     "naam": "Emotia",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 18,
-    "seconden": 6
+    "seconden": 7
   },
   "evaeikhout": {
     "naam": "Speellijst van Eva Eikhout",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 0,
-    "seconden": 3
+    "seconden": 4
   },
   "friendlyfire": {
     "naam": "Friendly Fire",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 42,
+    "aantal": 41,
     "seconden": 5
   },
   "fris": {
     "naam": "Agenda van Theaterbureau Fr!S",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 148,
+    "aantal": 147,
     "seconden": 27
   },
   "gildhof": {
     "naam": "CC Gildhof",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 14,
-    "seconden": 131
+    "seconden": 135
   },
   "gouda": {
     "naam": "Goudse Schouwburg",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 99,
-    "seconden": 10
+    "seconden": 15
   },
   "grofgeschud": {
     "naam": "Speellijst van Grof Geschud",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 71,
-    "seconden": 12
+    "aantal": 72,
+    "seconden": 13
   },
   "harmonie": {
     "naam": "De Harmonie",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 65,
-    "seconden": 6
+    "seconden": 7
   },
   "haug": {
     "naam": "Comedy Club Haug",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 105,
-    "seconden": 105
+    "aantal": 142,
+    "seconden": 150
   },
   "hengelo": {
     "naam": "Schouwburg Hengelo",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 64,
-    "seconden": 843
+    "seconden": 888
   },
   "hetpark": {
     "naam": "Schouwburg Het Park",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 85,
-    "seconden": 9
+    "seconden": 15
   },
   "hnt": {
     "naam": "Het Nationale Theater",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 30,
-    "seconden": 76
+    "aantal": 9,
+    "seconden": 107
   },
   "hof88": {
     "naam": "Hof88",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 44,
-    "seconden": 414
+    "seconden": 462
   },
   "icemanvieze": {
     "naam": "Speellijst van Khalid Alterch (Ice)",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 6,
-    "seconden": 7
+    "seconden": 9
   },
   "janbeuving": {
     "naam": "Speellijst van Jan Beuving",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 40,
-    "seconden": 3
+    "seconden": 4
   },
   "jawad": {
     "naam": "Speellijst van Jawad Es Soufi",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 15,
-    "seconden": 9
+    "seconden": 10
   },
   "kampanje": {
     "naam": "Theater de Kampanje",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 66,
-    "seconden": 45,
+    "seconden": 50,
     "fout": "HTTP 403 voor https://www.kampanje.nl/voorstellingen?p54_page=6"
   },
   "kleine-komedie": {
     "naam": "De Kleine Komedie",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 131,
-    "seconden": 44,
+    "seconden": 52,
     "fout": "HTTP 403 voor https://www.dekleinekomedie.nl/agenda?p54_page=6"
   },
   "koksijde": {
     "naam": "CC Casino Koksijde",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 9,
-    "seconden": 6
+    "seconden": 8
   },
   "kortrijk": {
     "naam": "Schouwburg Kortrijk",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 61,
-    "seconden": 48,
-    "fout": "HTTP 403 voor https://www.schouwburgkortrijk.be/programma?p54_page=6"
+    "seconden": 49,
+    "fout": "HTTP 403 voor https://www.schouwburgkortrijk.be/programma?p54_page=5"
   },
   "kunstlinie": {
     "naam": "Kunstlinie",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 74,
-    "seconden": 3242
+    "seconden": 3217
   },
   "kunstmin": {
     "naam": "Kunstmin",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 72,
-    "seconden": 7
+    "seconden": 8
   },
   "lampegiet": {
     "naam": "Theater Lampegiet",
-    "datum": "2026-12-07",
-    "gelukt": false,
-    "aantal": 40,
-    "seconden": 233,
-    "fout": "0 speeldata, vorige keer 40; vorige uitkomst blijft staan"
+    "datum": "2026-12-08",
+    "gelukt": true,
+    "aantal": 9,
+    "seconden": 490
   },
   "lawei": {
     "naam": "Schouwburg De Lawei",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 79,
-    "seconden": 46,
+    "seconden": 52,
     "fout": "HTTP 403 voor https://www.lawei.nl/agenda?p54_page=6"
   },
   "leiden": {
     "naam": "Leidse Schouwburg en Stadsgehoorzaal",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 94,
-    "seconden": 250
+    "seconden": 653
   },
   "lisaloeb": {
     "naam": "Speellijst van Lisa Loeb",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 4,
-    "seconden": 8
+    "seconden": 11
   },
   "losse-paginas": {
     "naam": "Losse voorstellingspagina's",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 5,
-    "seconden": 15
+    "seconden": 25
   },
   "luxor": {
     "naam": "Luxor Theater",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 163,
-    "seconden": 877
+    "aantal": 161,
+    "seconden": 1055
   },
   "maaspoort": {
     "naam": "Maaspoort",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 46,
-    "seconden": 358
+    "seconden": 403
   },
   "mickyoverman": {
     "naam": "Speellijst van Micky Overman",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 15,
-    "seconden": 3
+    "seconden": 4
   },
   "minard": {
     "naam": "Minardschouwburg",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 24,
-    "seconden": 10,
-    "fout": "robots.txt staat https://minard.be/wp-json/tribe/events/v1/events?start_date=2026-12-07&per_page=50&page=1 niet toe"
+    "seconden": 17,
+    "fout": "HTTP 404 voor https://minard.be/wp-json/tribe/events/v1/events?start_date=2026-12-08&per_page=50&page=1"
   },
   "musis": {
     "naam": "Musis & Stadstheater Arnhem",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 14,
-    "seconden": 829
+    "seconden": 897
   },
   "nieuwe-kolk": {
     "naam": "De Nieuwe Kolk",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 61,
-    "seconden": 167
+    "seconden": 172
   },
   "nijmegen": {
     "naam": "Stadsschouwburg & De Vereeniging Nijmegen",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 43,
-    "seconden": 45,
+    "seconden": 51,
     "fout": "HTTP 403 voor https://www.stadsschouwburgendevereeniging.nl/programma?p54_page=6"
   },
   "ogterop": {
     "naam": "Schouwburg Ogterop",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 6,
-    "seconden": 208
+    "seconden": 232
   },
   "oostpool": {
     "naam": "Oostpool",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 43,
-    "seconden": 4
+    "seconden": 5
   },
   "orpheus": {
     "naam": "Orpheus",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 36,
-    "seconden": 46,
+    "seconden": 52,
     "fout": "HTTP 403 voor https://www.orpheus.nl/voorstellingen?p54_page=6"
   },
   "parade": {
     "naam": "Theater aan de Parade",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 43,
-    "seconden": 284
+    "seconden": 293
   },
   "parktheater": {
     "naam": "Parktheater Eindhoven",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": false,
     "aantal": 213,
-    "seconden": 46,
+    "seconden": 52,
     "fout": "HTTP 403 voor https://www.parktheater.nl/programma?p54_page=6"
   },
   "parkvilla": {
     "naam": "Parkvilla",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 10,
-    "seconden": 41
+    "seconden": 45
   },
   "plt": {
     "naam": "PLT (Parkstad Limburg Theaters)",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 241,
-    "seconden": 1639
+    "seconden": 1723
   },
   "purmaryn": {
     "naam": "Theater De Purmaryn",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 43,
-    "seconden": 361
+    "seconden": 387
   },
   "schakel": {
     "naam": "CC De Schakel",
-    "datum": "2026-12-07",
-    "gelukt": false,
-    "aantal": 45,
-    "seconden": 46,
-    "fout": "HTTP 403 voor https://www.ccdeschakel.be/voorstellingen?p54_page=6"
+    "datum": "2026-12-08",
+    "gelukt": true,
+    "aantal": 2,
+    "seconden": 287
   },
   "schie": {
     "naam": "Theater aan de Schie",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 50,
-    "seconden": 153
+    "seconden": 172
   },
   "speelhuis": {
     "naam": "Theater Het Speelhuis",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 49,
-    "seconden": 155
+    "seconden": 178
   },
   "speellijsten": {
     "naam": "Speellijsten van artiesten",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 3515,
-    "seconden": 53
+    "aantal": 3519,
+    "seconden": 72
   },
   "splotsz": {
     "naam": "SplotsZ",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 6,
-    "seconden": 16
+    "seconden": 19
   },
   "spot-groningen": {
     "naam": "SPOT Groningen",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 71,
-    "seconden": 5
+    "aantal": 70,
+    "seconden": 7
   },
   "stek": {
     "naam": "Buro Stek",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 43,
-    "seconden": 7
+    "seconden": 9
   },
   "stoep": {
     "naam": "Theater de Stoep",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 64,
-    "seconden": 159
+    "seconden": 172
   },
   "tafkal": {
     "naam": "Speellijst van Tafkal",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 14,
-    "seconden": 7
+    "seconden": 10
   },
   "tilburg": {
     "naam": "Schouwburg & Concertzaal Tilburg",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 134,
-    "seconden": 638
+    "seconden": 1029
   },
   "utrecht": {
     "naam": "Stadsschouwburg Utrecht",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 98,
-    "seconden": 365
+    "aantal": 97,
+    "seconden": 431
   },
   "venray": {
     "naam": "Schouwburg Venray",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 37,
-    "seconden": 186
+    "seconden": 215
   },
   "verkadefabriek": {
     "naam": "Verkadefabriek",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 80,
-    "seconden": 450
+    "seconden": 638
   },
   "viarudolphi": {
     "naam": "Via Rudolphi Producties",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 46,
-    "seconden": 6
+    "seconden": 7
   },
   "vlaardingen": {
     "naam": "Stadsgehoorzaal Vlaardingen",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 44,
-    "seconden": 181
+    "seconden": 193
   },
   "vrijthof": {
     "naam": "Theater aan het Vrijthof",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 35,
-    "seconden": 171
+    "aantal": 34,
+    "seconden": 217
   },
   "walhalla": {
     "naam": "Theater Walhalla",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 62,
-    "seconden": 71
+    "aantal": 63,
+    "seconden": 103
   },
   "warande": {
     "naam": "De Warande",
-    "datum": "2026-12-07",
-    "gelukt": false,
-    "aantal": 31,
-    "seconden": 142,
-    "fout": "0 speeldata, vorige keer 31; vorige uitkomst blijft staan"
+    "datum": "2026-12-08",
+    "gelukt": true,
+    "aantal": 16,
+    "seconden": 59
   },
   "westrand": {
     "naam": "Westrand",
-    "datum": "2026-12-07",
-    "gelukt": false,
-    "aantal": 43,
-    "seconden": 46,
-    "fout": "HTTP 403 voor https://www.westrand.be/programma?p224_page=6"
+    "datum": "2026-12-08",
+    "gelukt": true,
+    "aantal": 7,
+    "seconden": 303
   },
   "wilminktheater": {
     "naam": "Wilminktheater en Muziekcentrum Enschede",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
-    "aantal": 101,
-    "seconden": 578
+    "aantal": 80,
+    "seconden": 447
   },
   "zaantheater": {
     "naam": "Zaantheater",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 79,
-    "seconden": 282
+    "seconden": 292
   },
   "zoetegem": {
     "naam": "CC Zoetegem",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 16,
-    "seconden": 11
+    "seconden": 16
   },
   "zuidplein": {
     "naam": "Theater Zuidplein",
-    "datum": "2026-12-07",
-    "gelukt": false,
-    "aantal": 91,
-    "seconden": 45,
-    "fout": "HTTP 403 voor https://www.theaterzuidplein.nl/agenda?p54_page=6"
+    "datum": "2026-12-08",
+    "gelukt": true,
+    "aantal": 34,
+    "seconden": 421
   },
   "zwolle": {
     "naam": "Zwolse Theaters",
-    "datum": "2026-12-07",
+    "datum": "2026-12-08",
     "gelukt": true,
     "aantal": 65,
-    "seconden": 505
+    "seconden": 547
   }
 }

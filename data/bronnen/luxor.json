@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-07",
+  "opgehaald": "2026-12-08",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -459,7 +459,7 @@
       "genre": "cabaret",
       "datum": "2027-01-15",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://luxortheater.nl/agenda/daan-van-der-hoeven-58104/"
     },
@@ -511,7 +511,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-29",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
     },
@@ -1402,19 +1402,6 @@
     {
       "theater": "oude-luxor",
       "artiesten": [
-        "Huisgenoten"
-      ],
-      "titel": "De nieuwe romantische comedy",
-      "genre": "komedie",
-      "datum": "2027-03-20",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/huisgenoten-58142/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
         "De Grote Oudejaars Kwis 2026"
       ],
       "titel": "Met Joep van Deudekom en Rob Urgert",
@@ -1853,19 +1840,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/de-proefkeuken-2-57719/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "Jochem Myjer"
-      ],
-      "titel": "Net alsof",
-      "genre": "cabaret",
-      "datum": "2026-12-07",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/jochem-myjer-57969/"
     },
     {
       "theater": "nieuwe-luxor",

@@ -1,7 +1,7 @@
 {
   "bron": "walhalla",
   "naam": "Theater Walhalla",
-  "opgehaald": "2026-12-07",
+  "opgehaald": "2026-12-08",
   "theaters": [
     {
       "id": "theater-walhalla",
@@ -166,7 +166,7 @@
       "genre": "cabaret",
       "datum": "2027-01-29",
       "tijd": "14:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/de-tunes-versnaperingen-9/"
     },
@@ -368,7 +368,7 @@
       "artiesten": [
         "Viggo Waas & Eddie B. Wahr & Kees van der Vooren"
       ],
-      "titel": "Eigenlijk",
+      "titel": "Eigenlijk (werkvoorstelling)",
       "genre": "cabaret",
       "datum": "2027-02-24",
       "tijd": "20:30",
@@ -399,6 +399,19 @@
       "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.theaterwalhalla.nl/voorstelling/alina-sharipova-try-out/"
+    },
+    {
+      "theater": "kleine-walhalla",
+      "artiesten": [
+        "Schaft"
+      ],
+      "titel": "Serveersuggestie",
+      "genre": "kleinkunst",
+      "datum": "2027-02-26",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/schaft-serveersuggestie/"
     },
     {
       "theater": "theater-walhalla",
@@ -472,7 +485,7 @@
       "genre": "kleinkunst",
       "datum": "2027-03-13",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/flip-noorman-bonobo/"
     },
@@ -570,7 +583,7 @@
       "genre": "cabaret",
       "datum": "2027-04-07",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/de-tunes-versnaperingen-18/"
     },
@@ -670,7 +683,7 @@
       "genre": "cabaret",
       "datum": "2027-04-16",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/kees-van-amstel-mogen-we-eerder-weg/"
     },
@@ -735,7 +748,7 @@
       "genre": "cabaret",
       "datum": "2027-04-23",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/marja-van-katendrecht-heel-holland-hoopt/"
     },
@@ -800,7 +813,7 @@
       "genre": "cabaret",
       "datum": "2027-06-10",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/stefan-hendikx-in-perspectief/"
     },
@@ -813,7 +826,7 @@
       "genre": "cabaret",
       "datum": "2027-06-12",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/de-tunes-versnaperingen-15/"
     }

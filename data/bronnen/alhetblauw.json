@@ -2,7 +2,7 @@
   "bron": "alhetblauw",
   "naam": "Al het blauw van de hemel",
   "soort": "speellijst",
-  "opgehaald": "2026-12-07",
+  "opgehaald": "2026-12-08",
   "theaters": [],
   "speeldata": [
     {
@@ -1331,7 +1331,7 @@
       "genre": "toneel",
       "datum": "2027-10-07",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.alhetblauwvandehemel.nl/speellijst-2728"
     },
@@ -1483,7 +1483,7 @@
       "genre": "toneel",
       "datum": "2027-10-20",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.alhetblauwvandehemel.nl/speellijst-2728"
     },
@@ -1547,6 +1547,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "DeLaMar",
+        "plaats": "Amsterdam",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Buddy Vedder",
+        "Shelley Bos"
+      ],
+      "titel": "Al het blauw van de hemel",
+      "genre": "toneel",
+      "datum": "2027-10-24",
+      "tijd": null,
+      "status": "gepland",
+      "soort": "extra voorstelling",
+      "bron": "https://www.alhetblauwvandehemel.nl/speellijst-2728"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "Theater de Storm",
         "plaats": "Winterswijk",
         "land": "NL"
@@ -1599,6 +1618,25 @@
       "tijd": null,
       "status": "gepland",
       "soort": null,
+      "bron": "https://www.alhetblauwvandehemel.nl/speellijst-2728"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Oude Luxor Theater",
+        "plaats": "Rotterdam",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Buddy Vedder",
+        "Shelley Bos"
+      ],
+      "titel": "Al het blauw van de hemel",
+      "genre": "toneel",
+      "datum": "2027-10-31",
+      "tijd": null,
+      "status": "gepland",
+      "soort": "extra voorstelling",
       "bron": "https://www.alhetblauwvandehemel.nl/speellijst-2728"
     },
     {
@@ -2150,6 +2188,44 @@
       "tijd": null,
       "status": "gepland",
       "soort": null,
+      "bron": "https://www.alhetblauwvandehemel.nl/speellijst-2728"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "AFAS Theater",
+        "plaats": "Leusden",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Buddy Vedder",
+        "Shelley Bos"
+      ],
+      "titel": "Al het blauw van de hemel",
+      "genre": "toneel",
+      "datum": "2027-12-20",
+      "tijd": null,
+      "status": "gepland",
+      "soort": "extra voorstelling",
+      "bron": "https://www.alhetblauwvandehemel.nl/speellijst-2728"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "AFAS Theater",
+        "plaats": "Leusden",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Buddy Vedder",
+        "Shelley Bos"
+      ],
+      "titel": "Al het blauw van de hemel",
+      "genre": "toneel",
+      "datum": "2027-12-21",
+      "tijd": null,
+      "status": "gepland",
+      "soort": "extra voorstelling",
       "bron": "https://www.alhetblauwvandehemel.nl/speellijst-2728"
     }
   ],
