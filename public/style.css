@@ -2211,3 +2211,37 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .lees-affiche .bol-knop > span:not(.visually-hidden), .lees-kaartje .bol-knop > span:not(.visually-hidden) { padding-left: 8px; font-size: .78rem; }
   .lees-kaartje .bol-knop { font-size: .9rem; padding: 0 9px; gap: 6px; }
 }
+/* Ronde 2 op de boekenplank (A) */
+/* D: etalage: de plank in een kleurvlak met het bolletjesraster, boeken schuin tegen elkaar, bij aanwijzen een geel kaartje */
+.lees-d { position: relative; padding-block: 34px 26px; background: var(--riso-yellow); color: #121212; isolation: isolate; }
+.lees-d::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(rgba(0,0,0,.16) 1.2px, transparent 1.4px); background-size: 10px 10px; -webkit-mask-image: linear-gradient(225deg, #000 0%, transparent 75%); mask-image: linear-gradient(225deg, #000 0%, transparent 75%); }
+.lees-d .wall-head p, .lees-d .lees-wie { color: #121212; }
+.lees-d .strip { padding-bottom: 30px; background: linear-gradient(#121212, #121212) 0 248px / 100% 10px no-repeat, linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,.18)) 0 258px / 100% 10px no-repeat; }
+.lees-d .lees-boek { color: #121212; }
+.lees-d .lees-boek img { box-shadow: 5px 5px 0 #121212; }
+.lees-d .lees-boek:nth-child(4n+2) img { transform: rotate(-4deg); }
+.lees-d .lees-boek:nth-child(4n+3) img { transform: rotate(3deg); }
+.lees-d .lees-boek:hover img, .lees-d .lees-boek:focus-visible img { transform: translateY(-10px) rotate(0); }
+.lees-d .lees-bol { align-self: flex-start; margin-top: 10px; padding: 4px 10px; border: 2px solid #121212; border-radius: 8px; background: var(--paper); color: var(--ink); text-decoration: none; }
+.lees-d .lees-boek:hover .lees-bol, .lees-d .lees-boek:focus-visible .lees-bol { background: #121212; color: var(--riso-yellow); }
+/* E: plank met gele prijskaartjes die aan de rand hangen, zoals in een boekwinkel */
+.lees-e .strip { padding-bottom: 30px; background: linear-gradient(var(--ink), var(--ink)) 0 248px / 100% 8px no-repeat; }
+.lees-hang { width: 160px; }
+.lees-hang .lees-label { position: relative; display: flex; flex-direction: column; margin-top: 18px; padding: 12px 12px 10px; background: var(--riso-yellow); color: #121212; border: 2px solid #121212; border-radius: 4px 4px 10px 10px; transform: rotate(-1.5deg); transform-origin: top center; transition: transform .2s ease; }
+.lees-hang:nth-child(even) .lees-label { transform: rotate(1.5deg); }
+.lees-hang .lees-label::before { content: ""; position: absolute; top: -22px; left: 50%; width: 2px; height: 20px; background: #121212; }
+.lees-hang .lees-label::after { content: ""; position: absolute; top: -6px; left: calc(50% - 5px); width: 10px; height: 10px; border-radius: 50%; background: #121212; }
+.lees-hang:hover .lees-label, .lees-hang:focus-visible .lees-label { transform: rotate(0) translateY(-3px); }
+.lees-hang .lees-titel { margin: 0; font-size: 1.2rem; }
+.lees-hang .lees-wie { margin: 3px 0 10px; font-size: .85rem; color: #121212; }
+.lees-hang .lees-label { flex: 1; }
+.lees-hang .lees-koop { display: flex; justify-content: space-between; gap: 6px; margin-top: auto; padding-top: 8px; padding-top: 8px; border-top: 2px dashed #121212; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1rem; text-transform: uppercase; white-space: nowrap; }
+.lees-hang .lees-koop > span { font-family: "Instrument Sans", sans-serif; font-size: .75rem; font-weight: 600; text-transform: none; align-self: center; }
+@media (max-width: 760px) {
+  .lees-d .strip { background-position: 0 218px, 0 228px; }
+  .lees-e .strip { background-position: 0 218px; }
+  .lees-hang { width: 140px; }
+  .lees-hang .lees-titel { font-size: 1.1rem; }
+  .lees-hang .lees-koop { flex-direction: column; gap: 2px; }
+  .lees-hang .lees-koop > span { align-self: flex-start; }
+}

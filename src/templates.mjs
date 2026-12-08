@@ -875,7 +875,8 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
       const img = `<img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}" loading="lazy" decoding="async">`;
       const data = `href="${esc(bolUrl(b))}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}"`;
       const sr = `<span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span>`;
-      if (variant === "a") return `<a class="lees-boek" ${data}><span class="lees-omslag${["lp", "cd"].includes(b.soort) ? " vierkant" : ""}">${img}</span><span class="lees-titel">${esc(b.titel)}</span>${wie ? `<span class="lees-wie">${esc(wie)}</span>` : ""}<span class="lees-bol">bol.com ›</span>${sr}</a>`;
+      if (variant === "e") return `<a class="lees-boek lees-hang" ${data}><span class="lees-omslag${["lp", "cd"].includes(b.soort) ? " vierkant" : ""}">${img}</span><span class="lees-label"><span class="lees-titel">${esc(b.titel)}</span>${wie ? `<span class="lees-wie">${esc(wie)}</span>` : ""}<span class="lees-koop">${koop}<span>bol.com ›</span></span></span>${sr}</a>`;
+      if (variant === "a" || variant === "d") return `<a class="lees-boek" ${data}><span class="lees-omslag${["lp", "cd"].includes(b.soort) ? " vierkant" : ""}">${img}</span><span class="lees-titel">${esc(b.titel)}</span>${wie ? `<span class="lees-wie">${esc(wie)}</span>` : ""}<span class="lees-bol">bol.com ›</span>${sr}</a>`;
       if (variant === "b") return `<a class="lees-affiche" ${data} style="${ink(LEES_KLEUREN[i % LEES_KLEUREN.length])}"><span class="lees-omslag">${img}</span><span class="lees-titel">${esc(b.titel)}</span><span class="lees-wie">${wat && wie ? `${wat} van ${esc(wie)}` : esc(wie)}</span><span class="bol-knop">${koop}<span>bol.com ›</span></span>${sr}</a>`;
       return `<a class="lees-kaartje" ${data}>${img}<span class="lees-tekst"><span class="lees-titel">${esc(b.titel)}</span><span class="lees-wie">${wat && wie ? `${wat} van ${esc(wie)}` : esc(wie)}</span><span class="bol-knop">${koop}<span>bol.com ›</span></span></span>${sr}</a>`;
     };
@@ -1317,8 +1318,8 @@ ${oudejaars ? `
 </section>` : ""}
 
 ${lachendLezen("a")}
-${lachendLezen("b")}
-${lachendLezen("c")}
+${lachendLezen("d")}
+${lachendLezen("e")}
 ${GENRE_PAGINAS.length ? `
 <section class="block wrap kies-blok kleine-kop" aria-labelledby="genres-title">
   <div class="wall-head"><h2 id="genres-title">Genres</h2></div>
