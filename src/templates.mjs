@@ -862,8 +862,10 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // Op /alle-cabaretiers/ (`wand: "alleCabaretiers"`) het eerste product met `alleCabaretiers: true`, op /alle-cabaretiers/vrouwen/
   // (`wand: "vrouwen"`) het eerste met `vrouwen: true`, als tegel van twee breed in de
   // affichewand, met de ondertitel in plaats van "Het boek van …" (verzoek van de eigenaar, december 2026, optie D).
-  function bolBlok({ artiest, voorstelling, thuis, wand }) {
-    const items = BOL.filter((b) => (wand ? b[wand] : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest || b.artiesten?.includes(artiest))).slice(0, thuis ? 1 : undefined);
+  // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
+  // december 2026), boven de lijst.
+  function bolBlok({ artiest, voorstelling, thuis, wand, genre }) {
+    const items = BOL.filter((b) => (genre ? b.genres?.includes(genre) : wand ? b[wand] : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : artiest && (b.artiest === artiest || b.artiesten?.includes(artiest)))).slice(0, thuis ? 1 : undefined);
     const kop = thuis ? "p" : "h2";
     const kaarten = items.map((b) => {
       const url = `https://partner.bol.com/click/click?p=2&t=url&s=${b.partner || BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel).replace(/'/g, "%27")}`;
@@ -2920,6 +2922,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     </div>
     <section class="block wrap az-blok zaal-lijst genre-lijst" aria-labelledby="lijst-titel">
       ${info.intro ? info.intro(list) : ""}
+      ${bolBlok({ genre: g })}
       <h2 class="sub-head" id="lijst-titel">${list.length > MAX ? "Eerstvolgende voorstellingen" : "Alle voorstellingen"}</h2>
       ${filterHtml}
       ${groot ? groot.html : `<div id="gigs">${monthGroups(list, { verbergGenre: g })}</div>
