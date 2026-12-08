@@ -133,8 +133,36 @@
     // Advertentie in de wand (/alle-cabaretiers/, bolBlok({ wand })): na sorteren, zoeken of draaien altijd op de
     // tweede rij (de twee rechtse plekken), in de eerste zichtbare groep met minstens tien artiesten; is die er niet (kleine lijst), aan het eind van de eerste
     // zichtbare groep; bij minder dan tien zichtbare artiesten verborgen.
-    const adv = az?.querySelector("li.az-bol-li");
+    // Meer tegels (december 2026): elke volgende tegel staat vier rijen na de vorige, op de twee rechtse plekken van
+    // een rij in dezelfde letter; is de lijst daarvoor te kort, dan is hij weg.
+    const [adv, ...extraAdv] = az ? az.querySelectorAll("li.az-bol-li") : [];
     if (adv) {
+      const plaatsExtra = () => {
+        extraAdv.forEach((x) => { x.hidden = true; });
+        if (adv.hidden) return;
+        const rij = [...az.querySelectorAll(".az-group:not([hidden]) li:not([hidden])")];
+        let vanaf = rij.indexOf(adv);
+        for (const x of extraAdv) {
+          const ul = adv.parentElement;
+          const kolommen = getComputedStyle(ul).gridTemplateColumns.split(" ").filter(Boolean).length || 2;
+          let doel = null, artiesten = 0;
+          for (let i = vanaf + 1; i < rij.length; i++) {
+            const li = rij[i];
+            if (!li.dataset.naam) continue;
+            artiesten++;
+            if (artiesten < 3 * kolommen) continue;
+            // Plekken in deze letter tot en met deze artiest (een tegel telt voor twee).
+            const plekken = [...li.parentElement.children].slice(0, [...li.parentElement.children].indexOf(li) + 1)
+              .filter((c) => !c.hidden).reduce((n, c) => n + (c.classList.contains("az-bol-li") ? 2 : 1), 0);
+            if (plekken % kolommen === kolommen - 2) { doel = li; break; }
+          }
+          if (!doel) break;
+          doel.after(x);
+          x.hidden = false;
+          vanaf = [...az.querySelectorAll(".az-group:not([hidden]) li:not([hidden])")].indexOf(x);
+          rij.splice(0, rij.length, ...az.querySelectorAll(".az-group:not([hidden]) li:not([hidden])"));
+        }
+      };
       const plaats = () => {
         adv.hidden = true;
         const zichtbaar = (ul) => [...ul.querySelectorAll("li[data-naam]:not([hidden])")];
@@ -151,6 +179,7 @@
           if (uls.reduce((n, u) => n + zichtbaar(u).length, 0) >= 10) { uls[0].append(adv); adv.hidden = false; }
         }
         az.querySelectorAll(".az-group").forEach((g) => { if (!g.querySelector("li[data-naam]:not([hidden])")) g.hidden = true; });
+        plaatsExtra();
       };
       plaats();
       zoekArtiest.addEventListener("input", plaats);

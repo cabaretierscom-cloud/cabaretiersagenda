@@ -852,16 +852,18 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // (`wand: "vrouwen"`) het eerste met `vrouwen: true`, als tegel van twee breed in de
   // affichewand, met de ondertitel in plaats van "Het boek van …" (verzoek van de eigenaar, december 2026, optie D).
   function bolBlok({ artiest, voorstelling, thuis, wand }) {
-    const items = BOL.filter((b) => (wand ? b[wand] : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest || b.artiesten?.includes(artiest))).slice(0, thuis || wand ? 1 : undefined);
+    const items = BOL.filter((b) => (wand ? b[wand] : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : b.artiest === artiest || b.artiesten?.includes(artiest))).slice(0, thuis ? 1 : undefined);
     const kop = thuis ? "p" : "h2";
-    return items.map((b) => {
+    const kaarten = items.map((b) => {
       const url = `https://partner.bol.com/click/click?p=2&t=url&s=${b.partner || BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel)}`;
       const wie = b.auteur || (b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "");
       const [wat, koop] = BOL_SOORT[b.soort] || ["", "Bekijk bij bol"];
       return `<aside class="bol-kaart${thuis ? " bol-compact" : wand ? " bol-wand" : ""}" aria-label="Advertentie">        <img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}"${thuis === "home" ? "" : ' loading="lazy"'}>
         <div><${kop} class="bol-titel">${esc(b.titel)}</${kop}>${(thuis || wand) && b.ondertitel ? `<p class="bol-wie">${esc(b.ondertitel.replace(/\.$/, ""))}</p>` : `${wat && wie ? `<p class="bol-wie">${wat} van ${esc(wie)}</p>` : ""}${b.ondertitel ? `<p class="bol-zin">${esc(b.ondertitel)}</p>` : ""}`}
         <a class="bol-knop" href="${esc(url)}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}">${koop}<span>bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a></div></aside>`;
-    }).join("");
+    });
+    // In de wand elk product als eigen tegel (een lijst), elders alles achter elkaar.
+    return wand ? kaarten : kaarten.join("");
   }
   // Bereikbaarheid per zaal (data/theater-buurt.json, scripts/theaterbuurt.mjs, uit OpenStreetMap): station, halte,
   // parkeren, rolstoel en capaciteit voor de tekst en de veelgestelde vragen (verzoek van de eigenaar, november 2026).
@@ -1729,9 +1731,12 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       : `<span class="az-letter">${esc(a.naam.replace(/^[^\p{L}\p{N}]+/u, "").replace(/^(de|het|the)\s+/i, "").charAt(0).toUpperCase() || "#")}</span>`;
     return `<span class="az-foto${f?.bestand ? "" : " leeg"}" style="${ink(a.kleur)}" aria-hidden="true">${binnen}</span>`;
   };
-  // `advertentie` (bolBlok({ wand })) staat als tegel van twee breed na de tiende artiest van de eerste letter met minstens
-  // tien; agenda.js zet hem na sorteren of zoeken op de tweede rij en verbergt hem bij minder dan tien artiesten.
-  function azLijst(items, { zoekLabel = "Zoek een artiest", voorbeeld = "Bijvoorbeeld: Kroos", advertentie = "" } = {}) {
+  // `advertentie` (bolBlok({ wand }), een lijst tegels) staat als tegel van twee breed na de tiende artiest van de eerste
+  // letter met minstens tien; agenda.js zet hem na sorteren of zoeken op de tweede rij en verbergt hem bij minder dan tien
+  // artiesten. Een tweede tegel (Mama is boos op /vrouwen/, december 2026) staat zonder JavaScript aan het eind van de
+  // laatste letter; agenda.js zet elke volgende tegel vier rijen verder.
+  function azLijst(items, { zoekLabel = "Zoek een artiest", voorbeeld = "Bijvoorbeeld: Kroos", advertentie = [] } = {}) {
+    const [eersteAdv, ...extraAdv] = advertentie;
     const opNaam = [...items].sort((x, y) => x.a.naam.localeCompare(y.a.naam, "nl", { sensitivity: "base" }));
     const letter = (n) => { const c = n.normalize("NFD")[0].toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
     const groepen = new Map();
@@ -1754,7 +1759,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div>
       <div class="az" id="az">${[...groepen].map(([l, items]) => `<section class="az-group" id="letter-${l === "#" ? "0" : l}">
         <h3>${l}</h3>
-        <ul>${items.map(({ a, list }, i) => `${advertentie && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${advertentie}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}<span class="ac">${plural(list.length, "datum", "data")}</span><span class="an">${esc(a.naam)}</span><span class="ad">Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}</span></a></li>`).join("")}${advertentie && l === [...groepen][0][0] && ![...groepen].some(([, g]) => g.length > 10) ? `<li class="az-bol-li">${advertentie}</li>` : ""}</ul>
+        <ul>${items.map(({ a, list }, i) => `${eersteAdv && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}<span class="ac">${plural(list.length, "datum", "data")}</span><span class="an">${esc(a.naam)}</span><span class="ad">Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}</span></a></li>`).join("")}${eersteAdv && l === [...groepen][0][0] && ![...groepen].some(([, g]) => g.length > 10) ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}${l === [...groepen].at(-1)[0] ? extraAdv.map((x) => `<li class="az-bol-li">${x}</li>`).join("") : ""}</ul>
       </section>`).join("")}</div>
       <p class="empty" id="az-leeg" hidden>Geen artiest gevonden met deze naam.</p>`;
   }
