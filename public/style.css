@@ -2162,3 +2162,52 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .az-blok .az-group.az-populair { padding-top: 16px; }
   .az-blok .az-group:not(.az-populair) { padding-top: 18px; }
 }
+
+/* ===== VOORSTEL "Lachend lezen" (tak voorstel-lachend-lezen): alle bol-producten in één rij om opzij te vegen ===== */
+.lees-blok .wall-head { flex-wrap: wrap; row-gap: 4px; }
+.voorstel-label { margin-left: 10px; padding: 2px 8px; border: 2px solid var(--ink); border-radius: 999px; font-family: "Instrument Sans", sans-serif; font-size: .8rem; font-weight: 600; vertical-align: middle; text-transform: none; }
+.strip:has(.lees-boek), .strip:has(.lees-affiche), .strip:has(.lees-kaartje) { --rand: max(16px, calc((var(--vb, 100vw) - var(--wrap)) / 2 + 16px)); gap: 22px; padding-inline: var(--rand); scroll-padding-inline: var(--rand); align-items: stretch; }
+.lees-blok a { position: relative; scroll-snap-align: start; flex: 0 0 auto; text-decoration: none; color: var(--ink); }
+.lees-titel { font-family: "Big Shoulders Display", sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; }
+/* A: boekenplank: alleen de omslagen staan op een plank, titel en schrijver eronder */
+.lees-a .strip { padding-bottom: 30px; background: linear-gradient(var(--ink), var(--ink)) 0 248px / 100% 8px no-repeat; }
+.lees-blok .bol-knop { white-space: nowrap; }
+.lees-boek { display: flex; flex-direction: column; width: 150px; }
+.lees-boek .lees-omslag { height: 236px; display: flex; align-items: flex-end; justify-content: center; }
+.lees-boek img { display: block; height: 224px; width: auto; max-width: 150px; object-fit: contain; border-radius: 3px 6px 6px 3px; box-shadow: 5px 5px 0 var(--ink); transition: transform .2s ease; transform-origin: bottom center; }
+.lees-boek .vierkant img { height: 150px; }
+.lees-boek:hover img, .lees-boek:focus-visible img { transform: translateY(-8px) rotate(-2deg); }
+.lees-boek .lees-titel { margin-top: 18px; font-size: 1.25rem; }
+.lees-boek .lees-wie { margin-top: 4px; font-size: .9rem; color: var(--ink-2); }
+.lees-boek .lees-bol { margin-top: 8px; font-size: .85rem; font-weight: 600; text-decoration: underline; }
+/* B: affichekaarten in de huiskleuren met het bolletjesraster, de omslag schuin erop */
+.lees-affiche { position: relative; display: grid; grid-template-rows: auto auto 1fr auto; width: 250px; padding: 22px 20px 20px; border-radius: 16px; background: var(--bg); color: var(--fg) !important; isolation: isolate; overflow: hidden; }
+.lees-affiche::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(color-mix(in srgb, var(--fg) 18%, transparent) 1.2px, transparent 1.4px); background-size: 9px 9px; -webkit-mask-image: linear-gradient(225deg, #000 0%, transparent 70%); mask-image: linear-gradient(225deg, #000 0%, transparent 70%); }
+.lees-affiche .lees-omslag { display: flex; justify-content: center; height: 230px; margin-bottom: 18px; }
+.lees-affiche img { height: 100%; width: auto; max-width: 100%; object-fit: contain; border-radius: 3px; box-shadow: 6px 6px 0 #121212; transform: rotate(-3deg); transition: transform .2s ease; }
+.lees-affiche:nth-child(even) img { transform: rotate(3deg); }
+.lees-affiche:hover img, .lees-affiche:focus-visible img { transform: rotate(0) scale(1.03); }
+.lees-affiche .lees-titel { font-size: 1.6rem; }
+.lees-affiche .lees-wie { margin: 6px 0 16px; font-size: .95rem; }
+.lees-affiche .bol-knop { justify-content: space-between; font-size: 1.05rem; padding: 0 14px; }
+/* C: witte kaartjes zoals de advertentie in het kleurvlak, naast elkaar */
+.lees-kaartje { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; align-items: center; width: 360px; padding: 14px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 6px 6px 0 var(--ink); }
+.lees-kaartje img { display: block; width: 96px; height: auto; border-radius: 3px; box-shadow: 3px 3px 0 var(--ink); }
+.lees-kaartje .lees-tekst { display: flex; flex-direction: column; align-items: flex-start; }
+.lees-kaartje .lees-titel { font-size: 1.45rem; }
+.lees-kaartje .lees-wie { margin: 4px 0 12px; font-size: .92rem; }
+.lees-kaartje .bol-knop { min-height: 42px; font-size: 1rem; padding: 0 12px; gap: 8px; }
+.lees-kaartje .bol-knop > span:not(.visually-hidden) { padding-left: 8px; }
+@media (max-width: 760px) {
+  .lees-boek { width: 128px; }
+  .lees-a .strip { background-position: 0 218px; }
+  .lees-boek .lees-omslag { height: 206px; }
+  .lees-boek img { height: 196px; max-width: 128px; }
+  .lees-affiche { width: 220px; }
+  .lees-affiche .lees-omslag { height: 200px; }
+  .lees-kaartje { width: 300px; grid-template-columns: 80px minmax(0, 1fr); }
+  .lees-kaartje img { width: 80px; }
+  .lees-affiche .bol-knop { font-size: .95rem; padding: 0 10px; gap: 8px; }
+  .lees-affiche .bol-knop > span:not(.visually-hidden), .lees-kaartje .bol-knop > span:not(.visually-hidden) { padding-left: 8px; font-size: .78rem; }
+  .lees-kaartje .bol-knop { font-size: .9rem; padding: 0 9px; gap: 6px; }
+}

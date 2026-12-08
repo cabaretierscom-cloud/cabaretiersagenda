@@ -862,13 +862,38 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // Op /alle-cabaretiers/ (`wand: "alleCabaretiers"`) het eerste product met `alleCabaretiers: true`, op /alle-cabaretiers/vrouwen/
   // (`wand: "vrouwen"`) het eerste met `vrouwen: true`, als tegel van twee breed in de
   // affichewand, met de ondertitel in plaats van "Het boek van …" (verzoek van de eigenaar, december 2026, optie D).
+  const bolUrl = (b) => `https://partner.bol.com/click/click?p=2&t=url&s=${b.partner || BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel).replace(/'/g, "%27")}`;
+  // VOORSTEL (tak voorstel-lachend-lezen): "Lachend lezen" op de homepage, alle bol-producten in één rij om opzij te
+  // vegen. Drie ontwerpen: A boekenplank, B affichekaarten, C witte kaartjes.
+  const LEES_KLEUREN = ["geel", "roze", "aqua", "limoen", "oranje", "lila"];
+  function lachendLezen(variant) {
+    const items = [...new Map(BOL.map((b) => [b.productId, b])).values()];
+    if (!items.length) return "";
+    const wieVan = (b) => b.auteur || (b.artiest && A.get(b.artiest)?.naam) || "";
+    const kaart = (b, i) => {
+      const wie = wieVan(b), [wat, koop] = BOL_SOORT[b.soort] || ["", "Bekijk bij bol"];
+      const img = `<img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}" loading="lazy" decoding="async">`;
+      const data = `href="${esc(bolUrl(b))}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}"`;
+      const sr = `<span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span>`;
+      if (variant === "a") return `<a class="lees-boek" ${data}><span class="lees-omslag${["lp", "cd"].includes(b.soort) ? " vierkant" : ""}">${img}</span><span class="lees-titel">${esc(b.titel)}</span>${wie ? `<span class="lees-wie">${esc(wie)}</span>` : ""}<span class="lees-bol">bol.com ›</span>${sr}</a>`;
+      if (variant === "b") return `<a class="lees-affiche" ${data} style="${ink(LEES_KLEUREN[i % LEES_KLEUREN.length])}"><span class="lees-omslag">${img}</span><span class="lees-titel">${esc(b.titel)}</span><span class="lees-wie">${wat && wie ? `${wat} van ${esc(wie)}` : esc(wie)}</span><span class="bol-knop">${koop}<span>bol.com ›</span></span>${sr}</a>`;
+      return `<a class="lees-kaartje" ${data}>${img}<span class="lees-tekst"><span class="lees-titel">${esc(b.titel)}</span><span class="lees-wie">${wat && wie ? `${wat} van ${esc(wie)}` : esc(wie)}</span><span class="bol-knop">${koop}<span>bol.com ›</span></span></span>${sr}</a>`;
+    };
+    return `<section class="wall lees-blok lees-${variant}" aria-labelledby="lees-title-${variant}">
+  <div class="wrap wall-head">
+    <h2 id="lees-title-${variant}">Lachend lezen <small class="voorstel-label">optie ${variant.toUpperCase()}</small></h2>
+    <p>Boeken en platen van cabaretiers</p>
+  </div>
+  ${strip(`strip-lezen-${variant}`, "Boeken van cabaretiers bij bol.com (advertenties)", items.map(kaart).join(""))}
+</section>`;
+  }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
   // december 2026), boven de lijst.
   function bolBlok({ artiest, voorstelling, thuis, wand, genre }) {
     const items = BOL.filter((b) => (genre ? b.genres?.includes(genre) : wand ? b[wand] : thuis ? b.homepage : voorstelling ? (b.voorstelling ? b.voorstelling === voorstelling : V.get(voorstelling).artiesten.includes(b.artiest)) : artiest && (b.artiest === artiest || b.artiesten?.includes(artiest)))).slice(0, thuis ? 1 : undefined);
     const kop = thuis ? "p" : "h2";
     const kaarten = items.map((b) => {
-      const url = `https://partner.bol.com/click/click?p=2&t=url&s=${b.partner || BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel).replace(/'/g, "%27")}`;
+      const url = bolUrl(b);
       const wie = b.auteur || (b.artiest && A.get(b.artiest) ? A.get(b.artiest).naam : "");
       const [wat, koop] = BOL_SOORT[b.soort] || ["", "Bekijk bij bol"];
       return `<aside class="bol-kaart${thuis ? " bol-compact" : wand ? " bol-wand" : ""}" aria-label="Advertentie">        <img src="${esc(b.afbeelding)}" alt="${esc(`${["lp", "cd"].includes(b.soort) ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}"${thuis === "home" ? "" : ' loading="lazy"'}>
@@ -1291,6 +1316,9 @@ ${oudejaars ? `
   ${strip("strip-oudejaars", "Oudejaarsconferences in het theater", oudejaars)}
 </section>` : ""}
 
+${lachendLezen("a")}
+${lachendLezen("b")}
+${lachendLezen("c")}
 ${GENRE_PAGINAS.length ? `
 <section class="block wrap kies-blok kleine-kop" aria-labelledby="genres-title">
   <div class="wall-head"><h2 id="genres-title">Genres</h2></div>
