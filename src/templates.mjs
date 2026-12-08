@@ -147,6 +147,17 @@ export function createTemplates(db, { ga = null } = {}) {
       voorstellingPad.set(v.id, pad + "/");
     }
   }
+  // Voorbije voorstellingen: hun oude adres gaat met een 301 naar de artiestpagina (build.mjs), zodat een link uit
+  // Google of elders nooit op niets uitkomt.
+  const oudVoorstellingPad = new Map();
+  {
+    const bezet = new Set(voorstellingPad.values());
+    for (const v of [...V.values()].sort((x, y) => x.id.localeCompare(y.id))) {
+      if (voorstellingPad.has(v.id) || !v.artiesten.length || !echteTitel(v.id) || isFestival(v.artiesten[0])) continue;
+      const pad = `/artiesten/${v.artiesten[0]}/${slugVan(v.titel) || "voorstelling"}/`;
+      if (!bezet.has(pad)) { bezet.add(pad); oudVoorstellingPad.set(v.id, pad); }
+    }
+  }
   const showLink = (vid, tekst) => voorstellingPad.has(vid) ? `<a href="${voorstellingPad.get(vid)}">${tekst}</a>` : tekst;
 
   // Vaste links onderaan elke pagina; een artiest of theater zonder aankomende voorstellingen valt weg.
@@ -2407,10 +2418,29 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <p class="video-noot">De video's komen van YouTube en laden pas als je erop klikt.</p>
       </section>`;
 
+  // "Eerder te zien": de laatste voorstellingen uit het archief op een artiestpagina zonder komende voorstellingen,
+  // nieuwste eerst, zonder kaartjesknoppen.
+  function eerderBlok(a, eerder) {
+    const zaal = (id) => (db.gigsForTheater(id).length ? `<a href="/theaters/${id}/">${esc(T.get(id).naam)}</a>` : esc(T.get(id).naam));
+    const rijen = eerder.slice(0, 15).map((g) => {
+      const t = echteTitel(g.voorstelling);
+      return `<li>${esc(fmt.long(g.datum))}: ${t ? `<em>${showLink(g.voorstelling, esc(t))}</em> in ` : ""}${zaal(g.theater)}, ${esc(T.get(g.theater).plaats)}</li>`;
+    }).join("");
+    return `<section class="seo-tekst prose eerder" aria-labelledby="eerder-titel">
+          <h2 id="eerder-titel">Eerder te zien</h2>
+          <p>Op dit moment staan er geen voorstellingen van ${esc(a.naam)} in de agenda. Zodra er nieuwe speeldata zijn, staan ze hier. Dit waren de laatste voorstellingen in onze agenda:</p>
+          <ul>${rijen}</ul>
+        </section>`;
+  }
+
   function artistPage(a) {
     const list = db.gigsForArtist(a.id);
+    // Zonder komende voorstellingen blijft de pagina bestaan (verzoek van de eigenaar, december 2026), met de
+    // voorstellingen die eerder in de agenda stonden.
+    const eerder = list.length ? [] : db.eerderVoorArtist(a.id);
     const titles = [...new Set(list.map((g) => echteTitel(g.voorstelling)).filter(Boolean))];
-    const showIds = [...new Set(list.map((g) => g.voorstelling).filter((vid) => echteTitel(vid)))];
+    const showIds = [...new Set((list.length ? list : eerder).map((g) => g.voorstelling).filter((vid) => echteTitel(vid)))];
+    const eerderTitels = [...new Set(eerder.map((g) => echteTitel(g.voorstelling)).filter(Boolean))];
     const partners = [...new Set(list.flatMap((g) => V.get(g.voorstelling).artiesten))].filter((x) => x !== a.id && !(a.ookIn || []).includes(x));
     const cityCount = new Set(list.map((g) => T.get(g.theater).plaats)).size;
     const summary = list.length
@@ -2466,18 +2496,21 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           ${a.nietOpTournee.alineas.map((x) => `<p>${esc(x)}</p>`).join("")}
           <p>Bronnen: ${opsomming(a.nietOpTournee.bronnen.map(([n, u]) => `<a href="${esc(u)}" rel="noopener">${esc(n)}</a>`))} (bekeken ${esc(fmt.long(a.nietOpTournee.gecontroleerd))}). Zodra er nieuwe speeldata zijn, staan ze hier. Tot die tijd: bekijk <a href="/alle-cabaretiers/">alle cabaretiers</a> die nu op tournee zijn.</p>
         </section>` : artiestTekst(a, list)}
+        ${eerder.length ? eerderBlok(a, eerder) : ""}
         ${list.length ? faqHtml(artiestVragen(a, list), `Veelgestelde vragen over ${a.naam}`) : ""}
         ${a.geslacht && !isGroep(a) ? `<p class="zie-ook">Bekijk ook andere <a href="/alle-cabaretiers/${a.geslacht === "vrouw" ? "vrouwen" : "mannen"}/">${a.geslacht === "vrouw" ? "vrouwelijke" : "mannelijke"} cabaretiers</a> of <a href="/alle-cabaretiers/">alle cabaretiers</a>.</p>` : ""}
         ${a.foto ? fotoCredit(a.foto) : ""}
       </div>`;
     const desc = list.length
       ? zinnen(`${a.naam} speellijst: ${plural(list.length, "voorstelling", "voorstellingen")}${titles.length === 1 ? ` van ${titles[0]}` : ""} in ${plural(cityCount, "plaats", "plaatsen")}.`, `Alle data ${jarenZin} en tickets via het theater.`, "Bekijk de hele speellijst.")
-      : a.nietOpTournee ? zinnen(`${a.naam} speellijst: staan er voorstellingen gepland? ${a.nietOpTournee.alineas[0].split(":")[0]}.`, "Lees hoe het zit en wat hij nu doet.") : `${a.naam} op Cabaretiers.com.`;
+      : a.nietOpTournee ? zinnen(`${a.naam} speellijst: staan er voorstellingen gepland? ${a.nietOpTournee.alineas[0].split(":")[0]}.`, "Lees hoe het zit en wat hij nu doet.")
+      : eerder.length ? zinnen(`Op dit moment staan er geen voorstellingen van ${a.naam} in de agenda.`, eerderTitels.length ? `Eerder te zien met ${opsomming(eerderTitels.slice(0, 3))}.`.replace(/([!?.])\.$/, "$1") : "", "Zodra er nieuwe speeldata zijn, staan ze hier.")
+      : `${a.naam} op Cabaretiers.com.`;
     // Titel kort genoeg voor Google (met " | Cabaretiers.com" erachter): bij een lange naam zonder het tweede deel.
     // Mensen zoeken op "tickets", niet op "kaarten" (Search Console, december 2026: "christel de laat 2027 tickets",
     // "jochem myjer show tickets"). De titel noemt de jaren van het seizoen: een los jaar aan het eind met minder dan drie
     // speeldata ("2026-2028" bij één avond in 2028) laat hij weg, want gezocht wordt op "speellijst 2027".
-    const titel = !list.length ? (a.nietOpTournee ? `${a.naam} speellijst en voorstellingen` : a.naam)
+    const titel = !list.length ? (a.nietOpTournee || eerder.length ? `${a.naam} speellijst en voorstellingen` : a.naam)
       : [`${a.naam} speellijst ${jarenTitel}: tournee en tickets`, `${a.naam} speellijst ${jarenTitel} en tickets`].find((t, i) => t.length <= [47, 60][i]) || `${a.naam} speellijst ${jarenTitel}`;
     return layout({ title: titel, description: desc, path: `/artiesten/${a.id}/`, section: "artiesten", body, schema: { type: "ProfilePage", foto: a.foto ? a : null, kruimels: [["Artiesten", "/artiesten/"], [a.naam, `/artiesten/${a.id}/`]], hoofd: { "@id": artiestLd(a.id)["@id"] }, extra: [artiestLd(a.id), ...eventsLd(list), ...(list.length ? [faqLd(artiestVragen(a, list), `/artiesten/${a.id}/`)] : [])] } });
   }
@@ -3755,6 +3788,6 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     adresVan,
     genrePad, controlePagina, dashboardPagina, dashboardPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
     home, agendaIndex, agendaData, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, about, privacy, notFound,
-    voorstellingPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad,
+    voorstellingPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
   };
 }

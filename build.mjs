@@ -99,10 +99,11 @@ write("/artiesten/", t.artistIndex());
 write("/alle-cabaretiers/", t.cabaretiersPagina("alle"));
 write("/alle-cabaretiers/vrouwen/", t.cabaretiersPagina("vrouw"));
 write("/alle-cabaretiers/mannen/", t.cabaretiersPagina("man"));
-// Alleen artiesten en zalen met aankomende voorstellingen krijgen een pagina.
-// Festivalnamen in artiesten.json (zie festivals.json) niet: die staan onder /festivals/ (doorverwijzing hieronder).
-// Ook een artiest zonder voorstellingen met nietOpTournee (uitleg met bronnen, zoals Stefano Keizers) krijgt een pagina.
-for (const a of db.artiesten.values()) if (!t.festivalVan.has(a.id) && (db.gigsForArtist(a.id).length || a.nietOpTournee)) write(`/artiesten/${a.id}/`, t.artistPage(a));
+// Elke artiest die ooit in de agenda stond, houdt een pagina, ook als de tournee voorbij is (verzoek van de eigenaar,
+// december 2026): zonder komende voorstellingen met "Eerder te zien" uit het archief. Zalen alleen met aankomende
+// voorstellingen. Festivalnamen in artiesten.json (zie festivals.json) niet: die staan onder /festivals/
+// (doorverwijzing hieronder). Ook een artiest met nietOpTournee (uitleg met bronnen, zoals Stefano Keizers).
+for (const a of db.artiesten.values()) if (!t.festivalVan.has(a.id) && (db.gigsForArtist(a.id).length || db.eerderVoorArtist(a.id).length || a.nietOpTournee)) write(`/artiesten/${a.id}/`, t.artistPage(a));
 // Elke voorstelling met een eigen titel: /artiesten/<artiest>/<voorstelling>/.
 for (const [vid, pad] of t.voorstellingPaden) write(pad, t.voorstellingPagina(vid));
 write("/theaters/", t.theaterIndex());
@@ -168,6 +169,11 @@ writeFileSync(join(out, "sitemap.xml"),
     `RedirectMatch 301 ^${van.replace(/\/$/, "").replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}/?$ ${SITE.url}${naar}`);
   // /artiesten/<festival>/ en alles daaronder (oude voorstellingspagina's) -> /festivals/<festival>/.
   for (const [id, f] of [...t.festivalVan].sort()) regels.push(`RedirectMatch 301 ^/artiesten/${id.replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}(/.*)?$ ${SITE.url}/festivals/${f}/`);
+  // Een voorstelling die voorbij is: haar pagina gaat naar de artiestpagina (die blijft altijd bestaan).
+  for (const [vid, pad] of [...t.oudVoorstellingPad].sort((x, y) => x[1].localeCompare(y[1]))) {
+    const artiest = `/artiesten/${db.voorstellingen.get(vid).artiesten[0]}/`;
+    if (!bestaat.has(pad) && bestaat.has(artiest)) regels.push(`RedirectMatch 301 ^${pad.replace(/\/$/, "").replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}/?$ ${SITE.url}${artiest}`);
+  }
   // Een theater met een nieuw id (comedytrain-nieuwe-toomler-amsterdam -> comedytrain): het oude adres gaat mee.
   for (const th of db.theaters.values()) for (const o of th.oudeIds || []) regels.push(`RedirectMatch 301 ^/theaters/${o.replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}/?$ ${SITE.url}/theaters/${th.id}/`);
   // Een zaal die zich heeft afgemeld (afgemeld in theaters.json): de theaterpagina gaat naar /theaters/,

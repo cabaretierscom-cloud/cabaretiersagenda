@@ -272,6 +272,9 @@ export function loadData(dir, { today }) {
     eerstGezien,
     // ookIn: de artiest speelt ook in een duo of groep (Roel Maalderink in Roel & Jos Maalderink); die avonden
     // staan dan ook op zijn of haar eigen pagina.
+    // Voorbije speeldata van een artiest (het archief), nieuwste eerst: voor de artiestpagina zonder komende
+    // voorstellingen (december 2026, verzoek van de eigenaar: artiestpagina's gaan nooit meer offline).
+    eerderVoorArtist: (id) => { const ids = [id, ...(A.get(id)?.ookIn || [])]; return gigs.filter((g) => g.datum < today && V.get(g.voorstelling).artiesten.some((a) => ids.includes(a))).sort((x, y) => y.datum.localeCompare(x.datum)); },
     gigsForArtist: (id) => { const ids = [id, ...(A.get(id)?.ookIn || [])]; return upcoming.filter((g) => V.get(g.voorstelling).artiesten.some((a) => ids.includes(a))); },
     gigsForTheater: (id) => upcoming.filter((g) => g.theater === id),
     festivals: F,
