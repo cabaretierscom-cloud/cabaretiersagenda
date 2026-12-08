@@ -840,7 +840,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   const BOL = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/bol.json", import.meta.url), "utf8")); } catch { return []; }
   })();
-  const BOL_PARTNER = "1336381";
+  const BOL_PARTNER = "1568337";
   // Per soort product de zin onder de titel en de tekst op de knop.
   const BOL_SOORT = { boek: ["Het boek", "Koop het boek"], dvd: ["De dvd", "Koop de dvd"], lp: ["De lp", "Koop de lp"], cd: ["De cd", "Koop de cd"] };
   // Op de homepage staat onder de titel de ondertitel (zonder punt) in plaats van "Het boek van …" (verzoek van de
