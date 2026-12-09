@@ -2186,8 +2186,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 }
 .lees-boek { position: relative; flex: 0 0 auto; display: flex; flex-direction: column; width: 150px; scroll-snap-align: start; text-decoration: none; color: var(--ink); }
 .lees-boek .lees-omslag { height: 236px; display: flex; align-items: flex-end; justify-content: center; }
-.lees-boek img { display: block; height: 224px; width: auto; max-width: 150px; object-fit: contain; border-radius: 3px 6px 6px 3px; box-shadow: 5px 5px 0 var(--ink); transition: transform .2s ease; transform-origin: bottom center; }
-.lees-boek .vierkant img { height: 150px; }
+.lees-boek img { display: block; height: auto; max-height: 224px; width: auto; max-width: 150px; object-fit: contain; border-radius: 3px 6px 6px 3px; box-shadow: 5px 5px 0 var(--ink); transition: transform .2s ease; transform-origin: bottom center; }
+.lees-boek .vierkant img { max-height: 150px; }
 .lees-boek:hover img, .lees-boek:focus-visible img { transform: translateY(-8px) rotate(-2deg); }
 .lees-boek:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
 .lees-boek .lees-titel { margin-top: 50px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.25rem; line-height: 1; text-transform: uppercase; }
@@ -2198,7 +2198,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .strip:has(.lees-boek) { --plank: 218px; }
   .lees-boek { width: 128px; }
   .lees-boek .lees-omslag { height: 206px; }
-  .lees-boek img { height: 196px; max-width: 128px; }
+  .lees-boek img { max-height: 196px; max-width: 128px; }
 }
 
 /* Lachend lezen staat op de telefoon (tot 900 px) bovenaan onder "Nu in het theater", in plaats van de losse advertentie;
