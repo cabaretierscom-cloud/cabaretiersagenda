@@ -135,6 +135,28 @@
     // zichtbare groep; bij minder dan tien zichtbare artiesten verborgen.
     // Meer tegels (december 2026): elke volgende tegel staat vier rijen na de vorige, op de twee rechtse plekken van
     // een rij in dezelfde letter; is de lijst daarvoor te kort, dan is hij weg.
+    // De boekenplank in de wand (/alle-cabaretiers/, voorstel december 2026): een rij van de hele breedte na de eerste
+    // volle rij vanaf tien artiesten (computer, zes naast elkaar: na twaalf, dus als derde rij; telefoon, twee naast
+    // elkaar: na tien), in de eerste zichtbare groep met zoveel artiesten; anders verborgen.
+    const plank = az?.querySelector("li.az-plank-li");
+    if (plank) {
+      const zetPlank = () => {
+        plank.hidden = true;
+        const zichtbaar = (ul) => [...ul.querySelectorAll("li[data-naam]:not([hidden])")];
+        const uls = [...az.querySelectorAll(".az-group:not([hidden]) ul")];
+        const kolommen = uls[0] ? getComputedStyle(uls[0]).gridTemplateColumns.split(" ").filter(Boolean).length || 2 : 2;
+        const n = Math.ceil(10 / kolommen) * kolommen;
+        const ul = uls.find((u) => zichtbaar(u).length > n);
+        if (ul) { zichtbaar(ul)[n - 1].after(plank); plank.hidden = false; }
+        az.querySelectorAll(".az-group").forEach((g) => { if (!g.querySelector("li[data-naam]:not([hidden])")) g.hidden = true; });
+      };
+      zetPlank();
+      zoekArtiest.addEventListener("input", zetPlank);
+      knoppen?.addEventListener("click", () => requestAnimationFrame(zetPlank));
+      document.querySelectorAll(".letters a").forEach((a) => a.addEventListener("click", () => requestAnimationFrame(zetPlank)));
+      let wachtPlank;
+      addEventListener("resize", () => { clearTimeout(wachtPlank); wachtPlank = setTimeout(zetPlank, 150); });
+    }
     const [adv, ...extraAdv] = az ? az.querySelectorAll("li.az-bol-li") : [];
     if (adv) {
       const plaatsExtra = () => {

@@ -2203,6 +2203,11 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 
 /* Lachend lezen staat op de telefoon (tot 900 px) bovenaan onder "Nu in het theater", in plaats van de losse advertentie;
    op de computer tussen "Zoek in de buurt" en Comedy Clubs (verzoek van de eigenaar, 9 december 2026). */
+/* De boekenplank als rij in de affichewand van /alle-cabaretiers/ (voorstel december 2026): de hele breedte van het
+   scherm, net als op de homepage, met de kop op de lijn van de inhoud. */
+.az-group li.az-plank-li { grid-column: 1 / -1; margin-inline: calc((100% - var(--vb, 100vw)) / 2); padding-block: 6px 4px; }
+.az-group .lees-wand .wall-head h3 { font-size: var(--step-3); margin: 0; padding: 0; border: 0; }
+.az-group .lees-wand .lees-boek { display: flex; }
 .lees-boven { display: none; }
 @media (max-width: 900px) {
   .lees-boven { display: block; margin-top: 18px; }

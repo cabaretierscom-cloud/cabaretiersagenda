@@ -886,10 +886,13 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
       const hoes = ["lp", "cd"].includes(b.soort);
       return `<a class="lees-boek" href="${esc(bolUrl(b))}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}"><span class="lees-omslag${hoes ? " vierkant" : ""}"><img src="${esc(b.afbeelding)}" alt="${esc(`${hoes ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}" loading="lazy" decoding="async"></span><span class="lees-titel">${esc(b.titel)}</span>${wie ? `<span class="lees-wie">${esc(wie)}</span>` : ""}<span class="lees-bol">bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a>`;
     };
-    return `<section class="wall lees-blok lees-${plek} kleine-kop" aria-labelledby="lees-title-${plek}">
-  <div class="wrap wall-head"><h2 id="lees-title-${plek}">De boekenplank</h2></div>
+    // `plek` "wand": als rij van de hele breedte in de affichewand van /alle-cabaretiers/ (voorstel december 2026).
+    const kop = plek === "wand" ? "h3" : "h2";
+    const blok = `<section class="wall lees-blok lees-${plek} kleine-kop" aria-labelledby="lees-title-${plek}">
+  <div class="wrap wall-head"><${kop} id="lees-title-${plek}">De boekenplank</${kop}></div>
   ${strip(`strip-lezen-${plek}`, "Boeken van cabaretiers bij bol.com (advertenties)", items.map(boek).join(""))}
 </section>`;
+    return plek === "wand" ? `<li class="az-plank-li">${blok}</li>` : blok;
   }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
   // december 2026), boven de lijst.
@@ -1778,7 +1781,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   // letter met minstens tien; agenda.js zet hem na sorteren of zoeken op de tweede rij en verbergt hem bij minder dan tien
   // artiesten. Een tweede tegel (Mama is boos op /vrouwen/, december 2026) staat zonder JavaScript aan het eind van de
   // laatste letter; agenda.js zet elke volgende tegel vier rijen verder.
-  function azLijst(items, { zoekLabel = "Zoek een artiest", voorbeeld = "Bijvoorbeeld: Kroos", advertentie = [] } = {}) {
+  function azLijst(items, { zoekLabel = "Zoek een artiest", voorbeeld = "Bijvoorbeeld: Kroos", advertentie = [], plank = "" } = {}) {
     const [eersteAdv, ...extraAdv] = advertentie;
     const opNaam = [...items].sort((x, y) => x.a.naam.localeCompare(y.a.naam, "nl", { sensitivity: "base" }));
     const letter = (n) => { const c = n.normalize("NFD")[0].toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
@@ -1802,7 +1805,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div>
       <div class="az" id="az">${[...groepen].map(([l, items]) => `<section class="az-group" id="letter-${l === "#" ? "0" : l}">
         <h3>${l}</h3>
-        <ul>${items.map(({ a, list }, i) => `${eersteAdv && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}<span class="ac">${plural(list.length, "datum", "data")}</span><span class="an">${esc(a.naam)}</span><span class="ad">Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}</span></a></li>`).join("")}${eersteAdv && l === [...groepen][0][0] && ![...groepen].some(([, g]) => g.length > 10) ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}${l === [...groepen].at(-1)[0] ? extraAdv.map((x) => `<li class="az-bol-li">${x}</li>`).join("") : ""}</ul>
+        <ul>${items.map(({ a, list }, i) => `${plank && i === 12 && l === [...groepen].find(([, g]) => g.length > 12)?.[0] ? plank : ""}${eersteAdv && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}<span class="ac">${plural(list.length, "datum", "data")}</span><span class="an">${esc(a.naam)}</span><span class="ad">Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}</span></a></li>`).join("")}${eersteAdv && l === [...groepen][0][0] && ![...groepen].some(([, g]) => g.length > 10) ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}${l === [...groepen].at(-1)[0] ? extraAdv.map((x) => `<li class="az-bol-li">${x}</li>`).join("") : ""}</ul>
       </section>`).join("")}</div>
       <p class="empty" id="az-leeg" hidden>Geen artiest gevonden met deze naam.</p>`;
   }
@@ -2020,7 +2023,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     </section>` : ""}
     <section class="block wrap az-blok" aria-labelledby="az-titel">
       <h2 class="${soort === "alle" ? "visually-hidden" : "sub-head"}" id="az-titel">${esc(P.naam)} van A tot Z</h2>
-      ${azLijst(items, { zoekLabel: soort === "vrouw" ? "Zoek een cabaretière of comedian" : "Zoek een cabaretier of comedian", ...(soort === "alle" ? { voorbeeld: "Peter Pannekoek of Kim Schuddeboom", advertentie: bolBlok({ wand: "alleCabaretiers" }) } : soort === "vrouw" ? { advertentie: bolBlok({ wand: "vrouwen" }) } : {}) })}
+      ${azLijst(items, { zoekLabel: soort === "vrouw" ? "Zoek een cabaretière of comedian" : "Zoek een cabaretier of comedian", ...(soort === "alle" ? { voorbeeld: "Peter Pannekoek of Kim Schuddeboom", plank: lachendLezen("wand") } : soort === "vrouw" ? { advertentie: bolBlok({ wand: "vrouwen" }) } : {}) })}
       ${soort === "alle" ? "" : `<p class="zie-ook az-zie-ook">Bekijk ook ${andere.join(", ")} of <a href="/artiesten/">alle artiesten</a>.</p>`}
       <div class="seo-tekst prose">
         ${tekst.join("\n        ")}
