@@ -1,7 +1,7 @@
 {
   "bron": "delamar",
   "naam": "DeLaMar",
-  "opgehaald": "2026-12-08",
+  "opgehaald": "2026-12-09",
   "theaters": [
     {
       "id": "delamar",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "Sara Kroos"
-      ],
-      "titel": "Prikkelarme Kermis",
-      "genre": "cabaret",
-      "datum": "2026-12-08",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/sara-kroos/"
-    },
     {
       "theater": "delamar",
       "artiesten": [
@@ -565,7 +552,7 @@
       "genre": "cabaret",
       "datum": "2027-01-08",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/anuar/"
     },
@@ -1130,28 +1117,6 @@
     }
   ],
   "recensies": {
-    "https://delamar.nl/voorstellingen/sara-kroos/": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": 4,
-        "citaat": "Sara Kroos laat je lachen én grijpt je naar de keel"
-      },
-      {
-        "medium": "Trouw",
-        "sterren": 4,
-        "citaat": "Sara Kroos kan als geen ander licht maken wat zwaar is"
-      },
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "Sara Kroos is terug op het cabaretpodium en beter dan ooit"
-      },
-      {
-        "medium": "NRC",
-        "sterren": 3,
-        "citaat": "Kroos is een heel sterke en natuurlijke verteller"
-      }
-    ],
     "https://delamar.nl/voorstellingen/rene-van-meurs/": [
       {
         "medium": "de Volkskrant",

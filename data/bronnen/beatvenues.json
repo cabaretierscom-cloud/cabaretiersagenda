@@ -1,7 +1,7 @@
 {
   "bron": "beatvenues",
   "naam": "Stadsschouwburg Antwerpen en Capitole Gent",
-  "opgehaald": "2026-12-08",
+  "opgehaald": "2026-12-09",
   "theaters": [
     {
       "id": "stadsschouwburg-antwerpen",
@@ -21,45 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "stadsschouwburg-antwerpen",
-      "artiesten": [
-        "Alex Agnew"
-      ],
-      "titel": "No more heroes",
-      "genre": "stand-up",
-      "datum": "2027-03-25",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/alex-agnew-14a92a88"
-    },
-    {
-      "theater": "stadsschouwburg-antwerpen",
-      "artiesten": [
-        "Erhan Demirci"
-      ],
-      "titel": "Made in cité",
-      "genre": "stand-up",
-      "datum": "2027-06-11",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/erhan-demirci-3770b860"
-    },
-    {
-      "theater": "stadsschouwburg-antwerpen",
-      "artiesten": [
-        "Yannick Noben"
-      ],
-      "titel": "Eindejaarsconference 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2027-01-30",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/yannick-noben-419d4c34"
-    },
     {
       "theater": "stadsschouwburg-antwerpen",
       "artiesten": [],
@@ -114,6 +75,45 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/cinderella-69ae61de"
+    },
+    {
+      "theater": "stadsschouwburg-antwerpen",
+      "artiesten": [
+        "Alex Agnew"
+      ],
+      "titel": "No more heroes",
+      "genre": "stand-up",
+      "datum": "2027-03-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/alex-agnew-14a92a88"
+    },
+    {
+      "theater": "stadsschouwburg-antwerpen",
+      "artiesten": [
+        "Erhan Demirci"
+      ],
+      "titel": "Made in cité",
+      "genre": "stand-up",
+      "datum": "2027-06-11",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/erhan-demirci-3770b860"
+    },
+    {
+      "theater": "stadsschouwburg-antwerpen",
+      "artiesten": [
+        "Yannick Noben"
+      ],
+      "titel": "Eindejaarsconference 2026",
+      "genre": "oudejaarsconference",
+      "datum": "2027-01-30",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/yannick-noben-419d4c34"
     },
     {
       "theater": "stadsschouwburg-antwerpen",
@@ -243,6 +243,39 @@
     },
     {
       "theater": "capitole-gent",
+      "artiesten": [],
+      "titel": "Cinderella, de musical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-13",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/cinderella-69ae61de"
+    },
+    {
+      "theater": "capitole-gent",
+      "artiesten": [],
+      "titel": "Cinderella, de musical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-13",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/cinderella-69ae61de"
+    },
+    {
+      "theater": "capitole-gent",
+      "artiesten": [],
+      "titel": "Cinderella, de musical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-14",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/cinderella-69ae61de"
+    },
+    {
+      "theater": "capitole-gent",
       "artiesten": [
         "Alex Agnew"
       ],
@@ -357,39 +390,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.capitole-gent.be/evenement/han-solo-2d48971c"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [],
-      "titel": "Cinderella, de musical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-03-13",
-      "tijd": "14:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/cinderella-69ae61de"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [],
-      "titel": "Cinderella, de musical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-03-13",
-      "tijd": "18:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/cinderella-69ae61de"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [],
-      "titel": "Cinderella, de musical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-03-14",
-      "tijd": "14:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/cinderella-69ae61de"
     },
     {
       "theater": "capitole-gent",
@@ -520,19 +520,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.capitole-gent.be/evenement/dries-heyneman-73ee57e6"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [
-        "Kamal Kharmach"
-      ],
-      "titel": "Mag ik even? 2026",
-      "genre": "stand-up",
-      "datum": "2026-12-08",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/kamal-kharmach-8beb47fd"
     },
     {
       "theater": "capitole-gent",

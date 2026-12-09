@@ -1,7 +1,7 @@
 {
   "bron": "spot-groningen",
   "naam": "SPOT Groningen",
-  "opgehaald": "2026-12-08",
+  "opgehaald": "2026-12-09",
   "theaters": [
     {
       "id": "de-oosterpoort",
@@ -53,19 +53,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "de-oosterpoort",
-      "artiesten": [
-        "Anne & Bas"
-      ],
-      "titel": "De Natte Dromen Revue",
-      "genre": "cabaret",
-      "datum": "2026-12-08",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.spotgroningen.nl/programma/anne-bas/"
-    },
     {
       "theater": "de-oosterpoort",
       "artiesten": [
@@ -127,7 +114,7 @@
       "genre": "cabaret",
       "datum": "2026-12-18",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.spotgroningen.nl/programma/guido-weijers-6/"
     },

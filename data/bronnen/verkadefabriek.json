@@ -1,7 +1,7 @@
 {
   "bron": "verkadefabriek",
   "naam": "Verkadefabriek",
-  "opgehaald": "2026-12-08",
+  "opgehaald": "2026-12-09",
   "theaters": [
     {
       "id": "verkadefabriek-s-hertogenbosch",
@@ -945,7 +945,7 @@
       "genre": "cabaret",
       "datum": "2027-05-13",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "try-out",
       "bron": "https://www.verkadefabriek.nl/agenda/hidde-van-gestel-nieuw-programma-try-out-162892"
     },
@@ -1052,6 +1052,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.verkadefabriek.nl/agenda/schrale-troost-de-nieuwjaarsvoorstelling-167826"
+    },
+    {
+      "theater": "verkadefabriek-s-hertogenbosch",
+      "artiesten": [
+        "Jochen Otten"
+      ],
+      "titel": "Dubbel met Ruud Smulders",
+      "genre": "cabaret",
+      "datum": "2027-05-14",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.verkadefabriek.nl/agenda/jochen-otten-dubbel-met-ruud-smulders-try-out-167991"
+    },
+    {
+      "theater": "verkadefabriek-s-hertogenbosch",
+      "artiesten": [
+        "Jochen Otten"
+      ],
+      "titel": "Dubbel met Alina Sharipova",
+      "genre": "cabaret",
+      "datum": "2027-05-15",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.verkadefabriek.nl/agenda/jochen-otten-dubbel-met-alina-sharipova-try-out-167992"
     }
   ],
   "recensies": {}

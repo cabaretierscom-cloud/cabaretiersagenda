@@ -759,6 +759,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "arjan-kleton-lomp",
+    "titel": "Lomp",
+    "artiesten": [
+      "arjan-kleton"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "arjan-kleton-ongewenst",
     "titel": "Ongewenst",
     "artiesten": [
@@ -926,6 +934,14 @@
     "titel": "Neverlike",
     "artiesten": [
       "balballoona"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "banger-dan-ik-hntjong-regie-dimphna-van-kempen",
+    "titel": "HNTjong | regie Dimphna van Kempen",
+    "artiesten": [
+      "banger-dan-ik"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -2238,27 +2254,6 @@
     "theater": "amai-comedy-club-gent"
   },
   {
-    "id": "comedy-talent-award-kwartfinale-1-comedyhuis-utrecht",
-    "titel": "Comedy Talent Award – Kwartfinale 1",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
-  },
-  {
-    "id": "comedy-talent-award-try-out-halvefinalisten-1-comedyhuis-utrecht",
-    "titel": "Comedy Talent Award – Try-out halvefinalisten 1",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
-  },
-  {
-    "id": "comedy-talent-award-try-out-kwartfinalisten-de-kargadoor-utrecht",
-    "titel": "Comedy Talent Award – try-out kwartfinalisten",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "de-kargadoor-utrecht"
-  },
-  {
     "id": "comedy-talent-award-voorronde-7-comedyhuis-utrecht",
     "titel": "Comedy Talent Award - Voorronde 7",
     "artiesten": [],
@@ -2912,13 +2907,6 @@
     "genre": "improvisatie"
   },
   {
-    "id": "de-jongejaars-comedyhuis-utrecht",
-    "titel": "De Jongejaars",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
-  },
-  {
     "id": "de-kersthaas-de-grote-haay",
     "titel": "De Grote Haay",
     "artiesten": [
@@ -3122,6 +3110,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "de-plaats-die-ik-inneem-de-warande-turnhout",
+    "titel": "De plaats die ik inneem",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "de-warande-turnhout"
+  },
+  {
     "id": "de-poes-van-usi-loes-joshua-timisela",
     "titel": "Joshua Timisela",
     "artiesten": [
@@ -3172,14 +3167,6 @@
   {
     "id": "de-spiegel-battoe",
     "titel": "Battoe",
-    "artiesten": [
-      "de-spiegel"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "de-spiegel-zoo-i",
-    "titel": "Zoo(i)",
     "artiesten": [
       "de-spiegel"
     ],
@@ -3892,13 +3879,6 @@
     "theater": "comedy-cafe-amsterdam"
   },
   {
-    "id": "eindshow-wintercourse-comedyhuis-utrecht",
-    "titel": "Eindshow wintercourse",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
-  },
-  {
     "id": "elfie-tromp-aai-poesje-aai-poesje",
     "titel": "Aai Poesje Aai Poesje",
     "artiesten": [
@@ -4403,13 +4383,6 @@
     "artiesten": [],
     "genre": "stand-up",
     "theater": "comedyhuis-utrecht"
-  },
-  {
-    "id": "freedom-is-no-joke-de-kargadoor-utrecht",
-    "titel": "Freedom is no joke",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "de-kargadoor-utrecht"
   },
   {
     "id": "freek-de-jonge-wisten-wij-veel",
@@ -5999,6 +5972,22 @@
     ]
   },
   {
+    "id": "jochen-otten-dubbel-met-alina-sharipova",
+    "titel": "Dubbel met Alina Sharipova",
+    "artiesten": [
+      "jochen-otten"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "jochen-otten-dubbel-met-ruud-smulders",
+    "titel": "Dubbel met Ruud Smulders",
+    "artiesten": [
+      "jochen-otten"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "joel-borelli-joie-de-vivre",
     "titel": "Joie de vivre",
     "artiesten": [
@@ -6426,6 +6415,14 @@
     "ookGenres": [
       "improvisatie"
     ]
+  },
+  {
+    "id": "karolien-verlinden-de-formatie-en-zonzo-compagnie-re-beat",
+    "titel": "Re:Beat",
+    "artiesten": [
+      "karolien-verlinden-de-formatie-en-zonzo-compagnie"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "kasper-van-der-laan-ruim",
@@ -7533,6 +7530,14 @@
     ]
   },
   {
+    "id": "maas-theater-en-dans-grote-mensen-skeletje",
+    "titel": "Skeletje",
+    "artiesten": [
+      "maas-theater-en-dans-grote-mensen"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "maas-theater-en-dans-i-s-m-wunderbaum-en-nou-gaan-we-even-helemaal-uit-onze-plaa",
     "titel": "EN NOU GAAN WE EVEN HELEMAAL UIT ONZE PLAAT (een topshow)",
     "artiesten": [
@@ -8218,6 +8223,7 @@
     ],
     "genre": "kleinkunst",
     "ookGenres": [
+      "cabaret",
       "muzikaal"
     ]
   },
@@ -8829,16 +8835,6 @@
       "olga-koch"
     ],
     "genre": "stand-up"
-  },
-  {
-    "id": "oneliner-extravaganza-oudejaars-editie-2026-in-oneliners-comedyhuis-utrecht",
-    "titel": "Oneliner Extravaganza, oudejaars editie: 2026 In Oneliners",
-    "artiesten": [],
-    "genre": "oudejaarsconference",
-    "theater": "comedyhuis-utrecht",
-    "ookGenres": [
-      "actueel"
-    ]
   },
   {
     "id": "onias-landveld-jorgen-raymann-emiel-van-der-logt-howard-komproe-joshua-timisela",
@@ -9503,6 +9499,9 @@
         "citaat": "Pieter Verelst bewijst opnieuw tot de strafste cabaretiers van Vlaanderen te behoren: een show die tegelijk bulderlach, chaos en ontroering serveert.",
         "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/altijd-aan-pieter-verelst"
       }
+    ],
+    "ookGenres": [
+      "stand-up"
     ]
   },
   {
@@ -9970,6 +9969,14 @@
       "remy-evers"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "rendier-raak-mij-alba-theaterhuis",
+    "titel": "Alba theaterhuis",
+    "artiesten": [
+      "rendier-raak-mij"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "rene-oskam-carrousel",
@@ -10899,6 +10906,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "silas-neumann-en-joeso-peters-graven",
+    "titel": "Graven",
+    "artiesten": [
+      "silas-neumann-en-joeso-peters"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "silvesters-comedy-club-comedy-night-in-orpheus",
     "titel": "Comedy Night in Orpheus!",
     "artiesten": [
@@ -11125,6 +11140,14 @@
   {
     "id": "sprookjes-enzo-wit",
     "titel": "Wit",
+    "artiesten": [
+      "sprookjes-enzo"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "sprookjes-enzo-zee",
+    "titel": "Zee",
     "artiesten": [
       "sprookjes-enzo"
     ],
@@ -12382,20 +12405,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "try-out-comedy-talent-award-kwart-finalisten-comedyhuis-utrecht",
-    "titel": "Try Out Comedy Talent Award Kwart Finalisten",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
-  },
-  {
-    "id": "try-out-comedy-talent-award-kwart-finalisten-de-kargadoor-utrecht",
-    "titel": "Try Out Comedy Talent Award Kwart Finalisten",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "de-kargadoor-utrecht"
-  },
-  {
     "id": "try-out-wie-is-hier-nou-gek-try-out-wie-is-hier-nou-gek",
     "titel": "Try-out: Wie is hier nou gek",
     "artiesten": [
@@ -12615,6 +12624,13 @@
         "bron": "https://www.theaterzuidplein.nl/agenda/anansi-de-spin-en-de-gulzige-tijger-4-nr5g"
       }
     ]
+  },
+  {
+    "id": "veenendaal-lacht-comedy-night-theater-lampegiet",
+    "titel": "Veenendaal Lacht - Comedy Night",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "theater-lampegiet"
   },
   {
     "id": "veenendaal-lacht-talent-night-theater-lampegiet",
@@ -12947,17 +12963,6 @@
       "jorgen-raymann"
     ],
     "genre": "stand-up"
-  },
-  {
-    "id": "wilko-terwijn-oudejaars-2026",
-    "titel": "Oudejaars 2026",
-    "artiesten": [
-      "wilko-terwijn"
-    ],
-    "genre": "oudejaarsconference",
-    "ookGenres": [
-      "actueel"
-    ]
   },
   {
     "id": "william-boeva-drift",
@@ -13328,13 +13333,6 @@
     "theater": "comedy-cafe-amsterdam"
   },
   {
-    "id": "zaterdagavondshow-kersteditie-comedyhuis-utrecht",
-    "titel": "Zaterdagavondshow – Kersteditie",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
-  },
-  {
     "id": "zeg-maar-dag-zeg-maar-dag",
     "titel": "Zeg Maar Dag",
     "artiesten": [
@@ -13368,12 +13366,5 @@
       "zoe-bizoe"
     ],
     "genre": "cabaret"
-  },
-  {
-    "id": "zondagmiddagshow-feestdageneditie-comedyhuis-utrecht",
-    "titel": "Zondagmiddagshow – feestdageneditie",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
   }
 ]

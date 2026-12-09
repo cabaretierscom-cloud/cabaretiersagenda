@@ -2,28 +2,9 @@
   "bron": "5to9",
   "naam": "Agenda van 5to9",
   "soort": "speellijst",
-  "opgehaald": "2026-12-08",
+  "opgehaald": "2026-12-09",
   "theaters": [],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Feestzaal Astoria",
-        "plaats": "Menen",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Dries Heyneman"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2026-12-08",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.wicket.be/vodeklucht/vo-de-klucht-dries-heyneman"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -1633,6 +1614,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Skyline Park",
+        "plaats": "Izegem",
+        "land": "BE",
+        "website": "https://skylinepark.be"
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-01-20",
+      "tijd": null,
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://skylinepark.be/comedy/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "Cultuurcentrum",
         "plaats": "Evergem",
         "land": "BE",
@@ -2925,7 +2925,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Corso",
+        "naam": "corso",
         "plaats": "Berchem",
         "land": "BE",
         "website": "https://www.corso.be"
@@ -4115,7 +4115,7 @@
       "genre": "stand-up",
       "datum": "2027-03-13",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.zeelandtheaters.nl/programma/arnout-van-den-bossche-de-relatiefluisteraar/13-03-2027-20-00"
     },

@@ -2,7 +2,7 @@
   "bron": "grofgeschud",
   "naam": "Speellijst van Grof Geschud",
   "soort": "speellijst",
-  "opgehaald": "2026-12-08",
+  "opgehaald": "2026-12-09",
   "theaters": [],
   "speeldata": [
     {
@@ -415,7 +415,7 @@
       "genre": "cabaret",
       "datum": "2027-02-18",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.cchetspoor.be/programmatie?cdbid=4388f3f5-3da3-4e8d-ae28-661494f921a0&utm_source=www.cchetspoor.be&utm_medium=referral&utm_campaign=widgets"
     },
@@ -667,7 +667,7 @@
       "genre": "cabaret",
       "datum": "2027-03-19",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/schouwburg_noord/flow/tickets?event=926791364840&l=nl#!/addtickets"
     },
@@ -703,7 +703,7 @@
       "genre": "cabaret",
       "datum": "2027-03-24",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://vaart.recreatex.be/Tickets/Detail?ID=ca2faf0b-405b-f111-9596-f3cca8aede45"
     },
@@ -721,7 +721,7 @@
       "genre": "cabaret",
       "datum": "2027-03-25",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/cc_nova/addtickets?event=555242548062#!/addtickets"
     },
@@ -973,7 +973,7 @@
       "genre": "cabaret",
       "datum": "2027-04-29",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/bkz/flow/tickets?event=386548451682#!/addtickets"
     },
@@ -1300,6 +1300,24 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/verkadefabriek/addtickets?edit=yes&event=162313&extraevents=&flow=basketwithcheckout&l=nl&returnurl=https%3A%2F%2Fwww.verkadefabriek.nl%2Fagenda&accesskey=a72ed6fb09bf483ba23b9a5e&signature=4D74BC684E0AD0B4C164CD279C3AB60CBB74FED419E05D452B69CEAC79EB8FFF#!/addtickets"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "OLT Rivierenhof",
+        "plaats": "Deurne",
+        "land": "BE"
+      },
+      "artiesten": [
+        "Grof Geschud"
+      ],
+      "titel": "Vieren",
+      "genre": "cabaret",
+      "datum": "2027-07-29",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://apps.ticketmatic.com/widgets/kl/flow/venue?event=108488212713&l=nl#!/addtickets"
     }
   ],
   "recensies": {}
