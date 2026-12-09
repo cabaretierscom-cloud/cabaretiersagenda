@@ -866,7 +866,10 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // "Lachend lezen" op de homepage (december 2026, verzoek van de eigenaar, optie A "boekenplank", ontwerpen op de tak
   // voorstel-lachend-lezen): alle boeken uit data/bol.json (geen platen, verzoek van de eigenaar) in één rij om opzij te vegen, de omslagen op een zwarte
   // plank, titel, schrijver en "bol.com ›" eronder. Elke omslag is een partnerlink (data-bol voor de klikmeting).
-  function lachendLezen() {
+  // De rij staat twee keer in de HTML (verzoek van de eigenaar, 9 december 2026): `plek` "boven" alleen op de telefoon
+  // (tot 900 px) onder "Nu in het theater", in plaats van de losse advertentie van het kleurvlak; "onder" alleen op de
+  // computer, tussen "Zoek in de buurt" en Comedy Clubs. CSS toont er één.
+  function lachendLezen(plek) {
     const items = [...new Map(BOL.filter((b) => !["lp", "cd"].includes(b.soort)).map((b) => [b.productId, b])).values()];
     if (!items.length) return "";
     const boek = (b) => {
@@ -874,9 +877,9 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
       const hoes = ["lp", "cd"].includes(b.soort);
       return `<a class="lees-boek" href="${esc(bolUrl(b))}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}"><span class="lees-omslag${hoes ? " vierkant" : ""}"><img src="${esc(b.afbeelding)}" alt="${esc(`${hoes ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}" loading="lazy" decoding="async"></span><span class="lees-titel">${esc(b.titel)}</span>${wie ? `<span class="lees-wie">${esc(wie)}</span>` : ""}<span class="lees-bol">bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a>`;
     };
-    return `<section class="wall lees-blok kleine-kop" aria-labelledby="lees-title">
-  <div class="wrap wall-head"><h2 id="lees-title">Lachend lezen</h2><p>Boeken van cabaretiers</p></div>
-  ${strip("strip-lezen", "Boeken van cabaretiers bij bol.com (advertenties)", items.map(boek).join(""))}
+    return `<section class="wall lees-blok lees-${plek} kleine-kop" aria-labelledby="lees-title-${plek}">
+  <div class="wrap wall-head"><h2 id="lees-title-${plek}">Lachend lezen</h2><p>Boeken van cabaretiers</p></div>
+  ${strip(`strip-lezen-${plek}`, "Boeken van cabaretiers bij bol.com (advertenties)", items.map(boek).join(""))}
 </section>`;
   }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
@@ -1294,7 +1297,7 @@ ${nu ? `<section class="wall" aria-labelledby="nu-title">
   ${strip("strip-nu", "Voorstellingen die nu in het theater staan", nu)}
 </section>` : ""}
 </div>
-${BOL.some((b) => b.homepage) ? `<div class="wrap home-bol-mob">${bolBlok({ thuis: "home-mob" })}</div>` : ""}
+${lachendLezen("boven")}
 <section class="wrap home-snel-blok kleine-kop" aria-labelledby="snel-title">
   <div class="wall-head"><h2 id="snel-title">Voorstellingen</h2></div>
   ${snelkoppelingen()}
@@ -1325,7 +1328,7 @@ ${zalen ? `
   <div class="wall-head"><h2 id="plaats-title">Zoek in de buurt</h2><p><a href="/plaatsen/">Alle plaatsen</a></p></div>
   ${plaatsNav({ buurt: true })}
 </section>
-${lachendLezen()}
+${lachendLezen("onder")}
 ${clubs.length ? `
 <section class="wall wall-zalen kleine-kop" aria-labelledby="clubs-title">
   <div class="wrap wall-head">

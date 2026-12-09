@@ -2183,3 +2183,11 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .lees-boek .lees-omslag { height: 206px; }
   .lees-boek img { height: 196px; max-width: 128px; }
 }
+
+/* Lachend lezen staat op de telefoon (tot 900 px) bovenaan onder "Nu in het theater", in plaats van de losse advertentie;
+   op de computer tussen "Zoek in de buurt" en Comedy Clubs (verzoek van de eigenaar, 9 december 2026). */
+.lees-boven { display: none; }
+@media (max-width: 900px) {
+  .lees-boven { display: block; margin-top: 18px; }
+  .lees-onder { display: none; }
+}
