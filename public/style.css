@@ -1416,8 +1416,10 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 
 /* Desktop: de kaarten in een affichewand die buiten de lijn van de pagina vallen (links en rechts van de inhoud),
    zijn verborgen tot je met de muis over de rij gaat; dan schuiven ze in beeld. Zoals een schap waar je pas
-   meer van ziet als je ernaar kijkt. Twee vlakken in de achtergrondkleur dekken de zijkanten af. */
-@media (hover: hover) and (pointer: fine) {
+   meer van ziet als je ernaar kijkt. Twee vlakken in de achtergrondkleur dekken de zijkanten af.
+   Alleen vanaf 901 px: op een smal scherm (ook een smal browservenster) is de rij gewoon opzij te vegen tot de rand
+   (verzoek van de eigenaar, 9 december 2026). */
+@media (hover: hover) and (pointer: fine) and (min-width: 901px) {
   .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek)) { --rand: max(16px, calc((var(--vb, 100vw) - var(--wrap)) / 2 + 16px)); }
   .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek))::before,
   .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek))::after {
