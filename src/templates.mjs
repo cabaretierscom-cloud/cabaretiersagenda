@@ -878,7 +878,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
       return `<a class="lees-boek" href="${esc(bolUrl(b))}" target="_blank" rel="sponsored noopener" data-bol="${esc(b.productId)}"><span class="lees-omslag${hoes ? " vierkant" : ""}"><img src="${esc(b.afbeelding)}" alt="${esc(`${hoes ? "Hoes" : "Omslag"} van ${b.titel}${wie ? ` van ${wie}` : ""}`)}" width="${b.breedte || 400}" height="${b.hoogte || 618}" loading="lazy" decoding="async"></span><span class="lees-titel">${esc(b.titel)}</span>${wie ? `<span class="lees-wie">${esc(wie)}</span>` : ""}<span class="lees-bol">bol.com ›</span><span class="visually-hidden"> (advertentie, opent bol.com in een nieuw tabblad)</span></a>`;
     };
     return `<section class="wall lees-blok lees-${plek} kleine-kop" aria-labelledby="lees-title-${plek}">
-  <div class="wrap wall-head"><h2 id="lees-title-${plek}">Lachend lezen</h2><p>Boeken van cabaretiers</p></div>
+  <div class="wrap wall-head"><h2 id="lees-title-${plek}">De boekenplank</h2></div>
   ${strip(`strip-lezen-${plek}`, "Boeken van cabaretiers bij bol.com (advertenties)", items.map(boek).join(""))}
 </section>`;
   }
