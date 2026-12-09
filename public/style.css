@@ -2162,3 +2162,24 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .az-blok .az-group.az-populair { padding-top: 16px; }
   .az-blok .az-group:not(.az-populair) { padding-top: 18px; }
 }
+
+/* "Lachend lezen" op de homepage (december 2026, optie A "boekenplank"): de omslagen op een zwarte plank, titel,
+   schrijver en "bol.com ›" eronder. */
+.lees-blok .wall-head { flex-wrap: wrap; row-gap: 4px; }
+.strip:has(.lees-boek) { --rand: max(16px, calc((var(--vb, 100vw) - var(--wrap)) / 2 + 16px)); gap: 22px; padding-inline: var(--rand); scroll-padding-inline: var(--rand); align-items: stretch; padding-bottom: 30px; background: linear-gradient(var(--ink), var(--ink)) 0 248px / 100% 8px no-repeat; }
+.lees-boek { position: relative; flex: 0 0 auto; display: flex; flex-direction: column; width: 150px; scroll-snap-align: start; text-decoration: none; color: var(--ink); }
+.lees-boek .lees-omslag { height: 236px; display: flex; align-items: flex-end; justify-content: center; }
+.lees-boek img { display: block; height: 224px; width: auto; max-width: 150px; object-fit: contain; border-radius: 3px 6px 6px 3px; box-shadow: 5px 5px 0 var(--ink); transition: transform .2s ease; transform-origin: bottom center; }
+.lees-boek .vierkant img { height: 150px; }
+.lees-boek:hover img, .lees-boek:focus-visible img { transform: translateY(-8px) rotate(-2deg); }
+.lees-boek:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.lees-boek .lees-titel { margin-top: 18px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.25rem; line-height: 1; text-transform: uppercase; }
+.lees-boek .lees-wie { margin-top: 4px; font-size: .9rem; color: var(--ink-2); }
+.lees-boek .lees-bol { margin-top: 8px; font-size: .85rem; font-weight: 600; text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) { .lees-boek img { transition: none; } }
+@media (max-width: 760px) {
+  .strip:has(.lees-boek) { background-position: 0 218px; }
+  .lees-boek { width: 128px; }
+  .lees-boek .lees-omslag { height: 206px; }
+  .lees-boek img { height: 196px; max-width: 128px; }
+}
