@@ -1310,6 +1310,7 @@ ${oudejaars ? `
   </div>
   ${strip("strip-oudejaars", "Oudejaarsconferences in het theater", oudejaars)}
 </section>` : ""}
+${lachendLezen("onder")}
 
 ${GENRE_PAGINAS.length ? `
 <section class="block wrap kies-blok kleine-kop" aria-labelledby="genres-title">
@@ -1328,7 +1329,6 @@ ${zalen ? `
   <div class="wall-head"><h2 id="plaats-title">Zoek in de buurt</h2><p><a href="/plaatsen/">Alle plaatsen</a></p></div>
   ${plaatsNav({ buurt: true })}
 </section>
-${lachendLezen("onder")}
 ${clubs.length ? `
 <section class="wall wall-zalen kleine-kop" aria-labelledby="clubs-title">
   <div class="wrap wall-head">
