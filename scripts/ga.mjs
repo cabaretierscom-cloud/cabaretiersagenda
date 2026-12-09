@@ -8,6 +8,7 @@
 //   node scripts/ga.mjs paginas   [--dagen 28]   meest bekeken pagina's
 //   node scripts/ga.mjs bronnen   [--dagen 28]   waar bezoekers vandaan komen
 //   node scripts/ga.mjs tickets   [--dagen 28]   klikken op Tickets-knoppen per theater, artiest en voorstelling
+//   node scripts/ga.mjs bol       [--dagen 28]   klikken op links naar bol (product als subid in de link)
 //   node scripts/ga.mjs google    [--dagen 28]   Google zoekresultaten (Search Console): vertoningen, klikken, positie per pagina
 //   node scripts/ga.mjs dashboard [--dagen 28]   alle rapporten (laatste 28 dagen en per maand, t/m gisteren) naar data/ga-dashboard.json voor /dashboard/
 //   node scripts/ga.mjs zoektermen [--dagen 28] [--pagina /pad/]  zoektermen in Google (Search Console API), met vertoningen,
@@ -94,6 +95,10 @@ const VERZOEKEN = {
   google: { dimensions: [{ name: "landingPagePlusQueryString" }], metrics: [{ name: "organicGoogleSearchImpressions" }, { name: "organicGoogleSearchClicks" }, { name: "organicGoogleSearchClickThroughRate" }, { name: "organicGoogleSearchAveragePosition" }], orderBys: [{ metric: { metricName: "organicGoogleSearchImpressions" }, desc: true }], limit: 100 },
   // Eigen dimensies uit het event ticket_klik (in GA geregistreerd als aangepaste dimensies op eventniveau).
   tickets: { dimensions: [{ name: "customEvent:theater" }, { name: "customEvent:artiest" }, { name: "customEvent:voorstelling" }], metrics: [{ name: "eventCount" }], dimensionFilter: tickets, orderBys: [{ metric: { metricName: "eventCount" }, desc: true }], limit: 100 },
+  // Klikken op links naar bol (uitgaande klik van GA, "click"). GA bewaart van het adres maar 100 tekens, daarom staat
+  // het product als subid vooraan in de partnerlink (bolUrl() in src/templates.mjs). De boekenplank op de homepage
+  // zet hiermee de best geklikte boeken vooraan.
+  bol: { dimensions: [{ name: "linkUrl" }], metrics: [{ name: "eventCount" }], dimensionFilter: { andGroup: { expressions: [{ filter: { fieldName: "eventName", stringFilter: { value: "click" } } }, { filter: { fieldName: "linkUrl", stringFilter: { matchType: "CONTAINS", value: "partner.bol.com" } } }] } }, orderBys: [{ metric: { metricName: "eventCount" }, desc: true }], limit: 200 },
 };
 // Zijn de eigen dimensies (nog) niet geregistreerd, dan alleen het totaal per pagina.
 const TICKETS_EENVOUDIG = { dimensions: [{ name: "pagePath" }], metrics: [{ name: "eventCount" }], dimensionFilter: tickets, orderBys: [{ metric: { metricName: "eventCount" }, desc: true }], limit: 100 };
@@ -114,7 +119,7 @@ async function dashboardPeriode(token, bereik) {
   for (const naam of Object.keys(VERZOEKEN)) {
     let r;
     try { r = await rapport(token, { ...VERZOEKEN[naam], dateRanges: bereik }); } catch (e) {
-      if (naam !== "tickets" && naam !== "google") throw e;
+      if (naam !== "tickets" && naam !== "google" && naam !== "bol") throw e;
       r = { rows: [] };
     }
     uit[naam] = alsRijen(r);

@@ -862,15 +862,24 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // Op /alle-cabaretiers/ (`wand: "alleCabaretiers"`) het eerste product met `alleCabaretiers: true`, op /alle-cabaretiers/vrouwen/
   // (`wand: "vrouwen"`) het eerste met `vrouwen: true`, als tegel van twee breed in de
   // affichewand, met de ondertitel in plaats van "Het boek van …" (verzoek van de eigenaar, december 2026, optie D).
-  const bolUrl = (b) => `https://partner.bol.com/click/click?p=2&t=url&s=${b.partner || BOL_PARTNER}&f=TXL&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel).replace(/'/g, "%27")}`;
+  // Klikken per product (subid in de partnerlink; oude links zonder subid tellen niet).
+  const bolKlikken = new Map();
+  for (const r of ga?.perioden?.[0]?.bol || []) {
+    const id = /[?&]subid=([^&]+)/.exec(r.linkUrl || "")?.[1];
+    if (id) bolKlikken.set(decodeURIComponent(id), (bolKlikken.get(decodeURIComponent(id)) || 0) + (Number(r.eventCount) || 0));
+  }
+  const bolUrl = (b) => `https://partner.bol.com/click/click?p=2&t=url&s=${b.partner || BOL_PARTNER}&f=TXL&subid=${encodeURIComponent(b.productId)}&url=${encodeURIComponent(b.url || `https://www.bol.com/nl/nl/p/-/${b.productId}/`)}&name=${encodeURIComponent(b.linkNaam || b.titel).replace(/'/g, "%27")}`;
   // "Lachend lezen" op de homepage (december 2026, verzoek van de eigenaar, optie A "boekenplank", ontwerpen op de tak
   // voorstel-lachend-lezen): alle boeken uit data/bol.json (geen platen, verzoek van de eigenaar) in één rij om opzij te vegen, de omslagen op een zwarte
   // plank, titel, schrijver en "bol.com ›" eronder. Elke omslag is een partnerlink (data-bol voor de klikmeting).
   // De rij staat twee keer in de HTML (verzoek van de eigenaar, 9 december 2026): `plek` "boven" alleen op de telefoon
   // (tot 900 px) onder "Nu in het theater", in plaats van de losse advertentie van het kleurvlak; "onder" alleen op de
-  // computer, tussen "Zoek in de buurt" en Comedy Clubs. CSS toont er één.
+  // computer, onder "Het jaar goed afsluiten". CSS toont er één.
+  // Volgorde (verzoek van de eigenaar, 9 december 2026): de meeste klikken in de laatste 28 dagen eerst (uitgaande
+  // klikken uit data/ga-dashboard.json, product via subid in de link); bij gelijke stand de volgorde van data/bol.json.
   function lachendLezen(plek) {
-    const items = [...new Map(BOL.filter((b) => !["lp", "cd"].includes(b.soort)).map((b) => [b.productId, b])).values()];
+    const items = [...new Map(BOL.filter((b) => !["lp", "cd"].includes(b.soort)).map((b) => [b.productId, b])).values()]
+      .map((b, i) => [b, bolKlikken.get(b.productId) || 0, i]).sort((x, y) => y[1] - x[1] || x[2] - y[2]).map(([b]) => b);
     if (!items.length) return "";
     const boek = (b) => {
       const wie = b.auteur || (b.artiest && A.get(b.artiest)?.naam) || "";
