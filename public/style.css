@@ -1418,30 +1418,32 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
    zijn verborgen tot je met de muis over de rij gaat; dan schuiven ze in beeld. Zoals een schap waar je pas
    meer van ziet als je ernaar kijkt. Twee vlakken in de achtergrondkleur dekken de zijkanten af. */
 @media (hover: hover) and (pointer: fine) {
-  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto)) { --rand: max(16px, calc((var(--vb, 100vw) - var(--wrap)) / 2 + 16px)); }
-  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::before,
-  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::after {
+  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek)) { --rand: max(16px, calc((var(--vb, 100vw) - var(--wrap)) / 2 + 16px)); }
+  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek))::before,
+  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek))::after {
     content: ""; position: absolute; top: 0; bottom: 0; width: calc(var(--rand) - 2px); z-index: 3; pointer-events: none;
     background: var(--paper); transition: opacity .3s ease;
   }
-  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::before { left: 0; }
-  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::after { right: 0; }
+  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek))::before { left: 0; }
+  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek))::after { right: 0; }
   .strip-wrap:is(:hover, :focus-within)::before, .strip-wrap:is(:hover, :focus-within)::after { opacity: 0; }
   .strip-wrap .strip-nav { z-index: 4; }
   /* De knoppen staan dicht bij de affiches, in het vlak naast de lijn van de inhoud waar de kaarten worden
      afgesneden (verzoek van de eigenaar, november 2026); op een smal scherm gewoon tegen de rand. */
-  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto)) .strip-nav { right: max(12px, calc(var(--rand) - 76px)); }
+  .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek)) .strip-nav { right: max(12px, calc(var(--rand) - 76px)); }
   /* In de gele kop van de homepage zou een afdekvlak het bolletjesraster onderbreken. Daar maakt een masker op de
      rij de kaarten buiten de lijn doorzichtig, zodat de echte achtergrond doorloopt; met de muis erop vervaagt het. */
-  .home-kop .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::before,
-  .home-kop .strip-wrap:has(> .strip :is(.artist-card, .poster-foto))::after { display: none; }
-  .home-kop .strip-wrap:has(> .strip :is(.artist-card, .poster-foto)) > .strip {
+  /* Boekenplank: de knoppen midden op de boeken in plaats van midden op de hele rij met de titels. */
+  .strip-wrap:has(> .strip .lees-boek) .strip-nav { top: 130px; }
+  .home-kop .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek))::before,
+  .home-kop .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek))::after { display: none; }
+  .home-kop .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek)) > .strip {
     --rand-zicht: 0; --rand-x: calc(var(--rand) - 2px);
     -webkit-mask-image: linear-gradient(to right, rgb(0 0 0 / var(--rand-zicht)) var(--rand-x), #000 var(--rand-x), #000 calc(100% - var(--rand-x)), rgb(0 0 0 / var(--rand-zicht)) calc(100% - var(--rand-x)));
             mask-image: linear-gradient(to right, rgb(0 0 0 / var(--rand-zicht)) var(--rand-x), #000 var(--rand-x), #000 calc(100% - var(--rand-x)), rgb(0 0 0 / var(--rand-zicht)) calc(100% - var(--rand-x)));
     transition: --rand-zicht .3s ease;
   }
-  .home-kop .strip-wrap:has(> .strip :is(.artist-card, .poster-foto)):is(:hover, :focus-within) > .strip { --rand-zicht: 1; }
+  .home-kop .strip-wrap:has(> .strip :is(.artist-card, .poster-foto, .lees-boek)):is(:hover, :focus-within) > .strip { --rand-zicht: 1; }
 }
 @media (prefers-reduced-motion: reduce) { .strip-wrap::before, .strip-wrap::after, .home-kop .strip { transition: none; } }
 /* Getal dat kan vervagen (masker van de affichewand in de gele kop). */
@@ -2166,19 +2168,32 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* "Lachend lezen" op de homepage (december 2026, optie A "boekenplank"): de omslagen op een zwarte plank, titel,
    schrijver en "bol.com ›" eronder. */
 .lees-blok .wall-head { flex-wrap: wrap; row-gap: 4px; }
-.strip:has(.lees-boek) { --rand: max(16px, calc((var(--vb, 100vw) - var(--wrap)) / 2 + 16px)); gap: 22px; padding-inline: var(--rand); scroll-padding-inline: var(--rand); align-items: stretch; padding-bottom: 30px; background: linear-gradient(var(--ink), var(--ink)) 0 248px / 100% 8px no-repeat; }
+/* De plank (optie A, verzoek van de eigenaar, 9 december 2026): een bovenvlak waar de boeken op staan, een dikke
+   voorkant met een lichte rand en een zachte schaduw eronder. `--plank` is de onderkant van
+   de boeken. Alles staat als achtergrond op de rij, dus de plank blijft staan als je de boeken opzij schuift. */
+.strip:has(.lees-boek) {
+  --rand: max(16px, calc((var(--vb, 100vw) - var(--wrap)) / 2 + 16px)); --plank: 248px;
+  --plank-voor: var(--ink); --plank-top: color-mix(in srgb, var(--ink) 72%, var(--paper)); --plank-rand: color-mix(in srgb, var(--ink) 55%, var(--paper));
+  gap: 22px; padding-inline: var(--rand); scroll-padding-inline: var(--rand); align-items: stretch; padding-bottom: 30px;
+  background:
+    linear-gradient(rgb(0 0 0 / .22), transparent) 0 calc(var(--plank) + 20px) / 100% 14px no-repeat,
+    linear-gradient(var(--plank-rand), var(--plank-rand)) 0 calc(var(--plank) + 4px) / 100% 2px no-repeat,
+    var(--plank-nerf, linear-gradient(transparent, transparent)) 0 calc(var(--plank) + 6px) / 100% 14px no-repeat,
+    linear-gradient(var(--plank-voor), var(--plank-voor)) 0 calc(var(--plank) + 4px) / 100% 16px no-repeat,
+    linear-gradient(var(--plank-top), var(--plank-top)) 0 calc(var(--plank) - 8px) / 100% 12px no-repeat;
+}
 .lees-boek { position: relative; flex: 0 0 auto; display: flex; flex-direction: column; width: 150px; scroll-snap-align: start; text-decoration: none; color: var(--ink); }
 .lees-boek .lees-omslag { height: 236px; display: flex; align-items: flex-end; justify-content: center; }
 .lees-boek img { display: block; height: 224px; width: auto; max-width: 150px; object-fit: contain; border-radius: 3px 6px 6px 3px; box-shadow: 5px 5px 0 var(--ink); transition: transform .2s ease; transform-origin: bottom center; }
 .lees-boek .vierkant img { height: 150px; }
 .lees-boek:hover img, .lees-boek:focus-visible img { transform: translateY(-8px) rotate(-2deg); }
 .lees-boek:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
-.lees-boek .lees-titel { margin-top: 18px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.25rem; line-height: 1; text-transform: uppercase; }
+.lees-boek .lees-titel { margin-top: 50px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.25rem; line-height: 1; text-transform: uppercase; }
 .lees-boek .lees-wie { margin-top: 4px; font-size: .9rem; color: var(--ink-2); }
 .lees-boek .lees-bol { margin-top: 8px; font-size: .85rem; font-weight: 600; text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { .lees-boek img { transition: none; } }
 @media (max-width: 760px) {
-  .strip:has(.lees-boek) { background-position: 0 218px; }
+  .strip:has(.lees-boek) { --plank: 218px; }
   .lees-boek { width: 128px; }
   .lees-boek .lees-omslag { height: 206px; }
   .lees-boek img { height: 196px; max-width: 128px; }
