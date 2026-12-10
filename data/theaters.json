@@ -80,7 +80,17 @@
     "land": "BE",
     "soort": "theater",
     "website": "https://www.arenberg.be",
-    "foto": null
+    "foto": {
+      "bestand": "/fotos/theaters/arenberg.jpg",
+      "alt": "Arenberg in Antwerpen",
+      "maker": "Fred Romero",
+      "licentie": "CC BY 2.0",
+      "licentieUrl": "https://creativecommons.org/licenses/by/2.0",
+      "bron": "https://commons.wikimedia.org/wiki/File:Antwerpen_-_Arenbergschouwburg.jpg",
+      "breedte": 1280,
+      "hoogte": 851,
+      "datum": "2026-12-10"
+    }
   },
   {
     "id": "de-studio-antwerpen",
