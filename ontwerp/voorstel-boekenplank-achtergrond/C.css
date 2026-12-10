@@ -1,0 +1,6 @@
+/* Optie C: geel affichevlak met het bolletjesraster van de kop, zwarte randen boven en onder */
+.az-group li.az-plank-li { --paper: var(--riso-yellow); --ink: #121212; --ink-2: #3A3A3A; position: relative; background: var(--paper); color: #121212; padding-block: 30px 6px; margin-block: 10px; border-block: 3px solid #121212; }
+.az-group li.az-plank-li::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .22;
+  background-image: radial-gradient(#121212 1.2px, transparent 1.7px); background-size: 11px 11px;
+  -webkit-mask-image: radial-gradient(circle at 0 0, #000 0, #000 12%, transparent 50%); mask-image: radial-gradient(circle at 0 0, #000 0, #000 12%, transparent 50%); }
+.az-group li.az-plank-li > * { position: relative; }

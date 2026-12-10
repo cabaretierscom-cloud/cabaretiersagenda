@@ -1,0 +1,7 @@
+/* Optie B: donker podium */
+.az-group li.az-plank-li { --paper: #1E1C24; --plank-kleur-tekst: #FFFFFF; background: var(--paper); color: #FFFFFF; padding-block: 30px 6px; margin-block: 10px; }
+.az-group li.az-plank-li .wall-head h3 { color: #FFFFFF; }
+.az-group li.az-plank-li .lees-boek { color: #FFFFFF; }
+.az-group li.az-plank-li .lees-wie { color: #C9C6D2; }
+.az-group li.az-plank-li .strip:has(.lees-boek) { --plank-voor: #000000; --plank-top: #4A4754; --plank-rand: #6E6A7A; }
+.az-group li.az-plank-li .lees-boek img { box-shadow: 5px 5px 0 #000000; }
