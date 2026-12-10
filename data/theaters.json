@@ -7353,7 +7353,16 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.schouwburgconcertzaaltilburg.nl",
-    "foto": null
+    "foto": {
+      "bestand": "/fotos/theaters/schouwburg-tilburg.jpg",
+      "alt": "Schouwburg Tilburg in Tilburg",
+      "promo": true,
+      "van": "Eigenaar van Cabaretiers.com",
+      "toestemming": "Door de eigenaar van Cabaretiers.com aangeleverd (december 2026).",
+      "bron": "https://www.schouwburgconcertzaaltilburg.nl",
+      "breedte": 576,
+      "hoogte": 347
+    }
   },
   {
     "id": "mfa-terra-nova-tilligte",
