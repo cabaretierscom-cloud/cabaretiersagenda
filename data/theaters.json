@@ -3248,7 +3248,16 @@
     "land": "NL",
     "soort": "comedyclub",
     "website": "https://www.comedycafe.nl",
-    "foto": null
+    "foto": {
+      "bestand": "/fotos/theaters/comedy-cafe-amsterdam.jpg",
+      "alt": "Comedy Café Amsterdam in Amsterdam",
+      "promo": true,
+      "van": "Eigenaar van Cabaretiers.com",
+      "toestemming": "Door de eigenaar van Cabaretiers.com aangeleverd (december 2026).",
+      "bron": "https://www.comedycafe.nl",
+      "breedte": 800,
+      "hoogte": 444
+    }
   },
   {
     "id": "comedytrain",
