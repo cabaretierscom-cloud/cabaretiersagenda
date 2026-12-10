@@ -201,6 +201,7 @@ export function loadData(dir, { today }) {
     // Een Wikimedia-foto heeft maker en licentie; een beeld van de site van de zaal (`promo`) heeft afzender en toestemming.
     if (t.foto && typeof t.foto === "object" && !(t.foto.bestand && t.foto.alt && t.foto.bron && (t.foto.promo ? t.foto.van && t.foto.toestemming : t.foto.maker && t.foto.licentie))) errors.push(`theater ${t.id}: foto zonder alt-tekst, bron, maker en licentie (of afzender en toestemming)`);
     if (t.foto?.bestand && !existsSync(join(dir, "..", "public", t.foto.bestand))) errors.push(`theater ${t.id}: fotobestand ${t.foto.bestand} ontbreekt`);
+    if (t.placeholder && !(t.placeholder.bestand && t.placeholder.van && t.placeholder.toestemming && existsSync(join(dir, "..", "public", t.placeholder.bestand)))) errors.push(`theater ${t.id}: placeholder zonder bestand, afzender of toestemming`);
     // Een vroegere naam (Comedytrain was Toomler): met uitleg en bron.
     if (t.voorheen && !(t.voorheen.naam && t.voorheen.alineas?.length && /^https?:\/\//.test(t.voorheen.bron || ""))) errors.push(`theater ${t.id}: voorheen zonder naam, alineas of bron`);
     if (t.afgemeld !== undefined && !(t.afgemeld && /^\d{4}-\d{2}-\d{2}$/.test(t.afgemeld.datum) && t.afgemeld.opmerking)) errors.push(`theater ${t.id}: afgemeld heeft datum (JJJJ-MM-DD) en opmerking nodig`);

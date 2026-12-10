@@ -345,10 +345,20 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // anders die van de artiest, bijgesneden rond het gezicht; zonder foto een vlakje in de kleur van de artiest met de
   // beginletter en het bolletjesraster van de affiches. gigFotoGegevens() levert ook de gegevens voor /agenda/alles.js:
   // [bestand, object-position, maker] of de beginletter. agenda.js (fotoVak) maakt er dezelfde opmaak van.
+  // Een zaal kan een `placeholder` hebben (Comedy Café Amsterdam: het logo, verzoek van de eigenaar december 2026): dat
+  // beeld krijgt een voorstelling zonder eigen foto en zonder foto van de artiest die alleen in die zaal speelt.
+  const zalenVan = new Map();
+  for (const g of db.gigs) { if (g.datum < db.today) continue; if (!zalenVan.has(g.voorstelling)) zalenVan.set(g.voorstelling, new Set()); zalenVan.get(g.voorstelling).add(g.theater); }
+  function placeholderVan(vid) {
+    const zalen = zalenVan.get(vid);
+    return zalen?.size === 1 ? T.get([...zalen][0])?.placeholder : null;
+  }
   function gigFotoGegevens(vid) {
     const v = V.get(vid);
     const foto = v.foto || fotoArtiest(vid)?.foto;
     if (foto && !foto.heel) return [foto.bestand, (uitsnede(foto, 0.8).match(/object-position:([^"]+)/) || [])[1] || "", foto.maker || ""];
+    const ph = placeholderVan(vid);
+    if (ph) return [ph.bestand, "", ""];
     const naam = v.artiesten.length ? A.get(v.artiesten[0]).naam : v.titel;
     return naam.replace(/^(de|het|the)\s+/i, "").charAt(0).toUpperCase();
   }
