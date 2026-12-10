@@ -1761,7 +1761,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     // "Theater <plaats> agenda en programma 2026-2027" met de zalen). De description begint met de zalen en de
     // genres, niet met een (vaak klein) aantal.
     const zaalNamen = zalenOp.map((t) => t.naam);
-    const pTitel = `Theater in ${p}: agenda en kaarten`;
+    const pTitel = `Theater in ${p}: agenda en kaarten ${SEIZOEN}`;
     // Description breed over theater (verzoek van de eigenaar, december 2026): de zalen en alle soorten voorstellingen
     // die er spelen, in een vaste volgorde van breed naar smal, niet alleen de drie meest gespeelde genres.
     const pAanwezig = new Set(list.flatMap((g) => genresVanV(V.get(g.voorstelling))));
