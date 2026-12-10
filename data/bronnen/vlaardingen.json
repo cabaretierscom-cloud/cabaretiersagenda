@@ -1,7 +1,7 @@
 {
   "bron": "vlaardingen",
   "naam": "Stadsgehoorzaal Vlaardingen",
-  "opgehaald": "2026-12-09",
+  "opgehaald": "2026-12-10",
   "theaters": [
     {
       "id": "stadsgehoorzaal-vlaardingen",
@@ -104,19 +104,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/umi"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Jochen Otten"
-      ],
-      "titel": "De Kwaadste niet",
-      "genre": "cabaret",
-      "datum": "2026-12-11",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/jochen-otten"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -416,6 +403,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/musical4daagse-feb"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Jochen Otten"
+      ],
+      "titel": "De Kwaadste niet",
+      "genre": "cabaret",
+      "datum": "2026-12-11",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/jochen-otten"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",

@@ -1,7 +1,7 @@
 {
   "bron": "utrecht",
   "naam": "Stadsschouwburg Utrecht",
-  "opgehaald": "2026-12-09",
+  "opgehaald": "2026-12-10",
   "theaters": [
     {
       "id": "stadsschouwburg-utrecht",
@@ -25,19 +25,6 @@
       "datum": "2027-02-24",
       "tijd": "20:00",
       "status": "uitverkocht"
-    },
-    {
-      "theater": "stadsschouwburg-utrecht",
-      "artiesten": [
-        "Amsterdams Kleinkunst Festival"
-      ],
-      "titel": "Finalistentournee 2026",
-      "genre": "cabaret",
-      "soort": null,
-      "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival",
-      "datum": "2026-12-09",
-      "tijd": "20:30",
-      "status": "gepland"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -297,7 +284,7 @@
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/dekpunt-jan-beuving",
       "datum": "2027-01-14",
       "tijd": "20:00",
-      "status": "uitverkocht"
+      "status": "gepland"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -388,7 +375,7 @@
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/altijd-aan-pieter-verelst",
       "datum": "2027-01-27",
       "tijd": "20:30",
-      "status": "gepland"
+      "status": "uitverkocht"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -466,7 +453,7 @@
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/verbroedering-roel-en-jos-maalderink",
       "datum": "2027-02-13",
       "tijd": "20:00",
-      "status": "uitverkocht"
+      "status": "gepland"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -1263,14 +1250,6 @@
     }
   ],
   "recensies": {
-    "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/finalistentournee-2026-amsterdams-kleinkunst-festival": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": null,
-        "citaat": "De finale toonde, met drie totaal verschillende acts, mooi de breedte van de genres cabaret en kleinkunst.",
-        "over": "de finale van 2025"
-      }
-    ],
     "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/kintsugi-patrick-laureij": [
       {
         "medium": "de Volkskrant",

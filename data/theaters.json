@@ -933,6 +933,14 @@
     "website": null
   },
   {
+    "id": "stadsbrouwerij-brauw-genk",
+    "naam": "Stadsbrouwerij Brauw",
+    "plaats": "Genk",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://narrenhandel.be"
+  },
+  {
     "id": "amai-comedy-club-gent",
     "naam": "Amai Comedy Club",
     "plaats": "Gent",
@@ -1163,6 +1171,14 @@
       "breedte": 800,
       "hoogte": 450
     }
+  },
+  {
+    "id": "zaal-centrum-hasselt",
+    "naam": "Zaal Centrum Hasselt",
+    "plaats": "Hasselt",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://narrenhandel.be"
   },
   {
     "id": "cc-zwaneberg-heist-op-den-berg",
@@ -1722,6 +1738,14 @@
     "land": "BE",
     "soort": "theater",
     "website": "https://www.schouwburgkortrijk.be"
+  },
+  {
+    "id": "marta-mechelen",
+    "naam": "Marta Mechelen",
+    "plaats": "Mechelen",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "stadsschouwburg-mechelen",
@@ -5697,6 +5721,14 @@
     "foto": null
   },
   {
+    "id": "comedyhuis-jongejaars",
+    "naam": "Comedyhuis",
+    "plaats": "Jongejaars",
+    "land": "NL",
+    "soort": "comedyclub",
+    "website": null
+  },
+  {
     "id": "stadsgehoorzaal-kampen",
     "naam": "Stadsgehoorzaal Kampen",
     "plaats": "Kampen",
@@ -5974,6 +6006,14 @@
     "soort": "theater",
     "website": "https://www.onstejater.nl",
     "foto": null
+  },
+  {
+    "id": "nationaal-theaterweekend-lindenberg",
+    "naam": "Nationaal Theaterweekend",
+    "plaats": "Lindenberg",
+    "land": "NL",
+    "soort": "theater",
+    "website": "https://www.delindenberg.com"
   },
   {
     "id": "theater-floralis-lisse",

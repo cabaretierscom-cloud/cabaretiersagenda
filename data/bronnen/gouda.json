@@ -1,7 +1,7 @@
 {
   "bron": "gouda",
   "naam": "Goudse Schouwburg",
-  "opgehaald": "2026-12-09",
+  "opgehaald": "2026-12-10",
   "theaters": [
     {
       "id": "goudse-schouwburg",
@@ -13,32 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "goudse-schouwburg",
-      "artiesten": [
-        "Vrouwejaars"
-      ],
-      "titel": "Yora Rienstra e.a",
-      "genre": "cabaret",
-      "datum": "2026-12-09",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://goudseschouwburg.nl/agenda/vrouwejaars-10025681/"
-    },
-    {
-      "theater": "goudse-schouwburg",
-      "artiesten": [
-        "Bro’s"
-      ],
-      "titel": "Bromens",
-      "genre": "cabaret",
-      "datum": "2026-12-09",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://goudseschouwburg.nl/agenda/bros-bromens-10025221/"
-    },
     {
       "theater": "goudse-schouwburg",
       "artiesten": [
@@ -780,6 +754,17 @@
     },
     {
       "theater": "goudse-schouwburg",
+      "artiesten": [],
+      "titel": "Comedy Night in Cinema Gouda",
+      "genre": "cabaret",
+      "datum": "2027-04-15",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://goudseschouwburg.nl/agenda/comedy-night-in-cinema-gouda-7/"
+    },
+    {
+      "theater": "goudse-schouwburg",
       "artiesten": [
         "Zij & Aron Elstak"
       ],
@@ -790,17 +775,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://goudseschouwburg.nl/agenda/zij-aron-elstak-match-10025268/"
-    },
-    {
-      "theater": "goudse-schouwburg",
-      "artiesten": [],
-      "titel": "Comedy Night in Cinema Gouda",
-      "genre": "cabaret",
-      "datum": "2027-04-15",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://goudseschouwburg.nl/agenda/comedy-night-in-cinema-gouda-7/"
     },
     {
       "theater": "goudse-schouwburg",

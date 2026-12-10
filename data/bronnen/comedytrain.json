@@ -1,7 +1,7 @@
 {
   "bron": "comedytrain",
   "naam": "Comedytrain",
-  "opgehaald": "2026-12-09",
+  "opgehaald": "2026-12-10",
   "theaters": [
     {
       "id": "comedytrain",
@@ -13,6 +13,17 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Line-up",
+      "genre": "stand-up",
+      "datum": "2027-01-08",
+      "tijd": "21:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-01-08-3/"
+    },
     {
       "theater": "comedytrain",
       "artiesten": [],
@@ -621,17 +632,6 @@
     {
       "theater": "comedytrain",
       "artiesten": [],
-      "titel": "Comedytrain Line-up",
-      "genre": "stand-up",
-      "datum": "2027-01-08",
-      "tijd": "21:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-01-08-3/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
       "titel": "Open Podium",
       "genre": "open-mic",
       "datum": "2026-12-17",
@@ -979,17 +979,6 @@
     {
       "theater": "comedytrain",
       "artiesten": [],
-      "titel": "Comedytrain Try-Out",
-      "genre": "stand-up",
-      "datum": "2026-12-09",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2026-12-09/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
       "titel": "Siegfried & Ralph (oftewel Howard Komproe & Murth Mossel)",
       "genre": "stand-up",
       "datum": "2027-02-07",
@@ -1063,20 +1052,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/solo-mark-waumans-2027-01-23/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Alex Ploeg",
-        "Tim Fransen"
-      ],
-      "titel": "Dubbel",
-      "genre": "stand-up",
-      "datum": "2026-12-09",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/dubbel-alex-ploeg-tim-fransen-2026-12-09/"
     },
     {
       "theater": "comedytrain",

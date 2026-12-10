@@ -1,7 +1,7 @@
 {
   "bron": "hetpark",
   "naam": "Schouwburg Het Park",
-  "opgehaald": "2026-12-09",
+  "opgehaald": "2026-12-10",
   "theaters": [
     {
       "id": "schouwburg-het-park",
@@ -21,17 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [],
-      "titel": "Tis hier geen hotel 3",
-      "genre": "cabaret",
-      "datum": "2026-12-09",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": "reprise",
-      "bron": "https://hetpark.nl/agenda/tis-hier-geen-hotel-3-reprise-10355785/"
-    },
     {
       "theater": "schouwburg-het-park",
       "artiesten": [
@@ -575,7 +564,7 @@
       "genre": "cabaret",
       "datum": "2027-03-19",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://hetpark.nl/agenda/glodi-lugungu-10355550/"
     },

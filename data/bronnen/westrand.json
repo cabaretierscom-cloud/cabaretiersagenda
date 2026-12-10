@@ -1,7 +1,7 @@
 {
   "bron": "westrand",
   "naam": "Westrand",
-  "opgehaald": "2026-12-08",
+  "opgehaald": "2026-12-10",
   "theaters": [
     {
       "id": "westrand-dilbeek",
@@ -103,7 +103,80 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.westrand.be/programma/gery-la-boule-tgww"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Terrible Tiran (8-108) GEANNULEERD"
+      ],
+      "titel": "Frieda",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-23",
+      "tijd": "17:00",
+      "status": "geannuleerd",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/terrible-tiran-8-108-geannuleerd-mcyl"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "DDT Houdt Uitverkoop"
+      ],
+      "titel": "DDT (Jacques Vermeire)",
+      "genre": "comedy",
+      "datum": "2027-01-29",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/ddt-houdt-uitverkoop-chwp"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Rust Roest"
+      ],
+      "titel": "Het Prethuis en Safier",
+      "genre": "comedy",
+      "datum": "2027-05-28",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/rust-roest-x1sg"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Trix (4+)"
+      ],
+      "titel": "Theater FroeFroe",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-30",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/trix-4-r4b8"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "DDT Houdt Uitverkoop"
+      ],
+      "titel": "DDT (Jacques Vermeire)",
+      "genre": "comedy",
+      "datum": "2027-06-06",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/ddt-houdt-uitverkoop-r49v"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://www.westrand.be/programma/terrible-tiran-8-108-geannuleerd-mcyl": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Recensie X tot de zoveelste (8+) door Compagnie Frieda"
+      }
+    ]
+  }
 }

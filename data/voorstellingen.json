@@ -759,14 +759,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "arjan-kleton-lomp",
-    "titel": "Lomp",
-    "artiesten": [
-      "arjan-kleton"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "arjan-kleton-ongewenst",
     "titel": "Ongewenst",
     "artiesten": [
@@ -934,14 +926,6 @@
     "titel": "Neverlike",
     "artiesten": [
       "balballoona"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "banger-dan-ik-hntjong-regie-dimphna-van-kempen",
-    "titel": "HNTjong | regie Dimphna van Kempen",
-    "artiesten": [
-      "banger-dan-ik"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -1506,14 +1490,6 @@
     ]
   },
   {
-    "id": "broder-niels",
-    "titel": "Niels",
-    "artiesten": [
-      "broder"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "broeders-van-andere-moeders-comedy-zonder-script-improvisatietheater",
     "titel": "Comedy zonder script - Improvisatietheater",
     "artiesten": [
@@ -1539,6 +1515,14 @@
     "ookGenres": [
       "muzikaal"
     ]
+  },
+  {
+    "id": "bronks-en-bos-bos",
+    "titel": "Bos",
+    "artiesten": [
+      "bronks-en-bos"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "bronks-en-compagnie-tea-tree-antes-de",
@@ -3303,6 +3287,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "dear-t-ridder-robin",
+    "titel": "Ridder Robin",
+    "artiesten": [
+      "dear-t"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "dena-las-vegas",
     "titel": "Las Vegas",
     "artiesten": [
@@ -4352,14 +4344,6 @@
       "foil-arms-and-hog"
     ],
     "genre": "stand-up"
-  },
-  {
-    "id": "franciscus-de-familiemusical-koemi",
-    "titel": "Koemi",
-    "artiesten": [
-      "franciscus-de-familiemusical"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "frans-miggelbrink-hulde",
@@ -5587,6 +5571,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "jacques-vermeire-ddt-jacques-vermeire",
+    "titel": "DDT (Jacques Vermeire)",
+    "artiesten": [
+      "jacques-vermeire"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "jade-mintjens-bedankt-om-te-komen",
     "titel": "Bedankt om te komen",
     "artiesten": [
@@ -6737,22 +6729,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "klein-amsterdam-producties-gewoon-zoals-je-bent",
-    "titel": "Gewoon zoals je bent",
-    "artiesten": [
-      "klein-amsterdam-producties"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "klein-amsterdam-producties-gonnie-en-gijsje-samen-op-stap",
-    "titel": "Gonnie en Gijsje samen op stap",
-    "artiesten": [
-      "klein-amsterdam-producties"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "klein-amsterdam-producties-nijntje-op-de-fiets",
     "titel": "nijntje op de fiets",
     "artiesten": [
@@ -7530,14 +7506,6 @@
     ]
   },
   {
-    "id": "maas-theater-en-dans-grote-mensen-skeletje",
-    "titel": "Skeletje",
-    "artiesten": [
-      "maas-theater-en-dans-grote-mensen"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "maas-theater-en-dans-i-s-m-wunderbaum-en-nou-gaan-we-even-helemaal-uit-onze-plaa",
     "titel": "EN NOU GAAN WE EVEN HELEMAAL UIT ONZE PLAAT (een topshow)",
     "artiesten": [
@@ -8223,7 +8191,6 @@
     ],
     "genre": "kleinkunst",
     "ookGenres": [
-      "cabaret",
       "muzikaal"
     ]
   },
@@ -9499,9 +9466,6 @@
         "citaat": "Pieter Verelst bewijst opnieuw tot de strafste cabaretiers van Vlaanderen te behoren: een show die tegelijk bulderlach, chaos en ontroering serveert.",
         "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/altijd-aan-pieter-verelst"
       }
-    ],
-    "ookGenres": [
-      "stand-up"
     ]
   },
   {
@@ -9969,14 +9933,6 @@
       "remy-evers"
     ],
     "genre": "cabaret"
-  },
-  {
-    "id": "rendier-raak-mij-alba-theaterhuis",
-    "titel": "Alba theaterhuis",
-    "artiesten": [
-      "rendier-raak-mij"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "rene-oskam-carrousel",
@@ -10906,14 +10862,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "silas-neumann-en-joeso-peters-graven",
-    "titel": "Graven",
-    "artiesten": [
-      "silas-neumann-en-joeso-peters"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "silvesters-comedy-club-comedy-night-in-orpheus",
     "titel": "Comedy Night in Orpheus!",
     "artiesten": [
@@ -11146,14 +11094,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "sprookjes-enzo-zee",
-    "titel": "Zee",
-    "artiesten": [
-      "sprookjes-enzo"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "spruijt-en-opperman-altijdloos",
     "titel": "Altijdloos",
     "artiesten": [
@@ -11372,13 +11312,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "stormopkomst-dagpas-de-warande-turnhout",
-    "titel": "Stormopkomst dagpas",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "de-warande-turnhout"
-  },
-  {
     "id": "strijkersensemble-waterviool-e-a-concertzaal-tilburg",
     "titel": "Strijkersensemble Waterviool e.a",
     "artiesten": [],
@@ -11581,6 +11514,22 @@
     "genre": "cabaret",
     "ookGenres": [
       "muzikaal"
+    ]
+  },
+  {
+    "id": "terrible-tiran-8-108-geannuleerd-frieda",
+    "titel": "Frieda",
+    "artiesten": [
+      "terrible-tiran-8-108-geannuleerd"
+    ],
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Recensie X tot de zoveelste (8+) door Compagnie Frieda",
+        "bron": "https://www.westrand.be/programma/terrible-tiran-8-108-geannuleerd-mcyl"
+      }
     ]
   },
   {
@@ -11826,6 +11775,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "theater-froefroe-trix",
+    "titel": "Trix",
+    "artiesten": [
+      "theater-froefroe"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "theater-sonnevanck-dieheleding-prins-panter",
     "titel": "Prins Panter",
     "artiesten": [
@@ -11962,14 +11919,6 @@
   {
     "id": "theatergroep-de-horde-het-huis-dat-stopte-met-staan",
     "titel": "Het huis dat stopte met staan",
-    "artiesten": [
-      "theatergroep-de-horde"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "theatergroep-de-horde-het-koffertje",
-    "titel": "Het koffertje",
     "artiesten": [
       "theatergroep-de-horde"
     ],
@@ -12624,13 +12573,6 @@
         "bron": "https://www.theaterzuidplein.nl/agenda/anansi-de-spin-en-de-gulzige-tijger-4-nr5g"
       }
     ]
-  },
-  {
-    "id": "veenendaal-lacht-comedy-night-theater-lampegiet",
-    "titel": "Veenendaal Lacht - Comedy Night",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "theater-lampegiet"
   },
   {
     "id": "veenendaal-lacht-talent-night-theater-lampegiet",

@@ -2,82 +2,9 @@
   "bron": "5to9",
   "naam": "Agenda van 5to9",
   "soort": "speellijst",
-  "opgehaald": "2026-12-09",
+  "opgehaald": "2026-12-10",
   "theaters": [],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Arjaan Theater",
-        "plaats": "Geraardsbergen",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Steven Mahieu"
-      ],
-      "titel": "STABIELER",
-      "genre": "stand-up",
-      "datum": "2026-12-09",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.comedyshows.be/kalender/steven-mahieu/2026-12-09/"
-    },
-    {
-      "theater": "ter-dilft-bornem",
-      "artiesten": [
-        "Bregje Iding",
-        "Jeroen Dyck",
-        "Peter Kluppels",
-        "MC Jarno Boone"
-      ],
-      "titel": "Humo's Comedy Cup Finalistentour",
-      "genre": "stand-up",
-      "datum": "2026-12-09",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.terdilft.be/activiteiten/detail/1264/bregje-iding-peter-kluppels-jeroen-dyck-en-mc-jarno-boone"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "GC 't Heilaar",
-        "plaats": "Beerse",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Hans Cools"
-      ],
-      "titel": "Zolang de voorraad strekt",
-      "genre": "stand-up",
-      "datum": "2026-12-09",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedyshows.be/kalender/hans-cools/2026-12-09/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Stadsschouwburg",
-        "plaats": "Mechelen",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Bert Gabriëls"
-      ],
-      "titel": "Live vanuit de Wetstraat",
-      "genre": "stand-up",
-      "datum": "2026-12-09",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.comedyshows.be/kalender/bert-gabriels/2026-12-09/"
-    },
     {
       "theater": "cc-den-blank-overijse",
       "artiesten": [
@@ -3951,6 +3878,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Stadsbrouwerij Brauw",
+        "plaats": "Genk",
+        "land": "BE",
+        "website": "https://narrenhandel.be"
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-03-11",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://narrenhandel.be/shows/bert-gabriels-brauw-lacht-genk/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "GC Den Egger",
         "plaats": "Scherpenheuvel-Zichem",
         "land": "BE",
@@ -4213,6 +4159,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.oudenaarde.be/nl/de-woeker/aanbod/overzicht/pieter-verelst-0"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Zaal Centrum",
+        "plaats": "Hasselt",
+        "land": "BE",
+        "website": "https://narrenhandel.be"
+      },
+      "artiesten": [
+        "Amelie Albrecht"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-03-17",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://narrenhandel.be/shows/comedy-club-met-amelie-albrecht/"
     },
     {
       "theater": {
@@ -4498,6 +4463,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://thepitch.be/comedy/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Balzaal - Muze",
+        "plaats": "Heusden-Zolder",
+        "land": "BE",
+        "website": "https://narrenhandel.be"
+      },
+      "artiesten": [
+        "Seppe Toremans"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-03-24",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://narrenhandel.be/shows/comedy-club-met-vincent-voeten-seppe-toremans/"
     },
     {
       "theater": {
@@ -6531,6 +6515,25 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.gcdemelkerij.be/hans-cools-zolang-de-voorraad-strekt"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Stadbrouwerij Brauw",
+        "plaats": "Genk",
+        "land": "BE",
+        "website": "https://narrenhandel.be"
+      },
+      "artiesten": [
+        "Amelie Albrecht"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-05-13",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://narrenhandel.be/shows/amelie-albrecht-brauw-lacht-genk/"
     },
     {
       "theater": {
