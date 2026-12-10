@@ -2208,7 +2208,9 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
    op de computer tussen "Zoek in de buurt" en Comedy Clubs (verzoek van de eigenaar, 9 december 2026). */
 /* De boekenplank als rij in de affichewand van /alle-cabaretiers/ (voorstel december 2026): de hele breedte van het
    scherm, net als op de homepage, met de kop op de lijn van de inhoud. */
-.az-group li.az-plank-li { grid-column: 1 / -1; margin-inline: calc((100% - var(--vb, 100vw)) / 2); padding-block: 6px 4px; }
+.az-group li.az-plank-li { --paper: #F5F5F5; background: var(--paper); grid-column: 1 / -1; margin-inline: calc((100% - var(--vb, 100vw)) / 2); padding-block: 30px 6px; margin-block: 10px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .az-group li.az-plank-li { --paper: #1E1D24; } }
+:root[data-theme="dark"] .az-group li.az-plank-li { --paper: #1E1D24; }
 .az-group .lees-wand .wall-head h3 { font-size: var(--step-3); margin: 0; padding: 0; border: 0; }
 /* Op de telefoon even groot als "Bekende cabaretiers op tournee" op dezelfde pagina (verzoek van de eigenaar, december 2026). */
 @media (max-width: 760px) { .az-group .lees-wand .wall-head h3 { font-size: var(--step-2); font-weight: 800; line-height: 1.1; } }
