@@ -7143,12 +7143,25 @@
     }
   },
   {
-    "id": "theater-sittard",
-    "naam": "Theater Sittard",
+    "id": "toon-hermans-theater-sittard",
+    "naam": "Toon Hermans Theater Sittard",
     "plaats": "Sittard",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.plt.nl"
+    "website": "https://www.plt.nl",
+    "foto": {
+      "bestand": "/fotos/theaters/toon-hermans-theater-sittard.jpg",
+      "alt": "Toon Hermans Theater in Sittard",
+      "promo": true,
+      "van": "Eigenaar van Cabaretiers.com",
+      "toestemming": "Door de eigenaar van Cabaretiers.com aangeleverd (december 2026).",
+      "bron": "https://www.plt.nl",
+      "breedte": 1280,
+      "hoogte": 720
+    },
+    "oudeIds": [
+      "theater-sittard"
+    ]
   },
   {
     "id": "poort-theater-sneek",

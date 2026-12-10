@@ -9,14 +9,14 @@ import { herkenGenre, herkenSoort, netteHoofdletters, netteNaam, slug } from "..
 import { artiestOfTitel } from "../lib/artiesten.mjs";
 
 const BASIS = "https://www.plt.nl";
-const ZALEN = { "theater heerlen": "theater-heerlen", "theater sittard": "theater-sittard", "theater kerkrade": "theater-kerkrade" };
+const ZALEN = { "theater heerlen": "theater-heerlen", "theater sittard": "toon-hermans-theater-sittard", "theater kerkrade": "theater-kerkrade" };
 
 export default {
   id: "plt",
   naam: "PLT (Parkstad Limburg Theaters)",
   theaters: [
     { id: "theater-heerlen", naam: "Theater Heerlen", plaats: "Heerlen", land: "NL", soort: "theater", website: BASIS },
-    { id: "theater-sittard", naam: "Theater Sittard", plaats: "Sittard", land: "NL", soort: "theater", website: BASIS },
+    { id: "toon-hermans-theater-sittard", naam: "Toon Hermans Theater Sittard", plaats: "Sittard", land: "NL", soort: "theater", website: BASIS },
     { id: "theater-kerkrade", naam: "Theater Kerkrade", plaats: "Kerkrade", land: "NL", soort: "theater", website: BASIS },
   ],
 
