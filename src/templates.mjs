@@ -1757,22 +1757,25 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${plaatsTekst(p, list)}
         ${list.length ? faqHtml(plaatsVragen(p, list), `Veelgestelde vragen over theater in ${p}`) : ""}
       </div>`;
-    // Titel en description zoals mensen zoeken (Search Console, december 2026: "theater zevenaar agenda",
-    // "theater heerenveen programma", "de klinker agenda 2026 2027"): plaats, agenda/programma, seizoen en bij een of
-    // twee zalen hun naam; de description begint met de zalen en de genres, niet met een (vaak klein) aantal.
+    // Titel "Theater in <plaats>: agenda en kaarten" (verzoek van de eigenaar, december 2026; tot dan
+    // "Theater <plaats> agenda en programma 2026-2027" met de zalen). De description begint met de zalen en de
+    // genres, niet met een (vaak klein) aantal.
     const zaalNamen = zalenOp.map((t) => t.naam);
-    const pTitel = [
-      zalen.length <= 2 ? `Theater ${p} agenda en programma ${SEIZOEN}: ${zaalNamen.join(" en ")}` : "",
-      zalen.length <= 2 ? `Theater ${p} programma ${SEIZOEN}: ${zaalNamen.join(" en ")}` : "",
-      zalen.length > 2 ? `Theater ${p} agenda en programma ${SEIZOEN}: cabaret en comedy` : "",
-      `Theater ${p} agenda en programma ${SEIZOEN}`,
-    ].find((t) => t && t.length <= 62) || `Theater ${p} agenda ${SEIZOEN}`;
-    const pGenres = telPer(list.flatMap((g) => genresVanV(V.get(g.voorstelling))), (x) => x).slice(0, 3).map(([gid]) => GENRES[gid].toLowerCase());
+    const pTitel = `Theater in ${p}: agenda en kaarten`;
+    // Description breed over theater (verzoek van de eigenaar, december 2026): de zalen en alle soorten voorstellingen
+    // die er spelen, in een vaste volgorde van breed naar smal, niet alleen de drie meest gespeelde genres.
+    const pAanwezig = new Set(list.flatMap((g) => genresVanV(V.get(g.voorstelling))));
+    const pGenres = [["cabaret", "cabaret"], ["stand-up", "comedy"], ["toneel", "toneel"], ["komedie", "komedie"],
+      ["kindervoorstellingen", "kindervoorstellingen"], ["muzikaal", "muziektheater"], ["kleinkunst", "kleinkunst"],
+      ["improvisatie", "improvisatietheater"], ["oudejaarsconference", "oudejaarsconferences"]]
+      .filter(([gid]) => pAanwezig.has(gid)).map(([, woord]) => woord);
+    const genreDeel = pGenres.length > 4 ? `${pGenres.slice(0, 4).join(", ")} en meer`
+      : pGenres.length ? opsomming(pGenres) : "";
+    const zaalDeel = zalen.length <= 2 ? opsomming(zaalNamen)
+      : `${zaalNamen.slice(0, 2).join(", ")} en ${zalen.length - 2 === 1 ? "nog een zaal" : `nog ${zalen.length - 2} zalen`}`;
     const desc = zinnen(
-      zalen.length === 1 ? `Het programma van ${zaalNamen[0]} in ${p}${pGenres.length ? `: ${opsomming(pGenres)}` : ""}.`
-        : zalen.length <= 3 ? `Theater in ${p}: het programma van ${opsomming(zaalNamen)}${pGenres.length ? `, met ${opsomming(pGenres)}` : ""}.`
-        : `Theater in ${p}: het programma van ${zaalNamen.slice(0, 3).join(", ")} en meer${pGenres.length ? `, met ${opsomming(pGenres)}` : ""}.`,
-      list.length > 1 ? `Alle ${list.length} voorstellingen met tickets via het theater.` : "Met tickets via het theater.");
+      `Theater in ${p}: de agenda van ${zaalDeel}${genreDeel ? `, met ${genreDeel}` : ""}.`,
+      list.length > 1 ? `Bekijk alle ${list.length} voorstellingen en koop je kaarten bij het theater.` : "Bekijk de voorstelling en koop je kaarten bij het theater.");
     return layout({ title: pTitel, description: desc, path: plaatsPad(p), section: "plaatsen", body, schema: { type: "CollectionPage", kruimels: [["Plaatsen", "/plaatsen/"], [p, plaatsPad(p)]], over: plaatsLd(p), extra: [...eventsLd(list), ...(list.length ? [faqLd(plaatsVragen(p, list), plaatsPad(p))] : [])] } });
   }
 
