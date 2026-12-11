@@ -99,6 +99,7 @@ write("/artiesten/", t.artistIndex());
 write("/alle-cabaretiers/", t.cabaretiersPagina("alle"));
 write("/alle-cabaretiers/vrouwen/", t.cabaretiersPagina("vrouw"));
 write("/alle-cabaretiers/mannen/", t.cabaretiersPagina("man"));
+for (const v of ["a", "b", "c"]) write(`/voorstel-agenda-${v}/`, t.cabaretiersPagina("alle", v)); // voorstellen (tak voorstel-cabaretiers-agenda)
 // Elke artiest die ooit in de agenda stond, houdt een pagina, ook als de tournee voorbij is (verzoek van de eigenaar,
 // december 2026): zonder komende voorstellingen met "Eerder te zien" uit het archief. Zalen alleen met aankomende
 // voorstellingen. Festivalnamen in artiesten.json (zie festivals.json) niet: die staan onder /festivals/

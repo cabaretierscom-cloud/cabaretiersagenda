@@ -1924,7 +1924,15 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     mainEntity: vragen.map(([v, a]) => ({ "@type": "Question", name: v, acceptedAnswer: { "@type": "Answer", text: kaal(a) } })),
   });
 
-  function cabaretiersPagina(soort) {
+  // Voorstel (tak voorstel-cabaretiers-agenda): een link naar de agenda bovenaan /alle-cabaretiers/.
+  function agendaKnoppen(v) {
+    const nVanavond = up.filter((g) => g.datum === vandaagDag).length, nWeekend = weekendLijst(up).length;
+    if (v === "a") return `<nav class="ca-a" aria-label="Naar de agenda"><a class="ca-hoofd" href="/agenda/">${ICON_KAL}Hele agenda <span>${nlGetal(up.length)}</span></a><a href="/vanavond/">Vanavond <span>${nVanavond}</span></a><a href="/dit-weekend/">Dit weekend <span>${nWeekend}</span></a></nav>`;
+    return `<a class="ca-b" href="/agenda/"><span class="ca-b-tekst"><b>Wat speelt er vanavond?</b><span>${plural(nVanavond, "voorstelling", "voorstellingen")} vanavond, ${nlGetal(up.length)} in de hele agenda</span></span><span class="ca-b-knop">Naar de agenda</span></a>`;
+  }
+  const nlGetal = (x) => x.toLocaleString("nl-NL");
+  const ICON_KAL = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" fill="none"/></svg>';
+  function cabaretiersPagina(soort, voorstel = "") {
     const P = CABARETIER_PAGINAS[soort];
     const items = cabaretiers.filter(P.filter);
     const gigs = items.flatMap((x) => x.list);
@@ -2029,7 +2037,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const affiches = nuInTheater((id) => ids.has(id));
     const kopTournee = soort === "alle" ? "Bekende cabaretiers op tournee" : `Bekende ${esc(P.wie)} op tournee`;
     const body = `<section class="block wrap" aria-labelledby="t">
-      <div class="block-head"><h1 id="t">${esc(P.kop)}</h1><p>${intro}</p></div>
+      <div class="block-head"><h1 id="t">${esc(P.kop)}</h1><p>${intro}${voorstel === "c" ? ` <a class="ca-c" href="/agenda/">Bekijk de hele agenda ›</a>` : ""}</p></div>
+      ${voorstel === "a" ? agendaKnoppen("a") : voorstel === "b" ? agendaKnoppen("b") : ""}
       ${affiches ? "" : `<h2 class="sub-head">${kopTournee}</h2>
       <div class="artists">${artiestKaarten(top)}</div>`}
     </section>
