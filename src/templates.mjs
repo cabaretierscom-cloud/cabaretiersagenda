@@ -1961,7 +1961,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const namen = (lijst, n) => opsomming(lijst.slice(0, n).map(({ a }) => artiestLink(a)));
 
     const intro = {
-      alle: `Van de schouwburg tot de comedyclub: ${items.length} cabaretiers, comedians en komieken in Nederland en België, samen goed voor ${plural(gigs.length, "voorstelling", "voorstellingen")}. Per artiest zie je waar en wanneer ze spelen.`,
+      alle: `Van schouwburg tot comedyclub. Cabaretiers en comedians in Nederland en België. Per artiest zie je waar en wanneer ze spelen.`,
       vrouw: `${items.length} vrouwelijke cabaretiers en comedians staan de komende tijd op het podium, samen goed voor ${plural(gigs.length, "voorstelling", "voorstellingen")} in ${plural(steden.length, "plaats", "plaatsen")}. Op zoek naar een vrouwelijke cabaretier, een cabaretière of een comedienne? Hieronder vind je ze allemaal, met hun speeldata in Nederland en België.`,
       man: `${items.length} mannelijke cabaretiers en comedians staan de komende tijd op het podium, samen goed voor ${plural(gigs.length, "voorstelling", "voorstellingen")} in ${plural(steden.length, "plaats", "plaatsen")}. Op zoek naar een Nederlandse comedian, komiek of cabaretier? Hieronder vind je ze allemaal, met hun speeldata in Nederland en België.`,
     }[soort];
