@@ -2283,3 +2283,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .ov-c-blok { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; background: var(--paper-2, #F5F5F5); border-radius: 14px; padding: 22px 24px; }
 .ov-c-blok p { margin: 0; }
 @media (max-width: 760px) { .ov-c-blok { grid-template-columns: 1fr; } }
+/* D: als A, maar witte blokken (verzoek van de eigenaar: niet alle felle kleuren) */
+.ov-kaarten.ov-wit li { background: var(--paper); color: var(--ink); border-color: var(--ink); box-shadow: 6px 6px 0 var(--ink); }
+.ov-kaarten.ov-wit .ov-nr { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 2rem; }
+.ov-kaarten.ov-wit li > span:last-child { color: var(--ink-2); }

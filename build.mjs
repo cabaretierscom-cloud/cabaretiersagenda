@@ -119,7 +119,7 @@ for (const f of db.festivals.values()) write(`/festivals/${f.id}/`, t.festivalPa
 write("/nieuws/", t.nieuwsPagina());
 for (const n of db.nieuws) write(`/nieuws/${n.id}/`, t.nieuwsBericht(n));
 write("/over/", t.about());
-for (const v of ["a", "b", "c"]) write(`/over/${v}/`, t.about(v)); // voorstellen (tak voorstel-over-pagina)
+for (const v of ["a", "b", "c", "d"]) write(`/over/${v}/`, t.about(v)); // voorstellen (tak voorstel-over-pagina)
 write("/privacy/", t.privacy());
 write("/404.html", t.notFound());
 // Controlepagina (niet in het menu en niet in de sitemap): uit data/rapport.json en data/ophaal-log.json.

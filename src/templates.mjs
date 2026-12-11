@@ -3555,7 +3555,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const bronnenUit = `<details class="ov-bronnen"><summary><span>Bekijk alle ${n(bronnen.length)} zalen in ${n(perPlaats.size)} plaatsen</span></summary>
       <dl class="ov-plaatsen">${[...perPlaats].map(([p, ts]) => `<div><dt>${esc(p)}</dt>${ts.map((t) => `<dd>${bronLink(t)}</dd>`).join("")}</div>`).join("")}</dl></details>`;
 
-    if (variant === "a") {
+    if (variant === "a" || variant === "d") {
       // Optie A: het kleurvlak met de cijfers, drie gekleurde stapkaarten en een kaartje om je aan te melden.
       const body = `${KOP_KLEUR}<div class="home-kop agenda-kop ov-kop"><!--kruimelpad--><section class="wrap" aria-labelledby="t">
         <div class="ov-kop-grid"><div class="block-head"><h1 id="t">Over Cabaretiers.com</h1>
@@ -3565,7 +3565,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       <section class="block wrap ov-a">
         <div class="prose"><p class="ov-lead">Theaters, comedyclubs en artiesten hebben elk hun eigen agenda. Wij zetten ze naast elkaar, zodat je niet hoeft te zoeken: je ziet meteen wie er wanneer en waar speelt. Van theatercabaret tot stand-up in comedyclubs, festivals, open mics, komisch toneel en kindervoorstellingen.</p></div>
         <h2 class="sub-head" id="hoe">Hoe werkt de agenda</h2>
-        <ol class="ov-kaarten">${STAPPEN.map(([k, t], i) => `<li style="--c:var(--riso-${["pink", "aqua", "yellow"][i]})"><span class="ov-nr" aria-hidden="true">${i + 1}</span><b>${k}</b><span>${t}</span></li>`).join("")}</ol>
+        <ol class="ov-kaarten${variant === "d" ? " ov-wit" : ""}">${STAPPEN.map(([k, t], i) => `<li style="--c:var(--riso-${["pink", "aqua", "yellow"][i]})"><span class="ov-nr" aria-hidden="true">${i + 1}</span><b>${k}</b><span>${t}</span></li>`).join("")}</ol>
         <div class="ov-ticket" id="aanmelden"><div><h2>Zelf voorstellingen aanmelden</h2><p>Speel je zelf, of programmeer je een zaal of comedyclub? Mail je speellijst of de link naar je agenda, dan nemen we je voorstellingen op. Persfoto's en voorstellingsteksten zijn ook welkom.</p></div><a class="ov-ticket-knop" href="mailto:${SITE.email}">Mail je speellijst</a></div>
         <div class="prose"><h2 class="sub-head" id="contact">Contact</h2><p>Vragen, een fout gezien in de agenda, of een tip voor een zaal die nog ontbreekt? Mail naar ${mail}.</p>
         <h2 class="sub-head" id="bronnen">Waar de gegevens vandaan komen</h2><p>Elke voorstelling linkt naar de bron: de site van het theater, de comedyclub of de artiest.</p></div>
