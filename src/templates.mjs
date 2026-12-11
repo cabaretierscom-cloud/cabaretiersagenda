@@ -3540,8 +3540,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
 
   function about() {
     // Optie D (verzoek van de eigenaar, december 2026, ontwerpen op de tak voorstel-over-pagina): het kleurvlak met de
-    // cijfers zoals op de homepage, de drie stappen als witte blokken met rand en harde schaduw, een aanmeldkaartje met
-    // een gele knop, en de lijst met bronnen uitklapbaar per plaats (het waren honderden zalen onder elkaar).
+    // cijfers zoals op de homepage, de drie stappen als witte blokken met rand en harde schaduw, een aanmeldkaartje, en de lijst met bronnen uitklapbaar per plaats (het waren honderden zalen onder elkaar).
     const bronnen = zalenMetData.filter((t) => t.website).sort((a, b) => a.plaats.localeCompare(b.plaats, "nl") || a.naam.localeCompare(b.naam, "nl"));
     const perPlaats = new Map();
     for (const t of bronnen) { if (!perPlaats.has(t.plaats)) perPlaats.set(t.plaats, []); perPlaats.get(t.plaats).push(t); }
@@ -3560,7 +3559,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       <div class="prose"><p class="ov-lead">Theaters, comedyclubs en artiesten hebben elk hun eigen agenda. Wij zetten ze naast elkaar, zodat je niet hoeft te zoeken: je ziet meteen wie er wanneer en waar speelt. Van theatercabaret tot stand-up in comedyclubs, festivals, open mics, komisch toneel en kindervoorstellingen.</p></div>
       <h2 class="sub-head" id="hoe">Hoe werkt de agenda</h2>
       <ol class="ov-kaarten">${STAPPEN.map(([k, t], i) => `<li><span class="ov-nr" aria-hidden="true">${i + 1}</span><b>${k}</b><span>${t}</span></li>`).join("")}</ol>
-      <div class="ov-ticket" id="aanmelden"><div><h2>Zelf voorstellingen aanmelden</h2><p>Speel je zelf, of programmeer je een zaal of comedyclub? Mail je speellijst of de link naar je agenda naar <a href="mailto:${SITE.email}">${SITE.email}</a>, dan nemen we je voorstellingen op. Persfoto's en voorstellingsteksten zijn ook welkom.</p></div><a class="ov-ticket-knop" href="mailto:${SITE.email}">Mail je speellijst</a></div>
+      <div class="ov-ticket" id="aanmelden"><div><h2>Zelf voorstellingen aanmelden</h2><p>Speel je zelf, of programmeer je een zaal of comedyclub? Mail je speellijst of de link naar je agenda naar <a href="mailto:${SITE.email}">${SITE.email}</a>, dan nemen we je voorstellingen op. Persfoto's en voorstellingsteksten zijn ook welkom.</p></div></div>
       <div class="prose"><h2 class="sub-head" id="contact">Contact</h2><p>Vragen, een fout gezien in de agenda, of een tip voor een zaal die nog ontbreekt? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>
       <h2 class="sub-head" id="bronnen">Waar de gegevens vandaan komen</h2><p>Elke voorstelling linkt naar de bron: de site van het theater, de comedyclub of de artiest.</p></div>
       <details class="ov-bronnen"><summary><span>Bekijk alle ${n(bronnen.length)} zalen in ${n(perPlaats.size)} plaatsen</span></summary>

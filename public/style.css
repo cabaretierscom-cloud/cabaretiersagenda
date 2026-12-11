@@ -2234,11 +2234,10 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .ov-kaarten li > span:last-child { color: var(--ink-2); }
 .ov-nr { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--ink); color: var(--paper); font-family: var(--font-display); font-weight: 900; font-size: 2rem; line-height: 1; }
 @media (max-width: 760px) { .ov-kaarten { grid-template-columns: 1fr; } }
-.ov-ticket { margin: 44px 0 8px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; background: var(--paper); border: 3px solid var(--ink); border-radius: 14px; box-shadow: 6px 6px 0 var(--ink); padding: 24px 28px; }
+.ov-ticket { margin: 44px 0 8px; background: var(--paper); border: 3px solid var(--ink); border-radius: 14px; box-shadow: 6px 6px 0 var(--ink); padding: 24px 28px; }
 .ov-ticket h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--step-2); margin: 0 0 6px; }
 .ov-ticket p { margin: 0; max-width: 60ch; }
-.ov-ticket-knop { display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: var(--riso-yellow); color: #121212; border: 3px solid #121212; border-right-style: dashed; border-radius: 10px; font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; text-decoration: none; white-space: nowrap; }
-@media (max-width: 760px) { .ov-ticket { grid-template-columns: 1fr; padding: 20px; } }
+@media (max-width: 760px) { .ov-ticket { padding: 20px; } }
 .ov-bronnen { margin-top: 12px; }
 .ov-bronnen summary { cursor: pointer; display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border: 2px solid var(--ink); border-radius: 999px; font-weight: 700; }
 .ov-bronnen[open] summary { background: var(--ink); color: var(--paper); }
