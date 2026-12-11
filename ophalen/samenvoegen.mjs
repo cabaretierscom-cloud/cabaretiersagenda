@@ -761,17 +761,22 @@ for (const c of correcties.zaalmeldingen || []) {
   // Met artiest en titel moeten beide kloppen (anders valt bij Gerrie Smits ook Stand-up het jaar uit! weg, waar hij erbij staat).
   const past = (s) => {
     const v = voorstellingen.find((x) => x.id === s.voorstelling);
-    return s.theater === c.theater && s.datum === c.datum && v && (!c.artiest || v.artiesten.includes(aId)) && (!c.titel || zelfdeTitel(v.titel, c.titel));
+    return s.theater === c.theater && (!c.datum || s.datum === c.datum) && v && (!c.artiest || v.artiesten.includes(aId)) && (!c.titel || zelfdeTitel(v.titel, c.titel));
   };
   if (c.weg) { const voor = speeldata.length; speeldata = speeldata.filter((s) => !(aId && past(s))); zaalmeldingen += voor - speeldata.length; continue; }
   for (const s of speeldata.filter(past)) {
     if (c.status && s.status !== c.status) { s.status = c.status; zaalmeldingen++; }
+    // tijd: het beginuur dat de zaal opgeeft, alleen bij avonden zonder tijd; zonder datum voor al haar avonden
+    // (Theaterkerk Wadway: "Onze voorstellingen beginnen om 20.30 uur").
+    if (c.tijd && !s.tijd) { s.tijd = c.tijd; zaalmeldingen++; }
     if (c.artiestErbij) {
       const erbij = artiesten.find((a) => slug(a.naam) === slug(c.artiestErbij))?.id, v = voorstellingen.find((x) => x.id === s.voorstelling);
       if (erbij && !v.artiesten.includes(erbij)) { v.artiesten.push(erbij); zaalmeldingen++; }
     }
   }
 }
+// Een tijd erbij kan twee keer dezelfde avond geven (een zonder en een met tijd uit een andere bron): één houden.
+{ const gezien = new Set(); speeldata = speeldata.filter((s) => { const k = [s.voorstelling, s.theater, s.datum, s.tijd].join("|"); if (gezien.has(k)) return false; gezien.add(k); return true; }); }
 if (zaalmeldingen) console.log(`Zaalmeldingen: ${zaalmeldingen} aanpassingen.`);
 
 // 3. Alles zonder speeldata weg. Artiesten met een handmatig ingevuld land of ookBekendAls blijven,
