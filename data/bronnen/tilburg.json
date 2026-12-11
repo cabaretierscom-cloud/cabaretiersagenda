@@ -1,7 +1,7 @@
 {
   "bron": "tilburg",
   "naam": "Schouwburg & Concertzaal Tilburg",
-  "opgehaald": "2026-12-09",
+  "opgehaald": "2026-12-11",
   "theaters": [
     {
       "id": "schouwburg-tilburg",
@@ -45,7 +45,7 @@
       "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/alles-is-comedy-najib-roue",
       "datum": "2026-12-11",
       "tijd": "20:15",
-      "status": "uitverkocht"
+      "status": "gepland"
     },
     {
       "theater": "schouwburg-tilburg",
@@ -110,19 +110,6 @@
       "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/thomas-van-luyn-super-normaal",
       "datum": "2027-05-16",
       "tijd": "20:15",
-      "status": "gepland"
-    },
-    {
-      "theater": "schouwburg-tilburg",
-      "artiesten": [
-        "Houtje (3+)"
-      ],
-      "titel": "Het Ministerie van Onverrichter Zake",
-      "genre": "kindervoorstellingen",
-      "soort": null,
-      "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/houtje-het-ministerie",
-      "datum": "2026-12-27",
-      "tijd": "14:30",
       "status": "gepland"
     },
     {
@@ -319,19 +306,6 @@
       "datum": "2027-04-14",
       "tijd": "20:15",
       "status": "gepland"
-    },
-    {
-      "theater": "schouwburg-tilburg",
-      "artiesten": [
-        "Ronald Snijders"
-      ],
-      "titel": "Leven met Humor",
-      "genre": "comedy",
-      "soort": null,
-      "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/ronald-snijders-leven-met-humor",
-      "datum": "2026-12-10",
-      "tijd": "20:30",
-      "status": "uitverkocht"
     },
     {
       "theater": "schouwburg-tilburg",
@@ -799,19 +773,6 @@
       "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/een-wereld-vol-muziek-strijkersensemble-waterviool",
       "datum": "2027-03-20",
       "tijd": "14:30",
-      "status": "gepland"
-    },
-    {
-      "theater": "schouwburg-tilburg",
-      "artiesten": [
-        "Ice"
-      ],
-      "titel": "Live in Theater",
-      "genre": "comedy",
-      "soort": null,
-      "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/live-in-theater-ice",
-      "datum": "2026-12-10",
-      "tijd": "20:15",
       "status": "gepland"
     },
     {
@@ -916,7 +877,7 @@
       "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/alles-is-comedy-najib-roue",
       "datum": "2026-12-11",
       "tijd": "20:15",
-      "status": "uitverkocht"
+      "status": "gepland"
     },
     {
       "theater": "schouwburg-tilburg",
@@ -981,19 +942,6 @@
       "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/thomas-van-luyn-super-normaal",
       "datum": "2027-05-16",
       "tijd": "20:15",
-      "status": "gepland"
-    },
-    {
-      "theater": "schouwburg-tilburg",
-      "artiesten": [
-        "Houtje (3+)"
-      ],
-      "titel": "Het Ministerie van Onverrichter Zake",
-      "genre": "kindervoorstellingen",
-      "soort": null,
-      "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/houtje-het-ministerie",
-      "datum": "2026-12-27",
-      "tijd": "14:30",
       "status": "gepland"
     },
     {
@@ -1190,19 +1138,6 @@
       "datum": "2027-04-14",
       "tijd": "20:15",
       "status": "gepland"
-    },
-    {
-      "theater": "schouwburg-tilburg",
-      "artiesten": [
-        "Ronald Snijders"
-      ],
-      "titel": "Leven met Humor",
-      "genre": "comedy",
-      "soort": null,
-      "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/ronald-snijders-leven-met-humor",
-      "datum": "2026-12-10",
-      "tijd": "20:30",
-      "status": "uitverkocht"
     },
     {
       "theater": "schouwburg-tilburg",
@@ -1671,19 +1606,6 @@
       "datum": "2027-03-20",
       "tijd": "14:30",
       "status": "gepland"
-    },
-    {
-      "theater": "schouwburg-tilburg",
-      "artiesten": [
-        "Ice"
-      ],
-      "titel": "Live in Theater",
-      "genre": "comedy",
-      "soort": null,
-      "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/live-in-theater-ice",
-      "datum": "2026-12-10",
-      "tijd": "20:15",
-      "status": "uitverkocht"
     },
     {
       "theater": "schouwburg-tilburg",
@@ -1790,13 +1712,6 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Merijn Scholten brengt een hilarische ode aan de lanterfantende kudde"
-      }
-    ],
-    "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/ronald-snijders-leven-met-humor": [
-      {
-        "medium": "Theaterparadijs",
-        "sterren": 5,
-        "citaat": "Een eigenzinnige stijl die garant staat voor een voorstelling van topniveau."
       }
     ],
     "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/de-baas-lisa-ostermann": [

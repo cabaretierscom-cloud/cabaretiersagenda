@@ -1,7 +1,7 @@
 {
   "bron": "kunstlinie",
   "naam": "Kunstlinie",
-  "opgehaald": "2026-12-10",
+  "opgehaald": "2026-12-11",
   "theaters": [
     {
       "id": "kunstlinie",
@@ -42,19 +42,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Deng Boy"
-      ],
-      "titel": "Deng Boy",
-      "genre": "cabaret",
-      "datum": "2027-05-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/deng-boy-5/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "De musical zonder billen (4+)"
       ],
       "titel": "De musical zonder billen (4+)",
@@ -64,6 +51,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/de-musical-zonder-billen-4/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Deng Boy"
+      ],
+      "titel": "Deng Boy",
+      "genre": "cabaret",
+      "datum": "2027-05-28",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/deng-boy-5/"
     },
     {
       "theater": "kunstlinie",
@@ -81,19 +81,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Cameretten"
-      ],
-      "titel": "Cameretten",
-      "genre": "cabaret",
-      "datum": "2027-05-21",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/cameretten/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "Steven Brunswijk"
       ],
       "titel": "Steven Brunswijk",
@@ -103,6 +90,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/steven-brunswijk-2/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Cameretten"
+      ],
+      "titel": "Cameretten",
+      "genre": "cabaret",
+      "datum": "2027-05-21",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/cameretten/"
     },
     {
       "theater": "kunstlinie",
@@ -861,19 +861,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Comedy Club Almere"
-      ],
-      "titel": "Comedy Club Almere",
-      "genre": "cabaret",
-      "datum": "2027-01-09",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/comedy-club-almere-16/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "Swan Lake (6-99 jaar)"
       ],
       "titel": "Swan Lake (6-99 jaar)",
@@ -974,6 +961,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/broko-kiek-5/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Comedy Club Almere"
+      ],
+      "titel": "Comedy Club Almere",
+      "genre": "cabaret",
+      "datum": "2027-01-09",
+      "tijd": "20:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/comedy-club-almere-16/"
     }
   ],
   "recensies": {

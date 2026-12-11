@@ -1,7 +1,7 @@
 {
   "bron": "warande",
   "naam": "De Warande",
-  "opgehaald": "2026-12-10",
+  "opgehaald": "2026-12-11",
   "theaters": [
     {
       "id": "de-warande-turnhout",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "de-warande-turnhout",
-      "artiesten": [
-        "Grof Geschud"
-      ],
-      "titel": "Vieren",
-      "genre": "stand-up",
-      "datum": "2026-12-11",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.warande.be/nl/programma/grof-geschud-1s6r"
-    },
     {
       "theater": "de-warande-turnhout",
       "artiesten": [],
@@ -88,19 +75,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.warande.be/nl/programma/hetpaleis-kim-karssen-hendrik-kegels-f16q"
-    },
-    {
-      "theater": "de-warande-turnhout",
-      "artiesten": [
-        "Jan Jaap van der Wal"
-      ],
-      "titel": "Amor Fati - 10 jaar in Vlaanderen",
-      "genre": "stand-up",
-      "datum": "2027-01-09",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.warande.be/nl/programma/jan-jaap-van-der-wal-q7ct"
     },
     {
       "theater": "de-warande-turnhout",
@@ -194,19 +168,6 @@
     {
       "theater": "de-warande-turnhout",
       "artiesten": [
-        "bartvangyseghem / asinnerman"
-      ],
-      "titel": "De plaats die ik inneem (10+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-03-03",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.warande.be/nl/programma/bartvangyseghem-asinnerman-sg52"
-    },
-    {
-      "theater": "de-warande-turnhout",
-      "artiesten": [
         "William Boeva"
       ],
       "titel": "Drift",
@@ -255,6 +216,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.warande.be/nl/programma/karolien-verlinden-de-formatie-zonzo-compagnie-5cvn"
+    },
+    {
+      "theater": "de-warande-turnhout",
+      "artiesten": [
+        "De Spiegel"
+      ],
+      "titel": "Battoe (1+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-07",
+      "tijd": "15:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.warande.be/nl/programma/de-spiegel-4663"
+    },
+    {
+      "theater": "de-warande-turnhout",
+      "artiesten": [
+        "De Spiegel"
+      ],
+      "titel": "Battoe (1+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-07",
+      "tijd": "16:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.warande.be/nl/programma/de-spiegel-4663"
     }
   ],
   "recensies": {}

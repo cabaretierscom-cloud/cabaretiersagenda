@@ -1,7 +1,7 @@
 {
   "bron": "lampegiet",
   "naam": "Theater Lampegiet",
-  "opgehaald": "2026-12-10",
+  "opgehaald": "2026-12-11",
   "theaters": [
     {
       "id": "theater-lampegiet",
@@ -16,93 +16,89 @@
     {
       "theater": "theater-lampegiet",
       "artiesten": [
-        "DG Theater"
+        "Arjan Kleton"
       ],
-      "titel": "De Kleine Prins (8+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-11",
-      "tijd": "19:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/de-kleine-prins-8-qss9"
-    },
-    {
-      "theater": "theater-lampegiet",
-      "artiesten": [
-        "Klein, klein vogeltje (4+)"
-      ],
-      "titel": "LloydsCompany",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-14",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/klein-klein-vogeltje-4-qsjn"
-    },
-    {
-      "theater": "theater-lampegiet",
-      "artiesten": [
-        "Kees van Amstel"
-      ],
-      "titel": "Mogen we eerder weg?",
+      "titel": "Lomp",
       "genre": "cabaret",
-      "datum": "2027-02-18",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/kees-van-amstel-917n"
-    },
-    {
-      "theater": "theater-lampegiet",
-      "artiesten": [
-        "Kees van Amstel"
-      ],
-      "titel": "Mogen we eerder weg?",
-      "genre": "cabaret",
-      "datum": "2027-02-19",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/kees-van-amstel-917n"
-    },
-    {
-      "theater": "theater-lampegiet",
-      "artiesten": [
-        "Remko Vrijdag"
-      ],
-      "titel": "Marko Maandag",
-      "genre": "cabaret",
-      "datum": "2027-02-24",
+      "datum": "2026-12-16",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/remko-vrijdag-hvx3"
+      "bron": "https://www.lampegiet.nl/agenda/arjan-kleton-1yyt"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [],
+      "titel": "Veenendaal Lacht - Comedy Night",
+      "genre": "comedy",
+      "datum": "2027-01-06",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/veenendaal-lacht-comedy-night-8hzz"
     },
     {
       "theater": "theater-lampegiet",
       "artiesten": [
-        "De Nog Grotere Slijmmusical (6+)"
+        "Mees Kees de husselrace (7+)"
       ],
-      "titel": "Matheu Hinzen, Anique Dreamon e.a",
+      "titel": "Hanneke Engels, Max Hameeteman e.a",
       "genre": "kindervoorstellingen",
-      "datum": "2027-02-27",
+      "datum": "2027-01-10",
       "tijd": "13:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/de-nog-grotere-slijmmusical-6-6qcf"
+      "bron": "https://www.lampegiet.nl/agenda/mees-kees-de-husselrace-7-cjyh"
     },
     {
       "theater": "theater-lampegiet",
       "artiesten": [
-        "Dokter Bart"
+        "Jandino"
       ],
-      "titel": "Ontsteking",
+      "titel": "De grote jubileumshow – jandino 20 jaar",
       "genre": "cabaret",
-      "datum": "2027-03-03",
+      "datum": "2027-01-13",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/dokter-bart-1yg1"
+      "bron": "https://www.lampegiet.nl/agenda/jandino-j3p6"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "WIRWAR Producties"
+      ],
+      "titel": "WEG ERMEE (5 t/m 12 jaar )",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-10",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/weg-ermee-5-t-m-12-jaar-7gzx"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [],
+      "titel": "Veenendaal Lacht - Comedy Night",
+      "genre": "stand-up",
+      "datum": "2027-04-21",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/veenendaal-lacht-comedy-night-xfty"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Daan van der Hoeven"
+      ],
+      "titel": "Mensenmens",
+      "genre": "cabaret",
+      "datum": "2027-05-08",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/daan-van-der-hoeven-j3kd"
     }
   ],
   "recensies": {}

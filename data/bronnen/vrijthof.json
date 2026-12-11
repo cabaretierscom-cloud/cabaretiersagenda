@@ -1,7 +1,7 @@
 {
   "bron": "vrijthof",
   "naam": "Theater aan het Vrijthof",
-  "opgehaald": "2026-12-10",
+  "opgehaald": "2026-12-11",
   "theaters": [
     {
       "id": "theater-aan-het-vrijthof",
@@ -21,32 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
-        "David van Rosmalen"
-      ],
-      "titel": "Als ik jou was",
-      "genre": "cabaret",
-      "datum": "2027-01-21",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/als-ik-jou-was-david-van-rosmalen"
-    },
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
-        "Oscar Smit"
-      ],
-      "titel": "€ 472.000,-",
-      "genre": "cabaret",
-      "datum": "2027-01-14",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/472-000-oscar-smit"
-    },
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
@@ -85,6 +59,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/no-more-heroes-alex-agnew"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "David van Rosmalen"
+      ],
+      "titel": "Als ik jou was",
+      "genre": "cabaret",
+      "datum": "2027-01-21",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/als-ik-jou-was-david-van-rosmalen"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "Oscar Smit"
+      ],
+      "titel": "€ 472.000,-",
+      "genre": "cabaret",
+      "datum": "2027-01-14",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/472-000-oscar-smit"
     },
     {
       "theater": "theater-aan-het-vrijthof",
@@ -336,19 +336,6 @@
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
-        "Merijn Scholten"
-      ],
-      "titel": "Lemming",
-      "genre": "cabaret",
-      "datum": "2026-12-10",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/lemming-merijn-scholten"
-    },
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
         "Kasper van der Laan"
       ],
       "titel": "Nieuw programma",
@@ -465,34 +452,19 @@
     },
     {
       "theater": "theater-aan-het-vrijthof",
-      "artiesten": [],
-      "titel": "- Knock Out Comedy Crew",
+      "artiesten": [
+        "Veldeke Theater"
+      ],
+      "titel": "Aajdjaorscabberèt: Eve oonder us",
       "genre": "cabaret",
-      "datum": "2027-03-09",
-      "tijd": "20:30",
+      "datum": "2026-12-30",
+      "tijd": "14:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/knock-out-comedy-crew"
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/aajdjaorscabberet-eve-oonder-us-veldeke-theater"
     }
   ],
   "recensies": {
-    "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/lemming-merijn-scholten": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": 5,
-        "citaat": "De virtuoze komiek Merijn Scholten speelt in Lemming op de toppen van zijn kunnen."
-      },
-      {
-        "medium": "NRC",
-        "sterren": 4,
-        "citaat": "Een flitsende voorstelling, vol leuk en expressief acteerwerk."
-      },
-      {
-        "medium": "Trouw",
-        "sterren": 4,
-        "citaat": "Cabaret met inhoud, dat scherp reflecteert op de wereld van nu, en weet daarbij steeds de juiste vorm te vinden; het woord, beeld of personage waarin veel besloten ligt."
-      }
-    ],
     "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/en-verbied-de-vogels-om-te-fluiten-ayoub": [
       {
         "medium": "de Volkskrant",

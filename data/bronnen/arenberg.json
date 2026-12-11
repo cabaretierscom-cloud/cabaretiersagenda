@@ -1,7 +1,7 @@
 {
   "bron": "arenberg",
   "naam": "Arenberg",
-  "opgehaald": "2026-12-10",
+  "opgehaald": "2026-12-11",
   "theaters": [
     {
       "id": "arenberg",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "arenberg",
-      "artiesten": [
-        "Els de Schepper"
-      ],
-      "titel": "(B)Engel",
-      "genre": "stand-up",
-      "datum": "2026-12-10",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.arenberg.be/nl/programma/els-de-schepper/a0NP500000HOoptMAD"
-    },
     {
       "theater": "arenberg",
       "artiesten": [
@@ -193,19 +180,6 @@
     },
     {
       "theater": "arenberg",
-      "artiesten": [
-        "Comedy in Stereo"
-      ],
-      "titel": "Katie Pritchards (UK) & Huge Davies (UK) + MC Habib Siam (CAN)",
-      "genre": "stand-up",
-      "datum": "2027-02-06",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.arenberg.be/nl/programma/comedy-in-stereo/a0NP500000YsmgnMAB"
-    },
-    {
-      "theater": "arenberg",
       "artiesten": [],
       "titel": "Sami Abu Wardeh Hates You (uk/pal)",
       "genre": "stand-up",
@@ -227,6 +201,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/onliner-extravaganza/a0NP500000YsMETMA3"
+    },
+    {
+      "theater": "arenberg",
+      "artiesten": [
+        "Comedy in Stereo"
+      ],
+      "titel": "Katie Pritchards (UK) & Huge Davies (UK) + MC Habib Siam (CAN)",
+      "genre": "stand-up",
+      "datum": "2027-02-06",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.arenberg.be/nl/programma/comedy-in-stereo/a0NP500000YsmgnMAB"
+    },
+    {
+      "theater": "arenberg",
+      "artiesten": [
+        "John Glanc"
+      ],
+      "titel": "Collections (AUS) + MC Soe",
+      "genre": "stand-up",
+      "datum": "2027-02-06",
+      "tijd": "20:45",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.arenberg.be/nl/programma/john-glanc/a0NP500000Yp1xlMAB"
     },
     {
       "theater": "arenberg",
@@ -253,19 +253,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/to-be-funny-or-not-to-be-funny/a0NP500000YsMpZMAV"
-    },
-    {
-      "theater": "arenberg",
-      "artiesten": [
-        "John Glanc"
-      ],
-      "titel": "Collections (AUS) + MC Soe",
-      "genre": "stand-up",
-      "datum": "2027-02-06",
-      "tijd": "20:45",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.arenberg.be/nl/programma/john-glanc/a0NP500000Yp1xlMAB"
     },
     {
       "theater": "arenberg",

@@ -1,7 +1,7 @@
 {
   "bron": "orpheus",
   "naam": "Orpheus",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-11",
   "theaters": [
     {
       "id": "orpheus",
@@ -13,58 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Merijn Scholten"
-      ],
-      "titel": "Lemming",
-      "genre": "comedy",
-      "datum": "2026-12-03",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/merijn-scholten-rhvr"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Merijn Scholten"
-      ],
-      "titel": "Lemming",
-      "genre": "comedy",
-      "datum": "2026-12-04",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/merijn-scholten-rhvr"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Renske Kruitbosch"
-      ],
-      "titel": "Neem de tijd",
-      "genre": "comedy",
-      "datum": "2026-12-04",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/renske-kruitbosch-1gxt"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Lebbis"
-      ],
-      "titel": "Satan is moe",
-      "genre": "comedy",
-      "datum": "2026-12-09",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/lebbis-5835"
-    },
     {
       "theater": "orpheus",
       "artiesten": [
@@ -159,327 +107,249 @@
     {
       "theater": "orpheus",
       "artiesten": [
-        "Het Houten Huis"
+        "Lejo Kerstshow"
       ],
-      "titel": "Grondtonen",
+      "titel": "Peuterpret",
       "genre": "kindervoorstellingen",
-      "datum": "2027-02-28",
+      "datum": "2026-12-16",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/lejo-kerstshow-58ms"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Lejo Kerstshow"
+      ],
+      "titel": "Peuterpret",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-16",
+      "tijd": "11:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/lejo-kerstshow-58ms"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Claudia de Breij"
+      ],
+      "titel": "Oudejaarsconference 2026",
+      "genre": "oudejaarsconference",
+      "datum": "2026-12-16",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/claudia-de-breij-jwdf"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Claudia de Breij"
+      ],
+      "titel": "Oudejaarsconference 2026",
+      "genre": "oudejaarsconference",
+      "datum": "2026-12-17",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/claudia-de-breij-jwdf"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "We zijn toch familie"
+      ],
+      "titel": "Musical Comedy met o.a. Paul de Leeuw en Annick Boer",
+      "genre": "comedy",
+      "datum": "2026-12-17",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/we-zijn-toch-familie-xtj3"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Mus en Kapitein Kwaadbaard"
+      ],
+      "titel": "en De 5 Slangen",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-02",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/mus-en-kapitein-kwaadbaard-qjbz"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "René van Meurs"
+      ],
+      "titel": "Noodzakelijk kwaad",
+      "genre": "comedy",
+      "datum": "2027-01-08",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/rene-van-meurs-b1zh"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "De Kleine IJsbeer"
+      ],
+      "titel": "Peuterpret",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-20",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/de-kleine-ijsbeer-f26p"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Tineke Schouten"
+      ],
+      "titel": "Femme Vitaal",
+      "genre": "comedy",
+      "datum": "2027-01-21",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/tineke-schouten-1g6c"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Janneke de Bijl"
+      ],
+      "titel": "Pluk eventueel de dag",
+      "genre": "comedy",
+      "datum": "2027-01-22",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/janneke-de-bijl-58wf"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Gilian de Vries"
+      ],
+      "titel": "Wat wil ik",
+      "genre": "comedy",
+      "datum": "2027-01-30",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/gilian-de-vries-z67v"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Woezel & Pip"
+      ],
+      "titel": "Feest in de Tovertuin",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/woezel-pip-58wr"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Woezel & Pip"
+      ],
+      "titel": "Feest in de Tovertuin",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
       "tijd": "16:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/grondtonen-58kq"
+      "bron": "https://www.orpheus.nl/voorstellingen/woezel-pip-58wr"
     },
     {
       "theater": "orpheus",
       "artiesten": [
-        "André Manuel"
+        "Andries Tunru"
       ],
-      "titel": "De Eenzame Ziel",
+      "titel": "Ravot",
       "genre": "comedy",
-      "datum": "2027-03-03",
+      "datum": "2027-02-03",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/andre-manuel-nsvc"
+      "bron": "https://www.orpheus.nl/voorstellingen/andries-tunru-lvcv"
     },
     {
       "theater": "orpheus",
       "artiesten": [
-        "Van Vleuten en Van Muiswinkel"
+        "Grof Geschud"
       ],
-      "titel": "Alles onder controle",
+      "titel": "Vieren",
       "genre": "comedy",
-      "datum": "2027-03-06",
+      "datum": "2027-02-04",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/van-vleuten-en-van-muiswinkel-rh9y"
+      "bron": "https://www.orpheus.nl/voorstellingen/grof-geschud-1gbh"
     },
     {
       "theater": "orpheus",
       "artiesten": [
-        "Rhythm & Flow"
+        "Jaski & Groenteman"
       ],
-      "titel": "Ish",
+      "titel": "De musical zonder billen",
       "genre": "kindervoorstellingen",
-      "datum": "2027-03-12",
-      "tijd": "20:00",
+      "datum": "2027-02-14",
+      "tijd": "15:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/rhythm-flow-1gdz"
+      "bron": "https://www.orpheus.nl/voorstellingen/de-musical-zonder-billen-rhdm"
     },
     {
       "theater": "orpheus",
       "artiesten": [
-        "De Nog Grotere Slijmmusical 2"
-      ],
-      "titel": "Slijm is terug!",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-03-14",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/de-nog-grotere-slijmmusical-2-qjxg"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Van mij!"
+        "ssstOER?!"
       ],
       "titel": "Peuterpret",
       "genre": "kindervoorstellingen",
-      "datum": "2027-03-17",
+      "datum": "2027-02-17",
       "tijd": "10:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/van-mij-mq4w"
+      "bron": "https://www.orpheus.nl/voorstellingen/ssstoer-drk3"
     },
     {
       "theater": "orpheus",
       "artiesten": [
-        "Wina Ricardo"
+        "Milène van der Smissen"
       ],
-      "titel": "Wina's Wereld",
+      "titel": "De Schnabbelkoningin",
       "genre": "comedy",
-      "datum": "2027-03-19",
+      "datum": "2027-02-20",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/wina-ricardo-4bsq"
+      "bron": "https://www.orpheus.nl/voorstellingen/milene-van-der-smissen-mqg4"
     },
     {
       "theater": "orpheus",
       "artiesten": [
-        "Jandino"
+        "Familie voor Beginners"
       ],
-      "titel": "De grote jubileumshow - Jandino 20 jaar",
+      "titel": "Mylou Frencken & gitarist",
       "genre": "comedy",
-      "datum": "2027-03-20",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/jandino-f2m4"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Bettina Holwerda"
-      ],
-      "titel": "Laat Maar",
-      "genre": "comedy",
-      "datum": "2027-03-20",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/bettina-holwerda-6c4y"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Luuk Ransijn"
-      ],
-      "titel": "Uitkijk",
-      "genre": "comedy",
-      "datum": "2027-03-26",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/luuk-ransijn-84n9"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "De waanzinnige boomhut van 78 Verdiepingen"
-      ],
-      "titel": "Meneer Monster",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-03-29",
+      "datum": "2027-02-23",
       "tijd": "15:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/de-waanzinnige-boomhut-van-78-verdiepingen-ty6d"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Toetie"
-      ],
-      "titel": "Mark van Vliet",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-03-29",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/toetie-ty66"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Richard Groenendijk"
-      ],
-      "titel": "Gelukkig heb je mij nog",
-      "genre": "comedy",
-      "datum": "2027-04-02",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/richard-groenendijk-yk9t"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Dikkie Dik & Dirk Scheele"
-      ],
-      "titel": "Zing, spring, miauw!",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-04-04",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/zing-spring-miauw-ykcs"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Rayen Panday"
-      ],
-      "titel": "Grip",
-      "genre": "comedy",
-      "datum": "2027-04-16",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/rayen-panday-f2x7"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Harimau"
-      ],
-      "titel": "Peuterpret",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-04-21",
-      "tijd": "10:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/harimau-s3cy"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Nienke Plas"
-      ],
-      "titel": "Appeltje Eitje",
-      "genre": "comedy",
-      "datum": "2027-04-23",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/nienke-plas-lvrx"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Marie Koet"
-      ],
-      "titel": "Eindspel",
-      "genre": "comedy",
-      "datum": "2027-04-23",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/marie-koet-f23y"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "SCHATER Cabaretfestival"
-      ],
-      "titel": "SCHATER Cabaretfestival",
-      "genre": "comedy",
-      "datum": "2027-04-24",
-      "tijd": "16:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/schater-cabaretfestival-58x1"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Lil Ones"
-      ],
-      "titel": "GRRR... ik ben een boze dino!",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-04-25",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/grrr-ik-ben-een-boze-dino-1g94"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Lil Ones"
-      ],
-      "titel": "GRRR... ik ben een boze dino!",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-04-25",
-      "tijd": "15:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/grrr-ik-ben-een-boze-dino-1g94"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "De Betoverde Klas"
-      ],
-      "titel": "Huub Cooijmans",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-04-30",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/de-betoverde-klas-4bg7"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Céline Janssen"
-      ],
-      "titel": "Opera op Reis",
-      "genre": "comedy",
-      "datum": "2027-05-01",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/celine-janssen-rhfh"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Ricky Risolles"
-      ],
-      "titel": "Niet zo Indiscreet…",
-      "genre": "comedy",
-      "datum": "2027-05-08",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/ricky-risolles-z6jb"
-    },
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Valentina Tóth"
-      ],
-      "titel": "Revue Revanche",
-      "genre": "comedy",
-      "datum": "2027-05-12",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/valentina-toth-lv8b"
+      "bron": "https://www.orpheus.nl/voorstellingen/familie-voor-beginners-84qn"
     }
   ],
   "recensies": {}
