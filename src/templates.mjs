@@ -1924,6 +1924,13 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     mainEntity: vragen.map(([v, a]) => ({ "@type": "Question", name: v, acceptedAnswer: { "@type": "Answer", text: kaal(a) } })),
   });
 
+  // Bovenaan /alle-cabaretiers/ twee ronde knopjes naar de agenda, zodat die meteen in beeld is (optie A zonder
+  // "Dit weekend", verzoek van de eigenaar december 2026, ontwerpen op de tak voorstel-cabaretiers-agenda).
+  function agendaKnoppen() {
+    const nVanavond = up.filter((g) => g.datum === vandaagDag).length;
+    const kal = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" fill="none"/></svg>';
+    return `<nav class="ca-knoppen" aria-label="Naar de agenda"><a class="ca-hoofd" href="/agenda/">${kal}Hele agenda <span>${up.length.toLocaleString("nl-NL")}</span></a>${nVanavond ? `<a href="/vanavond/">Vanavond <span>${nVanavond}</span></a>` : ""}</nav>`;
+  }
   function cabaretiersPagina(soort) {
     const P = CABARETIER_PAGINAS[soort];
     const items = cabaretiers.filter(P.filter);
@@ -2030,6 +2037,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const kopTournee = soort === "alle" ? "Bekende cabaretiers op tournee" : `Bekende ${esc(P.wie)} op tournee`;
     const body = `<section class="block wrap" aria-labelledby="t">
       <div class="block-head"><h1 id="t">${esc(P.kop)}</h1><p>${intro}</p></div>
+      ${soort === "alle" ? agendaKnoppen() : ""}
       ${affiches ? "" : `<h2 class="sub-head">${kopTournee}</h2>
       <div class="artists">${artiestKaarten(top)}</div>`}
     </section>
