@@ -2245,3 +2245,9 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .ov-plaatsen > div { break-inside: avoid; margin-bottom: 14px; }
 .ov-plaatsen dt { font-family: var(--font-display); font-weight: 800; font-size: 1.15rem; border-bottom: 2px dotted var(--rule); margin-bottom: 4px; }
 .ov-plaatsen dd { margin: 0; font-size: .95rem; line-height: 1.5; }
+
+/* De boekenplank op de homepage in hetzelfde licht grijze vlak van rand tot rand als op /alle-cabaretiers/
+   (verzoek van de eigenaar, december 2026). --paper ook voor de afdekvlakken naast de rij op de computer. */
+.lees-blok.lees-boven, .lees-blok.lees-onder { --paper: #F5F5F5; background: var(--paper); padding-block: 30px 6px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lees-blok.lees-boven, :root:not([data-theme="light"]) .lees-blok.lees-onder { --paper: #1E1D24; } }
+:root[data-theme="dark"] .lees-blok.lees-boven, :root[data-theme="dark"] .lees-blok.lees-onder { --paper: #1E1D24; }
