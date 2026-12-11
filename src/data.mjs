@@ -138,7 +138,7 @@ export function loadData(dir, { today }) {
   // de eerste promofoto. Staat de artiest (nog) niet in de agenda, dan ligt het klaar voor later.
   const promoFoto = new Set();
   for (const p of promo) {
-    const waar = `promo ${p.artiest}`;
+    const waar = `promo ${p.artiest || p.voorstellingId}`;
     if (!p.van || !p.toestemming) errors.push(`${waar}: van wie en welke toestemming zijn verplicht`);
     // Promofoto: de fotograaf als die bekend is; zonder vermelding mag ook (dan staat er niets onder).
     if (p.foto && !(p.foto.bestand && p.foto.alt && p.foto.bron)) errors.push(`${waar}: foto zonder alt-tekst of bron`);
@@ -148,6 +148,12 @@ export function loadData(dir, { today }) {
     for (const v of p.videos || []) if (!/^[\w-]{11}$/.test(v.youtube || "") || !v.titel) errors.push(`${waar}: video zonder geldige YouTube-id of titel`);
     if ((p.tekst || p.recensies) && !p.voorstelling) errors.push(`${waar}: tekst of recensies zonder voorstelling`);
     for (const r of p.recensies || []) if (!r.medium || !r.citaat || (r.sterren != null && !(Number.isInteger(r.sterren) && r.sterren >= 1 && r.sterren <= 5))) errors.push(`${waar}: recensie zonder krant of citaat, of met ongeldige sterren`);
+    // Een voorstelling zonder artiest (Boeing Boeing van Pretpakhuis) vindt het materiaal via `voorstellingId`.
+    if (p.voorstellingId && !p.artiest) {
+      const v = voorstellingen.find((x) => x.id === p.voorstellingId);
+      if (v && p.foto) v.foto = { licentie: `met toestemming van ${p.van}`, ...p.foto, promo: true };
+      continue;
+    }
     const a = artiesten.find((x) => x.naam === p.artiest);
     if (!a) continue;
     // promo: aangeleverd materiaal; de site toont de naam van maker en afzender, maar niet de downloadlink.

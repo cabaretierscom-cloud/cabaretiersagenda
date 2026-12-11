@@ -39,6 +39,13 @@ for (const c of correcties.titels || []) {
   for (const v of voorstellingen) if (v.artiesten.includes(slug(c.artiest)) && c.van.some((t) => slug(t) === slug(v.titel))) v.titel = c.naar;
 }
 
+// Een artiest die er alleen door een zaalmelding bij staat (stap 2f), gaat er eerst weer af, zodat de avonden uit de
+// bron (zonder die artiest) bij dezelfde voorstelling blijven; stap 2f zet hem er daarna weer bij.
+for (const c of correcties.zaalmeldingen || []) {
+  if (!c.artiestErbij) continue;
+  for (const v of voorstellingen) if (v.theater === c.theater && zelfdeTitel(v.titel, c.titel)) v.artiesten = v.artiesten.filter((a) => a !== slug(c.artiestErbij));
+}
+
 // Speellijsten van artiesten komen als laatste: wat een theater zelf meldt, gaat voor.
 const COMEDYCLUB = /\bcomedy[ -]?(club|caf[eé]|huis|train)\b/i;
 const isSpeellijst = (f) => JSON.parse(readFileSync(join(dataDir, "bronnen", f), "utf8")).soort === "speellijst";
@@ -744,6 +751,28 @@ for (const c of correcties.reprise || []) {
   }
 }
 if (herschikt || reprises || soortOvergenomen) console.log(`Verbeteringen: ${herschikt} avonden naar de titel van een leidende speellijst, ${soortOvergenomen} keer try-out/première uit die speellijst, ${reprises} avonden als reprise.`);
+
+// 2f. Zaalmeldingen (voorstelling-correcties.json, `zaalmeldingen`, december 2026): wat een zaal zelf over haar eigen
+// avonden meldt, gaat voor de bronnen: uitverkocht of juist niet, een avond die er niet zo staat (Gerrie Smits speelt
+// in Schiedam niet zijn oudejaarsconference maar staat in de line-up van Stand-up het jaar uit!), of een artiest erbij.
+let zaalmeldingen = 0;
+for (const c of correcties.zaalmeldingen || []) {
+  const aId = c.artiest && artiesten.find((a) => slug(a.naam) === slug(c.artiest))?.id;
+  // Met artiest en titel moeten beide kloppen (anders valt bij Gerrie Smits ook Stand-up het jaar uit! weg, waar hij erbij staat).
+  const past = (s) => {
+    const v = voorstellingen.find((x) => x.id === s.voorstelling);
+    return s.theater === c.theater && s.datum === c.datum && v && (!c.artiest || v.artiesten.includes(aId)) && (!c.titel || zelfdeTitel(v.titel, c.titel));
+  };
+  if (c.weg) { const voor = speeldata.length; speeldata = speeldata.filter((s) => !(aId && past(s))); zaalmeldingen += voor - speeldata.length; continue; }
+  for (const s of speeldata.filter(past)) {
+    if (c.status && s.status !== c.status) { s.status = c.status; zaalmeldingen++; }
+    if (c.artiestErbij) {
+      const erbij = artiesten.find((a) => slug(a.naam) === slug(c.artiestErbij))?.id, v = voorstellingen.find((x) => x.id === s.voorstelling);
+      if (erbij && !v.artiesten.includes(erbij)) { v.artiesten.push(erbij); zaalmeldingen++; }
+    }
+  }
+}
+if (zaalmeldingen) console.log(`Zaalmeldingen: ${zaalmeldingen} aanpassingen.`);
 
 // 3. Alles zonder speeldata weg. Artiesten met een handmatig ingevuld land of ookBekendAls blijven,
 // net als artiesten die bij een festival horen (data/festivals.json).

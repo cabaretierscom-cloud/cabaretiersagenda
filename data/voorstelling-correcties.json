@@ -1,5 +1,5 @@
 {
-  "_uitleg": "Verbeteringen van impresariaten en artiesten. titels: avonden van deze artiest met een van deze titels (of zonder titel) krijgen de titel 'naar'. reprise: elke avond van deze voorstelling zonder soort is een reprise. Verwerkt in ophalen/samenvoegen.mjs. genres: deze voorstelling krijgt dit genre, wat de zalen ook zeggen (hun genre gaat naar ookGenres, of de ookGenres die erbij staan); zonder genre komen alleen de ookGenres erbij en blijft het hoofdgenre (Muzikaal, Satire, Actueel).",
+  "_uitleg": "Verbeteringen van impresariaten en artiesten. titels: avonden van deze artiest met een van deze titels (of zonder titel) krijgen de titel 'naar'. reprise: elke avond van deze voorstelling zonder soort is een reprise. Verwerkt in ophalen/samenvoegen.mjs. genres: deze voorstelling krijgt dit genre, wat de zalen ook zeggen (hun genre gaat naar ookGenres, of de ookGenres die erbij staan); zonder genre komen alleen de ookGenres erbij en blijft het hoofdgenre (Muzikaal, Satire, Actueel). zaalmeldingen: wat een zaal zelf meldt over haar eigen avonden (theater, datum en artiest of titel): status (uitverkocht of gepland), weg (de avond staat er niet zo) of artiestErbij (die artiest staat in de line-up van die avond); gaat voor wat de bronnen zeggen.",
   "titels": [
     {
       "artiest": "Cabarestafette",
@@ -602,6 +602,81 @@
         "komedie"
       ],
       "bron": "Eigenaar van Cabaretiers.com (november 2026): Lift van Jelka van Houten en Sanne Wallis de Vries is toneel met ook komedie"
+    }
+  ],
+  "zaalmeldingen": [
+    {
+      "theater": "theater-aan-de-schie",
+      "datum": "2026-12-30",
+      "artiest": "Gerrie Smits",
+      "titel": "Oudejaarsconference 2026: KLEM",
+      "weg": true,
+      "bron": "https://theateraandeschie.nl",
+      "opmerking": "Mail van Yasmin Wildhagen (marketing & publiciteit, Theater aan de Schie) aan de eigenaar, 11 december 2026"
+    },
+    {
+      "theater": "theater-aan-de-schie",
+      "datum": "2026-12-30",
+      "titel": "Stand-up het jaar uit!",
+      "artiestErbij": "Gerrie Smits",
+      "bron": "https://theateraandeschie.nl",
+      "opmerking": "Mail van Yasmin Wildhagen (marketing & publiciteit, Theater aan de Schie) aan de eigenaar, 11 december 2026"
+    },
+    {
+      "theater": "theater-aan-de-schie",
+      "datum": "2027-01-20",
+      "artiest": "Max van den Burg",
+      "status": "uitverkocht",
+      "bron": "https://theateraandeschie.nl",
+      "opmerking": "Mail van Yasmin Wildhagen (marketing & publiciteit, Theater aan de Schie) aan de eigenaar, 11 december 2026"
+    },
+    {
+      "theater": "theater-aan-de-schie",
+      "datum": "2027-03-17",
+      "artiest": "Nienke Plas",
+      "status": "gepland",
+      "bron": "https://theateraandeschie.nl",
+      "opmerking": "Mail van Yasmin Wildhagen (marketing & publiciteit, Theater aan de Schie) aan de eigenaar, 11 december 2026"
+    },
+    {
+      "theater": "theater-aan-de-schie",
+      "datum": "2027-03-03",
+      "artiest": "Richard Groenendijk",
+      "status": "uitverkocht",
+      "bron": "https://theateraandeschie.nl",
+      "opmerking": "Mail van Yasmin Wildhagen (marketing & publiciteit, Theater aan de Schie) aan de eigenaar, 11 december 2026"
+    },
+    {
+      "theater": "theater-aan-de-schie",
+      "datum": "2027-03-04",
+      "artiest": "Richard Groenendijk",
+      "status": "uitverkocht",
+      "bron": "https://theateraandeschie.nl",
+      "opmerking": "Mail van Yasmin Wildhagen (marketing & publiciteit, Theater aan de Schie) aan de eigenaar, 11 december 2026"
+    },
+    {
+      "theater": "theater-aan-de-schie",
+      "datum": "2027-04-23",
+      "artiest": "Kasper van der Laan",
+      "status": "uitverkocht",
+      "bron": "https://theateraandeschie.nl",
+      "opmerking": "Mail van Yasmin Wildhagen (marketing & publiciteit, Theater aan de Schie) aan de eigenaar, 11 december 2026"
+    },
+    {
+      "theater": "theater-aan-de-schie",
+      "datum": "2027-05-26",
+      "artiest": "Rundfunk",
+      "status": "uitverkocht",
+      "bron": "https://theateraandeschie.nl",
+      "opmerking": "Mail van Yasmin Wildhagen (marketing & publiciteit, Theater aan de Schie) aan de eigenaar, 11 december 2026"
+    },
+    {
+      "theater": "theater-aan-de-schie",
+      "datum": "2027-05-27",
+      "artiest": "Alex Ploeg",
+      "status": "uitverkocht",
+      "bron": "https://theateraandeschie.nl",
+      "opmerking": "Mail van Yasmin Wildhagen (marketing & publiciteit, Theater aan de Schie) aan de eigenaar, 11 december 2026"
     }
   ]
 }
