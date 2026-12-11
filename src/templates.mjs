@@ -3539,39 +3539,36 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   }
 
   function about() {
+    // Optie D (verzoek van de eigenaar, december 2026, ontwerpen op de tak voorstel-over-pagina): het kleurvlak met de
+    // cijfers zoals op de homepage, de drie stappen als witte blokken met rand en harde schaduw, een aanmeldkaartje met
+    // een gele knop, en de lijst met bronnen uitklapbaar per plaats (het waren honderden zalen onder elkaar).
     const bronnen = zalenMetData.filter((t) => t.website).sort((a, b) => a.plaats.localeCompare(b.plaats, "nl") || a.naam.localeCompare(b.naam, "nl"));
-    const body = `<section class="block wrap" aria-labelledby="t">
-      <div class="block-head"><h1 id="t">Over Cabaretiers.com</h1></div>
-      <div class="prose over-intro">
-        <p>Alle cabaret en comedy van Nederland en België, op één plek. Van de grootste zaal tot het kleinste podium, van de eerste try-out tot de laatste voorstelling van een tournee.</p>
-        <p>Theaters, comedyclubs en artiesten hebben elk hun eigen agenda. Wij zetten ze naast elkaar, zodat je niet hoeft te zoeken: je ziet meteen wie er wanneer en waar speelt.</p>
-      </div>
-
+    const perPlaats = new Map();
+    for (const t of bronnen) { if (!perPlaats.has(t.plaats)) perPlaats.set(t.plaats, []); perPlaats.get(t.plaats).push(t); }
+    const n = (x) => x.toLocaleString("nl-NL");
+    const STAPPEN = [
+      ["Speellijsten ophalen", "Elke nacht lezen we de agenda's van theaters, comedyclubs en artiesten uit, en volgen we hun regels voor bezoek door programma's."],
+      ["Samenvoegen en controleren", "Dezelfde artiest of voorstelling bij verschillende zalen wordt herkend. Verschillen worden gemarkeerd."],
+      ["Publiceren", "Nieuwe data staan de volgende ochtend in de agenda, met een link naar de bron."],
+    ];
+    const body = `${KOP_KLEUR}<div class="home-kop agenda-kop ov-kop"><!--kruimelpad--><section class="wrap" aria-labelledby="t">
+      <div class="ov-kop-grid"><div class="block-head"><h1 id="t">Over Cabaretiers.com</h1>
+        <p class="intro">Alle cabaret en comedy van Nederland en België, op één plek. Van de grootste zaal tot het kleinste podium, van de eerste try-out tot de laatste voorstelling van een tournee.</p></div>
+      <dl class="home-cijfers" aria-label="De agenda in cijfers"><div><dt>voorstellingen</dt><dd>${n(tellers.speeldata)}</dd></div><div><dt>artiesten</dt><dd>${tellers.artiesten}</dd></div><div><dt>theaters</dt><dd>${tellers.zalen}</dd></div></dl></div>
+    </section></div>
+    <section class="block wrap ov-a">
+      <div class="prose"><p class="ov-lead">Theaters, comedyclubs en artiesten hebben elk hun eigen agenda. Wij zetten ze naast elkaar, zodat je niet hoeft te zoeken: je ziet meteen wie er wanneer en waar speelt. Van theatercabaret tot stand-up in comedyclubs, festivals, open mics, komisch toneel en kindervoorstellingen.</p></div>
       <h2 class="sub-head" id="hoe">Hoe werkt de agenda</h2>
-      <div class="about">
-        <div class="prose">
-          <p>De agenda bevat theatercabaret, stand-up in comedyclubs en cafés, festivals, open mics, komisch toneel en kindervoorstellingen. Je ziet per avond wie waar speelt, en per artiest, plaats of zaal de volledige speellijst. Zoek op naam, filter op genre of kijk wat er bij jou in de buurt te zien is.</p>
-          <p>Op dit moment staan er ${tellers.speeldata.toLocaleString("nl-NL")} voorstellingen in de agenda, van ${tellers.artiesten} artiesten in ${tellers.zalen} zalen.</p>
-        </div>
-        <ol class="steps">
-          <li><div><b>Speellijsten ophalen</b><span>Elke nacht lezen we de agenda's van theaters, comedyclubs en artiesten uit, en volgen we hun regels voor bezoek door programma's.</span></div></li>
-          <li><div><b>Samenvoegen en controleren</b><span>Dezelfde artiest of voorstelling bij verschillende zalen wordt herkend. Verschillen worden gemarkeerd.</span></div></li>
-          <li><div><b>Publiceren</b><span>Nieuwe data staan de volgende ochtend in de agenda, met een link naar de bron.</span></div></li>
-        </ol>
-      </div>
-
-      <div class="prose">
-        <h2 class="sub-head" id="aanmelden">Zelf voorstellingen aanmelden</h2>
-        <p>Speel je zelf, of programmeer je een zaal of comedyclub? Mail je speellijst of de link naar je agenda naar <a href="mailto:${SITE.email}">${SITE.email}</a>, dan nemen we je voorstellingen op. Persfoto's en voorstellingsteksten zijn ook welkom.</p>
-        <h2 class="sub-head" id="contact">Contact</h2>
-        <p>Vragen, een fout gezien in de agenda, of een tip voor een zaal die nog ontbreekt? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>
-      </div>
-
-      <h2 class="sub-head" id="bronnen">Waar de gegevens vandaan komen</h2>
-      <ul class="sources">${bronnen.map((t) => `<li><a href="${esc(metUtm(t.website))}" rel="noopener">${esc(t.naam)}</a> <span>${esc(t.plaats)}</span></li>`).join("")}</ul>
+      <ol class="ov-kaarten">${STAPPEN.map(([k, t], i) => `<li><span class="ov-nr" aria-hidden="true">${i + 1}</span><b>${k}</b><span>${t}</span></li>`).join("")}</ol>
+      <div class="ov-ticket" id="aanmelden"><div><h2>Zelf voorstellingen aanmelden</h2><p>Speel je zelf, of programmeer je een zaal of comedyclub? Mail je speellijst of de link naar je agenda naar <a href="mailto:${SITE.email}">${SITE.email}</a>, dan nemen we je voorstellingen op. Persfoto's en voorstellingsteksten zijn ook welkom.</p></div><a class="ov-ticket-knop" href="mailto:${SITE.email}">Mail je speellijst</a></div>
+      <div class="prose"><h2 class="sub-head" id="contact">Contact</h2><p>Vragen, een fout gezien in de agenda, of een tip voor een zaal die nog ontbreekt? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>
+      <h2 class="sub-head" id="bronnen">Waar de gegevens vandaan komen</h2><p>Elke voorstelling linkt naar de bron: de site van het theater, de comedyclub of de artiest.</p></div>
+      <details class="ov-bronnen"><summary><span>Bekijk alle ${n(bronnen.length)} zalen in ${n(perPlaats.size)} plaatsen</span></summary>
+        <dl class="ov-plaatsen">${[...perPlaats].map(([p, ts]) => `<div><dt>${esc(p)}</dt>${ts.map((t) => `<dd><a href="${esc(metUtm(t.website))}" rel="noopener">${esc(t.naam)}</a></dd>`).join("")}</div>`).join("")}</dl></details>
     </section>`;
     return layout({ title: "Over Cabaretiers.com", description: "Cabaretiers.com brengt alle voorstellingen van cabaretiers en comedians in Nederland en België samen op één plek, om meer mensen naar het theater te krijgen.", path: "/over/", section: "over", body, schema: { type: "AboutPage", kruimels: [["Over Cabaretiers.com", "/over/"]], over: { "@id": ORG_ID } } });
   }
+
 
   function notFound() {
     const body = `<section class="block wrap"><div class="block-head"><h1>Deze pagina bestaat niet</h1></div>
