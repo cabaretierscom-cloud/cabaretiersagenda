@@ -2256,6 +2256,4 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .ca-knoppen { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; }
 .ca-knoppen a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 700; }
 .ca-knoppen a span { display: inline-grid; place-items: center; min-width: 26px; height: 26px; padding: 0 7px; border-radius: 999px; background: var(--ink); color: var(--paper); font-size: .85rem; }
-.ca-knoppen a.ca-hoofd { background: var(--ink); color: var(--paper); }
-.ca-knoppen a.ca-hoofd span { background: var(--paper); color: var(--ink); }
 @media (hover: hover) { .ca-knoppen a:hover { box-shadow: inset 0 0 0 1px var(--ink); } }
