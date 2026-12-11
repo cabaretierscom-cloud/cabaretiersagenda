@@ -349,9 +349,14 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   // beeld krijgt een voorstelling zonder eigen foto en zonder foto van de artiest die alleen in die zaal speelt.
   const zalenVan = new Map();
   for (const g of db.gigs) { if (g.datum < db.today) continue; if (!zalenVan.has(g.voorstelling)) zalenVan.set(g.voorstelling, new Set()); zalenVan.get(g.voorstelling).add(g.theater); }
+  // Met `herken` (een regex) krijgt ook een voorstelling elders het beeld als titel of artiest erop past: Comedy Club Haug
+  // op tournee ("Comedy Club Haug Presents" in Bellevue, "Club Haug x Luxor"; verzoek van de eigenaar december 2026).
+  const herkenPh = [...T.values()].filter(t => t.placeholder?.herken).map(t => [new RegExp(t.placeholder.herken, "i"), t.placeholder]);
   function placeholderVan(vid) {
     const zalen = zalenVan.get(vid);
-    return zalen?.size === 1 ? T.get([...zalen][0])?.placeholder : null;
+    if (zalen?.size === 1 && T.get([...zalen][0])?.placeholder) return T.get([...zalen][0]).placeholder;
+    const v = V.get(vid), tekst = [v.titel, ...v.artiesten.map(a => A.get(a)?.naam || "")].join(" ");
+    return herkenPh.find(([re]) => re.test(tekst))?.[1] || null;
   }
   function gigFotoGegevens(vid) {
     const v = V.get(vid);
