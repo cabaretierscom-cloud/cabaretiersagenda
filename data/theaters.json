@@ -7262,7 +7262,10 @@
     "plaats": "Spanbroek",
     "land": "NL",
     "soort": "theater",
-    "website": "https://theaterkerkwadway.nl"
+    "website": "https://theaterkerkwadway.nl",
+    "oudeIds": [
+      "theaterkerk-wadway"
+    ]
   },
   {
     "id": "dorpskerk-spankeren",
@@ -7905,14 +7908,6 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.cultuurhuysdekroon.nl"
-  },
-  {
-    "id": "theaterkerk-wadway",
-    "naam": "Theaterkerk Wadway",
-    "plaats": "Wadway",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://theaterkerkwadway.nl"
   },
   {
     "id": "theater-junushoff-wageningen",

@@ -2,7 +2,7 @@
   "bron": "aanmeldingen",
   "naam": "Aanmeldingen per mail (import)",
   "soort": "speellijst",
-  "opgehaald": "2026-12-08",
+  "opgehaald": "2026-12-11",
   "theaters": [],
   "speeldata": [
     {
@@ -461,6 +461,101 @@
       "status": "gepland",
       "soort": "try-out",
       "bron": "https://hettheater.nl/voorstelling/thjum-22-04-2027-277713"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theaterkerk Wadway",
+        "plaats": "Spanbroek",
+        "land": "NL",
+        "website": "https://theaterkerkwadway.nl"
+      },
+      "artiesten": [
+        "Cameretten"
+      ],
+      "titel": "Finalistentournee",
+      "genre": "cabaret",
+      "datum": "2027-01-23",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://theaterkerkwadway.nl/cameretten-2/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theaterkerk Wadway",
+        "plaats": "Spanbroek",
+        "land": "NL",
+        "website": "https://theaterkerkwadway.nl"
+      },
+      "artiesten": [
+        "Luuk Ransijn"
+      ],
+      "titel": "Uitkijk",
+      "genre": "cabaret",
+      "datum": "2027-02-26",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://theaterkerkwadway.nl/luuk-ransijn/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theaterkerk Wadway",
+        "plaats": "Spanbroek",
+        "land": "NL",
+        "website": "https://theaterkerkwadway.nl"
+      },
+      "artiesten": [
+        "Amsterdams Kleinkunst Festival"
+      ],
+      "titel": "Halve Finale",
+      "genre": "cabaret",
+      "datum": "2027-03-12",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://theaterkerkwadway.nl/akf-1/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theaterkerk Wadway",
+        "plaats": "Spanbroek",
+        "land": "NL",
+        "website": "https://theaterkerkwadway.nl"
+      },
+      "artiesten": [
+        "Amsterdams Kleinkunst Festival"
+      ],
+      "titel": "Halve Finale",
+      "genre": "cabaret",
+      "datum": "2027-03-13",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://theaterkerkwadway.nl/akf-1/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theaterkerk Wadway",
+        "plaats": "Spanbroek",
+        "land": "NL",
+        "website": "https://theaterkerkwadway.nl"
+      },
+      "artiesten": [
+        "Remy Evers"
+      ],
+      "titel": "Graag gedaan",
+      "genre": "cabaret",
+      "datum": "2027-03-27",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://theaterkerkwadway.nl/remy-evers/"
     }
   ],
   "recensies": {}

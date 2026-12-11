@@ -57,6 +57,21 @@ const AANMELDINGEN = [
       { artiesten: ["Thjum Arts"], titel: "Ja, ik wil", genre: "cabaret", datum: "2027-04-22", soort: "try-out", bron: "https://hettheater.nl/voorstelling/thjum-22-04-2027-277713" },
     ],
   },
+  {
+    // Mail van Koos Blauw (programmeur Theaterkerk Wadway), 11 december 2026: aanvullingen. De bron is de
+    // voorstellingspagina op theaterkerkwadway.nl (titels van de maandpagina's daar); geen tijden (de site noemt er
+    // geen). Remy Evers (27 maart) stond er al via zijn eigen speellijst. De zaal ligt in het buurtschap Wadway, met als
+    // adres Spanbroek; tot december 2026 stond ze er twee keer in (ook als plaats Wadway), nu samengevoegd.
+    van: "Theaterkerk Wadway",
+    theater: { zoeken: true, naam: "Theaterkerk Wadway", plaats: "Spanbroek", land: "NL", website: "https://theaterkerkwadway.nl" },
+    avonden: [
+      { artiesten: ["Cameretten"], titel: "Finalistentournee", genre: "cabaret", datum: "2027-01-23", bron: "https://theaterkerkwadway.nl/cameretten-2/" },
+      { artiesten: ["Luuk Ransijn"], titel: "Uitkijk", genre: "cabaret", datum: "2027-02-26", bron: "https://theaterkerkwadway.nl/luuk-ransijn/" },
+      { artiesten: ["Amsterdams Kleinkunst Festival"], titel: "Halve Finale", genre: "cabaret", datum: "2027-03-12", bron: "https://theaterkerkwadway.nl/akf-1/" },
+      { artiesten: ["Amsterdams Kleinkunst Festival"], titel: "Halve Finale", genre: "cabaret", datum: "2027-03-13", bron: "https://theaterkerkwadway.nl/akf-1/" },
+      { artiesten: ["Remy Evers"], titel: "Graag gedaan", genre: "cabaret", datum: "2027-03-27", bron: "https://theaterkerkwadway.nl/remy-evers/" },
+    ],
+  },
 ];
 
 const speeldata = AANMELDINGEN.flatMap(({ theater, avonden }) => avonden.map((a) => ({
