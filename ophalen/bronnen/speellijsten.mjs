@@ -27,9 +27,10 @@ function weekdagKlopt(rij) {
 // ("november 2026"). Zet dat jaar achter elke datum tot de volgende kop.
 const MAANDNAMEN = "januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december";
 // Ook rijen met "03 apr" (Bob Koomen): daar komt het jaar achter de maand ("03 apr 2026").
+// Ook "vr 11/12" met weekdag en schuine streep (Jasper van der Veen, december 2026).
 function jaarErbij(html) {
   let jaar = null;
-  return html.replace(new RegExp(`(?:${MAANDNAMEN})(?:\\s|&nbsp;)+(20\\d\\d)|>(\\s*)(\\d{1,2})-(\\d{1,2})(\\s*)<|>(\\s*)(\\d{1,2}\\s+(?:jan|feb|mrt|maa|apr|mei|jun|jul|aug|sep|sept|okt|nov|dec)\\.?)(\\s*)<`, "gi"), (m, j, voor, d, mnd, na, voor2, dagMaand, na2) => {
+  return html.replace(new RegExp(`(?:${MAANDNAMEN})(?:\\s|&nbsp;)+(20\\d\\d)|>(\\s*(?:[a-z]{2,3}\\.?\\s+)?)(\\d{1,2})[-/](\\d{1,2})(\\s*)<|>(\\s*)(\\d{1,2}\\s+(?:jan|feb|mrt|maa|apr|mei|jun|jul|aug|sep|sept|okt|nov|dec)\\.?)(\\s*)<`, "gi"), (m, j, voor, d, mnd, na, voor2, dagMaand, na2) => {
     if (j) { jaar = j; return m; }
     if (dagMaand) return jaar ? `>${voor2}${dagMaand} ${jaar}${na2}<` : m;
     return jaar ? `>${voor}${d}-${mnd}-${jaar}${na}<` : m;
@@ -100,6 +101,9 @@ const ARTIESTEN = [
   { naam: "Jan Van Looveren", url: "https://www.janvanlooveren.com/speellijst", volgorde: ZP, land: "BE", ruis: /^tickets$/i },
   { naam: "Jandino Asporaat", url: "https://www.jandino.nl/speellijst/", volgorde: PZ },
   { naam: "Janneke Jager", url: "https://jannekejager.nl/", volgorde: TZP },
+  { naam: "Jasper van der Veen", url: "https://www.jaspervanderveen.com/speellijst/", volgorde: TZP, titel: "Op scherp", jaarUitMaandkop: true,
+    // Elke rij staat er nog eens voor de telefoon (tr.mobwat); "THEATERWEEKEND - " voor de titel splitste de rij.
+    herschrijf: [[/<tr class=mobwat>[\s\S]*?<\/tr>/gi, ""], [/THEATERWEEKEND\s*-\s*/g, ""]] },
   { naam: "Jay Francis", url: "https://jayfrancis.nl/agenda", volgorde: PZT },
   { naam: "Jeroens Clan", url: "https://www.jeroensclan.com/", volgorde: PZ },
   { naam: "Johan Goossens", url: "https://www.johangoossens.nl/speellijst", volgorde: ZP },
