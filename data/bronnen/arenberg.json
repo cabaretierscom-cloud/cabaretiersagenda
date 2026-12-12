@@ -1,7 +1,7 @@
 {
   "bron": "arenberg",
   "naam": "Arenberg",
-  "opgehaald": "2026-12-11",
+  "opgehaald": "2026-12-12",
   "theaters": [
     {
       "id": "arenberg",
@@ -13,30 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "arenberg",
-      "artiesten": [
-        "Iwein Segers"
-      ],
-      "titel": "Het Beste Ooit",
-      "genre": "stand-up",
-      "datum": "2026-12-11",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.arenberg.be/nl/programma/iwein-segers/a0NP500000JESZUMA5"
-    },
-    {
-      "theater": "arenberg",
-      "artiesten": [],
-      "titel": "Antwerpen Lacht",
-      "genre": "stand-up",
-      "datum": "2026-12-11",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.arenberg.be/nl/programma/antwerpen-lacht/a0NP5000006mJJSMA2"
-    },
     {
       "theater": "arenberg",
       "artiesten": [
@@ -127,6 +103,17 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/michael-van-peel/a0NP500000FHpYgMAL"
+    },
+    {
+      "theater": "arenberg",
+      "artiesten": [],
+      "titel": "Antwerpen Lacht",
+      "genre": "stand-up",
+      "datum": "2027-01-08",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.arenberg.be/nl/programma/antwerpen-lacht/a0NP5000006mJJSMA2"
     },
     {
       "theater": "arenberg",

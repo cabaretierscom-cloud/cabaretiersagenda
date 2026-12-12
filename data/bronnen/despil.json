@@ -1,7 +1,7 @@
 {
   "bron": "despil",
   "naam": "CC De Spil",
-  "opgehaald": "2026-12-11",
+  "opgehaald": "2026-12-12",
   "theaters": [
     {
       "id": "de-spil",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "de-spil",
-      "artiesten": [
-        "DJ Loebas"
-      ],
-      "titel": "Piv Huvluv",
-      "genre": "stand-up",
-      "datum": "2026-12-11",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.despil.be/agenda/dj-loebas-j4k9"
-    },
     {
       "theater": "de-spil",
       "artiesten": [
@@ -263,15 +250,89 @@
     {
       "theater": "de-spil",
       "artiesten": [
-        "Dries Heyneman"
+        "Gili"
       ],
-      "titel": "Voor Normale Mensen",
+      "titel": "Machtig!",
       "genre": "stand-up",
-      "datum": "2027-06-08",
+      "datum": "2027-05-26",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.despil.be/agenda/voor-normale-mensen-zvxy"
+      "bron": "https://www.despil.be/agenda/machtig-c2jh"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [],
+      "titel": "Bonte Avonden",
+      "genre": "stand-up",
+      "datum": "2027-05-27",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.despil.be/agenda/bonte-avonden-7lz6"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [],
+      "titel": "Bonte Avonden",
+      "genre": "stand-up",
+      "datum": "2027-05-28",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.despil.be/agenda/bonte-avonden-7lz6"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [
+        "Kommil Foo"
+      ],
+      "titel": "Babel",
+      "genre": "stand-up",
+      "datum": "2027-06-02",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.despil.be/agenda/babel-y3vn"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [
+        "Kommil Foo"
+      ],
+      "titel": "Babel",
+      "genre": "stand-up",
+      "datum": "2027-06-03",
+      "tijd": "20:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.despil.be/agenda/babel-y3vn"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [
+        "Moortelvet (Première) - in 't Roeselaars"
+      ],
+      "titel": "Dagmar Verfaillie",
+      "genre": "stand-up",
+      "datum": "2027-06-04",
+      "tijd": "20:30",
+      "status": "uitverkocht",
+      "soort": "première",
+      "bron": "https://www.despil.be/agenda/moortelvet-premiere-in-t-roeselaars-c2hp"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [
+        "Moortelvet (Première) - in 't Roeselaars"
+      ],
+      "titel": "Dagmar Verfaillie",
+      "genre": "stand-up",
+      "datum": "2027-06-05",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "première",
+      "bron": "https://www.despil.be/agenda/moortelvet-premiere-in-t-roeselaars-c2hp"
     }
   ],
   "recensies": {}

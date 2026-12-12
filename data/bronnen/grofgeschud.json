@@ -2,7 +2,7 @@
   "bron": "grofgeschud",
   "naam": "Speellijst van Grof Geschud",
   "soort": "speellijst",
-  "opgehaald": "2026-12-11",
+  "opgehaald": "2026-12-12",
   "theaters": [],
   "speeldata": [
     {
@@ -22,24 +22,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/kl/flow/oltrivierenhof?event=108488212713&l=nl#!/addtickets"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Cultuurhuis De Warande",
-        "plaats": "Turnhout",
-        "land": "BE"
-      },
-      "artiesten": [
-        "Grof Geschud"
-      ],
-      "titel": "Vieren",
-      "genre": "cabaret",
-      "datum": "2026-12-11",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://tickets.warande.be/nl/buyingflow/tickets/37418/70383"
     },
     {
       "theater": {
@@ -202,6 +184,24 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://theaterdialoogermelo.nl/theaterprogramma/grof-geschud"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Stichting Toestanden Op Podium",
+        "plaats": "Bemmel",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Grof Geschud"
+      ],
+      "titel": "Vieren",
+      "genre": "cabaret",
+      "datum": "2027-01-16",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://tickets.theaterkerk.nl/Show/Details/625"
     }
   ],
   "recensies": {}

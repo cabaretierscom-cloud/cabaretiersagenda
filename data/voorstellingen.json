@@ -1340,6 +1340,16 @@
     "theater": "stadsschouwburg-nijmegen"
   },
   {
+    "id": "bonte-avonden-de-spil",
+    "titel": "Bonte Avonden",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "de-spil",
+    "ookGenres": [
+      "muzikaal"
+    ]
+  },
+  {
     "id": "bonte-hond-wauw",
     "titel": "Wauw",
     "artiesten": [
@@ -5840,10 +5850,7 @@
     "artiesten": [
       "jimmy-carr"
     ],
-    "genre": "cabaret",
-    "ookGenres": [
-      "stand-up"
-    ]
+    "genre": "stand-up"
   },
   {
     "id": "joanne-telesford-joanne-telesford",
@@ -6368,6 +6375,14 @@
       "keistad-cabaret-festival"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "kerst-met-perpoc-reuzenpoppen-sinfonia-rotterdam-perpoc-poppentheater",
+    "titel": "Sinfonia Rotterdam | PerPoc Poppentheater",
+    "artiesten": [
+      "kerst-met-perpoc-reuzenpoppen"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "kevin-bridges-here-if-you-need-me",
@@ -8152,6 +8167,14 @@
       "mohsin-abbas"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "moortelvet-premiere-dagmar-verfaillie",
+    "titel": "Dagmar Verfaillie",
+    "artiesten": [
+      "moortelvet-premiere"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "morgan-jay-stadsschouwburg-antwerpen",
