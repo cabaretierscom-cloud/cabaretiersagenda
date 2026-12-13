@@ -16,6 +16,7 @@ AddType application/manifest+json .webmanifest
   RewriteRule ^plaatsen/([^/]+)/(vanavond|dit-weekend)/?$ https://www.cabaretiers.com/theaters-in-$1/ [L,R=301]
   # Genres stonden tot november 2026 onder /genres/; nu onder /agenda/ (ook /genres/ zelf).
   # Dubbele artiesten samengevoegd (november 2026).
+  RewriteRule ^artiesten/(60e-editie-cameretten-festival|60ste-editie-cameretten-festival|finalistentournee-cameretten-60-jaar|cameretten-comedy-masterclass)(/.*)?$ https://www.cabaretiers.com/festivals/cameretten/ [L,R=301]
   RewriteRule ^artiesten/beperkt-houdbaar(/.*)?$ https://www.cabaretiers.com/artiesten/andries-tunru-en-stefan-hendrikx/ [L,R=301]
   RewriteRule ^artiesten/bert-visscher-en-het-noordpool-strijkkwartet(/.*)?$ https://www.cabaretiers.com/artiesten/bert-visscher/ [L,R=301]
   RewriteRule ^artiesten/comedy-comedians(/.*)?$ https://www.cabaretiers.com/artiesten/martijn-koning/ [L,R=301]
