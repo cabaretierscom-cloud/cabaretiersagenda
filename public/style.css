@@ -1370,12 +1370,13 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .pi .titel{font-style:italic;font-size:.95rem;line-height:1.2;margin-top:-2px;overflow-wrap:break-word}
 .pi .titel::before{content:"\201C"}.pi .titel::after{content:"\201D"}
 .pi.foto.met-titel img{height:50%}
+.pi.bericht.foto b{font-size:1.3rem;line-height:1}
 .net-binnen .wall-head{margin-bottom:26px}
 .net-binnen{overflow-x:clip}
 @media (max-width:900px){.memo{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){
   .memo{gap:24px 14px}.pi{aspect-ratio:auto;min-height:200px;padding:22px 12px 12px}.pi b{font-size:1.35rem}.pi p{font-size:.85rem}.pi .voet{font-size:.75rem;flex-wrap:wrap;row-gap:4px}.pi .uit{font-size:.6rem}
-  .pi.bericht b{font-size:1.1rem}.pi.foto{padding:0}.pi.foto img{height:110px}.pi.foto .tekst{padding:10px 12px 12px}.pi.foto b{font-size:1.25rem}.pi .titel{font-size:.8rem}.pi.foto.met-titel img{height:100px}
+  .pi.bericht b{font-size:1.1rem}.pi.foto{padding:0}.pi.foto img{height:110px}.pi.foto .tekst{padding:10px 12px 12px}.pi.foto b{font-size:1.25rem}.pi .titel{font-size:.8rem}.pi.foto.met-titel img{height:100px}.pi.bericht.foto b{font-size:1.05rem}
 }
 @media (prefers-reduced-motion: reduce){.pi{transition:none}}
 /* Op de telefoon zes briefjes (drie rijen van twee), op grotere schermen acht. */

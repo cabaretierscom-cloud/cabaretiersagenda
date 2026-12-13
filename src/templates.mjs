@@ -1107,6 +1107,8 @@ ${buurtTekst.html}`;
   // die net in de agenda kwamen (data/eerst-gezien.json) en nieuwsberichten (data/nieuws.json). Alles automatisch
   // uit de agenda, behalve de berichten. Kindervoorstellingen niet (die staan in het filter ook standaard uit).
   const nieuwsPad = (n) => `/nieuws/${n.id}/`;
+  // Het beeld bij een bericht met voorstelling: dat van de voorstelling, anders dat van de artiest (houder met .foto).
+  const nieuwsFoto = (n) => n.voorstelling ? (V.get(n.voorstelling).foto ? V.get(n.voorstelling) : fotoArtiest(n.voorstelling)) || null : null;
   const plusDagen = (d, n) => new Date(new Date(d + "T12:00:00Z").getTime() + n * 864e5).toISOString().slice(0, 10);
   const geenKind = (g) => V.get(g.voorstelling).genre !== "kindervoorstellingen";
   const metJaar = (d) => `${fmt.weekdayShort(d)} ${fmt.day(d)} ${fmt.monthShort(d)}${d.slice(0, 4) !== db.today.slice(0, 4) ? ` ${d.slice(0, 4)}` : ""}`;
@@ -1163,7 +1165,11 @@ ${buurtTekst.html}`;
     let [klassen, r, extra] = POSTIT_VARIANTEN[i % POSTIT_VARIANTEN.length];
     const kleur = x.n ? "var(--riso-orange)" : POSTIT_KLEUREN[i % POSTIT_KLEUREN.length];
     if (x.n) {
-      return `<li><a class="pi bericht ${klassen}" href="${nieuwsPad(x.n)}" style="--c:${kleur};--r:${r}deg;${extra}"><span class="vlak" aria-hidden="true"></span><span class="wat">Nieuws</span><b>${esc(x.n.titel)}</b><span class="voet"><span>${esc(fmt.dayMonth(x.n.datum))}</span><span>Lees meer →</span></span></a></li>`;
+      // Met een beeld (voorstelling bij het bericht) een fotobriefje, net als bij artiesten (verzoek van de eigenaar, december 2026).
+      const nf = nieuwsFoto(x.n)?.foto;
+      const kop = `<span class="wat">Nieuws</span><b>${esc(x.n.titel)}</b><span class="voet"><span>${esc(fmt.dayMonth(x.n.datum))}</span><span>Lees meer →</span></span>`;
+      if (nf && !nf.heel) return `<li><a class="pi bericht tape krul met-titel foto" href="${nieuwsPad(x.n)}" style="--c:${kleur};--r:${r}deg;${extra}"><span class="vlak" aria-hidden="true"></span><img src="${esc(nf.bestand)}" alt="" loading="lazy" style="object-position:50% 40%"${nf.maker ? ` title="Foto: ${esc(nf.maker)}"` : ""}><span class="tekst">${kop}</span></a></li>`;
+      return `<li><a class="pi bericht ${klassen}" href="${nieuwsPad(x.n)}" style="--c:${kleur};--r:${r}deg;${extra}"><span class="vlak" aria-hidden="true"></span>${kop}</a></li>`;
     }
     const g = x.g, v = V.get(g.voorstelling), t = T.get(g.theater);
     const titel = echteTitel(g.voorstelling);
@@ -1236,7 +1242,7 @@ ${netBinnenBlok({ link: false, klein: true })}
   function nieuwsBericht(n) {
     const a = n.artiest && A.get(n.artiest), t = n.theater && T.get(n.theater);
     // Met voorstelling (id) het beeld van die voorstelling bovenaan, anders dat van de artiest (verzoek van de eigenaar, december 2026).
-    const metFoto = n.voorstelling ? (V.get(n.voorstelling).foto ? V.get(n.voorstelling) : fotoArtiest(n.voorstelling)) : null;
+    const metFoto = nieuwsFoto(n);
     const lijst = a ? db.gigsForArtist(a.id) : t ? db.gigsForTheater(t.id) : [];
     const verder = [
       ...(a && (lijst.length || a.nietOpTournee) ? [[`${a.naam}: speellijst en meer`, artiestPad(a.id)]] : []),
