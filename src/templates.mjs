@@ -61,7 +61,7 @@ const ICON = {
 // grenzen zoals de G van Google: oranje boven, roze op de uithaal, groen onder, geel links.
 // LOGO_SVG staat op een zwart vlak (kop, tabbladicoontje, app-icoon); LOGO_OMGEKEERD_SVG is zonder vlak
 // en dient voor de zwarte footer.
-// Menu onderin op de telefoon (december 2026, verzoek van de eigenaar, optie D van de tak voorstel-tabbalk-d): Home,
+// Menu onderin op de telefoon (december 2026, verzoek van de eigenaar, optie F van de tak voorstel-tabbalk-f): Home,
 // In de buurt, Artiesten, Agenda; de CSS (.tabbalk) toont hem alleen tot 760 px.
 const TAB_ICON = {
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>',
