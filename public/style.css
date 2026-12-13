@@ -2274,6 +2274,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .tab-ic svg { width: 19px; height: 19px; }
   .tabbalk a[aria-current] .tab-ic { background: var(--kop-dag, var(--riso-yellow)); color: #121212; border-color: var(--ink); }
   body { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+  /* Het menupaneel loopt achter de tabbalk door: houd "Over Cabaretiers.com" erboven. */
+  .js .nav { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
   .cookies { bottom: calc(84px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 359px) {
