@@ -61,6 +61,20 @@ const ICON = {
 // grenzen zoals de G van Google: oranje boven, roze op de uithaal, groen onder, geel links.
 // LOGO_SVG staat op een zwart vlak (kop, tabbladicoontje, app-icoon); LOGO_OMGEKEERD_SVG is zonder vlak
 // en dient voor de zwarte footer.
+// Menu onderin op de telefoon (voorstel december 2026, tak voorstel-tabbalk): Home, In de buurt, Artiesten, Agenda.
+// Drie ontwerpen naast elkaar via data-tabbalk op <html> (a, b, c); de CSS toont hem alleen tot 760 px.
+const TAB_ICON = {
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>',
+  buurt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
+  artiesten: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21.5M8.5 21.5h7"/></svg>',
+  agenda: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2"/></svg>',
+};
+function tabBalk(path, section) {
+  const actief = path === "/" ? "home" : path.startsWith("/in-de-buurt/") ? "buurt" : section === "artiesten" ? "artiesten" : section === "agenda" ? "agenda" : "";
+  return `<nav class="tabbalk" aria-label="Snelmenu">${[["home", "/", "Home"], ["buurt", "/in-de-buurt/", "In de buurt"], ["artiesten", "/artiesten/", "Artiesten"], ["agenda", "/agenda/", "Agenda"]]
+    .map(([k, href, label]) => `<a href="${href}"${k === actief ? ' aria-current="page"' : ""}><span class="tab-ic">${TAB_ICON[k]}</span><span class="tab-label">${label}</span></a>`).join("")}</nav>`;
+}
+
 function beeldmerk({ vlak, id }) {
   const [x0, y0, x1, y1] = C_KADER, h = vlak ? 27.8 : 34, s = h / (y1 - y0), w = (x1 - x0) * s;
   const t = `translate(${(24 - ((x0 + x1) / 2) * s).toFixed(2)} ${(24 - ((y0 + y1) / 2) * s).toFixed(2)}) scale(${s.toFixed(5)})`;
@@ -288,7 +302,8 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     <button type="button" class="weergave" hidden><span class="weergave-nacht">${ICON_MAAN}Nachtmodus</span><span class="weergave-dag">${ICON_ZON}Dagmodus</span></button>
     </div>
   </div>
-</footer>${noindex ? "" : `
+</footer>
+${tabBalk(path, section)}${noindex ? "" : `
 <div class="cookies" id="cookies" role="region" aria-label="Cookiemelding" hidden>
   <p>Mogen we met cookies meten hoe de site wordt gebruikt? Dat helpt ons de agenda beter te maken. <a href="/privacy/">Privacyverklaring</a>.</p>
   <div class="cookies-knoppen"><button type="button" data-keuze="nee">Liever niet</button><button type="button" data-keuze="ja">Akkoord</button></div>

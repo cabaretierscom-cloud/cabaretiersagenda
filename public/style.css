@@ -2260,3 +2260,36 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .ca-knoppen a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 700; }
 .ca-knoppen a span { display: inline-grid; place-items: center; min-width: 26px; height: 26px; padding: 0 7px; border-radius: 999px; background: var(--ink); color: var(--paper); font-size: .85rem; }
 @media (hover: hover) { .ca-knoppen a:hover { box-shadow: inset 0 0 0 1px var(--ink); } }
+
+/* Menu onderin op de telefoon (voorstel december 2026, tak voorstel-tabbalk): Home, In de buurt, Artiesten, Agenda.
+   Drie ontwerpen via data-tabbalk op <html>: a = witte balk met zwarte lijn en het actieve knopje zwart (zoals de
+   ronde knopjes), b = zwevend kaartje met dikke rand, harde schaduw en stippellijnen als scheurrand, het actieve
+   vak in de kleur van de kop, c = zwarte balk zoals de voet, het actieve item met een gekleurd streepje bovenaan. */
+.tabbalk { display: none; }
+@media (max-width: 760px) {
+  .tabbalk { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; z-index: 90; left: 0; right: 0; bottom: 0; padding-bottom: env(safe-area-inset-bottom); }
+  .tabbalk a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 60px; text-decoration: none; color: inherit; font-size: .78rem; font-weight: 700; -webkit-tap-highlight-color: transparent; }
+  .tab-ic { display: grid; place-items: center; width: 44px; height: 30px; border-radius: 999px; }
+  .tab-ic svg { width: 23px; height: 23px; }
+  body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  .cookies { bottom: calc(80px + env(safe-area-inset-bottom)); }
+
+  /* A: wit met een dikke zwarte lijn bovenaan; actief = zwart rondje met wit icoon. */
+  :root[data-tabbalk="a"] .tabbalk, .tabbalk { background: var(--paper); color: var(--ink); border-top: 3px solid var(--ink); }
+  :root[data-tabbalk="a"] .tabbalk a[aria-current] .tab-ic, :root:not([data-tabbalk]) .tabbalk a[aria-current] .tab-ic { background: var(--ink); color: var(--paper); }
+
+  /* B: zwevend kaartje zoals een affiche/ticket. */
+  :root[data-tabbalk="b"] .tabbalk { left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); padding: 0; border: 3px solid var(--ink); border-radius: 16px; box-shadow: 5px 5px 0 var(--ink); overflow: hidden; }
+  :root[data-tabbalk="b"] .tabbalk a { font-family: var(--font-display); font-size: .95rem; letter-spacing: .02em; text-transform: uppercase; min-height: 62px; }
+  :root[data-tabbalk="b"] .tabbalk a + a { border-left: 2px dashed var(--ink); }
+  :root[data-tabbalk="b"] .tabbalk a[aria-current] { background: var(--kop-dag, var(--riso-yellow)); color: #121212; }
+  :root[data-tabbalk="b"] body { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+  :root[data-tabbalk="b"] .cookies { bottom: calc(96px + env(safe-area-inset-bottom)); }
+
+  /* C: zwarte balk zoals de voet; actief = gekleurd streepje en gekleurd icoon. */
+  :root[data-tabbalk="c"] .tabbalk { background: #121212; color: #B4B4C2; border-top: 0; }
+  :root[data-tabbalk="c"] .tabbalk a { position: relative; font-weight: 600; }
+  :root[data-tabbalk="c"] .tabbalk a[aria-current] { color: #fff; }
+  :root[data-tabbalk="c"] .tabbalk a[aria-current] .tab-ic { background: none; color: var(--riso-yellow); }
+  :root[data-tabbalk="c"] .tabbalk a[aria-current]::before { content: ""; position: absolute; top: 0; left: 22%; right: 22%; height: 4px; border-radius: 0 0 4px 4px; background: var(--riso-yellow); }
+}
