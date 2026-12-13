@@ -1235,6 +1235,8 @@ ${netBinnenBlok({ link: false, klein: true })}
 
   function nieuwsBericht(n) {
     const a = n.artiest && A.get(n.artiest), t = n.theater && T.get(n.theater);
+    // Met voorstelling (id) het beeld van die voorstelling bovenaan, anders dat van de artiest (verzoek van de eigenaar, december 2026).
+    const metFoto = n.voorstelling ? (V.get(n.voorstelling).foto ? V.get(n.voorstelling) : fotoArtiest(n.voorstelling)) : null;
     const lijst = a ? db.gigsForArtist(a.id) : t ? db.gigsForTheater(t.id) : [];
     const verder = [
       ...(a && (lijst.length || a.nietOpTournee) ? [[`${a.naam}: speellijst en meer`, artiestPad(a.id)]] : []),
@@ -1244,14 +1246,17 @@ ${netBinnenBlok({ link: false, klein: true })}
     const body = `<article class="block wrap nieuws-bericht">
   <p class="nb-meta"><span class="tl-label tl-nieuws">Nieuws</span> <time datetime="${n.datum}">${esc(fmt.full(n.datum))}</time></p>
   <h1>${esc(n.titel)}</h1>
+  ${metFoto ? `<figure class="nb-foto"><img src="${esc(metFoto.foto.bestand)}" alt="${esc(metFoto.foto.alt)}"${metFoto.foto.maker ? ` title="Foto: ${esc(metFoto.foto.maker)}"` : ""}${metFoto.foto.breedte ? ` width="${metFoto.foto.breedte}" height="${metFoto.foto.hoogte}"` : ""} loading="eager" decoding="async" fetchpriority="high"></figure>` : ""}
   <div class="prose">${n.alineas.map((p) => `<p>${esc(p)}</p>`).join("")}
   <p class="nb-bron">Bron: ${n.bronnen.map(([naam, url]) => `<a href="${esc(url)}" rel="noopener">${esc(naam)}</a>`).join(", ")}</p>
   ${verder.length ? `<ul class="nb-verder">${verder.map(([naam, p]) => `<li><a href="${esc(p)}">${esc(naam)} →</a></li>`).join("")}</ul>` : ""}
   <p><a href="/nieuws/">← Al het nieuws</a></p></div>
+  ${metFoto ? fotoCredit(metFoto.foto) : ""}
 </article>`;
     return layout({ title: n.titel, description: zinnen(...n.alineas.join(" ").split(/(?<=\.)\s+/)), path: nieuwsPad(n), section: "nieuws", body,
-      schema: { type: "WebPage", kruimels: [["Nieuws", "/nieuws/"], [n.titel, nieuwsPad(n)]], hoofd: { "@id": URL(nieuwsPad(n)) + "#bericht" },
+      schema: { type: "WebPage", foto: metFoto, kruimels: [["Nieuws", "/nieuws/"], [n.titel, nieuwsPad(n)]], hoofd: { "@id": URL(nieuwsPad(n)) + "#bericht" },
         extra: [{ "@type": "NewsArticle", "@id": URL(nieuwsPad(n)) + "#bericht", headline: n.titel, datePublished: n.datum, inLanguage: "nl", publisher: { "@id": ORG_ID }, author: { "@id": ORG_ID }, isBasedOn: n.bronnen.map(([, url]) => url),
+          ...(metFoto ? { image: URL(metFoto.foto.bestand) } : {}),
           ...(a ? { about: { "@type": "Person", name: a.naam, url: URL(artiestPad(a.id)) } } : t ? { about: { "@type": "Place", name: t.naam } } : {}) }] } });
   }
 

@@ -1407,6 +1407,8 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 /* Nieuwsbericht (/nieuws/<bericht>/) */
 .nieuws-bericht{max-width:760px}
 .nieuws-bericht h1{font-family:var(--font-display);font-weight:900;font-size:var(--step-3);line-height:.95;margin:10px 0 18px}
+.nb-foto{margin:0 0 22px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);overflow:hidden;aspect-ratio:4/3}
+.nb-foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 .nb-meta{display:flex;gap:10px;align-items:center;margin:0;color:var(--ink-2)}
 .nb-bron{font-size:.9rem;color:var(--ink-2)}
 .nb-verder{list-style:none;padding:0;margin:18px 0;display:flex;flex-direction:column;gap:6px;font-weight:600}

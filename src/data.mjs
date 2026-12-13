@@ -222,6 +222,7 @@ export function loadData(dir, { today }) {
     if (!n.bronnen?.length || n.bronnen.some((b) => !Array.isArray(b) || !b[0] || !/^https?:\/\//.test(b[1] || ""))) errors.push(`${waar}: elk bericht heeft bronnen als [naam, url]`);
     if (n.artiest && !A.has(n.artiest)) errors.push(`${waar}: onbekende artiest "${n.artiest}"`);
     if (n.theater && !T.has(n.theater)) errors.push(`${waar}: onbekend theater "${n.theater}"`);
+    if (n.voorstelling && !voorstellingen.some((v) => v.id === n.voorstelling)) errors.push(`${waar}: onbekende voorstelling "${n.voorstelling}"`);
   }
   for (const v of voorstellingen) {
     if (!GENRES[v.genre]) errors.push(`voorstelling ${v.id}: onbekend genre "${v.genre}"`);
