@@ -362,6 +362,14 @@
     "theater": "comedy-club-haug-rotterdam"
   },
   {
+    "id": "aluin-moeder-aarde",
+    "titel": "Moeder Aarde",
+    "artiesten": [
+      "aluin"
+    ],
+    "genre": "komedie"
+  },
+  {
     "id": "amai-improcomedy-legends-amai-comedy-club-gent",
     "titel": "Amai Improcomedy Legends",
     "artiesten": [],
@@ -2775,14 +2783,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "de-grote-almeerse-kerst-sing-a-long-de-grote-almeerse-kerst-sing-a-long",
-    "titel": "De Grote Almeerse Kerst Sing-A-Long",
-    "artiesten": [
-      "de-grote-almeerse-kerst-sing-a-long"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "de-grote-dino-show-de-geheime-tijdmachine",
     "titel": "De Geheime Tijdmachine",
     "artiesten": [
@@ -2837,6 +2837,13 @@
       "de-interventie"
     ],
     "genre": "improvisatie"
+  },
+  {
+    "id": "de-jongejaars-comedyhuis-utrecht",
+    "titel": "De Jongejaars",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedyhuis-utrecht"
   },
   {
     "id": "de-kersthaas-de-grote-haay",
@@ -6137,6 +6144,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "jul-en-julia-chaos-in-het-pretpark-kinderpretpark-julianatoren",
+    "titel": "Kinderpretpark Julianatoren",
+    "artiesten": [
+      "jul-en-julia-chaos-in-het-pretpark"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "jules-keeris-knegsel-zuid",
     "titel": "Knegsel-Zuid",
     "artiesten": [
@@ -6551,20 +6566,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "klassiek-voor-kleintjes-babyconcert-schouwburg-het-park",
-    "titel": "Klassiek voor Kleintjes: Babyconcert",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "schouwburg-het-park"
-  },
-  {
-    "id": "klassiek-voor-kleintjes-dreumesconcert-schouwburg-het-park",
-    "titel": "Klassiek voor Kleintjes: Dreumesconcert",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "schouwburg-het-park"
-  },
-  {
     "id": "klassiek-voor-kleintjes-kerstconcert-voor-baby-s",
     "titel": "Kerstconcert voor baby's!",
     "artiesten": [
@@ -6607,14 +6608,6 @@
   {
     "id": "klassiek-voor-kleintjes-krulmuziek-peuter-kleuterconcert",
     "titel": "Krulmuziek - Peuter/Kleuterconcert",
-    "artiesten": [
-      "klassiek-voor-kleintjes"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "klassiek-voor-kleintjes-peuters-kleutersconcert",
-    "titel": "Peuters/kleutersconcert",
     "artiesten": [
       "klassiek-voor-kleintjes"
     ],
@@ -7366,14 +7359,6 @@
       "maartje-mikx"
     ],
     "genre": "cabaret"
-  },
-  {
-    "id": "maas-theater-en-dans-6-en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow",
-    "titel": "6+ En nou gaan we even helemaal uit onze plaat (een topshow)",
-    "artiesten": [
-      "maas-theater-en-dans"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "maas-theater-en-dans-acteursgroep-wunderbaum-en-nou-gaan-we-even-helemaal-uit-on",
@@ -9840,14 +9825,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "reuskleuter-4hoog-en-het-scheldeoffensief",
-    "titel": "4Hoog & Het Scheldeoffensief",
-    "artiesten": [
-      "reuskleuter"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "ric-diez-is-happy-sad-amai-comedy-club-gent",
     "titel": "Ric Diez is happy/sad",
     "artiesten": [],
@@ -11792,14 +11769,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "theaterlab-efteling-vertelt-baron-1898-alleen-voor-kinderen-ouders-zijn-verboden",
-    "titel": "Alleen voor kinderen. Ouders zijn verboden",
-    "artiesten": [
-      "theaterlab-efteling-vertelt-baron-1898"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "theaterlab-grondtonen-alleen-voor-kinderen-ouders-zijn-verboden",
     "titel": "Alleen voor kinderen. Ouders zijn verboden",
     "artiesten": [
@@ -12190,6 +12159,20 @@
     "genre": "stand-up"
   },
   {
+    "id": "try-out-comedy-talent-award-kwart-finalisten-comedyhuis-utrecht",
+    "titel": "Try Out Comedy Talent Award Kwart Finalisten",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedyhuis-utrecht"
+  },
+  {
+    "id": "try-out-comedy-talent-award-kwart-finalisten-de-kargadoor-utrecht",
+    "titel": "Try Out Comedy Talent Award Kwart Finalisten",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "de-kargadoor-utrecht"
+  },
+  {
     "id": "try-out-wie-is-hier-nou-gek-try-out-wie-is-hier-nou-gek",
     "titel": "Try-out: Wie is hier nou gek",
     "artiesten": [
@@ -12445,6 +12428,14 @@
     "titel": "Try-Outs",
     "artiesten": [
       "veldhuis-en-kemper"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "viggo-en-eddie-eigenlijk",
+    "titel": "Eigenlijk",
+    "artiesten": [
+      "viggo-en-eddie"
     ],
     "genre": "cabaret"
   },

@@ -1,7 +1,7 @@
 {
   "bron": "hetpark",
   "naam": "Schouwburg Het Park",
-  "opgehaald": "2026-12-12",
+  "opgehaald": "2026-12-13",
   "theaters": [
     {
       "id": "schouwburg-het-park",
@@ -21,54 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [
-        "Daan van der Hoeven"
-      ],
-      "titel": "Mensenmens",
-      "genre": "cabaret",
-      "datum": "2026-12-12",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://hetpark.nl/agenda/daan-van-der-hoeven-10353033/"
-    },
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [],
-      "titel": "Klassiek voor Kleintjes: Dreumesconcert (1,5+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-13",
-      "tijd": "09:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://hetpark.nl/agenda/klassiek-voor-kleintjes-dreumesconcert-15-10359372/"
-    },
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [],
-      "titel": "Klassiek voor Kleintjes: Babyconcert (6 maanden+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-13",
-      "tijd": "10:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://hetpark.nl/agenda/klassiek-voor-kleintjes-babyconcert-6-maanden-10359478/"
-    },
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [
-        "Klassiek voor Kleintjes"
-      ],
-      "titel": "Peuters/kleutersconcert (2,5+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-13",
-      "tijd": "11:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://hetpark.nl/agenda/klassiek-voor-kleintjes-peuters-kleutersconcert-25-10363091/"
-    },
     {
       "theater": "schouwburg-het-park",
       "artiesten": [
@@ -280,19 +232,6 @@
     {
       "theater": "schouwburg-het-park",
       "artiesten": [
-        "GRRR… ik ben een boze dino! (4+)"
-      ],
-      "titel": "Nationaal Theaterweekend 2027",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-31",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://hetpark.nl/agenda/grrr-ik-ben-een-boze-dino-4-10386098/"
-    },
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [
         "JoepTube 8+"
       ],
       "titel": "Nationaal Theaterweekend 2027",
@@ -302,6 +241,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://hetpark.nl/agenda/joeptube-8-10386097/"
+    },
+    {
+      "theater": "schouwburg-het-park",
+      "artiesten": [
+        "GRRR… ik ben een boze dino! (4+)"
+      ],
+      "titel": "Nationaal Theaterweekend 2027",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://hetpark.nl/agenda/grrr-ik-ben-een-boze-dino-4-10386098/"
     },
     {
       "theater": "schouwburg-het-park",

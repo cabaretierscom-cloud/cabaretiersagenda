@@ -1,7 +1,7 @@
 {
   "bron": "lampegiet",
   "naam": "Theater Lampegiet",
-  "opgehaald": "2026-12-12",
+  "opgehaald": "2026-12-13",
   "theaters": [
     {
       "id": "theater-lampegiet",
@@ -25,6 +25,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.lampegiet.nl/agenda/arjan-kleton-1yyt"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Meneer Monster"
+      ],
+      "titel": "De waanzinnige boomhut van 78 verdiepingen (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-19",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/de-waanzinnige-boomhut-van-78-verdiepingen-6-9119"
     },
     {
       "theater": "theater-lampegiet",
@@ -66,80 +79,15 @@
     {
       "theater": "theater-lampegiet",
       "artiesten": [
-        "Jay Francis"
+        "WIRWAR Producties"
       ],
-      "titel": "Tunnelvisie",
-      "genre": "cabaret",
-      "datum": "2027-03-17",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/jay-francis-qsyc"
-    },
-    {
-      "theater": "theater-lampegiet",
-      "artiesten": [
-        "Esther van der Voort"
-      ],
-      "titel": "Mama is Boos",
-      "genre": "cabaret",
-      "datum": "2027-03-20",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/esther-van-der-voort-t2yz"
-    },
-    {
-      "theater": "theater-lampegiet",
-      "artiesten": [
-        "Kadee Producties"
-      ],
-      "titel": "Vos & Haas samen in het bos (3+)",
+      "titel": "WEG ERMEE (5 t/m 12 jaar )",
       "genre": "kindervoorstellingen",
-      "datum": "2027-03-21",
-      "tijd": "13:30",
+      "datum": "2027-04-10",
+      "tijd": "15:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/vos-haas-samen-in-het-bos-3-4xdv"
-    },
-    {
-      "theater": "theater-lampegiet",
-      "artiesten": [
-        "Andries Tunru"
-      ],
-      "titel": "Ravot",
-      "genre": "cabaret",
-      "datum": "2027-03-24",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/andries-tunru-mnq7"
-    },
-    {
-      "theater": "theater-lampegiet",
-      "artiesten": [
-        "Saïd el Hassnaoui"
-      ],
-      "titel": "Saïd lacht met liefde",
-      "genre": "cabaret",
-      "datum": "2027-03-31",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/said-lacht-met-liefde-n72v"
-    },
-    {
-      "theater": "theater-lampegiet",
-      "artiesten": [
-        "Spruijt en Opperman"
-      ],
-      "titel": "Altijdloos",
-      "genre": "cabaret",
-      "datum": "2027-04-01",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/spruijt-en-opperman-ypk9"
+      "bron": "https://www.lampegiet.nl/agenda/weg-ermee-5-t-m-12-jaar-7gzx"
     },
     {
       "theater": "theater-lampegiet",

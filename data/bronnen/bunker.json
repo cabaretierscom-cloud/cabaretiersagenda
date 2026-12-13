@@ -3,7 +3,7 @@
   "naam": "Agenda van Bunker Theaterzaken",
   "soort": "speellijst",
   "leidend": true,
-  "opgehaald": "2026-12-12",
+  "opgehaald": "2026-12-13",
   "theaters": [],
   "speeldata": [
     {
@@ -3353,25 +3353,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Flint",
-        "plaats": "Amersfoort",
-        "land": "NL",
-        "website": "https://flint.nl"
-      },
-      "artiesten": [
-        "Merijn Scholten"
-      ],
-      "titel": "Lemming",
-      "genre": "cabaret",
-      "datum": "2026-12-12",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://flint.nl/agenda/merijn-scholten-lemming-12-dec/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Stadsschouwburg Nijmegen en Concertgebouw De Vereeniging",
         "plaats": "Nijmegen",
         "land": "NL",
@@ -4128,25 +4109,6 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/lemming-merijn-scholten"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "De Nieuwe Kolk",
-        "plaats": "Assen",
-        "land": "NL",
-        "website": "https://denieuwekolk.nl"
-      },
-      "artiesten": [
-        "David Linszen"
-      ],
-      "titel": "Striptease Van De Dood",
-      "genre": "cabaret",
-      "datum": "2026-12-12",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://denieuwekolk.nl/theater/agenda/david-linszen"
     },
     {
       "theater": {
@@ -8464,25 +8426,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Podium Hoge Woerd",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": "https://www.podiumhogewoerd.nl"
-      },
-      "artiesten": [
-        "Lebbis"
-      ],
-      "titel": "Satan is moe",
-      "genre": "cabaret",
-      "datum": "2026-12-12",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.podiumhogewoerd.nl/agenda/satan-is-moe?_gl=1*4x1hby*_up*MQ..*_ga*NzQ2MTc1MTYwLjE3ODAzOTY3MzU.*_ga_B3M3XN28KT*czE3ODAzOTY3MzQkbzEkZzEkdDE3ODAzOTY4MTQkajQzJGwwJGgw*_ga_KZH45NDKSH*czE3ODAzOTY3MzQkbzEkZzEkdDE3ODAzOTY4MTQkajQzJGwwJGgw"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Theater De Purmaryn",
         "plaats": "Purmerend",
         "land": "NL",
@@ -10839,25 +10782,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "De Weijer",
-        "plaats": "Boxmeer",
-        "land": "NL",
-        "website": "https://www.deweijer.nl"
-      },
-      "artiesten": [
-        "Kamagurka"
-      ],
-      "titel": "Op zekere dag",
-      "genre": "cabaret",
-      "datum": "2026-12-12",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.deweijer.nl/agenda/12-12-2026/kamagurka-op-zekere-dag/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "De Oosterpoort",
         "plaats": "Groningen",
         "land": "NL",
@@ -11624,6 +11548,13 @@
         "medium": "de Volkskrant",
         "sterren": 5,
         "citaat": "De virtuoze komiek Merijn Scholten speelt in ‘Lemming’ op de toppen van zijn kunnen."
+      }
+    ],
+    "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/welkom-ongemak-wim-helsen": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Wim Helsen weet er een mooie, geestige en gevoelige theatermonoloog van te maken. Hij zet hierbij zijn hele gereedschapskist als theatermaker in: zijn eigenzinnige humor en zijn bijzondere mimiek."
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "bron": "orpheus",
   "naam": "Orpheus",
-  "opgehaald": "2026-12-12",
+  "opgehaald": "2026-12-13",
   "theaters": [
     {
       "id": "orpheus",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "orpheus",
-      "artiesten": [
-        "Tis Hier Geen Hotel 3"
-      ],
-      "titel": "Hanneke Drenth en Dianne Liesker",
-      "genre": "comedy",
-      "datum": "2026-12-12",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.orpheus.nl/voorstellingen/tis-hier-geen-hotel-3-rhng"
-    },
     {
       "theater": "orpheus",
       "artiesten": [
@@ -139,7 +126,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-16",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.orpheus.nl/voorstellingen/claudia-de-breij-jwdf"
     },
@@ -152,7 +139,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-17",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.orpheus.nl/voorstellingen/claudia-de-breij-jwdf"
     },
@@ -168,6 +155,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.orpheus.nl/voorstellingen/we-zijn-toch-familie-xtj3"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Jul & Julia - chaos in het pretpark!"
+      ],
+      "titel": "Kinderpretpark Julianatoren",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-20",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/jul-julia-chaos-in-het-pretpark-4b7n"
+    },
+    {
+      "theater": "orpheus",
+      "artiesten": [
+        "Jul & Julia - chaos in het pretpark!"
+      ],
+      "titel": "Kinderpretpark Julianatoren",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-21",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.orpheus.nl/voorstellingen/jul-julia-chaos-in-het-pretpark-4b7n"
     },
     {
       "theater": "orpheus",

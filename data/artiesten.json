@@ -193,6 +193,12 @@
     "geenArtiest": true
   },
   {
+    "id": "aluin",
+    "naam": "Aluin",
+    "land": null,
+    "kleur": "oranje"
+  },
+  {
     "id": "amelie-albrecht",
     "naam": "Amelie Albrecht",
     "land": null,
@@ -1424,13 +1430,6 @@
     "naam": "De Gestampte Meisjes",
     "land": null,
     "kleur": "rood"
-  },
-  {
-    "id": "de-grote-almeerse-kerst-sing-a-long",
-    "naam": "De Grote Almeerse Kerst Sing-A-Long",
-    "land": null,
-    "kleur": "oranje",
-    "geenArtiest": true
   },
   {
     "id": "de-grote-dino-show",
@@ -3489,6 +3488,12 @@
     "naam": "Jul & Julia",
     "land": null,
     "kleur": "blauw"
+  },
+  {
+    "id": "jul-en-julia-chaos-in-het-pretpark",
+    "naam": "Jul & Julia - chaos in het pretpark!",
+    "land": null,
+    "kleur": "paars"
   },
   {
     "id": "jules-keeris",
@@ -5775,13 +5780,6 @@
     "kleur": "oranje"
   },
   {
-    "id": "reuskleuter",
-    "naam": "REUSkleuter",
-    "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
-  },
-  {
     "id": "ric-diez",
     "naam": "Ric Diez",
     "land": null,
@@ -6964,12 +6962,6 @@
     "kleur": "roze"
   },
   {
-    "id": "theaterlab-efteling-vertelt-baron-1898",
-    "naam": "Theaterlab: Efteling vertelt…Baron 1898",
-    "land": null,
-    "kleur": "aqua"
-  },
-  {
     "id": "theaterlab-grondtonen",
     "naam": "Theaterlab: Grondtonen",
     "land": null,
@@ -7364,6 +7356,12 @@
     "kleur": "geel",
     "geslacht": "man",
     "geslachtBron": "https://www.wikidata.org/wiki/Q117029140"
+  },
+  {
+    "id": "viggo-en-eddie",
+    "naam": "Viggo & Eddie",
+    "land": null,
+    "kleur": "lila"
   },
   {
     "id": "viggo-waas",

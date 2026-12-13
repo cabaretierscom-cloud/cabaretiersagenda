@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-12-12",
+  "opgehaald": "2026-12-13",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -13,56 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Comedyhuis pakt uit – middagshow",
-      "genre": "stand-up",
-      "datum": "2026-12-12",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/comedyhuis-pakt-uit-middagshow-12-december-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Glühwein & Comedy",
-      "genre": "stand-up",
-      "datum": "2026-12-12",
-      "tijd": "18:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/gluhwein-comedy-12-december-2026/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "De Kargadoor",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": "https://www.kargadoor.nl"
-      },
-      "artiesten": [],
-      "titel": "All English Comedy Night",
-      "genre": "stand-up",
-      "datum": "2026-12-12",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/all-english-comedy-night-utrecht-12-december-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Zaterdagavondshow",
-      "genre": "stand-up",
-      "datum": "2026-12-12",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/zaterdagavondshow-12-december/"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -237,6 +187,112 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/de-interventie-improvisatie-comedy-utrecht-19-december/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Kargadoor",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.kargadoor.nl"
+      },
+      "artiesten": [],
+      "titel": "All English Comedy Night",
+      "genre": "stand-up",
+      "datum": "2026-12-19",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/all-english-comedy-night-utrecht-19-december-2026/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Zaterdagavondshow",
+      "genre": "stand-up",
+      "datum": "2026-12-19",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/zaterdagavondshow-19-december/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Kartoffel",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": null
+      },
+      "artiesten": [],
+      "titel": "International Comedy Showcase",
+      "genre": "stand-up",
+      "datum": "2026-12-20",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/international-comedy-showcase-20-december-2026/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "De Jongejaars – try-out",
+      "genre": "stand-up",
+      "datum": "2026-12-20",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://comedyhuis.nl/shows/de-jongejaars-try-out-20-december-2026/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Glühwein & Comedy",
+      "genre": "stand-up",
+      "datum": "2026-12-21",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/gluhwein-comedy-21-december-2026/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Try Out Comedy Talent Award Kwart Finalisten",
+      "genre": "stand-up",
+      "datum": "2026-12-21",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://comedyhuis.nl/shows/kwart-finale-tryout-21-december/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Glühwein & Comedy",
+      "genre": "stand-up",
+      "datum": "2026-12-22",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/gluhwein-comedy-22-december-2026/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Kargadoor",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.kargadoor.nl"
+      },
+      "artiesten": [],
+      "titel": "Try Out Comedy Talent Award Kwart Finalisten",
+      "genre": "stand-up",
+      "datum": "2026-12-22",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://comedyhuis.nl/shows/kwart-finale-tryout-22-december/"
     }
   ],
   "recensies": {}

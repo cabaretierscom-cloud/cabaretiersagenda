@@ -2,7 +2,7 @@
   "bron": "icemanvieze",
   "naam": "Speellijst van Khalid Alterch (Ice)",
   "soort": "speellijst",
-  "opgehaald": "2026-12-12",
+  "opgehaald": "2026-12-13",
   "theaters": [],
   "speeldata": [
     {
@@ -76,6 +76,24 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadstheater.nl/voorstelling/ice/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "zaantheater",
+        "plaats": "Zaandam",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Khalid Alterch"
+      ],
+      "titel": "Ice: Live in het theater",
+      "genre": "cabaret",
+      "datum": "2027-01-14",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://zaantheater.nl/nl/theater/agenda/seizoen-2026-2027/ice"
     },
     {
       "theater": {

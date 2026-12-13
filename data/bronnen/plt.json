@@ -1,7 +1,7 @@
 {
   "bron": "plt",
   "naam": "PLT (Parkstad Limburg Theaters)",
-  "opgehaald": "2026-12-12",
+  "opgehaald": "2026-12-13",
   "theaters": [
     {
       "id": "theater-heerlen",
@@ -54,32 +54,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/titus-fien-vooruit-nog-een-keertje-dan-4-van-hoorne-studios/27-06-2027-16-00"
-    },
-    {
-      "theater": "theater-heerlen",
-      "artiesten": [
-        "Jimmy Carr"
-      ],
-      "titel": "Laughs Funny",
-      "genre": "stand-up",
-      "datum": "2026-12-12",
-      "tijd": "19:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/jimmy-carr-laughs-funny/12-12-2026-19-00"
-    },
-    {
-      "theater": "theater-heerlen",
-      "artiesten": [
-        "Jimmy Carr"
-      ],
-      "titel": "Laughs Funny",
-      "genre": "stand-up",
-      "datum": "2026-12-12",
-      "tijd": "22:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/jimmy-carr-laughs-funny/12-12-2026-22-00"
     },
     {
       "theater": "theater-heerlen",
@@ -728,19 +702,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/jandino-de-grote-jubileumshow/16-02-2027-20-00"
-    },
-    {
-      "theater": "toon-hermans-theater-sittard",
-      "artiesten": [
-        "Oh Oh"
-      ],
-      "titel": "Compagnia Baccalà (CH)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-12",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/oh-oh-compagnia-baccala/12-12-2026-20-00"
     },
     {
       "theater": "theater-heerlen",

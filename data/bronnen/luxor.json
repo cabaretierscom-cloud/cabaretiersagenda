@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-12",
+  "opgehaald": "2026-12-13",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -1252,7 +1252,7 @@
       "genre": "cabaret",
       "datum": "2026-12-15",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": "reprise",
       "bron": "https://luxortheater.nl/agenda/plien-bianca-57558/"
     },
@@ -1543,19 +1543,6 @@
       "bron": "https://luxortheater.nl/agenda/roel-c-verburg-61176/"
     },
     {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "Chinese Stand-Up Comedy Show"
-      ],
-      "titel": "In collaboration with Gale Comedy",
-      "genre": "cabaret",
-      "datum": "2026-12-12",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/chinese-stand-up-comedy-show-54866/"
-    },
-    {
       "theater": "oude-luxor",
       "artiesten": [
         "Luke Kidgell"
@@ -1692,22 +1679,9 @@
       ],
       "titel": "Net alsof",
       "genre": "cabaret",
-      "datum": "2026-12-12",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/jochem-myjer-57969/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "Jochem Myjer"
-      ],
-      "titel": "Net alsof",
-      "genre": "cabaret",
       "datum": "2026-12-13",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/jochem-myjer-57969/"
     },
@@ -1889,7 +1863,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-19",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
     },

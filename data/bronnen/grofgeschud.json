@@ -2,7 +2,7 @@
   "bron": "grofgeschud",
   "naam": "Speellijst van Grof Geschud",
   "soort": "speellijst",
-  "opgehaald": "2026-12-12",
+  "opgehaald": "2026-12-13",
   "theaters": [],
   "speeldata": [
     {
@@ -22,24 +22,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/kl/flow/oltrivierenhof?event=108488212713&l=nl#!/addtickets"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Cultuurhuis Emotia",
-        "plaats": "Erpe-Mere",
-        "land": "BE"
-      },
-      "artiesten": [
-        "Grof Geschud"
-      ],
-      "titel": "Vieren",
-      "genre": "cabaret",
-      "datum": "2026-12-12",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://tickets.emotia.be/nl/buyingflow/tickets/40209/75440/"
     },
     {
       "theater": {
@@ -202,6 +184,24 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://tickets.theaterkerk.nl/Show/Details/625"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Ekerse Theaterzaal",
+        "plaats": "Ekeren",
+        "land": "BE"
+      },
+      "artiesten": [
+        "Grof Geschud"
+      ],
+      "titel": "Vieren",
+      "genre": "cabaret",
+      "datum": "2027-01-18",
+      "tijd": null,
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.ekersetheaterzaal.be/details/?id=6219"
     }
   ],
   "recensies": {}
