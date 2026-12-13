@@ -800,9 +800,8 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 /* ---------- Kerncijfers ---------- */
 /* Kop van de homepage (verzoek van de eigenaar, november 2026): een geel vlak met het bolletjesraster van de affiches,
    met kop, intro, zoekbalk (naar /agenda/?q=…), cijfers en snelkoppelingen. De affiches van "Nu in het theater"
-   steken over de onderrand: het vlak loopt door tot --kop-overlap in de affichewand. Elk bezoek een andere kleur
-   (script in home(), data-kop-dag/-nacht op <html>): overdag geel, oranje, limoen of roze met zwarte inkt, in de
-   donkere modus paars, groen of blauw met witte inkt. De kleuren hier staan vast, los van de rest van de pagina. */
+   steken over de onderrand: het vlak loopt door tot --kop-overlap in de affichewand. Eén vaste kleur
+   (verzoek van de eigenaar 13 december 2026): overdag geel met zwarte inkt, in de donkere modus paars met witte inkt. De kleuren hier staan vast, los van de rest van de pagina. */
 .home-kop { --kop-geel: var(--kop-dag); --kop-inkt: #121212; --kop-overlap: 96px; color: var(--kop-inkt); background: var(--kop-geel); position: relative; isolation: isolate; }
 /* Bolletjesraster zoals op de affiches: kleine, lichte punten die vanuit de hoek rechtsboven vervagen. */
 .home-kop::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: .2;
@@ -857,11 +856,6 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .home-snel a:focus-visible { outline: 3px solid var(--kop-inkt, #121212); outline-offset: 2px; }
 /* Kleur van het kopvlak: zonder script geel (dag) en paars (nacht). */
 :root { --kop-dag: var(--riso-yellow); --kop-nacht: var(--riso-purple); }
-:root[data-kop-dag="1"] { --kop-dag: var(--riso-orange); }
-:root[data-kop-dag="2"] { --kop-dag: var(--riso-lime); }
-:root[data-kop-dag="3"] { --kop-dag: var(--riso-pink); }
-:root[data-kop-nacht="1"] { --kop-nacht: var(--riso-green); }
-:root[data-kop-nacht="2"] { --kop-nacht: var(--riso-blue); }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .home-kop { --kop-geel: var(--kop-nacht); --kop-inkt: #fff; --kop-veldrand: #fff; --kop-knop: #fff; --kop-knoptekst: #121212; }
   :root:not([data-theme="light"]) .home-kop::before { opacity: .16; }
