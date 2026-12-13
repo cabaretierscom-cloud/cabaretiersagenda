@@ -67,11 +67,12 @@ const TAB_ICON = {
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>',
   buurt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
   artiesten: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20.5a6.5 6.5 0 0 1 13 0"/><path d="M15.2 4.8a3.4 3.4 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 6.3"/></svg>',
+  theaters: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9 12 3.5 21.5 9z"/><path d="M5.5 12v6.5M10 12v6.5M14 12v6.5M18.5 12v6.5"/><path d="M2.5 21.5h19"/></svg>',
   agenda: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2"/></svg>',
 };
 function tabBalk(path, section) {
-  const actief = path === "/" ? "home" : path.startsWith("/in-de-buurt/") ? "buurt" : section === "artiesten" ? "artiesten" : section === "agenda" ? "agenda" : "";
-  return `<nav class="tabbalk" aria-label="Snelmenu">${[["home", "/", "Home"], ["buurt", "/in-de-buurt/", "In de buurt"], ["artiesten", "/artiesten/", "Artiesten"], ["agenda", "/agenda/", "Agenda"]]
+  const actief = path === "/" ? "home" : path.startsWith("/in-de-buurt/") ? "buurt" : section === "artiesten" ? "artiesten" : section === "theaters" || section === "comedyclubs" ? "theaters" : section === "agenda" ? "agenda" : "";
+  return `<nav class="tabbalk" aria-label="Snelmenu">${[["home", "/", "Home"], ["buurt", "/in-de-buurt/", "In de buurt"], ["artiesten", "/artiesten/", "Artiesten"], ["theaters", "/theaters/", "Theaters"], ["agenda", "/agenda/", "Agenda"]]
     .map(([k, href, label]) => `<a href="${href}"${k === actief ? ' aria-current="page"' : ""}><span class="tab-ic">${TAB_ICON[k]}</span><span class="tab-label">${label}</span></a>`).join("")}</nav>`;
 }
 

@@ -2263,13 +2263,13 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
    kleur van de kop (geel, oranje, limoen of roze) in plaats van zwart. */
 .tabbalk { display: none; }
 @media (max-width: 760px) {
-  .tabbalk { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; z-index: 90; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); background: var(--paper); color: var(--ink); border: 3px solid var(--ink); border-radius: 16px; box-shadow: 5px 5px 0 var(--ink); overflow: hidden; }
+  .tabbalk { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; z-index: 90; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); background: var(--paper); color: var(--ink); border: 3px solid var(--ink); border-radius: 16px; box-shadow: 5px 5px 0 var(--ink); overflow: hidden; }
   /* Het datumvak schuift van onderen in: dan het menu onderin weg, anders ligt het over de knoppen (13 december 2026). */
   html:has(.keuze-datum[open]) .tabbalk { display: none; }
   /* Zoeken zit al in het menu onderin en op de pagina's zelf: geen vergrootglas in de kop (13 december 2026). */
   .js .zoek-knop { display: none; }
   .js .menu-knop { margin-left: auto; }
-  .tabbalk a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 48px; padding: 4px 0; text-decoration: none; color: inherit; font-size: .72rem; line-height: 1.1; font-weight: 700; -webkit-tap-highlight-color: transparent; }
+  .tabbalk a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 48px; padding: 4px 0; text-decoration: none; color: inherit; font-size: .72rem; line-height: 1.1; font-weight: 700; white-space: nowrap; letter-spacing: -.01em; -webkit-tap-highlight-color: transparent; }
   .tabbalk a + a { border-left: 2px dashed var(--ink); }
   .tabbalk a:focus-visible { outline: 3px solid var(--ink); outline-offset: -6px; }
   .tab-ic { display: grid; place-items: center; width: 40px; height: 26px; border-radius: 999px; border: 2px solid transparent; }
@@ -2282,8 +2282,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 }
 @media (max-width: 359px) {
   .tabbalk { left: 8px; right: 8px; }
-  .tabbalk a { font-size: .68rem; }
-  .tab-ic { width: 36px; }
+  .tabbalk a { font-size: .62rem; }
+  .tab-ic { width: 34px; }
 }
 
 /* /in-de-buurt/: op de telefoon geen intro onder de titel (verzoek van de eigenaar 14 december 2026). */
