@@ -137,7 +137,8 @@
     // een rij in dezelfde letter; is de lijst daarvoor te kort, dan is hij weg.
     // De boekenplank in de wand (/alle-cabaretiers/, voorstel december 2026): een rij van de hele breedte na de eerste
     // volle rij vanaf tien artiesten (computer, zes naast elkaar: na twaalf, dus als derde rij; telefoon, twee naast
-    // elkaar: na tien), in de eerste zichtbare groep met zoveel artiesten; anders verborgen.
+    // elkaar: na zes, verzoek van de eigenaar december 2026; tot dan na tien), in de eerste zichtbare groep met zoveel
+    // artiesten; anders verborgen.
     const plank = az?.querySelector("li.az-plank-li");
     if (plank) {
       const zetPlank = () => {
@@ -145,7 +146,7 @@
         const zichtbaar = (ul) => [...ul.querySelectorAll("li[data-naam]:not([hidden])")];
         const uls = [...az.querySelectorAll(".az-group:not([hidden]) ul")];
         const kolommen = uls[0] ? getComputedStyle(uls[0]).gridTemplateColumns.split(" ").filter(Boolean).length || 2 : 2;
-        const n = Math.ceil(10 / kolommen) * kolommen;
+        const n = kolommen <= 2 ? 6 : Math.ceil(10 / kolommen) * kolommen;
         const ul = uls.find((u) => zichtbaar(u).length > n);
         if (ul) { zichtbaar(ul)[n - 1].after(plank); plank.hidden = false; }
         az.querySelectorAll(".az-group").forEach((g) => { if (!g.querySelector("li[data-naam]:not([hidden])")) g.hidden = true; });
