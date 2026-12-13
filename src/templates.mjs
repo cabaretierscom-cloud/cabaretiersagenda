@@ -1285,7 +1285,7 @@ ${netBinnenBlok({ link: false, klein: true })}
   // weg): in het gele vlak op de homepage en, zonder geel, bovenaan /alle-cabaretiers/ (verzoek van de eigenaar, november 2026).
   // Elk bezoek een andere kleur voor het kopvlak (homepage en /agenda/), nooit twee keer achter elkaar dezelfde
   // (verzoek van de eigenaar, november 2026). Het script staat vóór het vlak, zodat de kleur er meteen is.
-  const KOP_KLEUR = `<script>(function(){var r=document.documentElement,K="cabaretiers-kopkleur",o=[],b=null;try{b=sessionStorage.getItem(K)}catch(e){}if(b&&/^[0-3],[0-2]$/.test(b)){b=b.split(",");r.dataset.kopDag=b[0];r.dataset.kopNacht=b[1];return}try{o=(localStorage.getItem(K)||"").split(",")}catch(e){}function k(n,v){var x;do{x=Math.floor(Math.random()*n)}while(String(x)===v);return x}var d=k(4,o[0]),n=k(3,o[1]);r.dataset.kopDag=d;r.dataset.kopNacht=n;try{localStorage.setItem(K,d+","+n);sessionStorage.setItem(K,d+","+n)}catch(e){}})()</script>`;
+  const KOP_KLEUR = `<script>(function(){var r=document.documentElement;r.dataset.kopDag=0;r.dataset.kopNacht=0})()</script>`; // voorstel: vaste kleur (geel, donker paars)
   // Zoekveld met het vergrootglas vooraan en de knop "zoeken" achter een stippellijn (optie C, verzoek van de eigenaar, november 2026).
   function zoekFormulier(id = "home-q", voorbeeld = "Jochem Myjer, Eindhoven of Carré") {
     return `<div class="home-zoek-rij">
