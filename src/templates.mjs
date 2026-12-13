@@ -198,7 +198,7 @@ export function createTemplates(db, { ga = null } = {}) {
   // Knop Nachtmodus/Dagmodus onderaan elke pagina (agenda.js).
   const ICON_ZON = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   const ICON_MAAN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
-  function layout({ title, description = SITE.description, path, section, body, schema, noindex = false }) {
+  function layout({ title, description = SITE.description, path, section, body, schema, noindex = false, canonical = path }) {
     if (!noindex) body = interneLinks(body, path);
     const foto = schema?.foto?.foto;
     const nav = [
@@ -224,7 +224,7 @@ export function createTemplates(db, { ga = null } = {}) {
 <script>document.documentElement.classList.add("js");try{var w=localStorage.getItem("cabaretiers-weergave");if(w==="licht"||w==="donker")document.documentElement.dataset.theme=w==="licht"?"light":"dark"}catch(e){}</script>
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${SITE.url}${path}">${noindex ? `
+<link rel="canonical" href="${SITE.url}${canonical}">${noindex ? `
 <meta name="robots" content="noindex, nofollow">` : ""}
 <meta property="og:title" content="${esc(title || SITE.name)}">
 <meta property="og:description" content="${esc(description)}">
@@ -2582,8 +2582,12 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     // Mensen zoeken op "tickets", niet op "kaarten" (Search Console, december 2026: "christel de laat 2027 tickets",
     // "jochem myjer show tickets"). De titel noemt de jaren van het seizoen: een los jaar aan het eind met minder dan drie
     // speeldata ("2026-2028" bij één avond in 2028) laat hij weg, want gezocht wordt op "speellijst 2027".
+    // Eén voorstelling: de titel erbij, want daar wordt ook op gezocht ("rundfunk wagyu"), en de voorstellingspagina
+    // wijst met canonical naar deze pagina (december 2026).
+    const metShow = titles.length === 1 && !titles[0].toLowerCase().includes(a.naam.toLowerCase())
+      ? [`${a.naam} – ${titles[0]}: speellijst ${jarenTitel} en tickets`, `${a.naam} – ${titles[0]}: speellijst ${jarenTitel}`].find((t) => t.length <= 60) : null;
     const titel = !list.length ? (a.nietOpTournee || eerder.length ? `${a.naam} speellijst en voorstellingen` : a.naam)
-      : [`${a.naam} speellijst ${jarenTitel}: tournee en tickets`, `${a.naam} speellijst ${jarenTitel} en tickets`].find((t, i) => t.length <= [47, 60][i]) || `${a.naam} speellijst ${jarenTitel}`;
+      : metShow || [`${a.naam} speellijst ${jarenTitel}: tournee en tickets`, `${a.naam} speellijst ${jarenTitel} en tickets`].find((t, i) => t.length <= [47, 60][i]) || `${a.naam} speellijst ${jarenTitel}`;
     return layout({ title: titel, description: desc, path: `/artiesten/${a.id}/`, section: "artiesten", body, schema: { type: "ProfilePage", foto: a.foto ? a : null, kruimels: [["Artiesten", "/artiesten/"], [a.naam, `/artiesten/${a.id}/`]], hoofd: { "@id": artiestLd(a.id)["@id"] }, extra: [artiestLd(a.id), ...eventsLd(list), ...(list.length ? [faqLd(artiestVragen(a, list), `/artiesten/${a.id}/`)] : [])] } });
   }
 
@@ -2644,6 +2648,15 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   }
 
   // Zonder zoekfilters: wie op deze pagina is, heeft de voorstelling al gevonden.
+  // Speelt de (eerste) artiest alleen deze voorstelling, dan toont de artiestpagina dezelfde speellijst. De
+  // voorstellingspagina blijft, maar wijst met canonical naar de artiestpagina, zodat Google niet tussen twee bijna
+  // gelijke pagina's kiest (Search Console, december 2026: "lisa ostermann speellijst" op positie 6,4 en 7,4).
+  const enigeVoorstelling = (vid) => {
+    const lijst = db.gigsForArtist(V.get(vid).artiesten[0]);
+    const ids = new Set(lijst.map((g) => g.voorstelling).filter((x) => echteTitel(x)));
+    return lijst.length > 0 && ids.size === 1 && ids.has(vid);
+  };
+
   function voorstellingPagina(vid) {
     const v = V.get(vid), a = A.get(v.artiesten[0]);
     const list = up.filter((g) => g.voorstelling === vid);
@@ -2669,7 +2682,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${v.foto ? fotoCredit(v.foto) : ""}
       </div>`;
     const desc = zinnen(`${v.titel} van ${artistNames(vid)}: ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden, "plaats", "plaatsen")}.`, beste ? `${beste.medium}: ${plural(beste.sterren, "ster", "sterren")}.` : "", "Bekijk de speellijst en koop kaarten via het theater.");
-    return layout({ title: `${v.titel} van ${artistNames(vid)}: speellijst en tickets`, description: desc, path: voorstellingPad.get(vid), section: "artiesten", body, schema: {
+    return layout({ title: `${v.titel} van ${artistNames(vid)}: speellijst en tickets`, description: desc, path: voorstellingPad.get(vid), section: "artiesten", body, canonical: enigeVoorstelling(vid) ? `/artiesten/${a.id}/` : voorstellingPad.get(vid), schema: {
       kruimels: [["Artiesten", "/artiesten/"], [a.naam, `/artiesten/${a.id}/`], [v.titel, voorstellingPad.get(vid)]],
       foto: v.foto ? v : fotoArtiest(vid) || null,
       hoofd: { "@id": URL(voorstellingPad.get(vid) + "#voorstelling") },

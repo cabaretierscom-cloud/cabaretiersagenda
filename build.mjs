@@ -67,6 +67,7 @@ const gewijzigd = (path, html) => {
 };
 
 const pages = [];
+const nietInSitemap = new Set();
 const write = (path, html) => {
   const file = path.endsWith(".html") ? join(out, path) : join(out, path, "index.html");
   mkdirSync(dirname(file), { recursive: true });
@@ -74,6 +75,10 @@ const write = (path, html) => {
   writeFileSync(file, VOORBEELD ? relatief(fotosInPagina(html), path) : html);
   // Elke pagina één keer in de sitemap (een dubbel adres overschrijft een andere pagina; src/data.mjs bewaakt dat).
   if (!path.endsWith(".html") && !pages.includes(path)) pages.push(path);
+  // Een pagina die met canonical naar een andere pagina wijst (voorstelling van een artiest met één voorstelling),
+  // hoort niet in de sitemap; Google wil daar alleen de hoofdpagina's.
+  const canon = html.match(/<link rel="canonical" href="https?:\/\/[^/"]+(\/[^"]*)">/)?.[1];
+  if (canon && !path.endsWith(".html") && canon !== path) nietInSitemap.add(path);
   // Het hoofdbeeld van de pagina (og:image, niet het algemene deelbeeld) met alt-tekst voor de beeldensitemap.
   const beeld = html.match(/<meta property="og:image" content="([^"]+)">/)?.[1];
   if (beeld && !beeld.endsWith("/deelafbeelding.png")) beelden.set(path, beeld);
@@ -149,7 +154,7 @@ if (VOORBEELD) {
 }
 writeFileSync(join(out, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n` +
-  pages.map((p) => `  <url><loc>${SITE.url}${p}</loc><lastmod>${nieuweDatums[p]?.[1] || today}</lastmod>${beelden.has(p) ? `<image:image><image:loc>${beelden.get(p)}</image:loc></image:image>` : ""}</url>`).join("\n") +
+  pages.filter((p) => !nietInSitemap.has(p)).map((p) => `  <url><loc>${SITE.url}${p}</loc><lastmod>${nieuweDatums[p]?.[1] || today}</lastmod>${beelden.has(p) ? `<image:image><image:loc>${beelden.get(p)}</image:loc></image:image>` : ""}</url>`).join("\n") +
   `\n</urlset>\n`);
 // Doorverwijzingen (301) van de oude WordPress-adressen: /<naam>/ -> /artiesten/<naam>/ als die pagina
 // er is, anders naar de homepage (data/oude-adressen.json). Ook elke artiest met een pagina krijgt zo'n
