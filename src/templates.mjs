@@ -66,9 +66,12 @@ const ICON = {
 const TAB_ICON = {
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>',
   buurt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
-  artiesten: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21.5M8.5 21.5h7"/></svg>',
+  artiesten: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="15.6" cy="5.2" r="3"/><path d="M13.5 7.3l-1.5 2"/><path d="M12 9.3v10.4"/><ellipse cx="12" cy="20.6" rx="5.5" ry="1.4"/></svg>',
   agenda: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2"/></svg>',
 };
+// Voorstel artiest-icoon (tak voorstel-artiest-icoon): 1 microfoon op statief (hierboven), en de andere twee ontwerpen:
+// 2 persoon met microfoon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="7.8" r="3.5"/><path d="M2.5 21.5a6 6 0 0 1 12 0"/><circle cx="17" cy="5.6" r="2.1" fill="currentColor"/><path d="M16 7.5l-2.2 4.2"/></svg>
+// 3 spotlight op het podium: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.2 1.8h5.6l-.9 3h-3.8z" fill="currentColor"/><path d="M10.2 5.8 4.6 19.5M13.8 5.8l5.6 13.7M3 21.5h18"/><circle cx="12" cy="11.6" r="1.9" fill="currentColor"/><path d="M9.6 19.5v-1.3a2.4 2.4 0 0 1 4.8 0v1.3" fill="currentColor"/></svg>
 function tabBalk(path, section) {
   const actief = path === "/" ? "home" : path.startsWith("/in-de-buurt/") ? "buurt" : section === "artiesten" ? "artiesten" : section === "agenda" ? "agenda" : "";
   return `<nav class="tabbalk" aria-label="Snelmenu">${[["home", "/", "Home"], ["buurt", "/in-de-buurt/", "In de buurt"], ["artiesten", "/artiesten/", "Artiesten"], ["agenda", "/agenda/", "Agenda"]]
