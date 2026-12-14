@@ -1085,7 +1085,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
 <div class="home-kop agenda-kop buurt-kop">
 <!--kruimelpad-->
 <section class="wrap" aria-labelledby="t">
-  <div class="block-head"><h1 id="t">Voorstellingen in de buurt</h1><p>Cabaret, comedy en theater bij jou in de buurt. Zoek op plaats of postcode, of gebruik je locatie.</p></div>
+  <div class="block-head"><h1 id="t">Voorstellingen in de buurt</h1><p class="buurt-intro">Cabaret, comedy en theater bij jou in de buurt. Zoek op plaats of postcode, of gebruik je locatie.</p></div>
   <div class="buurt-js buurt-veld" hidden>
     ${ICON_ZOEK}
     <label class="buurt-plaats"><span class="visually-hidden">Plaats of postcode</span><input type="search" list="buurt-plaatsen" placeholder="Plaats of postcode" autocomplete="off" enterkeyhint="search"></label>

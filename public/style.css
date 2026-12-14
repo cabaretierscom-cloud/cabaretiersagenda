@@ -2285,3 +2285,6 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .tabbalk a { font-size: .68rem; }
   .tab-ic { width: 36px; }
 }
+
+/* /in-de-buurt/: op de telefoon geen intro onder de titel (verzoek van de eigenaar 14 december 2026). */
+@media (max-width: 760px) { .buurt-intro { display: none; } }
