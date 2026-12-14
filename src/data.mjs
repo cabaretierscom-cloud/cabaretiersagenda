@@ -223,6 +223,8 @@ export function loadData(dir, { today }) {
     if (n.artiest && !A.has(n.artiest)) errors.push(`${waar}: onbekende artiest "${n.artiest}"`);
     if (n.theater && !T.has(n.theater)) errors.push(`${waar}: onbekend theater "${n.theater}"`);
     if (n.voorstelling && !voorstellingen.some((v) => v.id === n.voorstelling)) errors.push(`${waar}: onbekende voorstelling "${n.voorstelling}"`);
+    // Een eigen beeld bij het bericht alleen met toestemming: afzender, toestemming en bron (zoals bij promo.json).
+    if (n.foto !== undefined && !(n.foto?.bestand && n.foto.alt && n.foto.van && n.foto.toestemming && n.foto.bron && n.foto.breedte && n.foto.hoogte)) errors.push(`${waar}: foto heeft bestand, alt, van, toestemming, bron, breedte en hoogte nodig`);
   }
   for (const v of voorstellingen) {
     if (!GENRES[v.genre]) errors.push(`voorstelling ${v.id}: onbekend genre "${v.genre}"`);

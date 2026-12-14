@@ -1123,7 +1123,8 @@ ${buurtTekst.html}`;
   // uit de agenda, behalve de berichten. Kindervoorstellingen niet (die staan in het filter ook standaard uit).
   const nieuwsPad = (n) => `/nieuws/${n.id}/`;
   // Het beeld bij een bericht met voorstelling: dat van de voorstelling, anders dat van de artiest (houder met .foto).
-  const nieuwsFoto = (n) => n.voorstelling ? (V.get(n.voorstelling).foto ? V.get(n.voorstelling) : fotoArtiest(n.voorstelling)) || null : null;
+  // Een eigen beeld bij het bericht (`foto` in data/nieuws.json, zoals een filmaffiche van de eigenaar) gaat voor.
+  const nieuwsFoto = (n) => n.foto ? { foto: n.foto } : n.voorstelling ? (V.get(n.voorstelling).foto ? V.get(n.voorstelling) : fotoArtiest(n.voorstelling)) || null : null;
   const plusDagen = (d, n) => new Date(new Date(d + "T12:00:00Z").getTime() + n * 864e5).toISOString().slice(0, 10);
   const geenKind = (g) => V.get(g.voorstelling).genre !== "kindervoorstellingen";
   const metJaar = (d) => `${fmt.weekdayShort(d)} ${fmt.day(d)} ${fmt.monthShort(d)}${d.slice(0, 4) !== db.today.slice(0, 4) ? ` ${d.slice(0, 4)}` : ""}`;
@@ -1183,7 +1184,7 @@ ${buurtTekst.html}`;
       // Met een beeld (voorstelling bij het bericht) een fotobriefje, net als bij artiesten (verzoek van de eigenaar, december 2026).
       const nf = nieuwsFoto(x.n)?.foto;
       const kop = `<span class="wat">Nieuws</span><b>${esc(x.n.titel)}</b><span class="voet"><span>${esc(fmt.dayMonth(x.n.datum))}</span><span>Lees meer →</span></span>`;
-      if (nf && !nf.heel) return `<li><a class="pi bericht tape krul met-titel foto" href="${nieuwsPad(x.n)}" style="--c:${kleur};--r:${r}deg;${extra}"><span class="vlak" aria-hidden="true"></span><img src="${esc(nf.bestand)}" alt="" loading="lazy" style="object-position:50% 40%"${nf.maker ? ` title="Foto: ${esc(nf.maker)}"` : ""}><span class="tekst">${kop}</span></a></li>`;
+      if (nf && !nf.heel) return `<li><a class="pi bericht tape krul met-titel foto" href="${nieuwsPad(x.n)}" style="--c:${kleur};--r:${r}deg;${extra}"><span class="vlak" aria-hidden="true"></span><img src="${esc(nf.bestand)}" alt="" loading="lazy" style="object-position:50% ${nf.hoogte > nf.breedte ? 22 : 40}%"${nf.maker ? ` title="Foto: ${esc(nf.maker)}"` : ""}><span class="tekst">${kop}</span></a></li>`;
       return `<li><a class="pi bericht ${klassen}" href="${nieuwsPad(x.n)}" style="--c:${kleur};--r:${r}deg;${extra}"><span class="vlak" aria-hidden="true"></span>${kop}</a></li>`;
     }
     const g = x.g, v = V.get(g.voorstelling), t = T.get(g.theater);
@@ -1267,7 +1268,7 @@ ${netBinnenBlok({ link: false, klein: true })}
     const body = `<article class="block wrap nieuws-bericht">
   <p class="nb-meta"><span class="tl-label tl-nieuws">Nieuws</span> <time datetime="${n.datum}">${esc(fmt.full(n.datum))}</time></p>
   <h1>${esc(n.titel)}</h1>
-  ${metFoto ? `<figure class="nb-foto"><img src="${esc(metFoto.foto.bestand)}" alt="${esc(metFoto.foto.alt)}"${metFoto.foto.maker ? ` title="Foto: ${esc(metFoto.foto.maker)}"` : ""}${metFoto.foto.breedte ? ` width="${metFoto.foto.breedte}" height="${metFoto.foto.hoogte}"` : ""} loading="eager" decoding="async" fetchpriority="high"></figure>` : ""}
+  ${metFoto ? `<figure class="nb-foto${metFoto.foto.hoogte > metFoto.foto.breedte ? " staand" : ""}"><img src="${esc(metFoto.foto.bestand)}" alt="${esc(metFoto.foto.alt)}"${metFoto.foto.maker ? ` title="Foto: ${esc(metFoto.foto.maker)}"` : ""}${metFoto.foto.breedte ? ` width="${metFoto.foto.breedte}" height="${metFoto.foto.hoogte}"` : ""} loading="eager" decoding="async" fetchpriority="high"></figure>` : ""}
   <div class="prose">${n.alineas.map((p) => `<p>${esc(p)}</p>`).join("")}
   <p class="nb-bron">Bron: ${n.bronnen.map(([naam, url]) => `<a href="${esc(url)}" rel="noopener">${esc(naam)}</a>`).join(", ")}</p>
   ${verder.length ? `<ul class="nb-verder">${verder.map(([naam, p]) => `<li><a href="${esc(p)}">${esc(naam)} →</a></li>`).join("")}</ul>` : ""}
