@@ -2288,3 +2288,19 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 
 /* /in-de-buurt/: op de telefoon geen intro onder de titel (verzoek van de eigenaar 14 december 2026). */
 @media (max-width: 760px) { .buurt-intro { display: none; } }
+
+/* Computer (vanaf 1200 px): geen hamburgermenu, alle menulinks naast elkaar in de kop, tussen het logo en het
+   zoekveld (verzoek van de eigenaar 14 december 2026, ontwerp op de tak voorstel-menu-desktop). "Over
+   Cabaretiers.com" staat dan alleen in de voet. Smaller blijft het uitklapmenu. */
+@media (min-width: 1200px) {
+  .js .menu-knop, .js .menu-achtergrond, .js .menu-sluit, .js .nav .menu-over { display: none; }
+  .js .nav, .js .nav.zichtbaar, .js .nav.open {
+    display: flex; position: static; z-index: auto; width: auto; overflow: visible; flex-direction: row; gap: 2px;
+    margin: 0 0 0 8px; padding: 0; border: 0; box-shadow: none; background: none; transform: none; visibility: visible;
+    transition: none; -webkit-backdrop-filter: none; backdrop-filter: none; order: 1;
+  }
+  .js .nav a { padding: 9px 13px; border-radius: 999px; font-size: var(--step-0); font-weight: 600; }
+  .js .nav a:hover { background: var(--paper-2); }
+  .js .nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
+  .js .kop-zoek { order: 2; flex-basis: 220px; max-width: 320px; }
+}
