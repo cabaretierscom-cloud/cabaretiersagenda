@@ -750,9 +750,10 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // De namen beginnen met een kleine letter ("cabaret", "stand-up comedy"), zoals "dec 2026" in de maandtegels
   // (verzoek van de eigenaar, december 2026).
   function genreNav() {
-    const klein = (x) => x.charAt(0).toLocaleLowerCase("nl") + x.slice(1);
+    // Met een hoofdletter (verzoek van de eigenaar 14 december 2026; tot dan "cabaret", "stand-up comedy").
+    const groot = (x) => x.charAt(0).toLocaleUpperCase("nl") + x.slice(1);
     return `<nav class="month-nav stad-nav" aria-label="Genres">${[...GENRE_PAGINAS].sort((x, y) => genreLijst(y).length - genreLijst(x).length).map((g) =>
-      `<a href="${genrePad(g)}"><b>${esc(klein(GENRE_INFO[g].kop))}</b><span>${plural(genreLijst(g).length, "voorstelling", "voorstellingen")}</span></a>`).join("")}${tryoutLijst.length ? `<a href="/agenda/try-outs/"><b>try-outs</b><span>${plural(tryoutLijst.length, "voorstelling", "voorstellingen")}</span></a>` : ""}${premiereLijst.length ? `<a href="/agenda/premieres/"><b>premières</b><span>${plural(premiereLijst.length, "voorstelling", "voorstellingen")}</span></a>` : ""}</nav>`;
+      `<a href="${genrePad(g)}"><b>${esc(groot(GENRE_INFO[g].kop))}</b><span>${plural(genreLijst(g).length, "voorstelling", "voorstellingen")}</span></a>`).join("")}${tryoutLijst.length ? `<a href="/agenda/try-outs/"><b>Try-outs</b><span>${plural(tryoutLijst.length, "voorstelling", "voorstellingen")}</span></a>` : ""}${premiereLijst.length ? `<a href="/agenda/premieres/"><b>Premières</b><span>${plural(premiereLijst.length, "voorstelling", "voorstellingen")}</span></a>` : ""}</nav>`;
   }
 
   // In de maandenbalk alleen maanden met meer dan MAAND_DREMPEL voorstellingen (verzoek van de eigenaar, november
