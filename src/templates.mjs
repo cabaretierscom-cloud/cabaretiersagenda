@@ -1695,14 +1695,12 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const steden = p ? [] : telPer(list.filter((g) => !avond || g.datum === vandaagDag), (g) => T.get(g.theater).plaats).slice(0, 15).map(([q, n]) => `<a href="${plaatsPad(q)}">${esc(q)} (${n})</a>`);
     // Kop in het wisselende kleurvlak zoals /agenda/ en /theaters/ (optie A, verzoek van de eigenaar november 2026):
     // titel, datum en aantal, zoekbalk, filters als ronde knopjes en een rij periodes; daaronder de lijst per dag.
-    const huidig = dagPad(soort, p);
-    const periodes = [["Vanavond", "/vanavond/"], ["Dit weekend", "/dit-weekend/"], ...(tryoutLijst.length ? [["Try-outs", "/agenda/try-outs/"]] : []), ...(premiereLijst.length ? [["Premières", "/agenda/premieres/"]] : []), ["Hele agenda", "/agenda/"]];
+    // De rij periodes (Vanavond, Dit weekend, …) is weg, net als op /agenda/ (verzoek van de eigenaar 14 december 2026).
     const body = `${KOP_KLEUR}
     <div class="home-kop agenda-kop dag-kop">
     <section class="wrap" aria-labelledby="t">
       <div class="block-head"><h1 id="t">${esc(hoofdletter(wanneer))}${esc(waar)}</h1><p>${esc(hoofdletter(periode))} · ${plural(nVandaag, "voorstelling", "voorstellingen")} ${esc(wanneer)}${p ? "" : " in Nederland en België"}</p></div>
       ${filters(list, { afstand: true, icoon: true })}
-      <nav class="periode" aria-label="Periode">${periodes.map(([t, u]) => `<a href="${u}"${u === huidig ? ' aria-current="page"' : ""}>${t}</a>`).join("")}</nav>
     </section>
     </div>
     <section class="block wrap dag-lijst" aria-label="Voorstellingen ${esc(wanneer)}">
@@ -3051,13 +3049,12 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   // genrepagina's: het wisselende kleurvlak met kruimelpad, titel, aantal en de rij periodes (de huidige zwart); de
   // affiches steken over de onderrand. Zoeken en filters staan als ronde knopjes direct boven de lijst.
   function tpKop({ pad, kop, sub, affiches, wandTitel }) {
-    const periodes = [["Vanavond", "/vanavond/"], ["Dit weekend", "/dit-weekend/"], ...(tryoutLijst.length ? [["Try-outs", "/agenda/try-outs/"]] : []), ...(premiereLijst.length ? [["Premières", "/agenda/premieres/"]] : []), ["Hele agenda", "/agenda/"]];
-    const rij = `<nav class="periode" aria-label="Periode">${periodes.map(([t, u]) => `<a href="${u}"${u === pad ? ' aria-current="page"' : ""}>${t}</a>`).join("")}</nav>`;
+    // De rij periodes (Vanavond, Dit weekend, …) is weg, net als op /agenda/ (verzoek van de eigenaar 14 december 2026).
     const wand = affiches ? `<section class="wall wall-sub" aria-labelledby="nu-title">
       <div class="wrap wall-head"><h2 id="nu-title">${esc(wandTitel)}</h2></div>
       ${strip("strip-nu", wandTitel, affiches)}
     </section>` : "";
-    return `${KOP_KLEUR}<div class="home-kop agenda-kop genre-kop"><!--kruimelpad--><section class="wrap" aria-labelledby="t"><div class="block-head"><h1 id="t">${esc(kop)}</h1><p>${sub}</p></div>${rij}</section>${wand}</div>`;
+    return `${KOP_KLEUR}<div class="home-kop agenda-kop genre-kop"><!--kruimelpad--><section class="wrap" aria-labelledby="t"><div class="block-head"><h1 id="t">${esc(kop)}</h1><p>${sub}</p></div></section>${wand}</div>`;
   }
 
   // ---------- Try-outs: /agenda/try-outs/ ----------
