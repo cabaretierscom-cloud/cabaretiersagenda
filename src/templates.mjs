@@ -3556,6 +3556,13 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     return layout({ title: `${zaalTitel}: cabaret en comedy`.length <= 62 ? `${zaalTitel}: cabaret en comedy` : zaalTitel, description: beschrijving, path: `/theaters/${t.id}/`, section: "theaters", body, schema: { foto: t.foto ? t : null, kruimels: [["Theaters", "/theaters/"], [t.naam, `/theaters/${t.id}/`]], hoofd: { "@id": zaalLd(t.id)["@id"] }, extra: [{ ...zaalLd(t.id), containedInPlace: plaatsLd(t.plaats) }, ...eventsLd(list), ...(list.length ? [faqLd(theaterVragen(t, list), `/theaters/${t.id}/`)] : [])] } });
   }
 
+  // Verwijderverzoek en disclaimer, op /over/ en /privacy/ (verzoek van de eigenaar 14 december 2026).
+  const VERWIJDEREN = `<h2 class="sub-head" id="verwijderen">Verwijderen op verzoek</h2>
+      <p>Staat er een foto, tekst of ander materiaal van jou op Cabaretiers.com zonder dat je daar toestemming voor gaf, of wil je om een andere reden dat iets weggaat? Mail naar <a href="mailto:${SITE.email}?subject=Verwijderverzoek">${SITE.email}</a> met de link naar de pagina en om welk beeld of welke tekst het gaat. We halen het zo snel mogelijk weg, meestal binnen twee werkdagen, en reageren altijd op je mail. Dat geldt ook voor theaters en artiesten die niet (meer) in de agenda willen staan.</p>`;
+  const DISCLAIMER = `<h2 class="sub-head" id="disclaimer">Disclaimer</h2>
+      <p>De agenda komt van de websites van theaters, comedyclubs, artiesten en impresariaten, en van wat zij ons mailen. We doen ons best om alles juist en volledig te houden, maar speeldata, tijden en beschikbaarheid kunnen veranderen of fout zijn overgenomen. Kijk voor je kaarten koopt altijd bij het theater of de kaartverkoop: hun informatie gaat voor. Cabaretiers.com verkoopt zelf geen kaarten en is niet aansprakelijk voor fouten in de agenda of voor schade die daardoor ontstaat. Op de websites waar we naar linken, hebben wij geen invloed.</p>
+      <p>Foto's, teksten en persquotes gebruiken we met toestemming van de maker of de afzender, of onder een vrije licentie met naamsvermelding. Namen van artiesten en theaters staan hier om hun voorstellingen te vinden; dat betekent niet dat zij met Cabaretiers.com samenwerken of de site steunen. Zie je een fout? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>`;
+
   function privacy() {
     const body = `<section class="block wrap" aria-labelledby="t">
       <div class="block-head"><h1 id="t">Privacy en cookies</h1></div>
@@ -3564,7 +3571,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <h2 id="analytics">Bezoekersstatistieken (Google Analytics)</h2>
         <p>Alleen als je in de cookiemelding op <em>Akkoord</em> klikt, meten we met Google Analytics hoe de site wordt gebruikt: welke pagina's je bekijkt, via welke site of zoekterm je binnenkomt, het soort apparaat en browser, en ongeveer in welk land of welke plaats je bent. We tellen ook op welke knop <em>Tickets</em> of <em>Meer info</em> je klikt (bij welk theater, welke artiest en welke voorstelling), zodat we theaters en artiesten kunnen laten zien hoeveel bezoekers we naar hun kaartverkoop sturen. Google Analytics zet daarvoor cookies (<code>_ga</code>). Klik je op <em>Liever niet</em>, dan laden we Google Analytics niet en worden er geen cookies gezet.</p>
         <h2 id="bol">Advertenties van bol</h2>
-        <p>Op sommige artiest- en voorstellingspagina's staat een kaartje met <em>AD</em> voor een boek of ander product bij bol. Dat is een gewone link: we laden niets van bol op onze pagina's en zetten er geen cookies voor. Klik je erop, dan ga je naar bol.com; bol ziet dan dat je via Cabaretiers.com komt, en koop je iets, dan krijgen wij een kleine vergoeding. Wat bol op zijn eigen site doet, staat in de privacyverklaring van bol. Heb je op <em>Akkoord</em> geklikt, dan tellen we met Google Analytics ook hoe vaak er op zo'n kaartje wordt geklikt.</p>
+        <p>Op sommige artiest- en voorstellingspagina's staat een advertentie voor een boek of ander product bij bol. Dat is een gewone link: we laden niets van bol op onze pagina's en zetten er geen cookies voor. Klik je erop, dan ga je naar bol.com; bol ziet dan dat je via Cabaretiers.com komt, en koop je iets, dan krijgen wij een kleine vergoeding. Wat bol op zijn eigen site doet, staat in de privacyverklaring van bol. Heb je op <em>Akkoord</em> geklikt, dan tellen we met Google Analytics ook hoe vaak er op zo'n kaartje wordt geklikt.</p>
         <p>Google bewaart de gegevens maximaal 14 maanden. Google kan gegevens verwerken in de Verenigde Staten, onder het EU-VS-gegevensprivacykader.</p>
         <p><button type="button" class="knop-secundair" data-cookies-wijzig hidden>Cookiekeuze wijzigen</button></p>
         <h2 id="opslag">Wat er in je browser blijft staan</h2>
@@ -3581,6 +3588,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <p>Mail je ons, dan gebruiken we je adres alleen om je te antwoorden.</p>
         <h2 id="rechten">Vragen</h2>
         <p>Vragen over privacy, of wil je weten welke gegevens we van je hebben? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>. Ben je het niet eens met hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>
+        ${VERWIJDEREN}
+        ${DISCLAIMER}
       </div>
     </section>`;
     return layout({ title: "Privacy en cookies", description: "Hoe Cabaretiers.com omgaat met bezoekersstatistieken, cookies en je gegevens.", path: "/privacy/", body, schema: { kruimels: [["Privacy en cookies", "/privacy/"]] } });
@@ -3609,9 +3618,11 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       <ol class="ov-kaarten">${STAPPEN.map(([k, t], i) => `<li><span class="ov-nr" aria-hidden="true">${i + 1}</span><b>${k}</b><span>${t}</span></li>`).join("")}</ol>
       <div class="ov-ticket" id="aanmelden"><div><h2>Zelf voorstellingen aanmelden</h2><p>Speel je zelf, of programmeer je een zaal of comedyclub? Mail je speellijst of de link naar je agenda naar <a href="mailto:${SITE.email}">${SITE.email}</a>, dan nemen we je voorstellingen op. Persfoto's en voorstellingsteksten zijn ook welkom.</p></div></div>
       <div class="prose"><h2 class="sub-head" id="contact">Contact</h2><p>Vragen, een fout gezien in de agenda, of een tip voor een zaal die nog ontbreekt? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>
+      ${VERWIJDEREN}
       <h2 class="sub-head" id="bronnen">Waar de gegevens vandaan komen</h2><p>Elke voorstelling linkt naar de bron: de site van het theater, de comedyclub of de artiest.</p></div>
       <details class="ov-bronnen"><summary><span>Bekijk alle ${n(bronnen.length)} zalen in ${n(perPlaats.size)} plaatsen</span></summary>
         <dl class="ov-plaatsen">${[...perPlaats].map(([p, ts]) => `<div><dt>${esc(p)}</dt>${ts.map((t) => `<dd><a href="${esc(metUtm(t.website))}" rel="noopener">${esc(t.naam)}</a></dd>`).join("")}</div>`).join("")}</dl></details>
+      <div class="prose">${DISCLAIMER}</div>
     </section>`;
     return layout({ title: "Over Cabaretiers.com", description: "Cabaretiers.com brengt alle voorstellingen van cabaretiers en comedians in Nederland en België samen op één plek, om meer mensen naar het theater te krijgen.", path: "/over/", section: "over", body, schema: { type: "AboutPage", kruimels: [["Over Cabaretiers.com", "/over/"]], over: { "@id": ORG_ID } } });
   }
