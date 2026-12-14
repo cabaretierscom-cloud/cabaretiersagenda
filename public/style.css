@@ -804,13 +804,13 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
    (verzoek van de eigenaar 13 december 2026): overdag geel met zwarte inkt, in de donkere modus paars met witte inkt. De kleuren hier staan vast, los van de rest van de pagina. */
 .home-kop { --kop-geel: var(--kop-dag); --kop-inkt: #121212; --kop-overlap: 96px; color: var(--kop-inkt); background: var(--kop-geel); position: relative; isolation: isolate; }
 /* Bolletjesraster zoals op de affiches: kleine, lichte punten die vanuit de hoek rechtsboven vervagen. */
-.home-kop::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: .42;
+.home-kop::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: .75;
   background-image: radial-gradient(var(--kop-inkt) 1.4px, transparent 1.9px); background-size: 11px 11px;
-  -webkit-mask-image: radial-gradient(circle at 100% 0, #000 0, #000 10%, rgba(0,0,0,.5) 35%, transparent 65%);
-          mask-image: radial-gradient(circle at 100% 0, #000 0, #000 10%, rgba(0,0,0,.5) 35%, transparent 65%); }
+  -webkit-mask-image: radial-gradient(circle at 100% 0, #000 0, rgba(0,0,0,.45) 12%, rgba(0,0,0,.12) 22%, transparent 30%);
+          mask-image: radial-gradient(circle at 100% 0, #000 0, rgba(0,0,0,.45) 12%, rgba(0,0,0,.12) 22%, transparent 30%); }
 .home-kop > * { position: relative; z-index: 1; }
 @media (max-width: 600px) {
-  .home-kop::before { -webkit-mask-image: radial-gradient(circle at 100% 0, #000 0, rgba(0,0,0,.5) 30%, transparent 60%); mask-image: radial-gradient(circle at 100% 0, #000 0, rgba(0,0,0,.5) 30%, transparent 60%); }
+  .home-kop::before { -webkit-mask-image: radial-gradient(circle at 100% 0, #000 0, rgba(0,0,0,.45) 10%, rgba(0,0,0,.12) 19%, transparent 26%); mask-image: radial-gradient(circle at 100% 0, #000 0, rgba(0,0,0,.45) 10%, rgba(0,0,0,.12) 19%, transparent 26%); }
 }
 .home-kop > .wall .strip-wrap { background: linear-gradient(to bottom, transparent var(--kop-overlap), var(--paper) 0); }
 .home-kop > .wall { padding-top: 20px; }
@@ -858,7 +858,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 :root { --kop-dag: var(--riso-yellow); --kop-nacht: var(--riso-purple); }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .home-kop { --kop-geel: var(--kop-nacht); --kop-inkt: #fff; --kop-veldrand: #fff; --kop-knop: #fff; --kop-knoptekst: #121212; }
-  :root:not([data-theme="light"]) .home-kop::before { opacity: .3; }
+  :root:not([data-theme="light"]) .home-kop::before { opacity: .6; }
   /* Donker: zoekveld en tegels donker met witte rand, zoals elders in de donkere modus. */
   :root:not([data-theme="light"]) .home-kop .home-zoek input { background: var(--paper); color: var(--ink); }
   :root:not([data-theme="light"]) .home-kop .home-zoek button { background: var(--paper); color: var(--ink); }
@@ -870,7 +870,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   :root:not([data-theme="light"]) .home-kop .home-snel.month-nav a:focus-visible { outline-color: #fff; }
 }
 :root[data-theme="dark"] .home-kop { --kop-geel: var(--kop-nacht); --kop-inkt: #fff; --kop-veldrand: #fff; --kop-knop: #fff; --kop-knoptekst: #121212; }
-:root[data-theme="dark"] .home-kop::before { opacity: .3; }
+:root[data-theme="dark"] .home-kop::before { opacity: .6; }
 :root[data-theme="dark"] .home-kop .home-zoek input { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .home-kop .home-zoek button { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .home-kop .home-zoek .vg { color: var(--ink); }
