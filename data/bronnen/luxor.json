@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-13",
+  "opgehaald": "2026-12-14",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -836,7 +836,7 @@
       "genre": "komedie",
       "datum": "2027-01-21",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/the-sunshine-boys-56703/"
     },
@@ -1252,7 +1252,7 @@
       "genre": "cabaret",
       "datum": "2026-12-15",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://luxortheater.nl/agenda/plien-bianca-57558/"
     },
@@ -1675,19 +1675,6 @@
     {
       "theater": "nieuwe-luxor",
       "artiesten": [
-        "Jochem Myjer"
-      ],
-      "titel": "Net alsof",
-      "genre": "cabaret",
-      "datum": "2026-12-13",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/jochem-myjer-57969/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
         "‘Afrika is geen land’"
       ],
       "titel": "Familie Editie: Kameroen met Ntjam Rosie",
@@ -1703,7 +1690,7 @@
       "artiesten": [
         "De Proefkeuken Theatershow (8+)"
       ],
-      "titel": "En de WC van de tijd",
+      "titel": "En de WC van tijd",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-20",
       "tijd": "19:00",
@@ -1716,7 +1703,7 @@
       "artiesten": [
         "De Proefkeuken Theatershow (8+)"
       ],
-      "titel": "En de WC van de tijd",
+      "titel": "En de WC van tijd",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-21",
       "tijd": "19:00",
@@ -1729,7 +1716,7 @@
       "artiesten": [
         "De Proefkeuken Theatershow (8+)"
       ],
-      "titel": "En de WC van de tijd",
+      "titel": "En de WC van tijd",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-22",
       "tijd": "19:00",
@@ -1850,7 +1837,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-18",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
     },
@@ -1863,7 +1850,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-19",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
     },

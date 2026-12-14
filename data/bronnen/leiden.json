@@ -1,7 +1,7 @@
 {
   "bron": "leiden",
   "naam": "Leidse Schouwburg en Stadsgehoorzaal",
-  "opgehaald": "2026-12-13",
+  "opgehaald": "2026-12-14",
   "theaters": [
     {
       "id": "leidse-schouwburg",
@@ -781,7 +781,7 @@
       "genre": "cabaret",
       "datum": "2027-04-01",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": "reprise",
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/merijn-scholten-lemming-reprise/"
     },
@@ -862,19 +862,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/martijn-koning-overprikkeld/"
-    },
-    {
-      "theater": "leidse-schouwburg",
-      "artiesten": [
-        "Sjaak Bral"
-      ],
-      "titel": "Vaarwel 2026",
-      "genre": "cabaret",
-      "datum": "2026-12-13",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/sjaak-bral-vaarwel-2026/"
     },
     {
       "theater": "leidse-schouwburg",
@@ -1093,7 +1080,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2026-12-20",
       "tijd": "16:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/toonkunstorkest-leiden-opera-rebels-collective-i-s-m-opera2day-en-studio-youkali-en-de-leidse-koorschool-hans-grietje-op-de-vlucht/"
     },

@@ -1,7 +1,7 @@
 {
   "bron": "despil",
   "naam": "CC De Spil",
-  "opgehaald": "2026-12-13",
+  "opgehaald": "2026-12-14",
   "theaters": [
     {
       "id": "de-spil",
@@ -291,35 +291,9 @@
       "genre": "stand-up",
       "datum": "2027-06-03",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.despil.be/agenda/babel-y3vn"
-    },
-    {
-      "theater": "de-spil",
-      "artiesten": [
-        "Moortelvet (Première) - in 't Roeselaars"
-      ],
-      "titel": "Dagmar Verfaillie",
-      "genre": "stand-up",
-      "datum": "2027-06-04",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": "première",
-      "bron": "https://www.despil.be/agenda/moortelvet-premiere-in-t-roeselaars-c2hp"
-    },
-    {
-      "theater": "de-spil",
-      "artiesten": [
-        "Moortelvet (Première) - in 't Roeselaars"
-      ],
-      "titel": "Dagmar Verfaillie",
-      "genre": "stand-up",
-      "datum": "2027-06-05",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": "première",
-      "bron": "https://www.despil.be/agenda/moortelvet-premiere-in-t-roeselaars-c2hp"
     }
   ],
   "recensies": {}

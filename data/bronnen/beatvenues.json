@@ -1,7 +1,7 @@
 {
   "bron": "beatvenues",
   "naam": "Stadsschouwburg Antwerpen en Capitole Gent",
-  "opgehaald": "2026-12-13",
+  "opgehaald": "2026-12-14",
   "theaters": [
     {
       "id": "stadsschouwburg-antwerpen",
@@ -21,6 +21,19 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "stadsschouwburg-antwerpen",
+      "artiesten": [
+        "Foil Arms and Hog"
+      ],
+      "titel": "Smithereens",
+      "genre": "stand-up",
+      "datum": "2027-09-11",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/foil-arms-and-hog-90d8b5e7"
+    },
     {
       "theater": "stadsschouwburg-antwerpen",
       "artiesten": [],

@@ -1,7 +1,7 @@
 {
   "bron": "zaantheater",
   "naam": "Zaantheater",
-  "opgehaald": "2026-12-13",
+  "opgehaald": "2026-12-14",
   "theaters": [
     {
       "id": "zaantheater",
@@ -40,26 +40,13 @@
     {
       "theater": "zaantheater",
       "artiesten": [
-        "Andries Tunru"
-      ],
-      "titel": "Ravot",
-      "genre": "cabaret",
-      "datum": "2027-06-17",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://zaantheater.nl/nl/theater/agenda/seizoen-2026-2027/andries-tunru/"
-    },
-    {
-      "theater": "zaantheater",
-      "artiesten": [
         "Ayoub Kharkhach"
       ],
       "titel": "En verbied de vogels om te fluiten",
       "genre": "cabaret",
       "datum": "2026-12-19",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://zaantheater.nl/nl/theater/agenda/seizoen-2026-2027/ayoub-kharkhach/"
     },
@@ -1023,18 +1010,6 @@
     }
   ],
   "recensies": {
-    "https://zaantheater.nl/nl/theater/agenda/seizoen-2026-2027/andries-tunru/": [
-      {
-        "medium": "I Love Theater",
-        "sterren": 4,
-        "citaat": "Scherp, intelligent en bijzonder grappig… Hier staat een cabaretier die volledig vertrouwt op zijn vakmanschap."
-      },
-      {
-        "medium": "Het Parool",
-        "sterren": null,
-        "citaat": "Rasimprovisator Tunru schakelt snel, is zeer ad rem"
-      }
-    ],
     "https://zaantheater.nl/nl/theater/agenda/seizoen-2026-2027/luuk-weggemans/": [
       {
         "medium": "Theaterkrant",

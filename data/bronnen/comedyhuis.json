@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-12-13",
+  "opgehaald": "2026-12-14",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -13,45 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Kartoffel",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": null
-      },
-      "artiesten": [],
-      "titel": "International Comedy Showcase",
-      "genre": "stand-up",
-      "datum": "2026-12-13",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/international-comedy-showcase-13-december-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Comedyhuis pakt uit — middagshow",
-      "genre": "stand-up",
-      "datum": "2026-12-13",
-      "tijd": "15:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/comedyhuis-pakt-uit-middagshow-13-december-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "NL Talentenpoule",
-      "genre": "stand-up",
-      "datum": "2026-12-13",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/nl-talentenpoule-13-december-2026/"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -293,6 +254,47 @@
       "status": "gepland",
       "soort": "try-out",
       "bron": "https://comedyhuis.nl/shows/kwart-finale-tryout-22-december/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [
+        "Wilko Terwijn"
+      ],
+      "titel": "Oudejaars 2026",
+      "genre": "oudejaarsconference",
+      "datum": "2026-12-22",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/wilko-terwijn-oudejaars-2026/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Glühwein & Comedy",
+      "genre": "stand-up",
+      "datum": "2026-12-23",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/gluhwein-comedy-23-december-2026/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Kargadoor",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.kargadoor.nl"
+      },
+      "artiesten": [],
+      "titel": "Comedy Talent Award – try-out kwartfinalisten",
+      "genre": "stand-up",
+      "datum": "2026-12-23",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://comedyhuis.nl/shows/kwart-finale-tryout-23-december/"
     }
   ],
   "recensies": {}

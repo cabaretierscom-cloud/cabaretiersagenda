@@ -1,7 +1,7 @@
 {
   "bron": "vlaardingen",
   "naam": "Stadsgehoorzaal Vlaardingen",
-  "opgehaald": "2026-12-13",
+  "opgehaald": "2026-12-14",
   "theaters": [
     {
       "id": "stadsgehoorzaal-vlaardingen",
@@ -55,16 +55,15 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
-        "Anouscha Fajdiga",
-        "Fiep Mulderije"
+        "Janice Blok"
       ],
-      "titel": "Duoprogramma Podium Putman",
-      "genre": "kleinkunst",
-      "datum": "2027-06-06",
-      "tijd": "15:00",
+      "titel": "Had je kenne weten",
+      "genre": "cabaret",
+      "datum": "2027-06-03",
+      "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/duoprogramma-podium-putman-6-6-27"
+      "bron": "https://stadsgehoorzaal.nl/programma/janice-blok"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -78,45 +77,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/de-broers-van-arkel"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Wonderland Collectief en Makiko Ito"
-      ],
-      "titel": "Umi (0+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-23",
-      "tijd": "10:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/umi"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Wonderland Collectief en Makiko Ito"
-      ],
-      "titel": "Umi (0+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-23",
-      "tijd": "11:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/umi"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Janice Blok"
-      ],
-      "titel": "Had je kenne weten",
-      "genre": "cabaret",
-      "datum": "2027-06-03",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/janice-blok"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -147,6 +107,32 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
+        "Wonderland Collectief en Makiko Ito"
+      ],
+      "titel": "Umi (0+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-23",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/umi"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Wonderland Collectief en Makiko Ito"
+      ],
+      "titel": "Umi (0+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-23",
+      "tijd": "11:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/umi"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
         "Theater Stof"
       ],
       "titel": "Het Kleurenmonster (3+)",
@@ -173,19 +159,6 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
-        "Krulmuziek"
-      ],
-      "titel": "Babykerstconcert (0+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "10:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/babykerstconcert"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
         "Ricky Koole"
       ],
       "titel": "Rare leeftijd",
@@ -201,6 +174,19 @@
       "artiesten": [
         "Krulmuziek"
       ],
+      "titel": "Babykerstconcert (0+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-19",
+      "tijd": "10:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/babykerstconcert"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Krulmuziek"
+      ],
       "titel": "Peuter- en kleuterkerstconcert (2+)",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-19",
@@ -208,32 +194,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/peuter-en-kleuterkerstconcert"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Ernst, Bobbie & de rest (3+)"
-      ],
-      "titel": "Hebben geen idee",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-06-13",
-      "tijd": "14:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/ernst-bobbie-de-rest"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Ernst, Bobbie & de rest (3+)"
-      ],
-      "titel": "Hebben geen idee",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-06-13",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/ernst-bobbie-de-rest"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -303,6 +263,45 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
+        "Berit Companjen"
+      ],
+      "titel": "Zei ik dat hardop?",
+      "genre": "cabaret",
+      "datum": "2027-05-08",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/berit-companjen"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Ernst, Bobbie & de rest (3+)"
+      ],
+      "titel": "Hebben geen idee",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-06-13",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/ernst-bobbie-de-rest"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Ernst, Bobbie & de rest (3+)"
+      ],
+      "titel": "Hebben geen idee",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-06-13",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/ernst-bobbie-de-rest"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
         "Maya Show (1+)"
       ],
       "titel": "Samen picknicken",
@@ -325,19 +324,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/maya-show"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Berit Companjen"
-      ],
-      "titel": "Zei ik dat hardop?",
-      "genre": "cabaret",
-      "datum": "2027-05-08",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/berit-companjen"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -472,15 +458,16 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
-        "Remko Vrijdag"
+        "Anouscha Fajdiga",
+        "Fiep Mulderije"
       ],
-      "titel": "Marko Maandag",
-      "genre": "cabaret",
-      "datum": "2027-02-06",
-      "tijd": "20:15",
+      "titel": "Duoprogramma Podium Putman",
+      "genre": "kleinkunst",
+      "datum": "2027-06-06",
+      "tijd": "15:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/remko-vrijdag"
+      "bron": "https://stadsgehoorzaal.nl/programma/duoprogramma-podium-putman-6-6-27"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -494,6 +481,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/wina-ricardo"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Remko Vrijdag"
+      ],
+      "titel": "Marko Maandag",
+      "genre": "cabaret",
+      "datum": "2027-02-06",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/remko-vrijdag"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",

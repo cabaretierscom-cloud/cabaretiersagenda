@@ -2208,6 +2208,13 @@
     "theater": "amai-comedy-club-gent"
   },
   {
+    "id": "comedy-talent-award-try-out-kwartfinalisten-de-kargadoor-utrecht",
+    "titel": "Comedy Talent Award – try-out kwartfinalisten",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "de-kargadoor-utrecht"
+  },
+  {
     "id": "comedy-talent-award-voorronde-7-comedyhuis-utrecht",
     "titel": "Comedy Talent Award - Voorronde 7",
     "artiesten": [],
@@ -4275,6 +4282,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "franciscus-de-familiemusical-koemi",
+    "titel": "Koemi",
+    "artiesten": [
+      "franciscus-de-familiemusical"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "frans-miggelbrink-hulde",
     "titel": "Hulde",
     "artiesten": [
@@ -4386,6 +4401,14 @@
     "ookGenres": [
       "muzikaal"
     ]
+  },
+  {
+    "id": "geannuleerd-looprat",
+    "titel": "Looprat",
+    "artiesten": [
+      "geannuleerd"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "geheimen-van-parkstad-theater-heerlen",
@@ -6622,6 +6645,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "klein-amsterdam-producties-gonnie-en-gijsje-samen-op-stap",
+    "titel": "Gonnie en Gijsje samen op stap",
+    "artiesten": [
+      "klein-amsterdam-producties"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "klein-amsterdam-producties-nijntje-op-de-fiets",
     "titel": "nijntje op de fiets",
     "artiesten": [
@@ -7391,14 +7422,6 @@
     ]
   },
   {
-    "id": "maas-theater-en-dans-grote-mensen-skeletje",
-    "titel": "Skeletje",
-    "artiesten": [
-      "maas-theater-en-dans-grote-mensen"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "maas-theater-en-dans-i-s-m-wunderbaum-en-nou-gaan-we-even-helemaal-uit-onze-plaa",
     "titel": "EN NOU GAAN WE EVEN HELEMAAL UIT ONZE PLAAT (een topshow)",
     "artiesten": [
@@ -8136,14 +8159,6 @@
       "mohsin-abbas"
     ],
     "genre": "cabaret"
-  },
-  {
-    "id": "moortelvet-premiere-dagmar-verfaillie",
-    "titel": "Dagmar Verfaillie",
-    "artiesten": [
-      "moortelvet-premiere"
-    ],
-    "genre": "stand-up"
   },
   {
     "id": "morgan-jay-stadsschouwburg-antwerpen",
@@ -9579,6 +9594,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "preuteleute-v-laatste-tickets",
+    "titel": "V - laatste tickets!",
+    "artiesten": [
+      "preuteleute"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "propop-de-taartendief",
     "titel": "De Taartendief",
     "artiesten": [
@@ -9768,6 +9791,14 @@
       "remy-evers"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "rendier-raak-mij-alba-theaterhuis",
+    "titel": "Alba theaterhuis",
+    "artiesten": [
+      "rendier-raak-mij"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "rene-van-meurs-noodzakelijk-kwaad",
@@ -12723,6 +12754,17 @@
       "jorgen-raymann"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "wilko-terwijn-oudejaars-2026",
+    "titel": "Oudejaars 2026",
+    "artiesten": [
+      "wilko-terwijn"
+    ],
+    "genre": "oudejaarsconference",
+    "ookGenres": [
+      "actueel"
+    ]
   },
   {
     "id": "william-boeva-drift",
