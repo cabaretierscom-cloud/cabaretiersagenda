@@ -948,6 +948,16 @@ ${tabBalk(path, section)}${noindex ? "" : `
     ? `<span class="pod-vlak pod-hoes${klein ? " klein" : ""}"><img src="/fotos/podcasts/${esc(p.hoes.bestand)}" alt="Hoes van de podcast ${esc(p.naam)}" width="${p.hoes.breedte}" height="${p.hoes.hoogte}" loading="lazy" decoding="async"></span>`
     : `<span class="pod-vlak${klein ? " klein" : ""}" style="${ink(kleur || A.get(p.artiesten[0]).kleur)}" aria-hidden="true">${ICON_MIC}<span class="pod-vlak-naam">${esc(p.naam)}</span></span>`;
   // Op de artiestpagina: per podcast een kaart onder de speellijst.
+  // In de kop van de artiestpagina, onder de voorstellingen en "Samen met …": een kaartje dat naar #podcast scrolt
+  // (optie C, verzoek van de eigenaar 15 december 2026).
+  function podcastKnop(a) {
+    const lijst = PODCASTS.filter((p) => p.artiesten.includes(a.id));
+    if (!lijst.length) return "";
+    const nieuwste = lijst.map((p) => p.laatste?.datum).filter(Boolean).sort().pop();
+    const label = (lijst.length > 1 ? "Podcasts" : "Podcast") + (nieuwste ? ` · nieuw ${esc(fmt.dayMonth(nieuwste))}` : "");
+    const naam = lijst.length > 1 ? opsomming(lijst.map((p) => esc(p.naam))) : esc(lijst[0].naam);
+    return `<a class="pod-knop" href="#podcast"><span class="pod-knop-rond">${ICON_MIC}</span><span class="pod-knop-t"><small>${label}</small><b>${naam}</b></span><svg class="pod-knop-pijl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>`;
+  }
   function podcastBlok(a) {
     const lijst = PODCASTS.filter((p) => p.artiesten.includes(a.id));
     if (!lijst.length) return "";
@@ -2643,6 +2653,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           <p class="zaal-aantal">${aantal}</p>
           ${showIds.length ? `<ul class="zaal-feiten">${showIds.map((vid) => `<li>${voorstellingPad.has(vid) ? `<a href="${voorstellingPad.get(vid)}">“${esc(V.get(vid).titel)}”</a>` : `<span>“${esc(V.get(vid).titel)}”</span>`}</li>`).join("")}</ul>` : ""}
           ${extra ? `<p class="kop-extra">${extra}</p>` : ""}
+          ${podcastKnop(a)}
         </div>
         ${a.foto ? kopFoto(a) : ""}
       </div></div>

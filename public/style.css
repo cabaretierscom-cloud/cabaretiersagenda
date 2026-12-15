@@ -2355,3 +2355,18 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .pod-vlak.pod-hoes::before { content: none; }
 .pod-vlak.pod-hoes img { display: block; width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 760px) { .pod-kaart .pod-vlak.pod-hoes { padding: 0; } }
+
+/* Podcastkaartje in de kop van de artiestpagina, onder de voorstellingen en "Samen met …"; scrolt naar #podcast
+   (optie C, verzoek van de eigenaar 15 december 2026). Altijd wit met zwarte tekst, ook in donker. */
+@media (prefers-reduced-motion: no-preference) { html:has(.pod-knop) { scroll-behavior: smooth; } }
+#podcast { scroll-margin-top: 90px; }
+.pod-knop { display: flex; align-items: center; gap: 12px; width: fit-content; max-width: min(420px, 100%); margin: 14px 0 0; padding: 8px 14px 8px 8px; border: 2px solid #121212; border-radius: 14px; background: #fff; color: #121212; text-decoration: none; box-shadow: 4px 4px 0 #121212; transition: transform .12s, box-shadow .12s; }
+.pod-knop:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 #121212; }
+.pod-knop:focus-visible { outline: 3px solid #121212; outline-offset: 3px; }
+.pod-knop-rond { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; background: #121212; color: #fff; }
+.pod-knop-rond svg { width: 20px; height: 20px; }
+.pod-knop-t { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+.pod-knop-t small { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.pod-knop-t b { font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pod-knop-pijl { flex: none; width: 18px; height: 18px; margin-left: auto; }
+@media (max-width: 760px) { .pod-knop { width: auto; max-width: none; } }
