@@ -2354,7 +2354,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .wrap.wall-head + .strip-wrap .strip:has(.pod-tegel) { margin-top: 0; }
 @media (max-width: 359px) { .pod-kaart { grid-template-columns: 64px minmax(0, 1fr); } .pod-kaart .pod-vlak .ic-mic { width: 26px; height: 26px; padding: 5px; } .pod-kaart .pod-titel { font-size: 1.45rem; } .pod-kaart .pod-wie { font-size: .95rem; } }
 
-/* Podcast met eigen hoes (voorstel december 2026): de hoes vult het vlak, zonder raster, naam of microfoon. */
+/* Podcast met eigen hoes (december 2026): de hoes vult het vlak, zonder raster, naam of microfoon. */
 .pod-vlak.pod-hoes { padding: 0; background: var(--ink); }
 .pod-vlak.pod-hoes::before { content: none; }
 .pod-vlak.pod-hoes img { display: block; width: 100%; height: 100%; object-fit: cover; }
