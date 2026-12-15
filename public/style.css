@@ -2379,3 +2379,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .zaal-kop:not(.festival-pagina-kop) .zaal-socials a, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten li > * { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
 .zaal-kop:not(.festival-pagina-kop) .zaal-socials a:hover, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
 .zaal-kop:not(.festival-pagina-kop) .zaal-socials a:focus-visible, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten a:focus-visible { outline-color: #121212; }
+
+/* VOORSTEL (tak voorstel-tabbalk-zonder-schaduw, 15 december 2026): het menu onderin zonder harde schaduw (optie A).
+   Optie B, een zachte schaduw: box-shadow: 0 6px 20px rgba(0,0,0,.18), 0 1px 3px rgba(0,0,0,.12). */
+@media (max-width: 760px) { .tabbalk { box-shadow: none; } }
