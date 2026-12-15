@@ -2259,7 +2259,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
    kleur van de kop (geel, oranje, limoen of roze) in plaats van zwart. */
 .tabbalk { display: none; }
 @media (max-width: 760px) {
-  .tabbalk { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; z-index: 90; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); background: var(--paper); color: var(--ink); border: 3px solid var(--ink); border-radius: 16px; box-shadow: 0 6px 20px rgba(0,0,0,.18), 0 1px 3px rgba(0,0,0,.12); overflow: hidden; } /* zachte schaduw sinds 15 december 2026 (optie B, verzoek van de eigenaar, tak voorstel-tabbalk-zonder-schaduw); tot dan een harde schaduw */
+  .tabbalk { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; z-index: 90; left: 12px; right: 12px; bottom: max(4px, env(safe-area-inset-bottom)); background: var(--paper); color: var(--ink); border: 3px solid var(--ink); border-radius: 16px; box-shadow: 0 6px 20px rgba(0,0,0,.18), 0 1px 3px rgba(0,0,0,.12); overflow: hidden; } /* zachte schaduw sinds 15 december 2026 (optie B, verzoek van de eigenaar, tak voorstel-tabbalk-zonder-schaduw); tot dan een harde schaduw; 4 px boven de rand sinds 15 december 2026, verzoek van de eigenaar, tot dan 12 px */
   /* Het datumvak schuift van onderen in: dan het menu onderin weg, anders ligt het over de knoppen (13 december 2026). */
   html:has(.keuze-datum[open]) .tabbalk { display: none; }
   /* Zoeken zit al in het menu onderin en op de pagina's zelf: geen vergrootglas in de kop (13 december 2026). */
@@ -2271,10 +2271,10 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .tab-ic { display: grid; place-items: center; width: 40px; height: 26px; border-radius: 999px; border: 2px solid transparent; }
   .tab-ic svg { width: 19px; height: 19px; }
   .tabbalk a[aria-current] .tab-ic { background: var(--kop-dag, var(--riso-yellow)); color: #121212; border-color: var(--ink); }
-  body { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+  body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   /* Het menupaneel loopt achter de tabbalk door: houd "Over Cabaretiers.com" erboven. */
-  .js .nav { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
-  .cookies { bottom: calc(84px + env(safe-area-inset-bottom)); }
+  .js .nav { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+  .cookies { bottom: calc(76px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 359px) {
   .tabbalk { left: 8px; right: 8px; }
