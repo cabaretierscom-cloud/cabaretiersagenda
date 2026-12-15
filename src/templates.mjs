@@ -976,7 +976,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ${lijst.map(kaart).join("")}
     </section>`;
   }
-  // Op de homepage: de rij "Luisteren", Nederlandstalige podcasts met de nieuwste aflevering eerst; elke tegel gaat
+  // Op de homepage: de rij "Podcasts" (tot 15 december 2026 "Luisteren"), Nederlandstalige podcasts met de nieuwste aflevering eerst; elke tegel gaat
   // naar de podcast op de artiestpagina.
   function podcastRij() {
     const lijst = PODCASTS.filter((p) => p.taal !== "en" && p.laatste).sort((x, y) => y.laatste.datum.localeCompare(x.laatste.datum));
@@ -988,7 +988,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <span class="pod-tegel-afl">${esc(p.laatste.titel)}</span>
     </a>`;
     return `<section class="wall pod-rij kleine-kop" aria-labelledby="pod-rij-titel">
-  <div class="wrap wall-head"><h2 id="pod-rij-titel">Luisteren</h2><p>Podcasts van cabaretiers</p></div>
+  <div class="wrap wall-head"><h2 id="pod-rij-titel">Podcasts</h2></div>
   ${strip("strip-podcasts", "Podcasts van cabaretiers", afwisselend(lijst, (p) => A.get(p.artiesten[0]).kleur, { schuiven: false }).map(tegel).join(""))}
 </section>`;
   }
