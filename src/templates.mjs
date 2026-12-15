@@ -1311,6 +1311,7 @@ ${buurtTekst.html}`;
     const filters = [["", "Alles"], ["nieuws", "Nieuws"], ["premiere", "Premières"], ["nieuw", "Nieuw in de agenda"]].filter(([k]) => !k || rijen.some((r) => r.soort === k));
     const body = `<section class="block wrap nieuws-kop" aria-labelledby="t"><div class="block-head"><h1 id="t">Nieuws</h1><p>Nieuws vanuit de theaters of van de artiesten zelf. Premières, eerste try-outs en nieuwe voorstellingen.</p></div></section>
 ${netBinnenBlok({ link: false, klein: true })}
+${podcastRij()}
 <section class="block wrap tijdlijn kleine-kop" aria-labelledby="tijdlijn-titel" data-tijdlijn>
   <div class="wall-head"><h2 id="tijdlijn-titel">Tijdlijn</h2></div>
   <div class="tijdlijn-filters" role="group" aria-label="Filter de tijdlijn" hidden>${filters.map(([k, n], i) => `<button type="button" data-soort="${k}" aria-pressed="${i === 0}">${n}</button>`).join("")}</div>
