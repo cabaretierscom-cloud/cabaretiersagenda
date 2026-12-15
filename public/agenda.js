@@ -1240,3 +1240,23 @@
   // Geen slepen van plaatjes en links naar een ander venster tijdens het opzij schuiven.
   addEventListener("dragstart", (e) => { if (e.target instanceof Element && scroller(e.target) && matchMedia("(pointer: fine)").matches) e.preventDefault(); });
 })();
+
+// Podcasts (voorstel december 2026): de knop Luister verschijnt alleen met JavaScript. Pas bij een klik laadt de
+// browser de aflevering, rechtstreeks van de podcast zelf; daarvoor gaat er niets naar de podcast. Na de klik staat er
+// een gewone speler met pauze en spoelen.
+(() => {
+  for (const knop of document.querySelectorAll(".pod-speel")) {
+    knop.hidden = false;
+    knop.addEventListener("click", () => {
+      const speler = document.createElement("audio");
+      speler.className = "pod-speler";
+      speler.controls = true;
+      speler.preload = "none";
+      speler.src = knop.dataset.audio;
+      knop.replaceWith(speler);
+      speler.play().catch(() => {});
+      // Eén aflevering tegelijk.
+      speler.addEventListener("play", () => { for (const a of document.querySelectorAll("audio.pod-speler")) if (a !== speler) a.pause(); });
+    });
+  }
+})();

@@ -926,6 +926,68 @@ ${tabBalk(path, section)}${noindex ? "" : `
 </section>`;
     return plek === "wand" ? `<li class="az-plank-li">${blok}</li>` : blok;
   }
+  // Podcasts van artiesten (voorstel december 2026, verzoek van de eigenaar, tak voorstel-podcasts): data/podcasts.json
+  // (met de hand nagelopen: alleen podcasts die de artiest zelf maakt of vast presenteert) en de nieuwste aflevering
+  // uit de RSS-feed in data/podcast-afleveringen.json (scripts/podcasts.mjs). Geen hoezen (auteursrecht): een vlak in de
+  // kleur van de (eerste) artiest met een microfoon. Afspelen pas na een klik (agenda.js), rechtstreeks van de podcast.
+  const PODCASTS = (() => {
+    try {
+      const lijst = JSON.parse(readFileSync(new globalThis.URL("../data/podcasts.json", import.meta.url), "utf8"));
+      let afl = {};
+      try { afl = JSON.parse(readFileSync(new globalThis.URL("../data/podcast-afleveringen.json", import.meta.url), "utf8")); } catch {}
+      return lijst.filter((p) => !p.fout && p.artiesten.some((x) => A.has(x))).map((p) => ({ ...p, artiesten: p.artiesten.filter((x) => A.has(x)), laatste: afl[p.id] }));
+    } catch { return []; }
+  })();
+  const ICON_MIC = '<svg class="ic-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5M8.5 21.5h7"/></svg>';
+  const ICON_SPEEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>';
+  const podMinuten = (s) => (s >= 60 ? `${Math.round(s / 60)} min` : "");
+  const podVlak = (p, klein, kleur) => `<span class="pod-vlak${klein ? " klein" : ""}" style="${ink(kleur || A.get(p.artiesten[0]).kleur)}" aria-hidden="true">${ICON_MIC}<span class="pod-vlak-naam">${esc(p.naam)}</span></span>`;
+  // Op de artiestpagina: per podcast een kaart onder de speellijst.
+  function podcastBlok(a) {
+    const lijst = PODCASTS.filter((p) => p.artiesten.includes(a.id));
+    if (!lijst.length) return "";
+    const kaart = (p) => {
+      const anderen = p.artiesten.filter((x) => x !== a.id);
+      const l = p.laatste;
+      const knoppen = [
+        p.apple ? `<a class="pod-link" href="${esc(p.apple)}" rel="noopener" target="_blank">Apple Podcasts</a>` : "",
+        p.spotify ? `<a class="pod-link" href="${esc(p.spotify)}" rel="noopener" target="_blank">Spotify</a>` : "",
+        p.website ? `<a class="pod-link" href="${esc(metUtm(p.website))}" rel="noopener" target="_blank">Website</a>` : "",
+      ].join("");
+      return `<article class="pod-kaart">
+        ${podVlak(p)}
+        <div class="pod-tekst">
+          <h3 class="pod-titel">${esc(p.naam)}</h3>
+          <p class="pod-wie">Podcast van ${esc(a.naam)}${anderen.length ? ` met ${opsomming(anderen.map((x) => `<a href="${artiestPad(x)}">${esc(A.get(x).naam)}</a>`))}` : ""}${p.taal === "en" ? " (Engelstalig)" : ""}</p>
+          <p class="pod-zin">${esc(p.omschrijving)}</p>
+          ${l ? `<div class="pod-nieuw"><p class="pod-label">Nieuwste aflevering · <time datetime="${l.datum}">${esc(fmt.full(l.datum))}</time></p>
+          <p class="pod-afl">${esc(l.titel)}</p>
+          ${l.audio ? `<button type="button" class="pod-speel" data-audio="${esc(l.audio)}" data-podcast="${esc(p.id)}" hidden>${ICON_SPEEL}<span>Luister</span>${l.duur ? `<span class="pod-duur">${podMinuten(l.duur)}</span>` : ""}</button>` : ""}</div>` : ""}
+          <div class="pod-links">${knoppen}</div>
+        </div>
+      </article>`;
+    };
+    return `<section class="pod-blok" id="podcast" aria-labelledby="podcast-titel">
+      <h2 class="sub-head" id="podcast-titel">${lijst.length > 1 ? "Podcasts" : "Podcast"}</h2>
+      ${lijst.map(kaart).join("")}
+    </section>`;
+  }
+  // Op de homepage: de rij "Luisteren", Nederlandstalige podcasts met de nieuwste aflevering eerst; elke tegel gaat
+  // naar de podcast op de artiestpagina.
+  function podcastRij() {
+    const lijst = PODCASTS.filter((p) => p.taal !== "en" && p.laatste).sort((x, y) => y.laatste.datum.localeCompare(x.laatste.datum));
+    if (lijst.length < 3) return "";
+    const tegel = ({ x: p, kleur }) => `<a class="pod-tegel" href="${artiestPad(p.artiesten[0])}#podcast">
+      ${podVlak(p, true, kleur)}
+      <span class="pod-tegel-wie">${esc(opsomming(p.artiesten.map((x) => A.get(x).naam)))}</span>
+      <span class="pod-tegel-nieuw">Nieuw · ${esc(fmt.dayMonth(p.laatste.datum))}</span>
+      <span class="pod-tegel-afl">${esc(p.laatste.titel)}</span>
+    </a>`;
+    return `<section class="wall pod-rij kleine-kop" aria-labelledby="pod-rij-titel">
+  <div class="wrap wall-head"><h2 id="pod-rij-titel">Luisteren</h2><p>Podcasts van cabaretiers</p></div>
+  ${strip("strip-podcasts", "Podcasts van cabaretiers", afwisselend(lijst, (p) => A.get(p.artiesten[0]).kleur, { schuiven: false }).map(tegel).join(""))}
+</section>`;
+  }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
   // december 2026), boven de lijst.
   function bolBlok({ artiest, voorstelling, thuis, wand, genre }) {
@@ -1368,6 +1430,7 @@ ${oudejaars ? `
   ${strip("strip-oudejaars", "Oudejaarsconferences in het theater", oudejaars)}
 </section>` : ""}
 ${lachendLezen("onder")}
+${podcastRij()}
 
 ${zalen ? `
 <section class="wall wall-zalen" aria-labelledby="zalen-title">
@@ -2580,6 +2643,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${list.length > 12 ? filters(list, { maand: true, waar: true, icoon: true, voorbeeld: "Zoek op plaats of theater", afstand: new Set(list.map((g) => T.get(g.theater).plaats)).size > 1 }) : ""}
         <div id="gigs">${monthGroups(list, { showArtist: false, geenBeeld: true })}</div>
         ${list.length > 12 ? leegBlok : ""}
+        ${podcastBlok(a)}
         ${a.videos?.length ? videosHtml(a) : ""}
         ${a.nietOpTournee ? `<section class="seo-tekst prose" aria-labelledby="over-titel">
           <h2 id="over-titel">Speelt ${esc(a.naam)} nog?</h2>
