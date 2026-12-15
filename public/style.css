@@ -2379,9 +2379,9 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .zaal-kop .zaal-socials a:hover, .zaal-kop .zaal-feiten a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
 .zaal-kop .zaal-socials a:focus-visible, .zaal-kop .zaal-feiten a:focus-visible { outline-color: #121212; }
 
-/* Plaatspagina's: de zalen in de kop ook wit met zwarte rand en harde schaduw (15 december 2026, verzoek van de eigenaar). */
-.plaats-kop .plaats-knoppen a { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
-.plaats-kop .plaats-knoppen a span { background: #121212; color: #fff; }
-.plaats-kop .plaats-knoppen a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
-.plaats-kop .plaats-knoppen a:focus-visible { outline-color: #121212; }
-@media (max-width: 560px) { .plaats-kop .plaats-knoppen { padding-bottom: 6px; } }
+/* Plaatspagina's en genre per plaats: de zalen in de kop ook wit met zwarte rand en harde schaduw (15 december 2026, verzoek van de eigenaar). */
+:is(.plaats-kop, .genre-kop) .plaats-knoppen a { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
+:is(.plaats-kop, .genre-kop) .plaats-knoppen a span { background: #121212; color: #fff; }
+:is(.plaats-kop, .genre-kop) .plaats-knoppen a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
+:is(.plaats-kop, .genre-kop) .plaats-knoppen a:focus-visible { outline-color: #121212; }
+@media (max-width: 560px) { :is(.plaats-kop, .genre-kop) .plaats-knoppen { padding-bottom: 6px; } }
