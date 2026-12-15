@@ -1246,8 +1246,8 @@ ${buurtTekst.html}`;
   // Kleuren en varianten van de briefjes: nooit twee dezelfde kleuren naast elkaar.
   const POSTIT_KLEUREN = ["var(--riso-yellow)", "var(--riso-pink)", "var(--riso-lime)", "var(--riso-aqua)", "var(--riso-lilac)"];
   const POSTIT_VARIANTEN = [
-    ["pin vouw-rechtsonder", -1.6, ""], ["pin krul", 1.2, "--pinx:62%"], ["strook", 1.8, ""], ["strook vouw-linksonder", -1, ""],
-    ["pin", 1.4, "--pinx:45%"], ["strook vouw-rechtsonder", -1.8, ""], ["pin vouw-linksboven", 1.6, "--pinx:70%"], ["strook krul", -1.2, ""],
+    ["vouw-rechtsonder", -1.6, ""], ["krul", 1.2, ""], ["strook", 1.8, ""], ["strook vouw-linksonder", -1, ""],
+    ["strook", 1.4, ""], ["strook vouw-rechtsonder", -1.8, ""], ["vouw-linksboven", 1.6, ""], ["strook krul", -1.2, ""],
   ];
   function postit(x, i) {
     let [klassen, r, extra] = POSTIT_VARIANTEN[i % POSTIT_VARIANTEN.length];
@@ -1256,7 +1256,7 @@ ${buurtTekst.html}`;
       // Met een beeld (voorstelling bij het bericht) een fotobriefje, net als bij artiesten (verzoek van de eigenaar, december 2026).
       const nf = nieuwsFoto(x.n)?.foto;
       const kop = `<span class="wat">Nieuws</span><b>${esc(x.n.titel)}</b><span class="voet"><span>${esc(fmt.dayMonth(x.n.datum))}</span><span>Lees meer →</span></span>`;
-      if (nf && !nf.heel) return `<li><a class="pi bericht pin krul met-titel foto" href="${nieuwsPad(x.n)}" style="--c:${kleur};--r:${r}deg;${extra}"><span class="vlak" aria-hidden="true"></span><img src="${esc(nf.bestand)}" alt="" loading="lazy" style="object-position:50% ${nf.hoogte > nf.breedte ? 22 : 40}%"${nf.maker ? ` title="Foto: ${esc(nf.maker)}"` : ""}><span class="tekst">${kop}</span></a></li>`;
+      if (nf && !nf.heel) return `<li><a class="pi bericht krul met-titel foto" href="${nieuwsPad(x.n)}" style="--c:${kleur};--r:${r}deg;${extra}"><span class="vlak" aria-hidden="true"></span><img src="${esc(nf.bestand)}" alt="" loading="lazy" style="object-position:50% ${nf.hoogte > nf.breedte ? 22 : 40}%"${nf.maker ? ` title="Foto: ${esc(nf.maker)}"` : ""}><span class="tekst">${kop}</span></a></li>`;
       return `<li><a class="pi bericht ${klassen}" href="${nieuwsPad(x.n)}" style="--c:${kleur};--r:${r}deg;${extra}"><span class="vlak" aria-hidden="true"></span>${kop}</a></li>`;
     }
     const g = x.g, v = V.get(g.voorstelling), t = T.get(g.theater);
@@ -1265,7 +1265,7 @@ ${buurtTekst.html}`;
     // Een promofoto (met toestemming) maakt er een fotobriefje van; de maker staat op de artiestpagina.
     // Een foto die niet bijgesneden mag worden (heel: true, zoals bij Buro Haug) niet op een briefje: dat snijdt altijd bij.
     const foto = a?.foto?.promo && !a.foto.heel && v.artiesten.length === 1 ? a.foto : null;
-    if (foto) klassen = "pin krul" + (titel ? " met-titel" : "");
+    if (foto) klassen = "krul" + (titel ? " met-titel" : "");
     const kopen = !["uitverkocht", "geannuleerd", "verplaatst"].includes(g.status);
     const voet = `<span class="voet"><span>${esc(metJaar(g.datum))}${g.tijd ? ` · ${g.tijd}` : ""}</span>${kopen ? `<span>Tickets ${ICON.extern}</span>` : `<span class="uit">${esc(STATUSSEN[g.status] || g.status)}</span>`}</span>`;
     const tekst = `${titel ? `<em>${esc(titel)}</em> in ` : "In "}${esc(t.naam)}${t.naam.includes(t.plaats) ? "" : `, ${esc(t.plaats)}`}`;

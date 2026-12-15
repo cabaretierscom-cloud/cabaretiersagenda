@@ -1306,7 +1306,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .genre-intro p { margin: 0 0 10px; }
 
 /* Net binnen: post-its op de homepage en /nieuws/ (netBinnenBlok() in src/templates.mjs). Elke variant heeft een
-   eigen hoek (vouw, krul) en bevestiging (punaise of plakstrook); --c is de kleur, --r de scheefstand. */
+   eigen hoek (vouw, krul) en eventueel een plakstrook; --c is de kleur, --r de scheefstand. */
 .memo{list-style:none;margin:0;padding:6px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 26px}
 .pi{position:relative;display:flex;flex-direction:column;gap:6px;aspect-ratio:1/1;padding:26px 18px 16px;color:#121212;text-decoration:none;
   --vouw:28px; --knip:calc(var(--vouw) * .707);
@@ -1337,9 +1337,8 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .pi.vouw-rechtsonder .voet,.pi.krul .voet{padding-right:calc(var(--vouw) - 4px)}
 .pi.vouw-linksonder .voet{padding-left:calc(var(--vouw) - 4px)}
 
-/* ---- Vastmaken: punaise of alleen de plakstrook (plakband weg, verzoek van de eigenaar 15 december 2026) ---- */
+/* ---- Vastmaken: alleen de plakstrook (plakband en punaises weg, verzoek van de eigenaar 15 december 2026) ---- */
 .pi::before{content:none;position:absolute;z-index:2}
-.pi.pin::before{content:"";top:-20px;left:var(--pinx,22px);width:46px;height:46px;background:url(/punaise.svg) center/contain no-repeat}
 /* Echte post-it: iets donkerder plakstrookje bovenaan, verder niets */
 .pi.strook>.vlak{background-image:linear-gradient(180deg, rgba(0,0,0,.06) 0 16px, transparent 16px)}
 .pi.strook.vouw-rechtsonder>.vlak{background:linear-gradient(180deg, rgba(0,0,0,.06) 0 16px, transparent 16px), linear-gradient(315deg, transparent var(--knip), var(--c) calc(var(--knip) + .5px))}
