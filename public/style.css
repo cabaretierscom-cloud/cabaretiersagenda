@@ -2370,3 +2370,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .pod-knop-t b { font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pod-knop-pijl { flex: none; width: 18px; height: 18px; margin-left: auto; }
 @media (max-width: 760px) { .pod-knop { width: auto; max-width: none; } }
+
+/* Voorstel (december 2026): in de kop van artiest- en voorstellingspagina's zijn de knopjes van website, sociale media en
+   voorstellingen wit met zwarte tekst en rand in plaats van doorzichtig, zoals het podcastkaartje. */
+.artiest-kop .zaal-socials a, .artiest-kop .zaal-feiten li > * { background: #fff; color: #121212; border: 2px solid #121212; }
+.artiest-kop .zaal-socials a:hover, .artiest-kop .zaal-feiten a:hover { box-shadow: inset 0 0 0 1px #121212; }
