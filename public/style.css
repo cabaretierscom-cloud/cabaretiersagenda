@@ -2371,9 +2371,9 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .pod-knop-pijl { flex: none; width: 18px; height: 18px; margin-left: auto; }
 @media (max-width: 760px) { .pod-knop { width: auto; max-width: none; } }
 
-/* In de kop van artiest- en voorstellingspagina's zijn de knopjes van website, sociale media en voorstellingen wit met
+/* In de kop van artiest-, voorstellings- en theaterpagina's (theaters sinds 15 december 2026, verzoek van de eigenaar) zijn de knopjes van website, sociale media en voorstellingen wit met
    zwarte tekst, rand en harde schaduw, zoals het podcastkaartje (optie B, verzoek van de eigenaar 15 december 2026,
    ontwerp op de tak voorstel-artiest-knoppen-wit). */
-.artiest-kop .zaal-socials a, .artiest-kop .zaal-feiten li > * { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
-.artiest-kop .zaal-socials a:hover, .artiest-kop .zaal-feiten a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
-.artiest-kop .zaal-socials a:focus-visible, .artiest-kop .zaal-feiten a:focus-visible { outline-color: #121212; }
+.zaal-kop:not(.festival-pagina-kop) .zaal-socials a, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten li > * { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
+.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:hover, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
+.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:focus-visible, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten a:focus-visible { outline-color: #121212; }
