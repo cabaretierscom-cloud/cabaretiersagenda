@@ -2370,7 +2370,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .pod-knop-t b { font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pod-knop-pijl { flex: none; width: 18px; height: 18px; margin-left: auto; }
 /* Op de telefoon zo breed als de kop, niet breder; lange namen lopen door op een tweede regel (15 december 2026, Theo Maassen stak rechts uit). */
-@media (max-width: 760px) { .pod-knop { box-sizing: border-box; width: auto; max-width: calc(100% - 4px); min-width: 0; } .pod-knop-t b { white-space: normal; } }
+@media (max-width: 760px) { .pod-knop { box-sizing: border-box; width: auto; max-width: calc(100% - 4px); min-width: 0; } .pod-knop-t b { white-space: normal; } .pod-knop-t .pk-n { display: inline-block; } }
+/* Bij twee podcasts begint de tweede naam op een nieuwe regel als hij niet meer past, niet midden in een naam (15 december 2026, verzoek van de eigenaar). */
 
 /* In de kop van artiest-, voorstellings- en theaterpagina's (theaters sinds 15 december 2026, verzoek van de eigenaar; festival-, plaats- en genre per plaats-pagina's dezelfde dag weer terug, verzoek van de eigenaar) zijn de knopjes van website, sociale media en voorstellingen wit met
    zwarte tekst, rand en harde schaduw, zoals het podcastkaartje (optie B, verzoek van de eigenaar 15 december 2026,

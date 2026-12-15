@@ -955,7 +955,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     if (!lijst.length) return "";
     const nieuwste = lijst.map((p) => p.laatste?.datum).filter(Boolean).sort().pop();
     const label = (lijst.length > 1 ? "Podcasts" : "Podcast") + (nieuwste ? ` · nieuw ${esc(fmt.dayMonth(nieuwste))}` : "");
-    const naam = lijst.length > 1 ? opsomming(lijst.map((p) => esc(p.naam))) : esc(lijst[0].naam);
+    const naam = lijst.length > 1 ? opsomming(lijst.map((p) => `<span class="pk-n">${esc(p.naam)}</span>`)) : esc(lijst[0].naam);
     return `<a class="pod-knop" href="#podcast"><span class="pod-knop-rond">${ICON_MIC}</span><span class="pod-knop-t"><small>${label}</small><b>${naam}</b></span><svg class="pod-knop-pijl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>`;
   }
   function podcastBlok(a) {
