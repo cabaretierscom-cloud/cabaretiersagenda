@@ -1434,7 +1434,6 @@ ${oudejaars ? `
   ${strip("strip-oudejaars", "Oudejaarsconferences in het theater", oudejaars)}
 </section>` : ""}
 ${lachendLezen("onder")}
-${podcastRij()}
 
 ${zalen ? `
 <section class="wall wall-zalen" aria-labelledby="zalen-title">
@@ -1469,6 +1468,7 @@ ${festivalsMetData.length ? `
   </div>
   ${strip("strip-festivals", "Cabaretfestivals, de eerstvolgende voorop", kaartenRij(festivalsMetData, ({ f }) => festivalKleur(f), festivalKaart))}
 </section>` : ""}
+${podcastRij()}
 ${netBinnenBlok()}
 
 ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` : ""}
