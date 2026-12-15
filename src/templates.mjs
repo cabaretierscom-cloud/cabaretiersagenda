@@ -67,7 +67,8 @@ const TAB_ICON = {
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>',
   buurt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
   artiesten: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20.5a6.5 6.5 0 0 1 13 0"/><path d="M15.2 4.8a3.4 3.4 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 6.3"/></svg>',
-  theaters: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9 12 3.5 21.5 9z"/><path d="M5.5 12v6.5M10 12v6.5M14 12v6.5M18.5 12v6.5"/><path d="M2.5 21.5h19"/></svg>',
+  // Open toneeldoek in lijnen (15 december 2026, verzoek van de eigenaar, optie A van de tak voorstel-theater-gordijn; tot dan een gevel met zuilen).
+  theaters: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20M2 3v3q2.5 2.4 5 0q2.5 2.4 5 0q2.5 2.4 5 0q2.5 2.4 5 0V3"/><path d="M2.5 8.5V21h3.8c-.4-1.8-1-3.2-2-4.4 2-2 3.2-4.8 3.5-7.6M21.5 8.5V21h-3.8c.4-1.8 1-3.2 2-4.4-2-2-3.2-4.8-3.5-7.6"/><path d="M2 21h20"/></svg>',
   agenda: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2"/></svg>',
 };
 function tabBalk(path, section) {
@@ -951,7 +952,8 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const lijst = PODCASTS.filter((p) => p.artiesten.includes(a.id));
     if (!lijst.length) return "";
     const kaart = (p) => {
-      const anderen = p.artiesten.filter((x) => x !== a.id);
+      // Een duo met deze artiest erin (Alex Agnew en Andries Beckers) noemen we niet nog eens.
+      const anderen = p.artiesten.filter((x) => x !== a.id && !A.get(x).naam.includes(a.naam) && !a.naam.includes(A.get(x).naam));
       const l = p.laatste;
       const knoppen = [
         p.apple ? `<a class="pod-link" href="${esc(p.apple)}" rel="noopener" target="_blank">Apple Podcasts</a>` : "",
@@ -981,9 +983,11 @@ ${tabBalk(path, section)}${noindex ? "" : `
   function podcastRij() {
     const lijst = PODCASTS.filter((p) => p.taal !== "en" && p.laatste).sort((x, y) => y.laatste.datum.localeCompare(x.laatste.datum));
     if (lijst.length < 3) return "";
+    // Namen die al in een andere naam staan (Alex Agnew in "Alex Agnew en Andries Beckers") vallen weg.
+    const podNamen = (p) => { const n = p.artiesten.map((x) => A.get(x).naam); return n.filter((x) => !n.some((m) => m !== x && m.includes(x))); };
     const tegel = ({ x: p, kleur }) => `<a class="pod-tegel" href="${artiestPad(p.artiesten[0])}#podcast">
       ${podVlak(p, true, kleur)}
-      <span class="pod-tegel-wie">${esc(opsomming(p.artiesten.map((x) => A.get(x).naam)))}</span>
+      <span class="pod-tegel-wie">${esc(opsomming(podNamen(p)))}</span>
       <span class="pod-tegel-nieuw">Nieuw · ${esc(fmt.dayMonth(p.laatste.datum))}</span>
       <span class="pod-tegel-afl">${esc(p.laatste.titel)}</span>
     </a>`;
