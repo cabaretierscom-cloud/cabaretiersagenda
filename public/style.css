@@ -2372,16 +2372,9 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Op de telefoon zo breed als de kop, niet breder; lange namen lopen door op een tweede regel (15 december 2026, Theo Maassen stak rechts uit). */
 @media (max-width: 760px) { .pod-knop { box-sizing: border-box; width: auto; max-width: calc(100% - 4px); min-width: 0; } .pod-knop-t b { white-space: normal; } }
 
-/* In de kop van artiest-, voorstellings-, theater- en festivalpagina's (theaters en festivals sinds 15 december 2026, verzoek van de eigenaar) zijn de knopjes van website, sociale media en voorstellingen wit met
+/* In de kop van artiest-, voorstellings- en theaterpagina's (theaters sinds 15 december 2026, verzoek van de eigenaar; festival-, plaats- en genre per plaats-pagina's dezelfde dag weer terug, verzoek van de eigenaar) zijn de knopjes van website, sociale media en voorstellingen wit met
    zwarte tekst, rand en harde schaduw, zoals het podcastkaartje (optie B, verzoek van de eigenaar 15 december 2026,
    ontwerp op de tak voorstel-artiest-knoppen-wit). */
-.zaal-kop .zaal-socials a, .zaal-kop .zaal-feiten li > * { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
-.zaal-kop .zaal-socials a:hover, .zaal-kop .zaal-feiten a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
-.zaal-kop .zaal-socials a:focus-visible, .zaal-kop .zaal-feiten a:focus-visible { outline-color: #121212; }
-
-/* Plaatspagina's en genre per plaats: de zalen in de kop ook wit met zwarte rand en harde schaduw (15 december 2026, verzoek van de eigenaar). */
-:is(.plaats-kop, .genre-kop) .plaats-knoppen a { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
-:is(.plaats-kop, .genre-kop) .plaats-knoppen a span { background: #121212; color: #fff; }
-:is(.plaats-kop, .genre-kop) .plaats-knoppen a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
-:is(.plaats-kop, .genre-kop) .plaats-knoppen a:focus-visible { outline-color: #121212; }
-@media (max-width: 560px) { :is(.plaats-kop, .genre-kop) .plaats-knoppen { padding-bottom: 6px; } }
+.zaal-kop:not(.festival-pagina-kop) .zaal-socials a, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten li > * { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
+.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:hover, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
+.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:focus-visible, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten a:focus-visible { outline-color: #121212; }
