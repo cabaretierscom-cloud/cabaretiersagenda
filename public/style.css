@@ -2369,7 +2369,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .pod-knop-t small { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .pod-knop-t b { font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pod-knop-pijl { flex: none; width: 18px; height: 18px; margin-left: auto; }
-@media (max-width: 760px) { .pod-knop { width: auto; max-width: none; } }
+/* Op de telefoon zo breed als de kop, niet breder; lange namen lopen door op een tweede regel (15 december 2026, Theo Maassen stak rechts uit). */
+@media (max-width: 760px) { .pod-knop { box-sizing: border-box; width: auto; max-width: calc(100% - 4px); min-width: 0; } .pod-knop-t b { white-space: normal; } }
 
 /* In de kop van artiest-, voorstellings-, theater- en festivalpagina's (theaters en festivals sinds 15 december 2026, verzoek van de eigenaar) zijn de knopjes van website, sociale media en voorstellingen wit met
    zwarte tekst, rand en harde schaduw, zoals het podcastkaartje (optie B, verzoek van de eigenaar 15 december 2026,
@@ -2377,3 +2378,10 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .zaal-kop .zaal-socials a, .zaal-kop .zaal-feiten li > * { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
 .zaal-kop .zaal-socials a:hover, .zaal-kop .zaal-feiten a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
 .zaal-kop .zaal-socials a:focus-visible, .zaal-kop .zaal-feiten a:focus-visible { outline-color: #121212; }
+
+/* Plaatspagina's: de zalen in de kop ook wit met zwarte rand en harde schaduw (15 december 2026, verzoek van de eigenaar). */
+.plaats-kop .plaats-knoppen a { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
+.plaats-kop .plaats-knoppen a span { background: #121212; color: #fff; }
+.plaats-kop .plaats-knoppen a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
+.plaats-kop .plaats-knoppen a:focus-visible { outline-color: #121212; }
+@media (max-width: 560px) { .plaats-kop .plaats-knoppen { padding-bottom: 6px; } }
