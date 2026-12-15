@@ -2375,7 +2375,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 
 /* In de kop van artiest-, voorstellings- en theaterpagina's (theaters sinds 15 december 2026, verzoek van de eigenaar; festival-, plaats- en genre per plaats-pagina's dezelfde dag weer terug, verzoek van de eigenaar) zijn de knopjes van website, sociale media en voorstellingen wit met
    zwarte tekst, rand en harde schaduw, zoals het podcastkaartje (optie B, verzoek van de eigenaar 15 december 2026,
-   ontwerp op de tak voorstel-artiest-knoppen-wit). */
-.zaal-kop:not(.festival-pagina-kop) .zaal-socials a, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten li > * { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
-.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:hover, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
-.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:focus-visible, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten a:focus-visible { outline-color: #121212; }
+   ontwerp op de tak voorstel-artiest-knoppen-wit). De genreknopjes op voorstellingspagina's (.genre-knoppen) blijven doorzichtig zonder schaduw (verzoek van de eigenaar 15 december 2026). */
+.zaal-kop:not(.festival-pagina-kop) .zaal-socials a, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten:not(.genre-knoppen) li > * { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
+.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:hover, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten:not(.genre-knoppen) a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
+.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:focus-visible, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten:not(.genre-knoppen) a:focus-visible { outline-color: #121212; }
