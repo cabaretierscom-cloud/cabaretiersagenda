@@ -1698,10 +1698,11 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     // Kop in het wisselende kleurvlak zoals /agenda/ en /theaters/ (optie A, verzoek van de eigenaar november 2026):
     // titel, datum en aantal, zoekbalk, filters als ronde knopjes en een rij periodes; daaronder de lijst per dag.
     // De rij periodes (Vanavond, Dit weekend, …) is weg, net als op /agenda/ (verzoek van de eigenaar 14 december 2026).
+    // Op /vanavond/ staat onder de titel geen datumzin meer (verzoek van de eigenaar 15 december 2026).
     const body = `${KOP_KLEUR}
     <div class="home-kop agenda-kop dag-kop">
     <section class="wrap" aria-labelledby="t">
-      <div class="block-head"><h1 id="t">${esc(hoofdletter(wanneer))}${esc(waar)}</h1><p>${esc(hoofdletter(periode))} · ${plural(nVandaag, "voorstelling", "voorstellingen")} ${esc(wanneer)}${p ? "" : " in Nederland en België"}</p></div>
+      <div class="block-head"><h1 id="t">${esc(hoofdletter(wanneer))}${esc(waar)}</h1>${avond ? "" : `<p>${esc(hoofdletter(periode))} · ${plural(nVandaag, "voorstelling", "voorstellingen")} ${esc(wanneer)}${p ? "" : " in Nederland en België"}</p>`}</div>
       ${filters(list, { afstand: true, icoon: true })}
     </section>
     </div>
