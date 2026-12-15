@@ -941,7 +941,11 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const ICON_MIC = '<svg class="ic-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5M8.5 21.5h7"/></svg>';
   const ICON_SPEEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>';
   const podMinuten = (s) => (s >= 60 ? `${Math.round(s / 60)} min` : "");
-  const podVlak = (p, klein, kleur) => `<span class="pod-vlak${klein ? " klein" : ""}" style="${ink(kleur || A.get(p.artiesten[0]).kleur)}" aria-hidden="true">${ICON_MIC}<span class="pod-vlak-naam">${esc(p.naam)}</span></span>`;
+  // Een hoes alleen met toestemming (`hoes` in data/podcasts.json: bestand in public/fotos/podcasts/, `van`, `toestemming`;
+  // voorstel december 2026, verzoek van de eigenaar: de hoes van Nieuwe Maatjes); anders het gekleurde vlak.
+  const podVlak = (p, klein, kleur) => p.hoes
+    ? `<span class="pod-vlak pod-hoes${klein ? " klein" : ""}"><img src="/fotos/podcasts/${esc(p.hoes.bestand)}" alt="Hoes van de podcast ${esc(p.naam)}" width="${p.hoes.breedte}" height="${p.hoes.hoogte}" loading="lazy" decoding="async"></span>`
+    : `<span class="pod-vlak${klein ? " klein" : ""}" style="${ink(kleur || A.get(p.artiesten[0]).kleur)}" aria-hidden="true">${ICON_MIC}<span class="pod-vlak-naam">${esc(p.naam)}</span></span>`;
   // Op de artiestpagina: per podcast een kaart onder de speellijst.
   function podcastBlok(a) {
     const lijst = PODCASTS.filter((p) => p.artiesten.includes(a.id));
