@@ -2088,8 +2088,9 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .bol-kaart .bol-titel { margin: 0 0 4px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1; text-transform: uppercase; }
 .bol-kaart .bol-wie { margin: 0 0 10px; font-size: 1.05rem; }
 .bol-kaart .bol-zin { margin: 0 0 14px; color: var(--ink-2); }
-.bol-knop { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 18px; border: 2px solid #121212; border-radius: 10px; background: var(--riso-yellow); color: #121212; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.25rem; text-transform: uppercase; text-decoration: none; }
-.bol-knop > span:not(.visually-hidden) { padding-left: 12px; border-left: 2px dashed #121212; font-family: "Instrument Sans", sans-serif; font-size: .85rem; font-weight: 600; text-transform: none; }
+/* Blauw met witte tekst, net als de Tickets-knoppen (verzoek van de eigenaar 16 december 2026; tot dan geel met zwarte tekst). */
+.bol-knop { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 18px; border: 2px solid var(--accent); border-radius: 10px; background: var(--accent); color: var(--on-accent); font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.25rem; text-transform: uppercase; text-decoration: none; }
+.bol-knop > span:not(.visually-hidden) { padding-left: 12px; border-left: 2px dashed color-mix(in srgb, var(--on-accent) 45%, transparent); font-family: "Instrument Sans", sans-serif; font-size: .85rem; font-weight: 600; text-transform: none; }
 /* De hele kaart is klikbaar: het lege vlak van de knop ligt over de kaart (verzoek van de eigenaar, december 2026). */
 .bol-kaart .bol-knop::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
 .bol-kaart:has(.bol-knop:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
@@ -2125,7 +2126,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .bol-wand.bol-kaart img { width: 100%; }
 .bol-wand .bol-titel { font-size: 2.4rem; }
 .bol-wand .bol-wie { font-size: 1.1rem; margin: 4px 0 18px; }
-.az-group li a.bol-knop { display: inline-flex; flex-direction: row; color: #121212; white-space: nowrap; }
+.az-group li a.bol-knop { display: inline-flex; flex-direction: row; color: var(--on-accent); white-space: nowrap; }
 /* Naar de breedte van de tegel zelf, want die hangt af van het aantal kolommen. */
 .az-group li.az-bol-li { container-type: inline-size; }
 @container (max-width: 429px) {
