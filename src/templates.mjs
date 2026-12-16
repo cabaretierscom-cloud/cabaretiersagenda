@@ -1834,47 +1834,12 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     return layout({ title: titel, description: desc, path: dagPad(soort, p), section: "agenda", body, schema: { type: "CollectionPage", kruimels, ...(p ? { over: plaatsLd(p) } : {}), extra: eventsLd(list) } });
   }
 
-  // Blok bovenaan een plaatspagina: wat er vanavond en dit weekend is, of de eerstvolgende voorstelling.
-  function dagBlok(p, list) {
-    // De komende zeven dagen (vandaag plus zes), zodat het blok ook op zondag gevuld is.
-    const tot = dagPlus(vandaagDag, 6);
-    const binnenkort = list.filter((g) => g.datum <= tot && g.status !== "geannuleerd");
-    if (!binnenkort.length) {
-      const g = list.find((x) => x.status !== "geannuleerd");
-      return g ? `<p class="dag-blok-leeg"><b>Deze week</b> staat er in ${esc(p)} niets in de agenda. Eerstvolgende: ${esc(fmt.long(g.datum))}, ${esc(V.get(g.voorstelling).artiesten.map((a) => A.get(a).naam).join(" en ") || V.get(g.voorstelling).titel)} in ${esc(T.get(g.theater).naam)}.</p>` : "";
-    }
-    // Kaartjes in de kleur van de artiest, zoals de affiches: alles van de komende zeven dagen, in een
-    // affichewand (strip) die opzij schuift; de actieve kaart komt naar voren (agenda.js, zoals de affiches).
-    // Het hele kaartje is de link naar de kaartverkoop (class "tickets" en ticketData() voor de klikmeting).
-    // Nooit twee kaartjes van dezelfde kleur naast elkaar: de volgorde (op datum) blijft, de kleur schuift.
-    const kaartjes = datumKaartjes(binnenkort);
-    return `<section class="dag-blok" aria-labelledby="dag-blok-t">
-        <h2 id="dag-blok-t">Deze week in ${esc(p)}</h2>
-        ${strip("strip-dag", `Deze week in ${p}`, kaartjes).replace('class="strip"', 'class="strip dag-kaarten"')}
-      </section>`;
-  }
-  function datumKaartjes(binnenkort) {
-    return afwisselend(binnenkort, (g) => leadInk(g.voorstelling), { schuiven: false }).map(({ x: g, kleur }) => {
-      const v = V.get(g.voorstelling);
-      const kopen = !["uitverkocht", "geannuleerd", "verplaatst"].includes(g.status);
-      const wie = artistNames(g.voorstelling) || v.titel;
-      return `<a class="dag-kaart tickets dag-tickets${kopen ? "" : " ghost"}" href="${esc(metUtm(g.bron))}" target="_blank" rel="noopener nofollow" data-datum="${g.datum}" style="${ink(kleur)}"${ticketData(g)}>
-            <span class="dk-dag dag-label" data-dag="${g.datum}">${g.datum === vandaagDag ? "Vanavond" : g.datum === morgenDag ? "Morgen" : hoofdletter(fmt.weekday(g.datum))}</span>
-            <span class="dk-datum">${fmt.day(g.datum)} ${fmt.monthShort(g.datum)}</span>
-            <span class="dk-waar">${g.tijd ? `${g.tijd} · ` : ""}${esc(T.get(g.theater).naam)}</span>
-            <span class="dk-wie">${esc(wie)}</span>
-            <span class="dk-knop${kopen ? "" : " ghost"}">${kopen ? "Tickets" : g.status === "uitverkocht" ? "Uitverkocht" : esc(STATUSSEN[g.status])}${ICON.extern}</span>
-            <span class="visually-hidden">: ${esc(wie)} op ${esc(fmt.full(g.datum))} in ${esc(T.get(g.theater).naam)} (externe website, opent in een nieuw tabblad)</span>
-          </a>`;
-    }).join("");
-  }
-
   function plaatsPagina(p) {
     const list = perPlaats(p);
     const zalen = zalenMetData.filter((t) => t.plaats === p);
     // Kop in het kleurvlak zoals /plaatsen/, /theaters/ en /artiesten/ (optie C, verzoek van de eigenaar
     // november 2026): kruimelpad, titel en aantal, de zalen als ronde knopjes (meeste voorstellingen eerst) en rechts
-    // een kaartje van Nederland en Vlaanderen met de plaats. Daaronder Deze week en alle voorstellingen met filters.
+    // een kaartje van Nederland en Vlaanderen met de plaats. Daaronder alle voorstellingen met filters (het blok "Deze week" is op 16 december 2026 op verzoek van de eigenaar weggehaald).
     const perZaal = new Map(telPer(list, (g) => g.theater));
     const zalenOp = [...zalen].sort((x, y) => (perZaal.get(y.id) || 0) - (perZaal.get(x.id) || 0));
     const zaalKnoppen = `<ul class="plaats-knoppen">${zalenOp.map((t) => `<li><a href="/theaters/${t.id}/">${ICON.pin}${esc(t.naam)} <span>${perZaal.get(t.id) || 0}</span></a></li>`).join("")}</ul>`;
@@ -1891,7 +1856,6 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     <section class="wrap plaats-kop-c" aria-labelledby="t"><div><div class="block-head"><h1 id="t">Theater in ${esc(p)}</h1><p>${plural(list.length, "aankomende voorstelling", "aankomende voorstellingen")} in ${plural(zalen.length, "theater", "theaters")}</p></div>${zaalKnoppen}</div>${kaartje}</section>
     </div>
     <div class="wrap detail-body zaal-lijst plaats-lijst">
-        ${dagBlok(p, list)}
         ${uitgelichtBlok("plaats", p)}
         <h2 class="sub-head speellijst-kop">Alle voorstellingen in ${esc(p)}</h2>
         ${filters(list, { maand: true, icoon: true, voorbeeld: "Zoek een artiest, voorstelling of theater" })}
