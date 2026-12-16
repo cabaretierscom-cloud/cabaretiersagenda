@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -381,7 +381,7 @@
       "genre": "cabaret",
       "datum": "2027-04-06",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/christel-de-laat-56494/"
     },
@@ -1250,22 +1250,9 @@
       ],
       "titel": "Harrekidee!",
       "genre": "cabaret",
-      "datum": "2026-12-15",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": "reprise",
-      "bron": "https://luxortheater.nl/agenda/plien-bianca-57558/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "Plien & Bianca"
-      ],
-      "titel": "Harrekidee!",
-      "genre": "cabaret",
       "datum": "2026-12-16",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://luxortheater.nl/agenda/plien-bianca-57558/"
     },
@@ -1837,7 +1824,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-18",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
     },

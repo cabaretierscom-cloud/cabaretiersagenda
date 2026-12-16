@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -13,34 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Venster",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": null
-      },
-      "artiesten": [],
-      "titel": "Comedy & Diner The Writers Room",
-      "genre": "stand-up",
-      "datum": "2026-12-14",
-      "tijd": "18:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/comedy-diner-the-writers-room-venster-utrecht-14-december/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "English Comedy Course Final Show",
-      "genre": "stand-up",
-      "datum": "2026-12-15",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/eindshow-cursus-engels-beginners-9-december/"
-    },
     {
       "theater": "comedyhuis-utrecht",
       "artiesten": [],
@@ -295,6 +267,17 @@
       "status": "gepland",
       "soort": "try-out",
       "bron": "https://comedyhuis.nl/shows/kwart-finale-tryout-23-december/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Woensdagavondshow - feestdageneditie",
+      "genre": "stand-up",
+      "datum": "2026-12-23",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/reguliere-line-upshow-feestdagenprogrammering/"
     }
   ],
   "recensies": {}

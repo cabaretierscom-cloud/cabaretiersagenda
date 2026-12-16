@@ -1,7 +1,7 @@
 {
   "bron": "kunstlinie",
   "naam": "Kunstlinie",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "kunstlinie",
@@ -503,7 +503,7 @@
       "genre": "cabaret",
       "datum": "2026-12-23",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/ice-2/"
     },
@@ -935,19 +935,6 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/comedy-club-almere-16/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Rayen Panday & Friends"
-      ],
-      "titel": "Rayen Panday & Friends",
-      "genre": "cabaret",
-      "datum": "2026-12-15",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/rayen-panday-friends/"
     }
   ],
   "recensies": {

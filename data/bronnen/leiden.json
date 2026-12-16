@@ -1,7 +1,7 @@
 {
   "bron": "leiden",
   "naam": "Leidse Schouwburg en Stadsgehoorzaal",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "leidse-schouwburg",
@@ -29,6 +29,19 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "cafe-caat-leiden",
+      "artiesten": [
+        "Double Bill"
+      ],
+      "titel": "Joël Gideon & Shariff Nasr",
+      "genre": "stand-up",
+      "datum": "2027-03-06",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/caat-comedy-double-bill-joel-gideon-shariff-nassr/"
+    },
     {
       "theater": "cafe-caat-leiden",
       "artiesten": [
@@ -781,7 +794,7 @@
       "genre": "cabaret",
       "datum": "2027-04-01",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/merijn-scholten-lemming-reprise/"
     },

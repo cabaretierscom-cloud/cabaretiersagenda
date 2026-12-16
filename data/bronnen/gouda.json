@@ -1,7 +1,7 @@
 {
   "bron": "gouda",
   "naam": "Goudse Schouwburg",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "goudse-schouwburg",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "goudse-schouwburg",
-      "artiesten": [
-        "Joep van Deudekom & Rob Urgert"
-      ],
-      "titel": "De Grote Oudejaars Kwis 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-15",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://goudseschouwburg.nl/agenda/joep-van-deudekom-rob-urgert-10025222/"
-    },
     {
       "theater": "goudse-schouwburg",
       "artiesten": [],
@@ -772,7 +759,7 @@
       "genre": "cabaret",
       "datum": "2027-04-20",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://goudseschouwburg.nl/agenda/spruijt-opperman-altijdloos-10025696/"
     },

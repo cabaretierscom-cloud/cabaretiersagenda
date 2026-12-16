@@ -2,66 +2,9 @@
   "bron": "5to9",
   "naam": "Agenda van 5to9",
   "soort": "speellijst",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Trukendoos",
-        "plaats": "Harelbeke",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Dries Heyneman"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2026-12-14",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://shop.ticket.monster/event/trukendoos-comedy-cafe-dries-heyneman-6xv5zw"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Capitole",
-        "plaats": "Gent",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Arnout Van den Bossche"
-      ],
-      "titel": "Coach",
-      "genre": "stand-up",
-      "datum": "2026-12-15",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.comedyshows.be/kalender/arnout-van-den-bosche/2026-12-15/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "De Levensboom",
-        "plaats": "Wevelgem",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Amelie Albrecht"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2026-12-15",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.facebook.com/61573203994081/posts/de-kinderen-zijn-goed-gestart-op-1-september-daarmee-kijken-we-uit-naar-onze-1st/122201213024773466/"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -917,6 +860,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Levels",
+        "plaats": "Gent",
+        "land": "BE",
+        "website": "https://levelscomedyclub.be"
+      },
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-01-13",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://levelscomedyclub.be/event/dries-heyneman/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "De Leest",
         "plaats": "Izegem",
         "land": "BE",
@@ -967,7 +929,7 @@
       "genre": "stand-up",
       "datum": "2027-01-14",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.tervesten.be/bas-birker-twee-procent"
     },

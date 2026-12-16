@@ -1,7 +1,7 @@
 {
   "bron": "haug",
   "naam": "Comedy Club Haug",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "comedy-club-haug-rotterdam",
@@ -13,6 +13,33 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "Nesim El Ahmadi"
+      ],
+      "titel": "Nesim El Ahmadi",
+      "genre": "stand-up",
+      "datum": "2026-12-19",
+      "tijd": "19:45",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/nesim-el-ahmadi-111732786"
+    },
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "Kor Hoebe",
+        "Steff Balm"
+      ],
+      "titel": "Kor Hoebe & Steff Balm",
+      "genre": "stand-up",
+      "datum": "2027-02-25",
+      "tijd": "18:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/kor-hoebe-steff-balm-111728589"
+    },
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [],
@@ -34,7 +61,7 @@
       "genre": "stand-up",
       "datum": "2027-02-10",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://comedyclubhaug.com/shows/kor-hoebe-steff-balm-111728588"
     },

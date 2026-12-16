@@ -1,7 +1,7 @@
 {
   "bron": "tilburg",
   "naam": "Schouwburg & Concertzaal Tilburg",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "schouwburg-tilburg",
@@ -843,6 +843,19 @@
     {
       "theater": "schouwburg-tilburg",
       "artiesten": [
+        "Vier 32 jaar dans"
+      ],
+      "titel": "bij JA!Academy",
+      "genre": "kindervoorstellingen",
+      "soort": null,
+      "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/vier-32-jaar-dans-bij-jaacademy",
+      "datum": "2027-09-12",
+      "tijd": "14:30",
+      "status": "gepland"
+    },
+    {
+      "theater": "schouwburg-tilburg",
+      "artiesten": [
         "Richard Groenendijk"
       ],
       "titel": "Gelukkig heb je mij nog",
@@ -1657,6 +1670,19 @@
       "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/jeroen-leenders-heiden",
       "datum": "2027-03-18",
       "tijd": "20:30",
+      "status": "gepland"
+    },
+    {
+      "theater": "schouwburg-tilburg",
+      "artiesten": [
+        "Vier 32 jaar dans"
+      ],
+      "titel": "bij JA!Academy",
+      "genre": "kindervoorstellingen",
+      "soort": null,
+      "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/vier-32-jaar-dans-bij-jaacademy",
+      "datum": "2027-09-12",
+      "tijd": "14:30",
       "status": "gepland"
     }
   ],

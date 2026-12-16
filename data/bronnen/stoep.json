@@ -1,7 +1,7 @@
 {
   "bron": "stoep",
   "naam": "Theater de Stoep",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "theater-de-stoep",
@@ -61,7 +61,7 @@
       "genre": "cabaret",
       "datum": "2027-01-10",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://theaterdestoep.nl/voorstelling/joosen-en-de-jager-2627"
     },
@@ -411,19 +411,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://theaterdestoep.nl/voorstelling/iris-rulkens-2627"
-    },
-    {
-      "theater": "theater-de-stoep",
-      "artiesten": [
-        "Beperkt Houdbaar"
-      ],
-      "titel": "De nogal hyperbijzondere Spijkenissese Oudejaars-improvisatie-extravaganza 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-15",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://theaterdestoep.nl/voorstelling/beperkt-houdbaar-2627"
     },
     {
       "theater": "theater-de-stoep",

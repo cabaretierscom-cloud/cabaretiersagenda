@@ -2,7 +2,7 @@
   "bron": "fris",
   "naam": "Agenda van Theaterbureau Fr!S",
   "soort": "speellijst",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [],
   "speeldata": [
     {
@@ -554,7 +554,7 @@
       "tijd": "20:30",
       "status": "gepland",
       "soort": "try-out",
-      "bron": "https://www.werftheater.nl"
+      "bron": "https://www.werftheater.nl/js_events/kiki-schippers-3/"
     },
     {
       "theater": {
@@ -573,7 +573,7 @@
       "tijd": "20:30",
       "status": "gepland",
       "soort": "try-out",
-      "bron": "https://www.werftheater.nl"
+      "bron": "https://www.werftheater.nl/js_events/kiki-schippers-4/"
     },
     {
       "theater": {
@@ -2079,44 +2079,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Parktheater Eindhoven",
-        "plaats": "Eindhoven",
-        "land": "NL",
-        "website": "https://www.parktheater.nl"
-      },
-      "artiesten": [
-        "Andries Tunru & Stefan Hendrikx"
-      ],
-      "titel": "De nogal hyperbijzondere oudejaars-improvisatie-extravaganza",
-      "genre": "improvisatie",
-      "datum": "2026-12-14",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.parktheater.nl/programma/de-nogal-hyperbijzondere-oudejaars-extravanganza-rxk8"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Theater De Stoep",
-        "plaats": "Spijkenisse",
-        "land": "NL",
-        "website": "https://theaterdestoep.nl"
-      },
-      "artiesten": [
-        "Andries Tunru & Stefan Hendrikx"
-      ],
-      "titel": "De nogal hyperbijzondere oudejaars-improvisatie-extravaganza",
-      "genre": "improvisatie",
-      "datum": "2026-12-15",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://theaterdestoep.nl/voorstelling/beperkt-houdbaar-2627"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Schouwburg Tilburg",
         "plaats": "Tilburg",
         "land": "NL",
@@ -2609,18 +2571,5 @@
       "bron": "https://www.theaterbellevue.nl/agenda/finalistentournee-jp2h"
     }
   ],
-  "recensies": {
-    "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx": [
-      {
-        "medium": "NRC",
-        "sterren": null,
-        "citaat": "Het talent van Tunru en Hendrikx is onmiskenbaar."
-      },
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "Voor Hendrikx en Tunru bestaat er geen alledaagsheid. Ze kijken naar de wereld door een bril van soapseries, misdaadthrillers en musicals."
-      }
-    ]
-  }
+  "recensies": {}
 }

@@ -78,14 +78,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "achref-adhadi-wonder",
-    "titel": "Wonder",
-    "artiesten": [
-      "achref-adhadi"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "adi-parmar-adi-parmar",
     "titel": "Adi Parmar",
     "artiesten": [
@@ -1409,10 +1401,7 @@
     "artiesten": [
       "borrelnootjez"
     ],
-    "genre": "cabaret",
-    "ookGenres": [
-      "stand-up"
-    ]
+    "genre": "cabaret"
   },
   {
     "id": "boys-won-t-be-boys-oudejaars-met-rikkert",
@@ -3508,6 +3497,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "double-bill-joel-gideon-en-shariff-nasr",
+    "titel": "Joël Gideon & Shariff Nasr",
+    "artiesten": [
+      "double-bill"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "double-dutch-patron-stage",
     "titel": "Patron Stage",
     "artiesten": [
@@ -4282,14 +4279,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "franciscus-de-familiemusical-koemi",
-    "titel": "Koemi",
-    "artiesten": [
-      "franciscus-de-familiemusical"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "frans-miggelbrink-hulde",
     "titel": "Hulde",
     "artiesten": [
@@ -4401,14 +4390,6 @@
     "ookGenres": [
       "muzikaal"
     ]
-  },
-  {
-    "id": "geannuleerd-looprat",
-    "titel": "Looprat",
-    "artiesten": [
-      "geannuleerd"
-    ],
-    "genre": "cabaret"
   },
   {
     "id": "geheimen-van-parkstad-theater-heerlen",
@@ -4639,7 +4620,27 @@
     "artiesten": [
       "grof-geschud"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "De Morgen",
+        "sterren": 5,
+        "citaat": "De exen van Grof Geschud laten hun nieuwe levens in razend tempo met elkaar botsen.",
+        "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/vieren-grof-geschud"
+      },
+      {
+        "medium": "De Standaard",
+        "sterren": 5,
+        "citaat": "Grof Geschud: geen koppel meer, maar als cabaretduo blijven ze razend goed op elkaar ingespeeld.",
+        "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/vieren-grof-geschud"
+      },
+      {
+        "medium": "Humo",
+        "sterren": 5,
+        "citaat": "Ruim een uur wervelend uptempocabaret.",
+        "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/vieren-grof-geschud"
+      }
+    ]
   },
   {
     "id": "groninger-studenten-cabaret-festival-finalistentour-40e-editie",
@@ -6645,14 +6646,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "klein-amsterdam-producties-gonnie-en-gijsje-samen-op-stap",
-    "titel": "Gonnie en Gijsje samen op stap",
-    "artiesten": [
-      "klein-amsterdam-producties"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "klein-amsterdam-producties-nijntje-op-de-fiets",
     "titel": "nijntje op de fiets",
     "artiesten": [
@@ -8454,6 +8447,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "nesim-el-ahmadi-nesim-el-ahmadi",
+    "titel": "Nesim El Ahmadi",
+    "artiesten": [
+      "nesim-el-ahmadi"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "neurodivergent-en-content-han-solo-s-comedy-cafe",
     "titel": "Han Solo's Comedy Café",
     "artiesten": [
@@ -8744,6 +8745,14 @@
     "artiesten": [],
     "genre": "open-mic",
     "theater": "comedy-cafe-amsterdam"
+  },
+  {
+    "id": "open-mic-expat-cafe-hoofddorp-comedy-factory",
+    "titel": "Expat Cafe: Hoofddorp Comedy Factory",
+    "artiesten": [
+      "open-mic"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "open-mic-in-english-comedy-cafe-amsterdam",
@@ -9793,14 +9802,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "rendier-raak-mij-alba-theaterhuis",
-    "titel": "Alba theaterhuis",
-    "artiesten": [
-      "rendier-raak-mij"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "rene-van-meurs-noodzakelijk-kwaad",
     "titel": "Noodzakelijk kwaad",
     "artiesten": [
@@ -10643,6 +10644,16 @@
     "titel": "Nieuw Programma",
     "artiesten": [
       "sezgin-gulec"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "shariff-nasr-ilker-delikaya-rachid-larouz-de-bezorgde-burger",
+    "titel": "De Bezorgde Burger",
+    "artiesten": [
+      "shariff-nasr",
+      "ilker-delikaya",
+      "rachid-larouz"
     ],
     "genre": "cabaret"
   },
@@ -11784,14 +11795,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "theatergroep-knars-uitblinkers",
-    "titel": "Uitblinkers",
-    "artiesten": [
-      "theatergroep-knars"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "theaterlab-de-proefkeuken-en-de-wc-van-tijd-alleen-voor-kinderen-ouders-zijn-ver",
     "titel": "Alleen voor kinderen. Ouders zijn verboden",
     "artiesten": [
@@ -12417,26 +12420,11 @@
     ]
   },
   {
-    "id": "veenendaal-lacht-comedy-night-theater-lampegiet",
-    "titel": "Veenendaal Lacht - Comedy Night",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "theater-lampegiet"
-  },
-  {
     "id": "veenendaal-lacht-talent-night-theater-lampegiet",
     "titel": "Veenendaal Lacht - Talent Night",
     "artiesten": [],
     "genre": "cabaret",
     "theater": "theater-lampegiet"
-  },
-  {
-    "id": "veldeke-theater-aajdjaorscabberet-eve-oonder-us",
-    "titel": "Aajdjaorscabberèt: Eve oonder us",
-    "artiesten": [
-      "veldeke-theater"
-    ],
-    "genre": "cabaret"
   },
   {
     "id": "veldhuis-en-kemper-nieuw-programma",
@@ -12461,6 +12449,14 @@
       "veldhuis-en-kemper"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "vier-32-jaar-dans-bij-ja-academy",
+    "titel": "bij JA!Academy",
+    "artiesten": [
+      "vier-32-jaar-dans"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "viggo-en-eddie-eigenlijk",
@@ -12542,14 +12538,6 @@
         "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/vlamousse"
       }
     ]
-  },
-  {
-    "id": "voice-events-wij-zijn-cabo-kids",
-    "titel": "Wij zijn Cabo Kids",
-    "artiesten": [
-      "voice-events"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "voorstelling-comedy-cafe-amsterdam",
@@ -12904,13 +12892,6 @@
       "woezel-en-pip"
     ],
     "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "wolf-collective-theater-zuidplein",
-    "titel": "Wolf Collective",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "theater-zuidplein"
   },
   {
     "id": "wonderland-collectief-en-makiko-ito-umi",

@@ -1,7 +1,7 @@
 {
   "bron": "beatvenues",
   "naam": "Stadsschouwburg Antwerpen en Capitole Gent",
-  "opgehaald": "2026-12-14",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "stadsschouwburg-antwerpen",
@@ -256,6 +256,45 @@
     },
     {
       "theater": "capitole-gent",
+      "artiesten": [
+        "Han Solo"
+      ],
+      "titel": "Psycho Solo: Lof der Zotheid",
+      "genre": "stand-up",
+      "datum": "2027-02-05",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/han-solo-2d48971c"
+    },
+    {
+      "theater": "capitole-gent",
+      "artiesten": [
+        "Han Solo"
+      ],
+      "titel": "Psycho Solo: Lof der Zotheid",
+      "genre": "stand-up",
+      "datum": "2027-04-30",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/han-solo-2d48971c"
+    },
+    {
+      "theater": "capitole-gent",
+      "artiesten": [
+        "Han Solo"
+      ],
+      "titel": "Psycho Solo: Lof der Zotheid",
+      "genre": "stand-up",
+      "datum": "2027-12-10",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/han-solo-2d48971c"
+    },
+    {
+      "theater": "capitole-gent",
       "artiesten": [],
       "titel": "Cinderella, de musical",
       "genre": "kindervoorstellingen",
@@ -342,19 +381,6 @@
     {
       "theater": "capitole-gent",
       "artiesten": [
-        "Arnout Van den Bossche"
-      ],
-      "titel": "Coach",
-      "genre": "stand-up",
-      "datum": "2026-12-15",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/arnout-van-den-bossche-3bd17010"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [
         "Jan Jaap van der Wal"
       ],
       "titel": "Amor Fati - 10 jaar in Vlaanderen",
@@ -377,32 +403,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.capitole-gent.be/evenement/jan-jaap-van-der-wal-5aea9c59"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [
-        "Han Solo"
-      ],
-      "titel": "Psycho Solo: Lof der Zotheid",
-      "genre": "stand-up",
-      "datum": "2027-02-05",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/han-solo-2d48971c"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [
-        "Han Solo"
-      ],
-      "titel": "Psycho Solo: Lof der Zotheid",
-      "genre": "stand-up",
-      "datum": "2027-04-30",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/han-solo-2d48971c"
     },
     {
       "theater": "capitole-gent",
