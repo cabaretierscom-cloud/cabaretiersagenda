@@ -2408,8 +2408,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .pod-archief .meer-weken, .pod-archief .laad-meer { margin: 14px 0 0; }
 @media (max-width: 760px) { .pod-archief-kop { font-size: 1.3rem; } .pod-ep { grid-template-columns: 36px minmax(0, 1fr); gap: 4px 12px; } .pod-ep-speel { width: 36px; height: 36px; } }
 /* Festival- en clubkaarten (homepage, /festivals/, /comedy-clubs/) in de stijl van de podcasttegels: dikke zwarte rand,
-   hoek 12 px en een harde schaduw; bij aanwijzen of vegen schuiven ze iets omhoog met een grotere schaduw (voorstel
-   december 2026, tak voorstel-kaarten-schaduw). */
+   hoek 12 px en een harde schaduw; bij aanwijzen of vegen schuiven ze iets omhoog met een grotere schaduw (live
+   sinds 16 december 2026, verzoek van de eigenaar, ontwerp op de tak voorstel-kaarten-schaduw). */
 :is(.strip, .festival-kaarten) .artist-card { border: 3px solid var(--ink); border-radius: 12px; box-shadow: 5px 5px 0 var(--ink); }
 :is(.strip, .festival-kaarten) .artist-card.actief,
 .strip.vegen .artist-card:not(.actief) { transform: none; box-shadow: 5px 5px 0 var(--ink); }
