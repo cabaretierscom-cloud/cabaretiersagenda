@@ -936,7 +936,9 @@ ${tabBalk(path, section)}${noindex ? "" : `
       const lijst = JSON.parse(readFileSync(new globalThis.URL("../data/podcasts.json", import.meta.url), "utf8"));
       let afl = {};
       try { afl = JSON.parse(readFileSync(new globalThis.URL("../data/podcast-afleveringen.json", import.meta.url), "utf8")); } catch {}
-      return lijst.filter((p) => !p.fout && p.artiesten.some((x) => A.has(x))).map((p) => ({ ...p, artiesten: p.artiesten.filter((x) => A.has(x)), laatste: afl[p.id] }));
+      // Een podcast hoort bij artiesten of (`festivals`) bij een festival: Achter het lied van het AKF (december 2026).
+      return lijst.filter((p) => !p.fout && (p.artiesten.some((x) => A.has(x)) || (p.festivals || []).some((x) => F.has(x))))
+        .map((p) => ({ ...p, artiesten: p.artiesten.filter((x) => A.has(x)), festivals: (p.festivals || []).filter((x) => F.has(x)), laatste: afl[p.id] }));
     } catch { return []; }
   })();
   const ICON_MIC = '<svg class="ic-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5M8.5 21.5h7"/></svg>';
@@ -944,14 +946,18 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const podMinuten = (s) => (s >= 60 ? `${Math.round(s / 60)} min` : "");
   // Een hoes alleen met toestemming (`hoes` in data/podcasts.json: bestand in public/fotos/podcasts/, `van`, `toestemming`;
   // voorstel december 2026, verzoek van de eigenaar: de hoes van Nieuwe Maatjes); anders het gekleurde vlak.
+  const podKleur = (p) => (p.artiesten.length ? A.get(p.artiesten[0]).kleur : festivalKleur(F.get(p.festivals[0])));
+  const podPad = (p) => (p.artiesten.length ? artiestPad(p.artiesten[0]) : `/festivals/${p.festivals[0]}/`);
   const podVlak = (p, klein, kleur) => p.hoes
     ? `<span class="pod-vlak pod-hoes${klein ? " klein" : ""}"><img src="/fotos/podcasts/${esc(p.hoes.bestand)}" alt="Hoes van de podcast ${esc(p.naam)}" width="${p.hoes.breedte}" height="${p.hoes.hoogte}" loading="lazy" decoding="async"></span>`
-    : `<span class="pod-vlak${klein ? " klein" : ""}" style="${ink(kleur || A.get(p.artiesten[0]).kleur)}" aria-hidden="true">${ICON_MIC}<span class="pod-vlak-naam">${esc(p.naam)}</span></span>`;
+    : `<span class="pod-vlak${klein ? " klein" : ""}" style="${ink(kleur || podKleur(p))}" aria-hidden="true">${ICON_MIC}<span class="pod-vlak-naam">${esc(p.naam)}</span></span>`;
   // Op de artiestpagina: per podcast een kaart onder de speellijst.
   // In de kop van de artiestpagina, onder de voorstellingen en "Samen met …": een kaartje dat naar #podcast scrolt
   // (optie C, verzoek van de eigenaar 15 december 2026).
+  // `a` is een artiest of een festival (`{ festival: true }`).
+  const podcastsVan = (a) => PODCASTS.filter((p) => (a.festival ? p.festivals : p.artiesten).includes(a.id));
   function podcastKnop(a) {
-    const lijst = PODCASTS.filter((p) => p.artiesten.includes(a.id));
+    const lijst = podcastsVan(a);
     if (!lijst.length) return "";
     const nieuwste = lijst.map((p) => p.laatste?.datum).filter(Boolean).sort().pop();
     const label = (lijst.length > 1 ? "Podcasts" : "Podcast") + (nieuwste ? ` · nieuw ${esc(fmt.dayMonth(nieuwste))}` : "");
@@ -959,7 +965,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     return `<a class="pod-knop" href="#podcast"><span class="pod-knop-rond">${ICON_MIC}</span><span class="pod-knop-t"><small>${label}</small><b>${naam}</b></span><svg class="pod-knop-pijl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>`;
   }
   function podcastBlok(a) {
-    const lijst = PODCASTS.filter((p) => p.artiesten.includes(a.id));
+    const lijst = podcastsVan(a);
     if (!lijst.length) return "";
     const kaart = (p) => {
       // Een duo met deze artiest erin (Alex Agnew en Andries Beckers) noemen we niet nog eens.
@@ -974,7 +980,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
         ${podVlak(p)}
         <div class="pod-tekst">
           <h3 class="pod-titel">${esc(p.naam)}</h3>
-          <p class="pod-wie">Podcast van ${esc(a.naam)}${anderen.length ? ` met ${opsomming(anderen.map((x) => `<a href="${artiestPad(x)}">${esc(A.get(x).naam)}</a>`))}` : ""}${p.taal === "en" ? " (Engelstalig)" : ""}</p>
+          <p class="pod-wie">Podcast van ${a.festival ? "het " : ""}${esc(a.naam)}${anderen.length ? ` met ${opsomming(anderen.map((x) => `<a href="${artiestPad(x)}">${esc(A.get(x).naam)}</a>`))}` : ""}${p.taal === "en" ? " (Engelstalig)" : ""}</p>
           <p class="pod-zin">${esc(p.omschrijving)}</p>
           ${l ? `<div class="pod-nieuw"><p class="pod-label">Nieuwste aflevering · <time datetime="${l.datum}">${esc(fmt.full(l.datum))}</time></p>
           <p class="pod-afl">${esc(l.titel)}</p>
@@ -994,8 +1000,8 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const lijst = PODCASTS.filter((p) => p.taal !== "en" && p.laatste).sort((x, y) => y.laatste.datum.localeCompare(x.laatste.datum));
     if (lijst.length < 3) return "";
     // Namen die al in een andere naam staan (Alex Agnew in "Alex Agnew en Andries Beckers") vallen weg.
-    const podNamen = (p) => { const n = p.artiesten.map((x) => A.get(x).naam); return n.filter((x) => !n.some((m) => m !== x && m.includes(x))); };
-    const tegel = ({ x: p, kleur }) => `<a class="pod-tegel" href="${artiestPad(p.artiesten[0])}#podcast">
+    const podNamen = (p) => { const n = [...p.artiesten.map((x) => A.get(x).naam), ...p.festivals.map((x) => F.get(x).naam)]; return n.filter((x) => !n.some((m) => m !== x && m.includes(x))); };
+    const tegel = ({ x: p, kleur }) => `<a class="pod-tegel" href="${podPad(p)}#podcast">
       ${podVlak(p, true, kleur)}
       <span class="pod-tegel-wie">${esc(opsomming(podNamen(p)))}</span>
       <span class="pod-tegel-nieuw">Nieuw · ${esc(fmt.dayMonth(p.laatste.datum))}</span>
@@ -1003,7 +1009,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     </a>`;
     return `<section class="wall pod-rij kleine-kop" aria-labelledby="pod-rij-titel">
   <div class="wrap wall-head"><h2 id="pod-rij-titel">Podcasts</h2></div>
-  ${strip("strip-podcasts", "Podcasts van cabaretiers", afwisselend(lijst, (p) => A.get(p.artiesten[0]).kleur, { schuiven: false }).map(tegel).join(""))}
+  ${strip("strip-podcasts", "Podcasts van cabaretiers", afwisselend(lijst, podKleur, { schuiven: false }).map(tegel).join(""))}
 </section>`;
   }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
@@ -3386,6 +3392,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <h1>${esc(f.naam)}</h1>
         <ul class="zaal-feiten">${feiten}</ul>
         <p class="zaal-aantal">${list.length ? `Cabaretfestival met ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden, "plaats", "plaatsen")}.` : "Op dit moment staan er geen speeldata in de agenda."}</p>
+        ${podcastKnop({ ...f, festival: true })}
         </div>
       </div></div>
       <div class="wrap detail-body zaal-lijst">
@@ -3393,6 +3400,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${list.length > 12 ? filters(list, { maand: true, genre: false, icoon: true, voorbeeld: "Zoek een artiest, plaats of theater", afstand: steden > 1 }) : ""}
         <div id="gigs">${monthGroups(list)}</div>
         ${list.length > 12 ? leegBlok : ""}
+        ${podcastBlok({ ...f, festival: true })}
         ${festivalTekst(f, list)}
       </div>`;
     const desc = list.length
