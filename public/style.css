@@ -2381,7 +2381,9 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 @media (hover: hover) and (pointer: fine) {
   :is(.strip, .festival-kaarten) .artist-card:is(:hover, :focus-visible) { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
 }
-:is(.strip, .festival-kaarten) .artist-card:active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
+/* Ook tijdens het vegen op de telefoon (.vegen zet de andere kaarten anders vast; die regel woog zwaarder). */
+:is(.strip, .festival-kaarten) .artist-card:active,
+.strip.vegen .artist-card:not(.actief):active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
 /* Evenveel ruimte tussen de festival- en clubkaarten als tussen de podcasttegels (26 px), op de computer en de
    telefoon, op de homepage en op /festivals/ en /comedy-clubs/ (verzoek van de eigenaar 16 december 2026). */
 .strip:has(.artist-card), .festival-kaarten { gap: 26px; }
