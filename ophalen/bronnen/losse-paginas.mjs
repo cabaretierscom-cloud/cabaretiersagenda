@@ -20,6 +20,19 @@ const VOORSTELLINGEN = [
       { url: "https://www.schouwburglochem.nl/voorstelling/het-uur-van-de-waarheid/", zaal: "Schouwburg Lochem", plaats: "Lochem" },
     ],
   },
+  {
+    // Eigenaar van Cabaretiers.com, 16 december 2026: Huub Stapel toevoegen. Producent MORE Theater; de speellijst daar
+    // en op ntk.nl komt van ntk.nl, dat bots weigert (Cloudflare). De zalen noemen het toneel, dus de theaterbronnen
+    // nemen het niet op; DeLaMar staat in delamar.mjs. Orpheus, Kennemertheater, Parktheater, Markant, De Kring,
+    // Kampanje en Wilminktheater weigerden de pagina (403).
+    artiesten: ["Huub Stapel"],
+    titel: "Mannen komen van Mars, vrouwen van Venus: Het onvermijdelijke vervolg",
+    genre: "komedie",
+    paginas: [
+      { url: "https://www.schouwburghengelo.nl/mannen-komen-van-mars-vrouwen-van-venus-huub-stapel/21-01-2027-20-00", zaal: "Schouwburg Hengelo", plaats: "Hengelo" },
+      { url: "https://luxortheater.nl/agenda/huub-stapel-57481", zaal: "Oude Luxor Theater", plaats: "Rotterdam" },
+    ],
+  },
 ];
 
 const MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
@@ -44,7 +57,7 @@ function uitTekst(html) {
   const t = decodeEntities(stripTags(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, " "))).replace(/\s+/g, " ");
   const m = t.match(new RegExp(`\\b(\\d{1,2}) (${MAANDEN.join("|")}) (20\\d\\d)\\b`, "i"));
   if (!m) return [];
-  const tijd = t.slice(m.index, m.index + 200).match(/\b(\d{1,2}):(\d{2})\b/);
+  const tijd = t.slice(m.index, m.index + 200).match(/\b(\d{1,2})[:.](\d{2})\b/); // "20:00" of "20.00 - 22.00 uur" (Luxor)
   return [{ datum: `${m[3]}-${String(MAANDEN.indexOf(m[2].toLowerCase()) + 1).padStart(2, "0")}-${m[1].padStart(2, "0")}`, tijd: tijd ? `${tijd[1].padStart(2, "0")}:${tijd[2]}` : null }];
 }
 
@@ -61,7 +74,7 @@ export default {
       for (const p of v.paginas) {
         let html;
         try { html = await getText(p.url); } catch (e) { log(`${p.zaal}: ${e.message}`); continue; }
-        const ld = jsonLdEvents(html).map((e) => ({ datum: e.startDate.slice(0, 10), tijd: /T\d{2}:\d{2}/.test(e.startDate) ? e.startDate.slice(11, 16) : null, status: /Cancelled/.test(e.eventStatus || "") ? "geannuleerd" : uitverkocht(e.offers) ? "uitverkocht" : "gepland" }));
+        const ld = jsonLdEvents(html).map((e) => ({ datum: e.startDate.slice(0, 10), tijd: /[T ]\d{2}:\d{2}/.test(e.startDate) ? e.startDate.slice(11, 16) : null, status: /Cancelled/.test(e.eventStatus || "") ? "geannuleerd" : uitverkocht(e.offers) ? "uitverkocht" : "gepland" }));
         for (const a of ld.length ? ld : uitTekst(html)) {
           if (a.datum < vandaag) continue;
           out.push({

@@ -10,9 +10,11 @@ const BASIS = "https://delamar.nl";
 
 // Met de hand gekozen voorstellingen die de genrelabels niet opnemen (musical), met vaste artiest en titel
 // (verzoek van de eigenaar 16 december 2026: de musical Cabaret met Chantal Janzen, toneel met ook komedie en
-// muzikaal via data/voorstelling-correcties.json).
+// muzikaal via data/voorstelling-correcties.json, en Huub Stapel).
 const VAST = {
   [`${BASIS}/voorstellingen/cabaret/`]: { artiesten: ["Chantal Janzen"], titel: "Cabaret", genre: "toneel" },
+  // Huub Stapel, 16 december 2026 op verzoek van de eigenaar; de zalen noemen het toneel.
+  [`${BASIS}/voorstellingen/huub-stapel/`]: { artiesten: ["Huub Stapel"], titel: "Mannen komen van Mars, vrouwen van Venus: Het onvermijdelijke vervolg", genre: "komedie" },
 };
 
 function status(blok) {
