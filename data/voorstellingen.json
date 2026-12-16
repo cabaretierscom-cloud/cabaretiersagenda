@@ -1793,6 +1793,18 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "chantal-janzen-cabaret",
+    "titel": "Cabaret",
+    "artiesten": [
+      "chantal-janzen"
+    ],
+    "genre": "toneel",
+    "ookGenres": [
+      "komedie",
+      "muzikaal"
+    ]
+  },
+  {
     "id": "charlie-mac-charlie-mac",
     "titel": "Charlie Mac",
     "artiesten": [
@@ -5728,14 +5740,6 @@
     ]
   },
   {
-    "id": "jeroens-clan-jeroens-clan",
-    "titel": "Jeroens Clan",
-    "artiesten": [
-      "jeroens-clan"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "jeroens-clan-juk",
     "titel": "JUK",
     "artiesten": [
@@ -6014,14 +6018,6 @@
   {
     "id": "jorgen-rayman-welkom-thuis-waar-niemand-op-je-zit-te-wachten",
     "titel": "Welkom thuis, waar niemand op je zit te wachten",
-    "artiesten": [
-      "jorgen-raymann"
-    ],
-    "genre": "cabaret"
-  },
-  {
-    "id": "jorgen-raymann-jorgen-raymann",
-    "titel": "Jörgen Raymann",
     "artiesten": [
       "jorgen-raymann"
     ],

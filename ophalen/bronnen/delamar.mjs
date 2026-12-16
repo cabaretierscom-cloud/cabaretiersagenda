@@ -8,6 +8,13 @@ import { herkenGenre, herkenSoort, netteHoofdletters } from "../lib/normaliseer.
 
 const BASIS = "https://delamar.nl";
 
+// Met de hand gekozen voorstellingen die de genrelabels niet opnemen (musical), met vaste artiest en titel
+// (verzoek van de eigenaar 16 december 2026: de musical Cabaret met Chantal Janzen, toneel met ook komedie en
+// muzikaal via data/voorstelling-correcties.json).
+const VAST = {
+  [`${BASIS}/voorstellingen/cabaret/`]: { artiesten: ["Chantal Janzen"], titel: "Cabaret", genre: "toneel" },
+};
+
 function status(blok) {
   const t = stripTags(blok).toLowerCase();
   if (/geannuleerd|afgelast/.test(t)) return "geannuleerd";
@@ -32,10 +39,13 @@ export default {
     for (const url of urls) {
       let html;
       try { html = await getText(url); } catch (e) { log(`overgeslagen: ${url} (${e.message})`); continue; }
-      const kop = html.match(/<div class="production__title">([\s\S]*?)<div class="production__description/)?.[1];
+      // Een speciale pagina (Cabaret) heeft geen omschrijving onder de kop: dan tot de eerste </section>.
+      const kop = html.match(/<div class="production__title">([\s\S]*?)<div class="production__description/)?.[1]
+        || html.match(/<div class="production__title">([\s\S]*?)<\/section>/)?.[1];
       if (!kop) continue;
       const genres = [...kop.matchAll(/<div class="genre[^"]*">([^<]*)<\/div>/g)].map((m) => stripTags(m[1]));
-      const genre = herkenGenre(genres);
+      const vast = VAST[url];
+      const genre = vast?.genre || herkenGenre(genres);
       if (!genre) continue;
       const naam = stripTags(kop.match(/<h1>([\s\S]*?)<\/h1>/)?.[1]);
       const ondertitel = stripTags(kop.match(/<\/h1>\s*<p>([\s\S]*?)<\/p>/)?.[1]);
@@ -52,9 +62,9 @@ export default {
         const labels = [...eigen.matchAll(/<div class="genre[^"]*">([^<]*)<\/div>/g)].map((m) => stripTags(m[1]));
         out.push({
           theater: "delamar",
-          artiesten: ondertitel && !rolverdeling ? [naam] : [],
-          titel: netteHoofdletters(ondertitel && !rolverdeling ? ondertitel : naam),
-          genre: herkenGenre(ondertitel) === "oudejaarsconference" ? "oudejaarsconference" : genre,
+          artiesten: vast ? vast.artiesten : ondertitel && !rolverdeling ? [naam] : [],
+          titel: vast ? vast.titel : netteHoofdletters(ondertitel && !rolverdeling ? ondertitel : naam),
+          genre: !vast && herkenGenre(ondertitel) === "oudejaarsconference" ? "oudejaarsconference" : genre,
           datum,
           tijd: tijd ? `${tijd[1].padStart(2, "0")}:${tijd[2]}` : null,
           status: status(eigen.slice(0, 1500)),
