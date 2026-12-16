@@ -3,7 +3,7 @@
 // duur en het geluidsbestand van de nieuwste aflevering, en het aantal afleveringen, naar
 // data/podcast-afleveringen.json. Lukt een feed niet, dan blijft de vorige vondst staan.
 // Alle afleveringen (titel, datum, duur, geluidsbestand; nieuwste eerst) gaan naar data/podcast-archief.json, voor de
-// lijst met afleveringen op de artiestpagina (voorstel december 2026, verzoek van de eigenaar).
+// lijst met afleveringen op de artiestpagina (16 december 2026, verzoek van de eigenaar).
 //
 // Gebruik: node scripts/podcasts.mjs
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
