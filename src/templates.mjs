@@ -1400,7 +1400,7 @@ ${podcastRij()}
   // Het kopvlak heeft één vaste kleur (geel, in donker paars; verzoek van de eigenaar 13 december 2026), uit de CSS.
   const KOP_KLEUR = "";
   // Zoekveld met het vergrootglas vooraan en de knop "zoeken" achter een stippellijn (optie C, verzoek van de eigenaar, november 2026).
-  function zoekFormulier(id = "home-q", voorbeeld = "Peter Pannekoek, Eindhoven of Carré") {
+  function zoekFormulier(id = "home-q", voorbeeld = "Peter Pannekoek, Utrecht of Carré") {
     return `<div class="home-zoek-rij">
       <form class="home-zoek" action="/agenda/" method="get" role="search">
         <label for="${id}" class="visually-hidden">Zoek op artiest, voorstelling, plaats of theater</label>
