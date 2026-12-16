@@ -2025,7 +2025,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     </div>
     <section class="block wrap az-blok zalen-lijst artiesten-lijst" aria-labelledby="az-titel">
       <h2 class="sub-head" id="az-titel">Alle artiesten</h2>
-      ${azLijst(echte, { voorbeeld: "Peter Pannekoek of Kim Schuddeboom" })}
+      ${azLijst(echte, { voorbeeld: "Peter Pannekoek of Kim Schuddeboom", plank: lachendLezen("wand") })}
       <p class="zie-ook">Bekijk ook: <a href="/alle-cabaretiers/">alle cabaretiers</a>, <a href="/alle-cabaretiers/vrouwen/">vrouwelijke cabaretiers</a> en <a href="/alle-cabaretiers/mannen/">mannelijke cabaretiers</a>.</p>
     </section>`;
     return layout({ title: "Artiesten op tournee: cabaret en comedy", description: kort(`${plural(echte.length, "artiest", "artiesten")} met aankomende voorstellingen in Nederland en België, van A tot Z: cabaretiers, comedians en groepen, met hun speeldata en kaarten.`), path: "/artiesten/", section: "artiesten", body, schema: { type: "CollectionPage", kruimels: [["Artiesten", "/artiesten/"]], hoofd: lijstLd([...echte].sort((x, y) => x.a.naam.localeCompare(y.a.naam, "nl")).map(({ a }) => [a.naam, `/artiesten/${a.id}/`])) } });
