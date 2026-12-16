@@ -796,6 +796,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // Met `artiest` (id -> ja/nee) alleen voorstellingen van die artiesten (zoals de mannen of vrouwen).
   // Paginaweergaven per artiest in de laatste 28 dagen (artiestpagina en voorstellingspagina's samen, zoals
   // op /dashboard/). "Nu in het theater" zet de meest bekeken artiesten vooraan; elke build werkt dat bij.
+  const ZONDER_DATA_WEERGAVEN = 25;
   const weergavenArtiest = new Map();
   for (const r of ga?.perioden?.[0]?.artiesten || []) {
     const id = String(r.pagePath || "").split("/")[2];
@@ -1961,7 +1962,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div>
       <div class="az" id="az">${[...groepen].map(([l, items]) => `<section class="az-group" id="letter-${l === "#" ? "0" : l}">
         <h3>${l}</h3>
-        <ul>${items.map(({ a, list }, i) => `${plank && i === 12 && l === [...groepen].find(([, g]) => g.length > 12)?.[0] ? plank : ""}${eersteAdv && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}<span class="ac">${plural(list.length, "datum", "data")}</span><span class="an">${esc(a.naam)}</span><span class="ad">Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}</span></a></li>`).join("")}${eersteAdv && l === [...groepen][0][0] && ![...groepen].some(([, g]) => g.length > 10) ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}${l === [...groepen].at(-1)[0] ? extraAdv.map((x) => `<li class="az-bol-li">${x}</li>`).join("") : ""}</ul>
+        <ul>${items.map(({ a, list }, i) => `${plank && i === 12 && l === [...groepen].find(([, g]) => g.length > 12)?.[0] ? plank : ""}${eersteAdv && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}${list.length ? `<span class="ac">${plural(list.length, "datum", "data")}</span>` : ""}<span class="an">${esc(a.naam)}</span><span class="ad">${list.length ? `Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}` : "Nu geen voorstellingen gepland"}</span></a></li>`).join("")}${eersteAdv && l === [...groepen][0][0] && ![...groepen].some(([, g]) => g.length > 10) ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}${l === [...groepen].at(-1)[0] ? extraAdv.map((x) => `<li class="az-bol-li">${x}</li>`).join("") : ""}</ul>
       </section>`).join("")}</div>
       <p class="empty" id="az-leeg" hidden>Geen artiest gevonden met deze naam.</p>`;
   }
@@ -2012,6 +2013,11 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const nu = nuInTheater();
     // Alleen echte artiesten: een voorstelling, avond of reeks als artiest (`geenArtiest`) staat niet in de lijst.
     const echte = artiestenMetData.filter(({ a }) => !a.geenArtiest);
+    // Ook artiesten zonder komende voorstellingen die nog veel bekeken worden (minstens ZONDER_DATA_WEERGAVEN
+    // paginaweergaven in de laatste 28 dagen) en een archief hebben, zoals Jochem Myjer (verzoek van de eigenaar
+    // 16 december 2026): hun pagina blijft bestaan, en zo blijven ze vindbaar in de lijst.
+    const zonderData = [...A.values()].filter((a) => !isFestival(a.id) && !a.geenArtiest && !db.gigsForArtist(a.id).length
+      && (weergavenArtiest.get(a.id) || 0) >= ZONDER_DATA_WEERGAVEN && db.eerderVoorArtist(a.id).length).map((a) => ({ a, list: [] }));
     // Kop in het wisselende kleurvlak zoals /theaters/ en /agenda/ (optie B, verzoek van de eigenaar november 2026):
     // titel en aantal, en de affiches van Nu op tournee steken over de onderrand, zoals op de homepage. Zoeken,
     // sorteren en de letters staan daaronder, boven de affichewand.
@@ -2025,7 +2031,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     </div>
     <section class="block wrap az-blok zalen-lijst artiesten-lijst" aria-labelledby="az-titel">
       <h2 class="sub-head" id="az-titel">Alle artiesten</h2>
-      ${azLijst(echte, { voorbeeld: "Peter Pannekoek of Kim Schuddeboom", plank: lachendLezen("wand") })}
+      ${azLijst([...echte, ...zonderData], { voorbeeld: "Peter Pannekoek of Kim Schuddeboom", plank: lachendLezen("wand") })}
       <p class="zie-ook">Bekijk ook: <a href="/alle-cabaretiers/">alle cabaretiers</a>, <a href="/alle-cabaretiers/vrouwen/">vrouwelijke cabaretiers</a> en <a href="/alle-cabaretiers/mannen/">mannelijke cabaretiers</a>.</p>
     </section>`;
     return layout({ title: "Artiesten op tournee: cabaret en comedy", description: kort(`${plural(echte.length, "artiest", "artiesten")} met aankomende voorstellingen in Nederland en België, van A tot Z: cabaretiers, comedians en groepen, met hun speeldata en kaarten.`), path: "/artiesten/", section: "artiesten", body, schema: { type: "CollectionPage", kruimels: [["Artiesten", "/artiesten/"]], hoofd: lijstLd([...echte].sort((x, y) => x.a.naam.localeCompare(y.a.naam, "nl")).map(({ a }) => [a.naam, `/artiesten/${a.id}/`])) } });
