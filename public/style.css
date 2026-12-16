@@ -2343,7 +2343,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Homepage: de rij Podcasts. */
 .pod-tegel { flex: 0 0 auto; display: flex; flex-direction: column; width: 200px; scroll-snap-align: start; color: var(--ink); text-decoration: none; }
 .pod-tegel .pod-vlak { width: 100%; transition: transform .2s ease, box-shadow .2s ease; }
-.pod-tegel:hover .pod-vlak, .pod-tegel:focus-visible .pod-vlak { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--ink); }
+.pod-tegel:hover .pod-vlak, .pod-tegel:focus-visible .pod-vlak { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
+.pod-tegel:active .pod-vlak { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
 .pod-tegel:focus-visible { outline: none; }
 .pod-tegel:focus-visible .pod-vlak { outline: 3px solid var(--ink); outline-offset: 4px; }
 .pod-tegel-wie { margin-top: 14px; font-weight: 700; line-height: 1.25; }
