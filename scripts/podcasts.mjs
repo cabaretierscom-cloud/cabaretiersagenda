@@ -2,6 +2,8 @@
 // podcast in data/podcasts.json (robots.txt en pauze per site via getText()) en schrijft per podcast de titel, datum,
 // duur en het geluidsbestand van de nieuwste aflevering, en het aantal afleveringen, naar
 // data/podcast-afleveringen.json. Lukt een feed niet, dan blijft de vorige vondst staan.
+// Alle afleveringen (titel, datum, duur, geluidsbestand; nieuwste eerst) gaan naar data/podcast-archief.json, voor de
+// lijst met afleveringen op de artiestpagina (voorstel december 2026, verzoek van de eigenaar).
 //
 // Gebruik: node scripts/podcasts.mjs
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
@@ -11,6 +13,9 @@ import { decodeEntities } from "../ophalen/lib/html.mjs";
 const podcasts = JSON.parse(readFileSync(new URL("../data/podcasts.json", import.meta.url), "utf8"));
 const bestand = new URL("../data/podcast-afleveringen.json", import.meta.url);
 const oud = existsSync(bestand) ? JSON.parse(readFileSync(bestand, "utf8")) : {};
+const archiefBestand = new URL("../data/podcast-archief.json", import.meta.url);
+const oudArchief = existsSync(archiefBestand) ? JSON.parse(readFileSync(archiefBestand, "utf8")) : {};
+const archief = {};
 const vandaag = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Amsterdam" });
 
 const tekst = (x) => decodeEntities(String(x || "").replace(/^<!\[CDATA\[|\]\]>$/g, "").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
@@ -34,10 +39,14 @@ for (const p of podcasts) {
     })).filter((x) => !isNaN(x.datum));
     lijst.sort((a, b) => b.datum - a.datum);
     const n = lijst[0];
+    // Zonder de naam van de podcast achter de titel ("… | RADIO WILLEKEUR").
+    const schoon = (t) => t.replace(/\s*[|–-]\s*([^|–-]+)$/, (m, x) => (/^(spears|radio willekeur)/i.test(x.trim()) || x.trim().toLowerCase() === p.naam.toLowerCase() ? "" : m));
+    const dag = (d) => d.toLocaleDateString("sv-SE", { timeZone: "Europe/Amsterdam" });
+    // Compact: t titel, d datum, s seconden, a geluidsbestand.
+    archief[p.id] = lijst.map((x) => ({ t: schoon(x.titel), d: dag(x.datum), ...(x.duur ? { s: x.duur } : {}), ...(x.audio ? { a: x.audio } : {}) }));
     uit[p.id] = {
-      // Zonder de naam van de podcast achter de titel ("… | RADIO WILLEKEUR").
-      titel: n.titel.replace(/\s*[|–-]\s*([^|–-]+)$/, (m, x) => (/^(spears|radio willekeur)/i.test(x.trim()) || x.trim().toLowerCase() === p.naam.toLowerCase() ? "" : m)),
-      datum: n.datum.toLocaleDateString("sv-SE", { timeZone: "Europe/Amsterdam" }),
+      titel: schoon(n.titel),
+      datum: dag(n.datum),
       ...(n.audio ? { audio: n.audio } : {}),
       ...(n.duur ? { duur: n.duur } : {}),
       afleveringen: items.length,
@@ -47,6 +56,9 @@ for (const p of podcasts) {
   } catch (e) {
     console.log(`${p.naam}: ${e.message}`);
     if (oud[p.id]) uit[p.id] = oud[p.id];
+    if (oudArchief[p.id]) archief[p.id] = oudArchief[p.id];
   }
 }
 writeFileSync(bestand, JSON.stringify(uit, null, 2) + "\n");
+// Eén aflevering per regel, zodat een nieuwe aflevering in git een kleine wijziging is.
+writeFileSync(archiefBestand, "{\n" + Object.entries(archief).map(([id, l]) => `${JSON.stringify(id)}: [\n${l.map((x) => JSON.stringify(x)).join(",\n")}\n]`).join(",\n") + "\n}\n");

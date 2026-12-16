@@ -1260,3 +1260,69 @@
     });
   }
 })();
+
+// Eerdere afleveringen van een podcast (voorstel december 2026; de nieuwste staat al bovenaan): de eerste tien staan in de pagina; "Toon meer" en zoeken
+// laden de hele lijst uit /podcasts/<id>.js. Elke aflevering speelt pas na een klik, één tegelijk.
+(() => {
+  const PER = 10;
+  const datum = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("nl-NL", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const speelIcoon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>';
+  const rij = (x, id) => `<li class="pod-ep">${x.a ? `<button type="button" class="pod-ep-speel" data-audio="${esc(x.a)}" data-podcast="${esc(id)}" aria-label="Luister: ${esc(x.t)}">${speelIcoon}</button>` : '<span class="pod-ep-speel leeg" aria-hidden="true"></span>'}<span class="pod-ep-t"><span class="pod-ep-titel">${esc(x.t)}</span><span class="pod-ep-meta"><time datetime="${x.d}">${datum(x.d)}</time>${x.s >= 60 ? ` · ${Math.round(x.s / 60)} min` : ""}</span></span></li>`;
+  document.addEventListener("click", (e) => {
+    const knop = e.target.closest(".pod-ep-speel[data-audio]");
+    if (!knop) return;
+    const speler = document.createElement("audio");
+    speler.className = "pod-speler";
+    speler.controls = true;
+    speler.preload = "none";
+    speler.src = knop.dataset.audio;
+    const li = knop.closest(".pod-ep");
+    li.classList.add("speelt");
+    li.append(speler);
+    knop.disabled = true;
+    speler.play().catch(() => {});
+    speler.addEventListener("play", () => { for (const a of document.querySelectorAll("audio.pod-speler")) if (a !== speler) a.pause(); });
+  });
+  for (const blok of document.querySelectorAll(".pod-archief")) {
+    for (const k of blok.querySelectorAll(".pod-ep-speel[hidden]")) k.hidden = false;
+    const lijst = blok.querySelector(".pod-eps"), meerP = blok.querySelector(".pod-meer-p"), meer = blok.querySelector(".pod-meer");
+    const zoekLabel = blok.querySelector(".pod-zoek"), zoek = zoekLabel?.querySelector("input"), geen = blok.querySelector(".pod-geen");
+    const id = blok.dataset.podcast;
+    let alles = null, laden = null, getoond = lijst.children.length, gevonden = null;
+    const haal = () => (laden ??= fetch(blok.dataset.archief).then((r) => r.json()).then((x) => (alles = x.slice(1))));
+    const teken = () => {
+      const bron = gevonden || alles;
+      // Afleveringen die al spelen blijven staan zolang de lijst niet verandert.
+      lijst.innerHTML = bron.slice(0, getoond).map((x) => rij(x, id)).join("");
+      const rest = bron.length - getoond;
+      if (meerP) {
+        meerP.hidden = rest <= 0;
+        if (rest > 0) meer.textContent = `Toon meer afleveringen (${Math.min(PER, rest)} van ${rest})`;
+      }
+      if (geen) geen.hidden = bron.length > 0;
+    };
+    if (meerP) {
+      meerP.hidden = false;
+      meer.addEventListener("click", async () => {
+        meer.disabled = true;
+        try { await haal(); getoond += PER; teken(); } catch { meer.disabled = false; return; }
+        meer.disabled = false;
+      });
+    }
+    if (zoek) {
+      zoekLabel.hidden = false;
+      let wacht;
+      zoek.addEventListener("input", () => {
+        clearTimeout(wacht);
+        wacht = setTimeout(async () => {
+          try { await haal(); } catch { return; }
+          const q = zoek.value.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+          gevonden = q ? alles.filter((x) => x.t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(q)) : null;
+          getoond = PER;
+          teken();
+        }, 150);
+      });
+    }
+  }
+})();

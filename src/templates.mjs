@@ -941,6 +941,26 @@ ${tabBalk(path, section)}${noindex ? "" : `
         .map((p) => ({ ...p, artiesten: p.artiesten.filter((x) => A.has(x)), festivals: (p.festivals || []).filter((x) => F.has(x)), laatste: afl[p.id] }));
     } catch { return []; }
   })();
+  // Alle afleveringen per podcast (scripts/podcasts.mjs, data/podcast-archief.json; voorstel december 2026, verzoek van de
+  // eigenaar): de nieuwste staan in de pagina, de rest laadt agenda.js uit /podcasts/<id>.js (build.mjs).
+  const POD_ARCHIEF = (() => { try { return JSON.parse(readFileSync(new globalThis.URL("../data/podcast-archief.json", import.meta.url), "utf8")); } catch { return {}; } })();
+  const POD_IN_PAGINA = 10;
+  const podArchiefVersie = (id) => createHash("sha1").update(JSON.stringify(POD_ARCHIEF[id] || [])).digest("hex").slice(0, 10);
+  const podDatum = (d) => new Intl.DateTimeFormat("nl-NL", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d + "T12:00:00Z"));
+  function podAfleveringen(p) {
+    // De nieuwste staat al bovenaan de kaart, dus de lijst begint bij de tweede.
+    const lijst = (POD_ARCHIEF[p.id] || []).slice(1);
+    if (!lijst.length) return "";
+    const rij = (x) => `<li class="pod-ep">${x.a ? `<button type="button" class="pod-ep-speel" data-audio="${esc(x.a)}" data-podcast="${esc(p.id)}" aria-label="Luister: ${esc(x.t)}" hidden>${ICON_SPEEL}</button>` : `<span class="pod-ep-speel leeg" aria-hidden="true"></span>`}<span class="pod-ep-t"><span class="pod-ep-titel">${esc(x.t)}</span><span class="pod-ep-meta"><time datetime="${x.d}">${esc(podDatum(x.d))}</time>${x.s >= 60 ? ` · ${podMinuten(x.s)}` : ""}</span></span></li>`;
+    const rest = lijst.length - POD_IN_PAGINA;
+    return `<div class="pod-archief" data-archief="/podcasts/${esc(p.id)}.js?v=${podArchiefVersie(p.id)}" data-totaal="${lijst.length}" data-podcast="${esc(p.id)}">
+          <h4 class="pod-archief-kop">Eerdere afleveringen <span>(${lijst.length.toLocaleString("nl-NL")})</span></h4>
+          ${lijst.length > 20 ? `<label class="pod-zoek" hidden><span class="visually-hidden">Zoek in de afleveringen van ${esc(p.naam)}</span><input type="search" placeholder="Zoek in ${lijst.length.toLocaleString("nl-NL")} afleveringen" autocomplete="off"></label>` : ""}
+          <ol class="pod-eps">${lijst.slice(0, POD_IN_PAGINA).map(rij).join("")}</ol>
+          <p class="pod-geen" hidden>Geen afleveringen gevonden.</p>
+          ${rest > 0 ? `<p class="laad-meer pod-meer-p" hidden><button type="button" class="btn pod-meer">Toon meer afleveringen (${Math.min(POD_IN_PAGINA, rest)} van ${rest})</button></p>` : ""}
+        </div>`;
+  }
   const ICON_MIC = '<svg class="ic-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5M8.5 21.5h7"/></svg>';
   const ICON_SPEEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>';
   const podMinuten = (s) => (s >= 60 ? `${Math.round(s / 60)} min` : "");
@@ -987,6 +1007,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
           ${l.audio ? `<button type="button" class="pod-speel" data-audio="${esc(l.audio)}" data-podcast="${esc(p.id)}" hidden>${ICON_SPEEL}<span>Luister</span>${l.duur ? `<span class="pod-duur">${podMinuten(l.duur)}</span>` : ""}</button>` : ""}</div>` : ""}
           <div class="pod-links">${knoppen}</div>
         </div>
+        ${podAfleveringen(p)}
       </article>`;
     };
     return `<section class="pod-blok" id="podcast" aria-labelledby="podcast-titel">
@@ -3990,7 +4011,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     geoPlaats,
     adresVan,
     genrePad, controlePagina, dashboardPagina, dashboardPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
-    home, agendaIndex, agendaData, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, about, privacy, notFound,
+    home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, about, privacy, notFound,
     voorstellingPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
   };
 }

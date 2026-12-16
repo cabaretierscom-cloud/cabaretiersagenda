@@ -89,6 +89,9 @@ write("/", t.home());
 write("/agenda/", t.agendaIndex());
 // .js in plaats van .json: de server verstuurt javascript ingepakt (brotli), JSON niet. De inhoud is JSON.
 writeFileSync(join(out, "agenda", "alles.js"), JSON.stringify(t.agendaData()));
+// Alle afleveringen per podcast voor de lijst op de artiestpagina (agenda.js laadt ze pas bij "Toon meer" of zoeken).
+mkdirSync(join(out, "podcasts"), { recursive: true });
+for (const [id, lijst] of Object.entries(t.podArchief())) writeFileSync(join(out, "podcasts", `${id}.js`), JSON.stringify(lijst));
 // Postcodes met coördinaten voor zoeken op postcode op /in-de-buurt/ (data/postcodes.json, GeoNames); ook als .js.
 mkdirSync(join(out, "in-de-buurt"), { recursive: true });
 writeFileSync(join(out, "in-de-buurt", "postcodes.js"), readFileSync(new URL("./data/postcodes.json", import.meta.url), "utf8"));
