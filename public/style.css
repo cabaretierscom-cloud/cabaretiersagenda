@@ -2342,13 +2342,6 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 @media (max-width: 760px) { .pod-knop { box-sizing: border-box; width: auto; max-width: calc(100% - 4px); min-width: 0; } .pod-knop-t b { white-space: normal; } .pod-knop-t .pk-n { display: inline-block; } }
 /* Bij twee podcasts begint de tweede naam op een nieuwe regel als hij niet meer past, niet midden in een naam (15 december 2026, verzoek van de eigenaar). */
 
-/* In de kop van artiest-, voorstellings- en theaterpagina's (theaters sinds 15 december 2026, verzoek van de eigenaar; festival-, plaats- en genre per plaats-pagina's dezelfde dag weer terug, verzoek van de eigenaar) zijn de knopjes van website, sociale media en voorstellingen wit met
-   zwarte tekst, rand en harde schaduw, zoals het podcastkaartje (optie B, verzoek van de eigenaar 15 december 2026,
-   ontwerp op de tak voorstel-artiest-knoppen-wit). De genreknopjes op voorstellingspagina's (.genre-knoppen) blijven doorzichtig zonder schaduw (verzoek van de eigenaar 15 december 2026). */
-.zaal-kop:not(.festival-pagina-kop) .zaal-socials a, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten:not(.genre-knoppen) li > * { background: #fff; color: #121212; border: 2px solid #121212; box-shadow: 3px 3px 0 #121212; }
-.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:hover, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten:not(.genre-knoppen) a:hover { box-shadow: 3px 3px 0 #121212, inset 0 0 0 1px #121212; }
-.zaal-kop:not(.festival-pagina-kop) .zaal-socials a:focus-visible, .zaal-kop:not(.festival-pagina-kop) .zaal-feiten:not(.genre-knoppen) a:focus-visible { outline-color: #121212; }
-
 /* Alle afleveringen van een podcast in de kaart op de artiestpagina (voorstel december 2026, verzoek van de eigenaar):
    een genummerde lijst onder de stippellijn, per aflevering een rond speelknopje, titel, datum en duur. */
 .pod-archief { grid-column: 1 / -1; margin-top: 4px; padding-top: 16px; border-top: 2px dashed var(--ink); }
