@@ -115,6 +115,7 @@ export function loadData(dir, { today }) {
     if (!LANDEN[f.land]) errors.push(`festival ${f.id}: onbekend land "${f.land}"`);
     if (!FESTIVALSOORTEN[f.soort]) errors.push(`festival ${f.id}: onbekende soort "${f.soort}" (kies uit ${Object.keys(FESTIVALSOORTEN).join(", ")})`);
     for (const a of f.artiesten || []) if (!A.has(a)) errors.push(`festival ${f.id}: onbekende artiest "${a}"`);
+    if (f.kleur != null && !KLEUREN[f.kleur]) errors.push(`festival ${f.id}: onbekende kleur "${f.kleur}"`);
   }
 
   const U = byId(uitgelicht, "uitgelicht.json");

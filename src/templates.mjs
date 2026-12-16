@@ -584,7 +584,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const F = db.festivals;
   const festivalsMetData = [...F.values()].map((f) => ({ f, list: db.gigsForFestival(f.id) })).filter((x) => x.list.length)
     .sort((x, y) => x.list[0].datum.localeCompare(y.list[0].datum));
-  const festivalKleur = (f) => A.get((f.artiesten || [])[0])?.kleur || "geel";
+  const festivalKleur = (f) => f.kleur || A.get((f.artiesten || [])[0])?.kleur || "geel";
   const zalenMetData = [...T.values()].filter((t) => db.gigsForTheater(t.id).length);
   // Interne links in de SEO-teksten en vragen (verzoek van de eigenaar, november 2026): de eerste keer dat een
   // onderwerp (try-outs, premières, comedyclubs, een genre, vanavond, in de buurt …), een zaal, een artiest of
