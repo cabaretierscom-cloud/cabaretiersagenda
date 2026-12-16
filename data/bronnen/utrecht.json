@@ -37,7 +37,7 @@
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/kintsugi-patrick-laureij",
       "datum": "2027-01-19",
       "tijd": "20:00",
-      "status": "gepland"
+      "status": "uitverkocht"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -167,7 +167,7 @@
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/zeg-maar-u-de-broers-van-arkel",
       "datum": "2027-01-12",
       "tijd": "20:30",
-      "status": "gepland"
+      "status": "uitverkocht"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -1466,6 +1466,13 @@
         "citaat": "Een stevig ritme, goede punchlines en een duidelijke structuur."
       }
     ],
+    "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/niks-aan-het-handje-joosen-en-de-jager": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": null,
+        "citaat": "Joosen en de Jager overtreffen zichzelf in alles."
+      }
+    ],
     "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/baby-reindeer-kobra-theaterproducties-thijs-van-de-meeberg": [
       {
         "medium": "De Telegraaf",
@@ -1601,22 +1608,14 @@
     ],
     "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/vieren-grof-geschud": [
       {
-        "medium": "Trouw",
-        "sterren": 4,
-        "citaat": "De fraaie meerstemmige liedjes zorgen voor ontroering. Zo ontstaat een fijne balans tussen schoonheid en schuring.",
-        "over": "hun vorige programma ‘Kroost’"
-      },
-      {
         "medium": "De Standaard",
         "sterren": 5,
-        "citaat": "Een hoogst getalenteerd cabaretduo.",
-        "over": "hun vorige programma ‘Kroost’"
+        "citaat": "Deze volbloed cabaretvoorstelling is een verademing."
       },
       {
         "medium": "Knack",
-        "sterren": null,
-        "citaat": "Bijna perfect cabaret.",
-        "over": "hun vorige programma ‘Kroost’"
+        "sterren": 4,
+        "citaat": "Vieren is een topvoorstelling die doet lachen, huilen, in elke seconde ontwapenend en warm is."
       }
     ],
     "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/winas-wereld-wina-ricardo": [

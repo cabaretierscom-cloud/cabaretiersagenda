@@ -1,7 +1,7 @@
 {
   "bron": "de-veste",
   "naam": "Theater De Veste",
-  "opgehaald": "2026-12-03",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "theater-de-veste",
@@ -13,58 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-de-veste",
-      "artiesten": [
-        "Khalid Alterch | ICE"
-      ],
-      "titel": "Live in het theater",
-      "genre": "cabaret",
-      "datum": "2026-12-05",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.theaterdeveste.nl/programma/live-in-het-theater-znp5"
-    },
-    {
-      "theater": "theater-de-veste",
-      "artiesten": [
-        "Sjaak Bral"
-      ],
-      "titel": "Vaarwel 2026",
-      "genre": "cabaret",
-      "datum": "2026-12-11",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theaterdeveste.nl/programma/vaarwel-2026-tz5d"
-    },
-    {
-      "theater": "theater-de-veste",
-      "artiesten": [
-        "Theater Stof"
-      ],
-      "titel": "De kleine ijsbeer (2+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-13",
-      "tijd": "10:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.theaterdeveste.nl/programma/de-kleine-ijsbeer-2-jx77"
-    },
-    {
-      "theater": "theater-de-veste",
-      "artiesten": [
-        "Theater Stof"
-      ],
-      "titel": "De kleine ijsbeer (2+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-13",
-      "tijd": "11:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.theaterdeveste.nl/programma/de-kleine-ijsbeer-2-jx77"
-    },
     {
       "theater": "theater-de-veste",
       "artiesten": [
@@ -109,18 +57,18 @@
       "artiesten": [
         "André Kuipers Space Academy"
       ],
-      "titel": "Missie Maan: Astronauten gezocht (familie 8+)",
+      "titel": "Missie Maan: Astronauten gezocht",
       "genre": "kindervoorstellingen",
       "datum": "2026-12-29",
       "tijd": "19:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.theaterdeveste.nl/programma/missie-maan-astronauten-gezocht-familie-8-rptl"
+      "bron": "https://www.theaterdeveste.nl/programma/missie-maan-astronauten-gezocht-rptl"
     },
     {
       "theater": "theater-de-veste",
       "artiesten": [
-        "Kim Karssen, Oscar Smit & Piet van Eeghen"
+        "Oscar Smit, Kim Karssen & Piet van Eeghen"
       ],
       "titel": "Cabarestafette: NIEUW GELUID!",
       "genre": "cabaret",
@@ -194,6 +142,175 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterdeveste.nl/programma/mijn-kleuren-2-qh5h"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Diverse comedians"
+      ],
+      "titel": "De Comedy Club",
+      "genre": "comedy",
+      "datum": "2027-01-14",
+      "tijd": "20:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/de-comedy-club-4ngt"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Buurman & Buurman"
+      ],
+      "titel": "Buurman & Buurman bouwen een feestje (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-17",
+      "tijd": "13:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/buurman-buurman-bouwen-een-feestje-4-d2x4"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Buurman & Buurman"
+      ],
+      "titel": "Buurman & Buurman bouwen een feestje (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-17",
+      "tijd": "15:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/buurman-buurman-bouwen-een-feestje-4-d2x4"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Achref Adhadhi"
+      ],
+      "titel": "Wonder (2,5+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-04",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/wonder-2-5-fgnw"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Achref Adhadhi"
+      ],
+      "titel": "Wonder (2,5+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-04",
+      "tijd": "11:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/wonder-2-5-fgnw"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Pieter Jouke"
+      ],
+      "titel": "Uit Stilstand",
+      "genre": "cabaret",
+      "datum": "2027-04-09",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/uit-stilstand-8k7f"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Jelka van Houten & Sanne Wallis de Vries"
+      ],
+      "titel": "Lift",
+      "genre": "cabaret",
+      "datum": "2027-04-15",
+      "tijd": "20:15",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/lift-tzqn"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Freek de Jonge"
+      ],
+      "titel": "Wisten wij veel",
+      "genre": "cabaret",
+      "datum": "2027-04-17",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/wisten-wij-veel-jx22"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Jaski & Groenteman"
+      ],
+      "titel": "De Musical Zonder Billen (3+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-25",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/de-musical-zonder-billen-3-5y5r"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Klaas van der Eerden"
+      ],
+      "titel": "Imperfect",
+      "genre": "cabaret",
+      "datum": "2027-04-28",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/imperfect-nln8"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Meneer Monster"
+      ],
+      "titel": "De waanzinnige boomhut van 78 verdiepingen (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-02",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/de-waanzinnige-boomhut-van-78-verdiepingen-6-rprz"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Het Ministerie van Onverrichter Zake"
+      ],
+      "titel": "Houtje (3+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-09",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/houtje-3-lbld"
+    },
+    {
+      "theater": "theater-de-veste",
+      "artiesten": [
+        "Het Ministerie van Onverrichter Zake"
+      ],
+      "titel": "Houtje (3+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-09",
+      "tijd": "11:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterdeveste.nl/programma/houtje-3-lbld"
     },
     {
       "theater": "theater-de-veste",
@@ -402,19 +519,6 @@
       "status": "gepland",
       "soort": "try-out",
       "bron": "https://www.theaterdeveste.nl/programma/try-outs-qzcp"
-    },
-    {
-      "theater": "theater-de-veste",
-      "artiesten": [
-        "Kor Hoebe"
-      ],
-      "titel": "Korrelrelatie",
-      "genre": "cabaret",
-      "datum": "2027-06-19",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.theaterdeveste.nl/programma/korrelrelatie-9ynz"
     }
   ],
   "recensies": {
@@ -422,12 +526,17 @@
       {
         "medium": "de Volkskrant",
         "sterren": 4,
-        "citaat": "Zowel het dwingende commentaar van de kinderen als de nukkige onhandigheid van de volwassenen is hilarisch én herkenbaar."
+        "citaat": "Hilarisch én herkenbaar."
       },
       {
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Heerlijk ontregelende dansmiddag vol vervoering en ongemak"
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "In deze heerlijke jeugddansvoorstelling zijn de volwassenen kinderachtig en de kinderen wijs"
       }
     ],
     "https://www.theaterdeveste.nl/programma/noodzakelijk-kwaad-qh5y": [
@@ -441,7 +550,28 @@
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "Voor alle kinderoogjes in de zaal moet het haast magisch zijn hoe de animatiewereld en de echte wereld met elkaar versmelten."
+        "citaat": "Haast magisch hoe de animatiewereld en de echte wereld met elkaar versmelten."
+      }
+    ],
+    "https://www.theaterdeveste.nl/programma/wisten-wij-veel-jx22": [
+      {
+        "medium": "Trouw",
+        "sterren": 5,
+        "citaat": "Freek is en blijft de meester, fenomenaal."
+      }
+    ],
+    "https://www.theaterdeveste.nl/programma/imperfect-nln8": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Van der Eerden wil vermaken en dat doet hij. De amusementswaarde van ‘Blijven drijven’ ligt hoog!"
+      }
+    ],
+    "https://www.theaterdeveste.nl/programma/houtje-3-lbld": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Zo tonen ze zich meesters in het blootleggen én aanwakkeren van de creativiteit, speelsheid en verbeeldingskracht van de allerjongsten. Niets dan abstractie, een hele hoop fantasie, en een klein Houtje hebben ze ervoor nodig."
       }
     ],
     "https://www.theaterdeveste.nl/programma/ravot-fhtj": [
@@ -454,13 +584,6 @@
         "medium": "NRC",
         "sterren": 4,
         "citaat": "Tunru is een ras-entertainer"
-      }
-    ],
-    "https://www.theaterdeveste.nl/programma/korrelrelatie-9ynz": [
-      {
-        "medium": "Het Parool",
-        "sterren": null,
-        "citaat": "Kor Hoebe improviseert als de beste"
       }
     ]
   }

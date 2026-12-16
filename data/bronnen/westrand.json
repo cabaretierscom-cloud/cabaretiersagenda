@@ -1,7 +1,7 @@
 {
   "bron": "westrand",
   "naam": "Westrand",
-  "opgehaald": "2026-12-10",
+  "opgehaald": "2026-12-16",
   "theaters": [
     {
       "id": "westrand-dilbeek",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "westrand-dilbeek",
-      "artiesten": [
-        "Die Verdammte Spielerei"
-      ],
-      "titel": "Porselijm",
-      "genre": "comedy",
-      "datum": "2026-12-12",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.westrand.be/programma/die-verdammte-spielerei-fy32"
-    },
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
@@ -133,6 +120,84 @@
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
+        "De Kombak"
+      ],
+      "titel": "Manmanman",
+      "genre": "comedy",
+      "datum": "2027-01-30",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/de-kombak-qlxy"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Rosalie Custers"
+      ],
+      "titel": "Vaas",
+      "genre": "comedy",
+      "datum": "2027-05-19",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/rosalie-custers-tgkp"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Frames"
+      ],
+      "titel": "Alexander Vantournhout / Not Standing",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-22",
+      "tijd": "17:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/frames-tgkk"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Frames"
+      ],
+      "titel": "Alexander Vantournhout / Not Standing",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-22",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/frames-tgkk"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Frames"
+      ],
+      "titel": "Alexander Vantournhout / Not Standing",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-23",
+      "tijd": "17:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/frames-tgkk"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Voor normale mensen",
+      "genre": "comedy",
+      "datum": "2027-05-26",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/dries-heyneman-mcjy"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
         "Rust Roest"
       ],
       "titel": "Het Prethuis en Safier",
@@ -146,9 +211,9 @@
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
-        "Trix (4+)"
+        "Theater FroeFroe"
       ],
-      "titel": "Theater FroeFroe",
+      "titel": "Trix (4+)",
       "genre": "kindervoorstellingen",
       "datum": "2027-05-30",
       "tijd": "15:00",

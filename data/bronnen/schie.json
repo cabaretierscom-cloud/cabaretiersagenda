@@ -197,8 +197,10 @@
     },
     {
       "theater": "theater-aan-de-schie",
-      "artiesten": [],
-      "titel": "Stand-up het jaar uit!",
+      "artiesten": [
+        "Stand-up het jaar uit!"
+      ],
+      "titel": "Met Thjum Arts, Gerrie Smits e.a",
       "genre": "cabaret",
       "datum": "2026-12-30",
       "tijd": "20:15",
@@ -228,7 +230,7 @@
       "genre": "cabaret",
       "datum": "2027-04-09",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://theateraandeschie.nl/voorstelling/david-van-rosmalen-als-ik-jou-was"
     },
@@ -397,7 +399,7 @@
       "genre": "cabaret",
       "datum": "2027-01-08",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://theateraandeschie.nl/voorstelling/cameretten-finalistentournee"
     },

@@ -682,6 +682,19 @@
     {
       "theater": "arenberg",
       "artiesten": [
+        "Adriaan en Lander Severins"
+      ],
+      "titel": "Broer",
+      "genre": "stand-up",
+      "datum": "2027-10-28",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.arenberg.be/nl/programma/adriaan-en-lander-severins/a0NP500000U5gqCMAR"
+    },
+    {
+      "theater": "arenberg",
+      "artiesten": [
         "Alex Agnew"
       ],
       "titel": "No more heroes",
@@ -793,6 +806,33 @@
         "medium": "De Standaard",
         "sterren": null,
         "citaat": "Een voorstelling vol bloemrijke taal, maar ook breekbaar als een scherf."
+      }
+    ],
+    "https://www.arenberg.be/nl/programma/adriaan-en-lander-severins/a0NP500000U5gqCMAR": [
+      {
+        "medium": "De Standaard",
+        "sterren": 5,
+        "citaat": "Grof Geschud heeft niets van zijn magie en wilde frisheid verloren."
+      },
+      {
+        "medium": "Knack",
+        "sterren": null,
+        "citaat": "Bijna perfect cabaret."
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Een fijne balans tussen schoonheid en schuring."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Van een verfrissende, allegorische klasse"
+      },
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "Een geschenk voor de cabaretwereld in België en Nederland."
       }
     ]
   }
