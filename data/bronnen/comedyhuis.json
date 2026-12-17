@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-12-16",
+  "opgehaald": "2026-12-17",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -13,17 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Woensdagavondshow – feestdageneditie",
-      "genre": "stand-up",
-      "datum": "2026-12-16",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/woensdagavondshow-feestdageneditie-16-december-2026/"
-    },
     {
       "theater": "comedyhuis-utrecht",
       "artiesten": [],
@@ -289,6 +278,23 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/zaterdagavondshow-26-december/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Kargadoor",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.kargadoor.nl"
+      },
+      "artiesten": [],
+      "titel": "Comedytalenten Vandestreek",
+      "genre": "stand-up",
+      "datum": "2026-12-27",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedytalenten-vandestreek-utrecht-27-december/"
     }
   ],
   "recensies": {}

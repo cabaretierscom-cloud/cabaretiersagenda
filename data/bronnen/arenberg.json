@@ -1,7 +1,7 @@
 {
   "bron": "arenberg",
   "naam": "Arenberg",
-  "opgehaald": "2026-12-16",
+  "opgehaald": "2026-12-17",
   "theaters": [
     {
       "id": "arenberg",
@@ -717,6 +717,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.arenberg.be/nl/programma/jan-linssen/a0NP500000K0q6SMAR"
+    },
+    {
+      "theater": "arenberg",
+      "artiesten": [
+        "Tim Loobuyck"
+      ],
+      "titel": "Ijsbreker",
+      "genre": "stand-up",
+      "datum": "2027-12-11",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.arenberg.be/nl/programma/tim-loobuyck/a0NP500000a0JKTMA2"
     }
   ],
   "recensies": {
@@ -810,14 +823,24 @@
     ],
     "https://www.arenberg.be/nl/programma/adriaan-en-lander-severins/a0NP500000U5gqCMAR": [
       {
+        "medium": "Knack",
+        "sterren": 4,
+        "citaat": "Misschien wel de meest betekenisvolle voorstelling van het seizoen"
+      },
+      {
+        "medium": "Het Nieuwsblad",
+        "sterren": 5,
+        "citaat": "Broze band tussen briljante broers"
+      },
+      {
+        "medium": "Humo",
+        "sterren": 4,
+        "citaat": "Klonk de naam Severins al als een klok, dan nu dubbel zo hard"
+      },
+      {
         "medium": "De Standaard",
         "sterren": 5,
         "citaat": "Grof Geschud heeft niets van zijn magie en wilde frisheid verloren."
-      },
-      {
-        "medium": "Knack",
-        "sterren": null,
-        "citaat": "Bijna perfect cabaret."
       },
       {
         "medium": "Trouw",

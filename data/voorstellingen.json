@@ -108,6 +108,24 @@
         "bron": "https://www.arenberg.be/nl/programma/adriaan-en-lander-severins/a0NP500000U5gqCMAR"
       },
       {
+        "medium": "Het Nieuwsblad",
+        "sterren": 5,
+        "citaat": "Broze band tussen briljante broers",
+        "bron": "https://www.arenberg.be/nl/programma/adriaan-en-lander-severins/a0NP500000U5gqCMAR"
+      },
+      {
+        "medium": "Humo",
+        "sterren": 4,
+        "citaat": "Klonk de naam Severins al als een klok, dan nu dubbel zo hard",
+        "bron": "https://www.arenberg.be/nl/programma/adriaan-en-lander-severins/a0NP500000U5gqCMAR"
+      },
+      {
+        "medium": "Knack",
+        "sterren": 4,
+        "citaat": "Misschien wel de meest betekenisvolle voorstelling van het seizoen",
+        "bron": "https://www.arenberg.be/nl/programma/adriaan-en-lander-severins/a0NP500000U5gqCMAR"
+      },
+      {
         "medium": "Theaterparadijs",
         "sterren": 4,
         "citaat": "Een geschenk voor de cabaretwereld in België en Nederland.",
@@ -117,12 +135,6 @@
         "medium": "Trouw",
         "sterren": 4,
         "citaat": "Een fijne balans tussen schoonheid en schuring.",
-        "bron": "https://www.arenberg.be/nl/programma/adriaan-en-lander-severins/a0NP500000U5gqCMAR"
-      },
-      {
-        "medium": "Knack",
-        "sterren": null,
-        "citaat": "Bijna perfect cabaret.",
         "bron": "https://www.arenberg.be/nl/programma/adriaan-en-lander-severins/a0NP500000U5gqCMAR"
       },
       {
@@ -1789,6 +1801,14 @@
     "titel": "Het meisje dat de wereld schreef",
     "artiesten": [
       "cezanne-tegelberg-en-company-turks-gesproken"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "cezanne-tegelberg-het-meisje-dat-de-wereld-schreef",
+    "titel": "Het Meisje dat de Wereld Schreef",
+    "artiesten": [
+      "cezanne-tegelberg"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -3614,6 +3634,14 @@
     "theater": "comedyhuis-utrecht"
   },
   {
+    "id": "duda-paiva-en-holland-opera-manenwolf-en-de-gier",
+    "titel": "Manenwolf en de Gier",
+    "artiesten": [
+      "duda-paiva-en-holland-opera"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "dutch-courage-rachel-morton-young-comedyhuis-utrecht",
     "titel": "Dutch Courage – Rachel Morton-Young",
     "artiesten": [],
@@ -4093,6 +4121,14 @@
     "genre": "kleinkunst"
   },
   {
+    "id": "feest-in-de-tovertuin-woezel-en-pip-de-musical",
+    "titel": "Woezel & Pip De Musical",
+    "artiesten": [
+      "feest-in-de-tovertuin"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "felix-redka-comedy-cafe-amsterdam",
     "titel": "Felix Redka",
     "artiesten": [],
@@ -4223,14 +4259,6 @@
     "titel": "Alexander Vantournhout / Not Standing",
     "artiesten": [
       "frames"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "franciscus-de-familiemusical-koemi",
-    "titel": "Koemi",
-    "artiesten": [
-      "franciscus-de-familiemusical"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -4589,6 +4617,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "grote-mensen-boef",
+    "titel": "Boef",
+    "artiesten": [
+      "grote-mensen"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "grote-mensen-skeletje",
     "titel": "Skeletje",
     "artiesten": [
@@ -4900,14 +4936,6 @@
     "titel": "Meiden & Prinsen",
     "artiesten": [
       "het-filiaal"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "het-filiaal-theatermakers-de-jongen-die-van-de-wereld-hield",
-    "titel": "De jongen die van de wereld hield",
-    "artiesten": [
-      "het-filiaal-theatermakers"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -6567,14 +6595,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "klein-amsterdam-producties-gonnie-en-gijsje-samen-op-stap",
-    "titel": "Gonnie en Gijsje samen op stap",
-    "artiesten": [
-      "klein-amsterdam-producties"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "klein-amsterdam-producties-nijntje-op-de-fiets",
     "titel": "nijntje op de fiets",
     "artiesten": [
@@ -7324,14 +7344,6 @@
         "bron": "https://www.theaterdeveste.nl/programma/en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow-6-nld1"
       }
     ]
-  },
-  {
-    "id": "maas-theater-en-dans-grote-mensen-skeletje",
-    "titel": "Skeletje",
-    "artiesten": [
-      "maas-theater-en-dans-grote-mensen"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "maas-theater-en-dans-let-s-flow",
@@ -8576,14 +8588,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "om-de-hoek-woont-een-struik-feikeshuis-plankton",
-    "titel": "Feikeshuis | Plankton",
-    "artiesten": [
-      "om-de-hoek-woont-een-struik"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "onias-landveld-jorgen-raymann-emiel-van-der-logt-howard-komproe-joshua-timisela",
     "titel": "Papa Zonder Handleiding XL",
     "artiesten": [
@@ -9698,14 +9702,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "rendier-raak-mij-alba-theaterhuis",
-    "titel": "Alba theaterhuis",
-    "artiesten": [
-      "rendier-raak-mij"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "rene-oskam-carrousel",
     "titel": "Carrousel",
     "artiesten": [
@@ -10621,6 +10617,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "silas-neumann-en-joeso-peters-graven",
+    "titel": "Graven",
+    "artiesten": [
+      "silas-neumann-en-joeso-peters"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "silvesters-comedy-club-comedy-night-in-orpheus",
     "titel": "Comedy Night in Orpheus!",
     "artiesten": [
@@ -10782,6 +10786,14 @@
       "sophie-duker"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "soraya-de-bakker-help-ik-ga-trouwen",
+    "titel": "Help, ik ga trouwen",
+    "artiesten": [
+      "soraya-de-bakker"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "sourmouth-comedy-club-haug-rotterdam",
@@ -11954,6 +11966,14 @@
     ]
   },
   {
+    "id": "tim-loobuyck-ijsbreker",
+    "titel": "Ijsbreker",
+    "artiesten": [
+      "tim-loobuyck"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "timzingt-grijs-reprise",
     "titel": "Grijs -reprise-",
     "artiesten": [
@@ -12343,13 +12363,6 @@
         "bron": "https://www.theaterzuidplein.nl/agenda/anansi-de-spin-en-de-gulzige-tijger-4-nr5g"
       }
     ]
-  },
-  {
-    "id": "veenendaal-lacht-comedy-night-theater-lampegiet",
-    "titel": "Veenendaal Lacht - Comedy Night",
-    "artiesten": [],
-    "genre": "cabaret",
-    "theater": "theater-lampegiet"
   },
   {
     "id": "veenendaal-lacht-talent-night-theater-lampegiet",

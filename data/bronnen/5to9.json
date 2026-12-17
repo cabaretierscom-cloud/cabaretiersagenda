@@ -2,66 +2,9 @@
   "bron": "5to9",
   "naam": "Agenda van 5to9",
   "soort": "speellijst",
-  "opgehaald": "2026-12-16",
+  "opgehaald": "2026-12-17",
   "theaters": [],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "De Branding",
-        "plaats": "Middelkerke",
-        "land": "BE",
-        "website": "https://www.middelkerke.be"
-      },
-      "artiesten": [
-        "Steven Mahieu"
-      ],
-      "titel": "STABIELER",
-      "genre": "stand-up",
-      "datum": "2026-12-16",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.middelkerke.be/nl/cultuurstek/evenementen/steven-mahieu-stabieler"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Concertgebouw",
-        "plaats": "Brugge",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Hans Cools"
-      ],
-      "titel": "Zolang de voorraad strekt",
-      "genre": "stand-up",
-      "datum": "2026-12-16",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.comedyshows.be/kalender/hans-cools/2026-12-16/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Herberg 't Molenhuis",
-        "plaats": "Vichte",
-        "land": "BE",
-        "website": "https://herbergtmolenhuis.be"
-      },
-      "artiesten": [
-        "Gunter Lamoot"
-      ],
-      "titel": "Protpourri",
-      "genre": "stand-up",
-      "datum": "2026-12-16",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://herbergtmolenhuis.be/event/gunter-lamoot/"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -644,7 +587,7 @@
       "genre": "stand-up",
       "datum": "2027-01-07",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.facebook.com/photo/?fbid=122307743708196031&set=pb.61555880956122.-2207520000"
     },
@@ -1689,7 +1632,7 @@
       "genre": "stand-up",
       "datum": "2027-01-27",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.comedyshows.be/kalender/steven-mahieu/2027-01-27/"
     },
@@ -2057,25 +2000,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Snuffel Hostel",
-        "plaats": "Brugge",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Dries Heyneman"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2027-02-03",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.eventbrite.be/e/dries-heyneman-maarten-dhaene-snuffel-comedy-club-tickets-1994147899047?aff=oddtdtcreator"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Stadsschouwburg",
         "plaats": "Antwerpen",
         "land": "BE",
@@ -2167,6 +2091,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.cultuurhuisherbakker.be/activiteiten/detail/6674/seppe-toremans-storemans"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "OC Vlamertinge",
+        "plaats": "Ieper",
+        "land": "BE",
+        "website": "https://eventalix.org"
+      },
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-02-05",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://eventalix.org/events/2760bbb6-9797-4953-9f67-47b624ec495e/orders#"
     },
     {
       "theater": {
@@ -3292,6 +3235,44 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Snuffel Hostel",
+        "plaats": "Brugge",
+        "land": "BE",
+        "website": null
+      },
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Voor normale mensen",
+      "genre": "stand-up",
+      "datum": "2027-03-03",
+      "tijd": null,
+      "status": "uitverkocht",
+      "soort": "try-out",
+      "bron": "https://www.eventbrite.be/e/dries-heyneman-maarten-dhaene-snuffel-comedy-club-tickets-1994147899047?aff=oddtdtcreator"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Minard",
+        "plaats": "Gent",
+        "land": "BE",
+        "website": "https://www.minard.be"
+      },
+      "artiesten": [
+        "Gunter Lamoot"
+      ],
+      "titel": "Protpourri",
+      "genre": "stand-up",
+      "datum": "2027-03-04",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.minard.be/agenda/gunter-lamoot-18cr"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "30CC/Minnepoort",
         "plaats": "Leuven",
         "land": "BE",
@@ -3801,6 +3782,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.oudenaarde.be/nl/de-woeker/aanbod/overzicht/pieter-verelst-0"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "OC Mandelroos",
+        "plaats": "Oostrozebeke",
+        "land": "BE",
+        "website": "https://www.oostrozebeke.be"
+      },
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Voor normale mensen",
+      "genre": "stand-up",
+      "datum": "2027-03-14",
+      "tijd": null,
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.oostrozebeke.be/activiteiten/detail/455/dries-heyneman-try-out"
     },
     {
       "theater": {

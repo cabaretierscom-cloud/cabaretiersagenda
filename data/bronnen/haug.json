@@ -1,7 +1,7 @@
 {
   "bron": "haug",
   "naam": "Comedy Club Haug",
-  "opgehaald": "2026-12-16",
+  "opgehaald": "2026-12-17",
   "theaters": [
     {
       "id": "comedy-club-haug-rotterdam",
@@ -13,6 +13,19 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "Nasser Al-Rayess"
+      ],
+      "titel": "Nasser Al-Rayess",
+      "genre": "stand-up",
+      "datum": "2027-01-21",
+      "tijd": "21:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/nasser-al-rayess-111732911"
+    },
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [
@@ -1205,17 +1218,6 @@
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [],
-      "titel": "English Open Mic",
-      "genre": "open-mic",
-      "datum": "2026-12-16",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/english-open-mic-111713343"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [],
       "titel": "Open Mic",
       "genre": "open-mic",
       "datum": "2026-12-23",
@@ -1234,17 +1236,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyclubhaug.com/shows/open-mic-2000-111713340"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [],
-      "titel": "Open Mic",
-      "genre": "open-mic",
-      "datum": "2026-12-16",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/open-mic-2000-111713338"
     },
     {
       "theater": "comedy-club-haug-rotterdam",

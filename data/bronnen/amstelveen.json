@@ -1,7 +1,7 @@
 {
   "bron": "amstelveen",
   "naam": "Schouwburg Amstelveen",
-  "opgehaald": "2026-12-16",
+  "opgehaald": "2026-12-17",
   "theaters": [
     {
       "id": "schouwburg-amstelveen",
@@ -269,7 +269,7 @@
       "genre": "cabaret",
       "datum": "2027-04-21",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/kor-hoebe/"
     },
@@ -484,19 +484,6 @@
     {
       "theater": "schouwburg-amstelveen",
       "artiesten": [
-        "Valentina Tóth"
-      ],
-      "titel": "Revue Revanche",
-      "genre": "cabaret",
-      "datum": "2026-12-16",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/valentina-toth/"
-    },
-    {
-      "theater": "schouwburg-amstelveen",
-      "artiesten": [
         "Veldhuis & Kemper"
       ],
       "titel": "Try-outs",
@@ -628,23 +615,6 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Een heel goed ontworpen en doordacht spel, dat de conventies naast zich legt om een voorstelling te maken voor en met dit specifieke publiek. (...) Ik gun dit soort ervaring aan ieder kind."
-      }
-    ],
-    "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/valentina-toth/": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": 5,
-        "citaat": "Wildbloei is een unieke performance van het megatalent Valentina Tóth"
-      },
-      {
-        "medium": "NRC",
-        "sterren": 5,
-        "citaat": "Een overweldigend debuut van cabaretier Valentina Tóth over “de hysterische vrouw”."
-      },
-      {
-        "medium": "Trouw",
-        "sterren": 5,
-        "citaat": "Valentina Tóth brengt een fantastische ode aan de hysterische vrouw."
       }
     ],
     "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/veldhuis-kemper/": [
