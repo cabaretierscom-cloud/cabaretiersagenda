@@ -48,9 +48,7 @@ export default {
       const lineup = (rest.match(/Line-up:\s*(.*?)(?:Info & tickets|UITVERKOCHT|$)/i)?.[1] || "").replace(/\(.*?\)/g, "").trim();
       const status = /UITVERKOCHT/i.test(rest.slice(0, rest.search(/Info & tickets|$/i) + 40)) && !/Info & tickets/i.test(rest.split(/UITVERKOCHT/i)[0].slice(rest.indexOf("Line-up"))) ? "uitverkocht" : "gepland";
       let artiesten = [];
-      // "Comedy Night International" heet "International Show" (zo noemt de club hem ook): anders zou de gewone
-      // "Comedy Night" er als dezelfde titel bij komen (zelfdeTitel in samenvoegen.mjs).
-      let titel = /^comedy night international$/i.test(soortAvond) ? "International Show" : soortAvond;
+      let titel = soortAvond;
       if (/^comedy (solo|dubbel)$/i.test(soortAvond)) {
         artiesten = lineup.replace(/[.…]+$/, "").split(/\s*,\s*|\s+en\s+|\s*&\s*/).map((s) => s.trim()).filter(Boolean);
         titel = "";

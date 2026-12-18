@@ -31,6 +31,8 @@ export const GENRES = {
   muzikaal: "Muzikaal",
   satire: "Satire",
   actueel: "Actueel",
+  // Sinds 18 december 2026, op verzoek van de eigenaar: Engelstalige comedy, altijd als ookGenres (samenvoegen.mjs, stap 2d-4).
+  engelstalig: "Engelstalig",
 };
 // Naam van het genre bij één voorstelling (labels in de agenda, knopjes op de voorstellingspagina),
 // als die anders is dan de genrenaam: "Kindervoorstelling" in plaats van "Kindervoorstellingen".
@@ -87,6 +89,9 @@ export function loadData(dir, { today }) {
   const speeldata = read(dir, "speeldata.json").filter((s) => !afgemeld.has(s.theater));
   // Festivals bundelen voorstellingen: via hun "artiest" (Cameretten) of een stuk van de titel.
   const festivals = existsSync(join(dir, "festivals.json")) ? read(dir, "festivals.json") : [];
+  // Comedyclubs met meer locaties (Puncher, december 2026): elke locatie is een eigen zaal met `keten` in theaters.json,
+  // en de keten krijgt een overzichtspagina /comedy-clubs/<id>/ met alle voorstellingen.
+  const ketens = existsSync(join(dir, "comedy-ketens.json")) ? read(dir, "comedy-ketens.json") : [];
   // Uitgelicht: betaalde vermeldingen van een theater, artiest of festival, van-tot (zie README).
   const uitgelicht = existsSync(join(dir, "uitgelicht.json")) ? read(dir, "uitgelicht.json") : [];
   // Promotiemateriaal dat een artiest of impresariaat ons heeft gegeven (foto, video's), met toestemming.
@@ -118,6 +123,13 @@ export function loadData(dir, { today }) {
     if (f.kleur != null && !KLEUREN[f.kleur]) errors.push(`festival ${f.id}: onbekende kleur "${f.kleur}"`);
     if (f.foto && (!f.foto.bestand || !f.foto.van || !f.foto.toestemming)) errors.push(`festival ${f.id}: een foto heeft bestand, van en toestemming nodig`);
   }
+
+  const K = byId(ketens, "comedy-ketens.json");
+  for (const k of ketens) {
+    if (!k.naam) errors.push(`keten ${k.id}: naam is verplicht`);
+    if (k.kleur != null && !KLEUREN[k.kleur]) errors.push(`keten ${k.id}: onbekende kleur "${k.kleur}"`);
+  }
+  for (const t of theaters) if (t.keten && !K.has(t.keten)) errors.push(`theater ${t.id}: onbekende keten "${t.keten}"`);
 
   const U = byId(uitgelicht, "uitgelicht.json");
   for (const u of uitgelicht) {
@@ -294,6 +306,8 @@ export function loadData(dir, { today }) {
     // (verzoek van de eigenaar 18 december 2026, net als de artiestpagina's).
     eerderVoorTheater: (id) => gigs.filter((g) => g.datum < today && g.theater === id).sort((x, y) => y.datum.localeCompare(x.datum) || (y.tijd || "").localeCompare(x.tijd || "")),
     festivals: F,
+    ketens: K,
+    gigsForKeten: (id) => upcoming.filter((g) => T.get(g.theater)?.keten === id),
     // Alleen vermeldingen die vandaag lopen.
     uitgelicht: [...U.values()].filter((u) => u.van <= today && today <= u.tot).sort((a, b) => a.van.localeCompare(b.van)),
     gigsForFestival: (id) => {

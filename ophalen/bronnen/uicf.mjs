@@ -78,6 +78,8 @@ export default {
       const datum = `${jaar}-${String(mnd).padStart(2, "0")}-${d[1].padStart(2, "0")}`;
       if (datum < vandaag) continue;
       const tijd = blok.match(/el-6gda2p">\s*(\d{1,2}:\d{2})/)?.[1] || null;
+      // Taal van de show ("Nederlands", "Engels"): Engels wordt het genre engelstalig (samenvoegen.mjs, stap 2d-4).
+      const taal = tekst(blok.match(/el-a7uz4c">([\s\S]*?)<\/div>/)?.[1] || "");
       const titelM = blok.match(/el-zix6h9"><a href="([^"]+)">([\s\S]*?)<\/a>/);
       if (!titelM) continue;
       const [, pagina, ruweTitel] = titelM;
@@ -111,6 +113,7 @@ export default {
         status: /uitverkocht/i.test(knop) ? "uitverkocht" : /geannuleerd|afgelast/i.test(knop) ? "geannuleerd" : "gepland",
         soort: /try-?\s?out/i.test(titel) ? "try-out" : null,
         bron: kaart || pagina,
+        ...(/^engels|^english/i.test(taal) ? { taal: "en" } : {}),
       });
     }
     log(`${out.length} shows vanaf vandaag`);

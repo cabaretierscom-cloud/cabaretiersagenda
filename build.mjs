@@ -115,6 +115,7 @@ for (const a of db.artiesten.values()) if (!t.festivalVan.has(a.id) && (db.gigsF
 for (const [vid, pad] of t.voorstellingPaden) write(pad, t.voorstellingPagina(vid));
 write("/theaters/", t.theaterIndex());
 write("/comedy-clubs/", t.comedyclubsPagina());
+for (const k of db.ketens.values()) write(`/comedy-clubs/${k.id}/`, t.ketenPagina(k));
 // Zalen houden hun pagina ook zonder aankomende voorstellingen (verzoek van de eigenaar 18 december 2026), met
 // "Eerder te zien" uit het archief; een afgemelde zaal niet (die gaat met een 301 naar /theaters/).
 for (const th of db.theaters.values()) if (t.zaalHeeftPagina(th.id)) write(`/theaters/${th.id}/`, t.theaterPage(th));

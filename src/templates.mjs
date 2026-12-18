@@ -438,7 +438,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const EVENT_TYPE = {
     cabaret: "TheaterEvent", muzikaal: "TheaterEvent", satire: "TheaterEvent", actueel: "TheaterEvent", kleinkunst: "TheaterEvent",
     oudejaarsconference: "TheaterEvent", komedie: "TheaterEvent", toneel: "TheaterEvent",
-    "stand-up": "ComedyEvent", "open-mic": "ComedyEvent", improvisatie: "ComedyEvent", festival: "Festival",
+    "stand-up": "ComedyEvent", "open-mic": "ComedyEvent", improvisatie: "ComedyEvent", engelstalig: "ComedyEvent", festival: "Festival",
   };
   const ZAAL_TYPE = { theater: "PerformingArtsTheater", comedyclub: "ComedyClub", café: "BarOrPub" };
   const artiestLd = (id) => {
@@ -1509,7 +1509,7 @@ ${clubs.length ? `
     <h2 id="clubs-title">Comedy Clubs</h2>
     <p><a href="/comedy-clubs/">Alle comedyclubs</a></p>
   </div>
-  ${strip("strip-clubs", "Comedyclubs met de meeste voorstellingen", kaartenRij(clubs, ({ t }) => zaalKleur(t), clubKaart))}
+  ${strip("strip-clubs", "Comedyclubs met de meeste voorstellingen", kaartenRij(clubKaartItems(clubs), clubKleur, clubOfKeten))}
 </section>` : ""}
 ${festivalsMetData.length ? `
 <section class="wall wall-zalen kleine-kop" aria-labelledby="festivals-title">
@@ -2187,7 +2187,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   const GENRE_TEKST = {
     cabaret: "cabaret", "stand-up": "stand-up comedy", oudejaarsconference: "oudejaarsconference",
     komedie: "komedie", "open-mic": "open mics", improvisatie: "improvisatietheater",
-    festival: "festivals", muzikaal: "muzikaal cabaret", satire: "satire", actueel: "actueel cabaret", kleinkunst: "kleinkunst", kindervoorstellingen: "kindervoorstelling", toneel: "toneel",
+    festival: "festivals", muzikaal: "muzikaal cabaret", satire: "satire", actueel: "actueel cabaret", kleinkunst: "kleinkunst", kindervoorstellingen: "kindervoorstelling", toneel: "toneel", engelstalig: "Engelstalige comedy",
   };
   // Theaterseizoen voor titels ("2026-2027"): vanaf augustus het nieuwe seizoen.
   const SEIZOEN = (() => { const [j, m] = db.today.split("-").map(Number); return m >= 8 ? `${j}-${j + 1}` : `${j - 1}-${j}`; })();
@@ -2823,6 +2823,25 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           <h3${kopMaat(t.naam)}>${esc(t.naam)}</h3>
           <p>${esc(t.plaats)}<br><span class="count">${plural(n, "voorstelling", "voorstellingen")}</span>, vanaf ${fmt.dayMonth(db.gigsForTheater(t.id)[0].datum)}</p>
         </a>`;
+  // Kaarten: de locaties van een keten worden één kaart naar de ketenpagina (Puncher, december 2026).
+  const clubKaartItems = (clubs) => {
+    const uit = [], gezien = new Set();
+    for (const c of clubs) {
+      const k = c.t.keten && db.ketens.get(c.t.keten);
+      if (!k) { uit.push(c); continue; }
+      if (gezien.has(k.id)) continue;
+      gezien.add(k.id);
+      const leden = clubs.filter((x) => x.t.keten === k.id);
+      uit.push({ k, n: leden.reduce((a, x) => a + x.n, 0), locaties: leden.length, eerste: db.gigsForKeten(k.id)[0]?.datum });
+    }
+    return uit.sort((a, b) => b.n - a.n);
+  };
+  const clubKleur = (x) => x.k ? (x.k.kleur || "oranje") : zaalKleur(x.t);
+  const ketenKaart = ({ k, n, locaties, eerste }, kleur) => `<a class="artist-card" href="${ketenPad(k)}" style="${ink(kleur)}">
+          <h3${kopMaat(k.naam)}>${esc(k.naam)}</h3>
+          <p>${plural(locaties, "locatie", "locaties")}<br><span class="count">${plural(n, "voorstelling", "voorstellingen")}</span>, vanaf ${fmt.dayMonth(eerste)}</p>
+        </a>`;
+  const clubOfKeten = (x, kleur) => x.k ? ketenKaart(x, kleur) : clubKaart(x, kleur);
   const comedyclubs = () => zalenMetData.filter((t) => t.soort === "comedyclub").map((t) => ({ t, n: db.gigsForTheater(t.id).length }))
     .sort((a, b) => b.n - a.n || a.t.naam.localeCompare(b.t.naam, "nl"));
   const kaartenRij = (items, kleurVan, kaart) => afwisselend(items, kleurVan, { schuiven: false }).map(({ x, kleur }) => kaart(x, kleur)).join("");
@@ -2921,7 +2940,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
 
   // Adres van een genrepagina. Stand-up heet in het adres stand-up-comedy (november 2026, zo zoeken mensen;
   // /agenda/stand-up/ gaat met een 301 via public/.htaccess). De genre-sleutel zelf (filters, ?genre=) blijft stand-up.
-  const GENRE_SLUG = { "stand-up": "stand-up-comedy" };
+  const GENRE_SLUG = { "stand-up": "stand-up-comedy", engelstalig: "engelstalige-comedy" };
   const GENRE_INFO = {
     cabaret: {
       kop: "Cabaret", meervoud: "cabaretvoorstellingen", wie: "cabaretiers", kleur: "roze",
@@ -3046,6 +3065,17 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ["Wat is actueel cabaret?", "Cabaret over het nieuws van dit moment. De oudejaarsconference is het bekendste voorbeeld, maar ook andere voorstellingen zijn actueel."],
       ],
     },
+    // Sinds 18 december 2026, op verzoek van de eigenaar: comedy in het Engels (samenvoegen.mjs, stap 2d-4).
+    engelstalig: {
+      kop: "Engelstalige comedy", meervoud: "Engelstalige voorstellingen", wie: "comedians", kleur: "aqua",
+      titel: `Engelstalige comedy ${SEIZOEN}: English stand-up comedy in Nederland en België`,
+      uitleg: "Engelstalige comedy is stand-up in het Engels, voor iedereen die geen Nederlands spreekt of gewoon graag comedy in het Engels ziet. Comedyclubs in de grote steden hebben vaste avonden in het Engels, en comedians uit het buitenland spelen hier op tournee en op festivals. English-language stand-up comedy in the Netherlands and Belgium: all shows in one list.",
+      vragen: [
+        ["Waar zie je Engelstalige comedy in Nederland?", "Vooral in comedyclubs in de grote steden, die vaste avonden en open mics in het Engels hebben, en op comedyfestivals met internationale comedians. Hierboven staan alle Engelstalige voorstellingen in de agenda."],
+        ["Where can I see English stand-up comedy in the Netherlands?", "Mostly in comedy clubs in the big cities, which run regular English shows and open mics, and at comedy festivals with international comedians. This page lists every English-language show in our agenda; tickets are sold by the venue."],
+        ["Hoe weet ik of een voorstelling in het Engels is?", "Een voorstelling staat hier als de zaal of het festival zegt dat ze in het Engels is, of als dat in de titel staat (English, in English, International). Kijk voor de zekerheid even op de pagina van de zaal."],
+      ],
+    },
     // Sinds november 2026, op verzoek van de eigenaar.
     toneel: {
       kop: "Toneel", meervoud: "toneelvoorstellingen", wie: "spelers", kleur: "groen",
@@ -3101,7 +3131,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const eerste = groot ? groot.eerste : list;
     const filterHtml = groot ? filters(list, { genre: false, afstand: true, icoon: true }) : list.length > 12 ? filters(list, { maand: true, afstand: true, icoon: true }) : "";
     // Korte namen in de rij (verzoek van de eigenaar, november 2026); het huidige genre staat vooraan, zodat je ziet waar je bent.
-    const KORT = { muzikaal: "Muzikaal", actueel: "Actueel", improvisatie: "Improvisatie" };
+    const KORT = { muzikaal: "Muzikaal", actueel: "Actueel", improvisatie: "Improvisatie", engelstalig: "Engelstalig" };
     const genreRij = `<nav class="periode genre-rij" aria-label="Genres">${[g, ...GENRE_PAGINAS.filter((x) => x !== g)].map((x) => `<a href="${genrePad(x)}"${x === g ? ' aria-current="page"' : ""}>${esc(KORT[x] || GENRE_INFO[x].kop.replace(/ \d{4}$/, ""))} <span class="genre-n">${genreLijst(x).length}</span></a>`).join("")}</nav>`;
     const body = `${KOP_KLEUR}
     <div class="home-kop agenda-kop genre-kop">
@@ -3436,6 +3466,76 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       } });
   }
 
+  // Comedyclub met meer locaties (`keten` in theaters.json, data/comedy-ketens.json; Puncher, verzoek van de eigenaar
+  // december 2026): elke locatie heeft een eigen theaterpagina, en /comedy-clubs/<keten>/ toont alle voorstellingen
+  // samen. Kop zoals de festivalpagina's, met de locaties als ronde knopjes met hun aantal.
+  const ketenZalen = (k) => [...T.values()].filter((t) => t.keten === k.id && !t.afgemeld);
+  const ketenPad = (k) => `/comedy-clubs/${k.id}/`;
+  function ketenPagina(k) {
+    const list = db.gigsForKeten(k.id);
+    const perZaal = new Map(telPer(list, (g) => g.theater));
+    const zalen = ketenZalen(k).filter((t) => perZaal.has(t.id)).sort((x, y) => perZaal.get(y.id) - perZaal.get(x.id) || x.plaats.localeCompare(y.plaats, "nl"));
+    const steden = [...new Set(zalen.map((t) => t.plaats))];
+    const jaren = list.length ? [...new Set([list[0].datum.slice(0, 4), list.at(-1).datum.slice(0, 4)])].join("-") : "";
+    const feiten = k.website ? `<li><a href="${esc(metUtm(k.website))}" rel="noopener">Website${ICON.extern}<span class="visually-hidden"> van ${esc(k.naam)}</span></a></li>` : "";
+    const zaalKnoppen = zalen.length ? `<ul class="plaats-knoppen genre-zalen" aria-label="Locaties">${zalen.map((t) => `<li><a href="/theaters/${t.id}/">${ICON.pin}${esc(t.plaats)} <span>${perZaal.get(t.id)}</span></a></li>`).join("")}</ul>` : "";
+    const titels = telPer(list, (g) => V.get(g.voorstelling).titel || "").filter(([x]) => x);
+    const artiesten = telPer(list.flatMap((g) => V.get(g.voorstelling).artiesten), (id) => id).slice(0, 5).map(([id]) => artiestLink(A.get(id)));
+    const engels = list.filter((g) => heeftGenre(g, "engelstalig")).length;
+    const openMic = list.filter((g) => heeftGenre(g, "open-mic")).length;
+    const uitverkocht = list.filter((g) => g.status === "uitverkocht").length;
+    const zaalLink = (t) => `<a href="/theaters/${t.id}/">${esc(t.plaats)}</a>`;
+    const tekst = [];
+    if (list.length) {
+      tekst.push(`<p>${esc(k.naam)} organiseert stand-upavonden op ${plural(zalen.length, "locatie", "locaties")}: ${opsomming(zalen.map((t) => `${zaalLink(t)} (${perZaal.get(t.id)})`))}. Tussen haakjes staat het aantal aankomende voorstellingen. Op deze pagina staan ze allemaal bij elkaar, op datum.</p>`);
+      tekst.push(`<p>${titels.length ? `Op het programma staan ${opsomming(titels.slice(0, 5).map(([x, n]) => `${esc(x)} (${n})`))}.` : ""}${engels ? ` ${plural(engels, "avond is", "avonden zijn")} in het Engels: die staan ook bij <a href="${genrePad("engelstalig")}">Engelstalige comedy</a>.` : ""}${openMic ? ` Bij een open mic kan iedereen zich aanmelden om op te treden.` : ""}${artiesten.length ? ` Comedians op het programma zijn onder meer ${opsomming(artiesten)}.` : " De line-up wisselt per avond."}</p>`);
+    }
+    tekst.push(`<p>${k.website ? `Meer over de club lees je op <a href="${esc(metUtm(k.website))}" rel="noopener">de website van ${esc(k.naam)}</a>. ` : ""}Bekijk ook <a href="/comedy-clubs/">alle comedyclubs</a> of de <a href="${genrePad("stand-up")}">agenda bij stand-up comedy</a>.</p>`);
+    const vragen = [];
+    if (zalen.length) vragen.push([`Waar treedt ${k.naam} op?`, `In ${opsomming(zalen.map((t) => `${zaalLink(t)}${t.naam.toLowerCase().includes(t.plaats.toLowerCase()) ? "" : ` (${esc(t.naam)})`}`))}. Elke locatie heeft een eigen pagina met het adres en de voorstellingen daar.`]);
+    if (list.length) vragen.push([`Wanneer is de volgende voorstelling van ${k.naam}?`, `De eerstvolgende is op ${fmt.dayMonth(list[0].datum)} in ${zaalLink(T.get(list[0].theater))}. In totaal staan er ${plural(list.length, "voorstelling", "voorstellingen")} in de agenda.`]);
+    if (engels) vragen.push([`Heeft ${k.naam} ook comedy in het Engels?`, `Ja, ${plural(engels, "voorstelling", "voorstellingen")}. Zoek hierboven op "English" om ze te zien.`]);
+    vragen.push(["Hoe koop ik kaarten?", `Klik bij een voorstelling op <em>Tickets</em>: die knop opent de pagina van ${esc(k.naam)}, waar je kaarten kunt bestellen. Cabaretiers.com verkoopt zelf geen kaarten.${uitverkocht ? ` ${plural(uitverkocht, "voorstelling is", "voorstellingen zijn")} al uitverkocht.` : ""}`]);
+    vragen.push(["Staan uitverkochte avonden er ook bij?", `Niet altijd: ${esc(k.naam)} haalt uitverkochte avonden van de lijst met shows, en die lijst lezen we elke nacht. Kijk voor de zekerheid op de website van de club.`]);
+    const body = `<div class="detail-hero zaal-kop festival-pagina-kop" style="${ink(k.kleur || "oranje")}">
+      <!--kruimelpad-->
+      <div class="wrap">
+        <div>
+        <h1>${esc(k.naam)}</h1>
+        ${feiten ? `<ul class="zaal-feiten">${feiten}</ul>` : ""}
+        <p class="zaal-aantal">${list.length ? `Comedyclub met ${plural(list.length, "aankomende voorstelling", "aankomende voorstellingen")} op ${plural(zalen.length, "locatie", "locaties")}.` : "Op dit moment staan er geen voorstellingen in de agenda."}</p>
+        ${zaalKnoppen}
+        </div>
+      </div></div>
+      <div class="wrap detail-body zaal-lijst">
+        ${list.length ? `<h2 class="sub-head speellijst-kop">Programma ${jaren}</h2>` : ""}
+        ${list.length > 12 ? filters(list, { maand: true, icoon: true, voorbeeld: "Zoek een voorstelling, comedian of plaats", afstand: steden.length > 1 }) : ""}
+        <div id="gigs">${monthGroups(list)}</div>
+        ${list.length > 12 ? leegBlok : ""}
+        <section class="seo-tekst prose" aria-labelledby="over-titel">
+          <h2 id="over-titel">Over ${esc(k.naam)}</h2>
+          ${tekst.join("\n          ")}
+        </section>
+        ${faqHtml(vragen, `Veelgestelde vragen over ${k.naam}`)}
+      </div>`;
+    const pad = ketenPad(k);
+    const desc = list.length
+      ? zinnen(`${k.naam}: ${plural(list.length, "comedyavond", "comedyavonden")} in ${opsomming(steden)}.`, "Bekijk het hele programma van alle locaties en koop kaarten.")
+      : `${k.naam}, comedyclub met stand-up op meer locaties.`;
+    return layout({ title: `${k.naam} ${jaren}: programma en tickets`.replace("  ", " "), description: desc, path: pad, section: "comedyclubs", body,
+      schema: {
+        type: "CollectionPage",
+        kruimels: [["Comedy Clubs", "/comedy-clubs/"], [k.naam, pad]],
+        hoofd: { "@id": URL(pad + "#club") },
+        extra: [{
+          "@type": "EventSeries", "@id": URL(pad + "#club"), name: k.naam, url: URL(pad), description: desc,
+          ...(k.website ? { sameAs: k.website } : {}),
+          location: zalen.map((t) => ({ "@id": zaalLd(t.id)["@id"] })), eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+          ...(list.length ? { startDate: isoWithOffset(list[0].datum, list[0].tijd), endDate: isoWithOffset(list.at(-1).datum, list.at(-1).tijd), subEvent: list.slice(0, 100).map((g) => ({ "@id": eventId(g) })) } : {}),
+        }, faqLd(vragen, pad), ...eventsLd(list)],
+      } });
+  }
+
   // Tekst en vragen onder /theaters/, uit de cijfers van de agenda (werkt zich elke nacht bij).
   function theatersOverzicht() {
     const zalen = zalenMetData.map((t) => ({ t, n: db.gigsForTheater(t.id).length })).sort((a, b) => b.n - a.n || a.t.naam.localeCompare(b.t.naam, "nl"));
@@ -3515,9 +3615,9 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     // Zoals /festivals/: per land een kop met gekleurde kaarten (de kleur volgt uit de zaal, buren nooit gelijk).
     const zonder = [...T.values()].filter((t) => t.soort === "comedyclub" && !ids.has(t.id)).sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
     const kaarten = Object.keys(LANDEN).map((land) => {
-      const hier = clubs.filter(({ t }) => t.land === land);
+      const hier = clubKaartItems(clubs.filter(({ t }) => t.land === land));
       return hier.length ? `<h2 class="sub-head festival-kop">${esc(LANDEN[land])}</h2>
-      <div class="artists festival-kaarten">${kaartenRij(hier, ({ t }) => zaalKleur(t), clubKaart)}</div>` : "";
+      <div class="artists festival-kaarten">${kaartenRij(hier, clubKleur, clubOfKeten)}</div>` : "";
     }).join("\n      ");
     const body = `<section class="block wrap ruim-boven" aria-labelledby="t">
       <div class="block-head"><h1 id="t">Comedy Clubs</h1><p>Comedyclubs en comedycafés in Nederland en België, met hun stand-up en open mics.</p></div>
@@ -3647,6 +3747,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const feiten = [
       `<li><a href="${plaatsSet.has(t.plaats) ? plaatsPad(t.plaats) : "/plaatsen/"}">${ICON.pin}${esc(t.plaats)}, ${LANDEN[t.land]}</a></li>`,
       t.website ? `<li><a href="${esc(metUtm(t.website))}" rel="noopener">Website${ICON.extern}<span class="visually-hidden"> van ${esc(t.naam)}</span></a></li>` : "",
+      t.keten && db.ketens.has(t.keten) ? `<li><a href="${ketenPad(db.ketens.get(t.keten))}">Alle locaties<span class="visually-hidden"> van ${esc(db.ketens.get(t.keten).naam)}</span></a></li>` : "",
     ].join("");
     // Sociale media van de zaal (data/theater-socials.json, scripts/theatersocials.mjs), als ronde icoonknopjes onder
     // plaats en website (verzoek van de eigenaar, november 2026).
@@ -4047,7 +4148,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     geoPlaats,
     adresVan,
     genrePad, controlePagina, dashboardPagina, dashboardPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
-    home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, zaalHeeftPagina, about, privacy, notFound,
+    home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, ketenPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, zaalHeeftPagina, about, privacy, notFound,
     voorstellingPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
   };
 }

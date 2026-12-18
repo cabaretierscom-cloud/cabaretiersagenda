@@ -189,9 +189,13 @@ function afstand(a, b) {
       d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
   return d[a.length][b.length];
 }
+// Een Engelstalige of internationale versie van een clubavond is een andere avond: "Start-up Comedy (English)" is
+// niet "Start-up Comedy" (Puncher), "Comedy Night International" niet "Comedy Night" (De Burcht), december 2026.
 function zelfdeTitel(x, y) {
+  const ANDERE_TAAL = /\b(english|engels|international|internationaal)\b/i;
   const a = slug(x).replace(/-/g, ""), b = slug(y).replace(/-/g, "");
   if (a === b) return true;
+  if (ANDERE_TAAL.test(x) !== ANDERE_TAAL.test(y)) return false;
   if (Math.min(a.length, b.length) >= 4 && (a.includes(b) || b.includes(a))) return true;
   return Math.min(a.length, b.length) >= 8 && afstand(a, b) <= Math.max(2, Math.floor(Math.min(a.length, b.length) / 8));
 }
@@ -358,6 +362,8 @@ function stukOpOrde(r, ruweArtiest) {
 // één keer, hoe vaak de voorstelling daar ook speelt; het genre dat de meeste zalen noemen, wint (stap 2d).
 // Speellijsten tellen niet mee: die noemen geen genre (altijd "cabaret").
 const genreStemmen = new Map();
+// Voorstellingen die een bron Engelstalig noemt (`taal: "en"` in een record, zoals bij UICF): stap 2d-4.
+const engelsVanBron = new Set();
 const stem = (vId, genre, theaterId) => {
   if (!genreStemmen.has(vId)) genreStemmen.set(vId, {});
   const st = genreStemmen.get(vId);
@@ -506,6 +512,7 @@ for (const f of bronFiles) {
     const aIds = (r.artiesten || []).map((n) => zorgVoorArtiest(n));
     const vId = zorgVoorVoorstelling(r, aIds, theater.id);
     if (bestand.soort !== "speellijst" && GENRES[r.genre]) stem(vId, r.genre, theater.id);
+    if (r.taal === "en" || bronRecord.taal === "en") engelsVanBron.add(vId);
     for (const ruw of bestand.recensies?.[r.bron] || []) {
       const rc = recensie(ruw.over ? `${ruw.medium} over ${ruw.over}` : ruw.medium, ruw.citaat, ruw.sterren);
       if (!rc) continue;
@@ -667,6 +674,7 @@ if (Object.keys(ZAAL_SAMEN).length) {
       hoofd.artiesten = [...new Set([...hoofd.artiesten, ...v.artiesten])];
       for (const sd of speeldata) if (sd.voorstelling === v.id) sd.voorstelling = hoofd.id;
       for (const [g, zalen] of Object.entries(genreStemmen.get(v.id) || {})) for (const t of zalen) stem(hoofd.id, g, t);
+      if (engelsVanBron.has(v.id)) engelsVanBron.add(hoofd.id);
     }
     if (hoofd.artiesten.length) delete hoofd.theater;
   }
@@ -740,6 +748,19 @@ for (const v of voorstellingen) {
     v.ookGenres = [...(v.ookGenres || []), "actueel"].sort();
     genreGewijzigd++;
   }
+}
+
+// 2d-4. Engelstalig (genre `engelstalig`, verzoek van de eigenaar 18 december 2026): een voorstelling die een bron
+// Engelstalig noemt (UICF), of met English, Engels(talig) of International in de titel ("Start-up Comedy (English)",
+// "Chuckle-Up! in English", "Comedy Night International"). Alleen als ookGenres; elke run opnieuw bepaald.
+const ENGELS_IN_TITEL = /\b(english|engels|engelstalig|international)\b/i;
+for (const v of voorstellingen) {
+  const engels = engelsVanBron.has(v.id) || ENGELS_IN_TITEL.test(v.titel || "");
+  const heeft = (v.ookGenres || []).includes("engelstalig");
+  if (engels === heeft || v.genre === "engelstalig") continue;
+  const ook = engels ? [...(v.ookGenres || []), "engelstalig"].sort() : v.ookGenres.filter((g) => g !== "engelstalig");
+  if (ook.length) v.ookGenres = ook; else delete v.ookGenres;
+  genreGewijzigd++;
 }
 
 // 2e. Tournees die in hun geheel een reprise zijn (voorstelling-correcties.json): elke avond zonder soort is een reprise.

@@ -366,7 +366,10 @@
     "titel": "All English Comedy Night",
     "artiesten": [],
     "genre": "stand-up",
-    "theater": "de-kargadoor-utrecht"
+    "theater": "de-kargadoor-utrecht",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "alle-kinderen-stinken-judith-van-den-berg-en-patrick-duijtshoff",
@@ -1932,11 +1935,21 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "chuckle-up-comedy-club-haug-rotterdam",
+    "titel": "Chuckle-Up!",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedy-club-haug-rotterdam"
+  },
+  {
     "id": "chuckle-up-in-english-comedy-club-haug-rotterdam",
     "titel": "Chuckle-Up! in English",
     "artiesten": [],
     "genre": "stand-up",
-    "theater": "comedy-club-haug-rotterdam"
+    "theater": "comedy-club-haug-rotterdam",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "cie-selderie-fa-so-la-ti-doos",
@@ -2201,7 +2214,41 @@
     "titel": "Comedy Night in English",
     "artiesten": [],
     "genre": "stand-up",
-    "theater": "comedy-cafe-amsterdam"
+    "theater": "comedy-cafe-amsterdam",
+    "ookGenres": [
+      "engelstalig"
+    ]
+  },
+  {
+    "id": "comedy-night-international-comedy-club-de-burcht-leiden",
+    "titel": "Comedy Night International",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedy-club-de-burcht-leiden",
+    "ookGenres": [
+      "engelstalig"
+    ]
+  },
+  {
+    "id": "comedy-night-puncher-comedy-club-bloemendaal",
+    "titel": "Comedy Night",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "puncher-comedy-club-bloemendaal"
+  },
+  {
+    "id": "comedy-night-puncher-comedy-club-uitgeest",
+    "titel": "Comedy Night",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "puncher-comedy-club-uitgeest"
+  },
+  {
+    "id": "comedy-night-puncher-comedy-club-wormerveer",
+    "titel": "Comedy Night",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "puncher-comedy-club-wormerveer"
   },
   {
     "id": "comedy-open-mic-amai-comedy-club-gent",
@@ -2255,6 +2302,13 @@
     "artiesten": [],
     "genre": "stand-up",
     "theater": "holy-moly-comedy-club-breda"
+  },
+  {
+    "id": "comedy-xl-puncher-comedy-club-alkmaar",
+    "titel": "Comedy XL",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "puncher-comedy-club-alkmaar"
   },
   {
     "id": "comedyavond-met-marco-lopes-piet-als-mc-piet-en-zijn-matties",
@@ -2495,7 +2549,10 @@
     "artiesten": [
       "dan-boerman"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "dan-pulzello-dan-pulzello",
@@ -3820,7 +3877,10 @@
     "artiesten": [
       "edo-berger"
     ],
-    "genre": "improvisatie"
+    "genre": "improvisatie",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "edo-berger-kerkers-en-comedians",
@@ -3951,7 +4011,10 @@
     "artiesten": [
       "emily-higgson"
     ],
-    "genre": "improvisatie"
+    "genre": "improvisatie",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "emily-salvia-voor-ik-30-ben",
@@ -3967,7 +4030,10 @@
     "artiesten": [
       "emma-holmes"
     ],
-    "genre": "improvisatie"
+    "genre": "improvisatie",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "emmy-krooshof-nick-van-keulen-erik-boddeus-de-interventie-de-grote-zomerfinale",
@@ -3995,21 +4061,30 @@
     "titel": "English Comedy Course Final Show",
     "artiesten": [],
     "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
+    "theater": "comedyhuis-utrecht",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "english-open-mic-comedy-club-haug-rotterdam",
     "titel": "English Open Mic",
     "artiesten": [],
     "genre": "open-mic",
-    "theater": "comedy-club-haug-rotterdam"
+    "theater": "comedy-club-haug-rotterdam",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "english-talent-pool-comedyhuis-utrecht",
     "titel": "English Talent Pool",
     "artiesten": [],
     "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
+    "theater": "comedyhuis-utrecht",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "ensemble-theater-monchengladbach-babyconcert",
@@ -4333,7 +4408,10 @@
     "artiesten": [
       "flabba"
     ],
-    "genre": "muzikaal"
+    "genre": "muzikaal",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "flip-noorman-bonobo",
@@ -5555,14 +5633,10 @@
     "titel": "International Comedy Showcase",
     "artiesten": [],
     "genre": "stand-up",
-    "theater": "kartoffel-utrecht"
-  },
-  {
-    "id": "international-show-comedy-club-de-burcht-leiden",
-    "titel": "International Show",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedy-club-de-burcht-leiden"
+    "theater": "kartoffel-utrecht",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "introdans-swan-lake",
@@ -5673,7 +5747,10 @@
       "james-barr",
       "adi-parmar"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "jan-beuving-dekpunt",
@@ -6510,7 +6587,10 @@
     "artiesten": [
       "kendra-borgen"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "kerst-met-perpoc-reuzenpoppen-sinfonia-rotterdam-perpoc-poppentheater",
@@ -7191,7 +7271,10 @@
     "artiesten": [
       "leslie-gold"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "let-s-flow-let-s-flow",
@@ -8182,7 +8265,10 @@
       "michael-shafar",
       "valeria-vulpe"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "michael-van-peel-farce-majeure",
@@ -8435,7 +8521,10 @@
     "artiesten": [
       "nadine-froughi"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "naomi-antonius-geen-woorden-voor-over-de-illusie-van-inclusie",
@@ -8919,7 +9008,10 @@
     "titel": "Open Mic in English",
     "artiesten": [],
     "genre": "open-mic",
-    "theater": "comedy-cafe-amsterdam"
+    "theater": "comedy-cafe-amsterdam",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "open-mic-in-het-nederlands-comedy-cafe-amsterdam",
@@ -9345,7 +9437,10 @@
     "artiesten": [
       "phil-nichol"
     ],
-    "genre": "muzikaal"
+    "genre": "muzikaal",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "phil-nichol-steph-deprez-musical-comedy-double-bill",
@@ -9354,7 +9449,10 @@
       "phil-nichol",
       "steph-deprez"
     ],
-    "genre": "muzikaal"
+    "genre": "muzikaal",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "philippe-geubels-taboe",
@@ -9811,7 +9909,10 @@
     "artiesten": [
       "rachel-morton-young"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "rachid-larouz-wakker-worden",
@@ -10848,7 +10949,10 @@
     "artiesten": [
       "sergi-polo"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "sergi-polo-spanish-show",
@@ -11108,7 +11212,10 @@
       "soula-notos",
       "angela-bra"
     ],
-    "genre": "muzikaal"
+    "genre": "muzikaal",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "sourmouth-comedy-club-haug-rotterdam",
@@ -11222,6 +11329,30 @@
     "artiesten": [],
     "genre": "stand-up",
     "theater": "comedy-cafe-amsterdam"
+  },
+  {
+    "id": "start-up-comedy-english-puncher-comedy-club-alkmaar",
+    "titel": "Start-up Comedy (English)",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "puncher-comedy-club-alkmaar",
+    "ookGenres": [
+      "engelstalig"
+    ]
+  },
+  {
+    "id": "start-up-comedy-puncher-comedy-club-alkmaar",
+    "titel": "Start-up Comedy",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "puncher-comedy-club-alkmaar"
+  },
+  {
+    "id": "start-up-comedy-puncher-comedy-club-haarlem",
+    "titel": "Start-up Comedy",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "puncher-comedy-club-haarlem"
   },
   {
     "id": "stef-bos-2027",
@@ -12545,12 +12676,23 @@
     "genre": "stand-up"
   },
   {
+    "id": "utrechts-international-comedy-festival-biecht-maar-op-utrecht-holy-moly-comedy-c",
+    "titel": "Biecht maar op Utrecht — Holy Moly Comedy Club",
+    "artiesten": [
+      "utrechts-international-comedy-festival"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "utrechts-international-comedy-festival-catch-a-rising-star",
     "titel": "Catch a Rising Star",
     "artiesten": [
       "utrechts-international-comedy-festival"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "utrechts-international-comedy-festival-comedy-talent-award-finale",
@@ -12585,14 +12727,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "utrechts-international-comedy-festival-de-biecht-holy-moly-comedy-club",
-    "titel": "De Biecht — Holy Moly Comedy Club",
-    "artiesten": [
-      "utrechts-international-comedy-festival"
-    ],
-    "genre": "stand-up"
-  },
-  {
     "id": "utrechts-international-comedy-festival-freedom-is-no-joke-2027",
     "titel": "Freedom is No Joke 2027",
     "artiesten": [
@@ -12617,7 +12751,10 @@
     "artiesten": [
       "utrechts-international-comedy-festival"
     ],
-    "genre": "stand-up"
+    "genre": "stand-up",
+    "ookGenres": [
+      "engelstalig"
+    ]
   },
   {
     "id": "utrechts-international-comedy-festival-nl-talentenpoule",
