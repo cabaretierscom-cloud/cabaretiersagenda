@@ -2268,7 +2268,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   /* Geen rond knopje voor de pagina waar je bent (verzoek van de eigenaar 14 december 2026). */
   .js .nav a[aria-current="page"] { background: none; color: var(--ink); }
   .js .nav a[aria-current="page"]:hover { background: var(--paper-2); }
-  .js .kop-zoek { order: 2; flex-basis: 220px; max-width: 320px; }
+  /* Breed genoeg voor het hele voorbeeld "Zoek artiest, plaats of theater" (de r viel eraf, december 2026; 350 px). */
+  .js .kop-zoek { order: 2; flex: 0 0 350px; max-width: 350px; }
 }
 
 /* Podcasts van artiesten (voorstel december 2026, tak voorstel-podcasts). Geen hoezen: een vlak in de kleur van de
