@@ -3394,6 +3394,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <h1>${esc(f.naam)}</h1>
         <ul class="zaal-feiten">${feiten}</ul>
         <p class="zaal-aantal">${list.length ? `${comedy ? "Comedyfestival" : "Cabaretfestival"} met ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden, "plaats", "plaatsen")}.` : "Op dit moment staan er geen speeldata in de agenda."}</p>
+        ${f.intro ? `<p class="zaal-bio">${esc(f.intro)}</p>` : ""}
         ${podcastKnop({ ...f, festival: true })}
         </div>
         ${f.foto ? kopFoto(f, "theater-foto") : ""}
