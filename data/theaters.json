@@ -5900,14 +5900,6 @@
     "foto": null
   },
   {
-    "id": "comedyhuis-jongejaars",
-    "naam": "Comedyhuis",
-    "plaats": "Jongejaars",
-    "land": "NL",
-    "soort": "comedyclub",
-    "website": null
-  },
-  {
     "id": "stadsgehoorzaal-kampen",
     "naam": "Stadsgehoorzaal Kampen",
     "plaats": "Kampen",
@@ -7711,6 +7703,9 @@
     "soort": "comedyclub",
     "website": "https://comedyhuis.nl",
     "kleur": "geel",
+    "oudeIds": [
+      "comedyhuis-jongejaars"
+    ],
     "placeholder": {
       "bestand": "/fotos/theaters/comedyhuis-utrecht-logo.jpg",
       "van": "Eigenaar van Cabaretiers.com",
