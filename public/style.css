@@ -2393,3 +2393,6 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 
 /* Dashboard: "Meest gezocht op de site" alleen in een rij, even breed als de tabellen erboven (december 2026). */
 @media (min-width: 900px) { .dashboard .ga-twee.ga-half { grid-template-columns: 1fr 1fr; } }
+
+/* Zoeken met tikfouten: melding boven de lijst als de treffers erop lijken (verzoek van de eigenaar, december 2026). */
+.zoek-vaag { margin: 12px 0 4px; font-size: 1rem; color: var(--ink); }

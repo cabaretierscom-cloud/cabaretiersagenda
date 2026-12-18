@@ -3,6 +3,88 @@
 (() => {
   const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Amsterdam" });
 
+  // ---------- Zoeken met tikfouten (verzoek van de eigenaar, december 2026) ----------
+  // zoeker(q) geeft een functie die zegt of een tekst bij de zoekopdracht past. Eerst streng: elk woord van de
+  // zoekopdracht staat ergens in de tekst (in elke volgorde, zonder accenten, leestekens en spaties mee te tellen).
+  // Vindt dat niets, dan zet de aanroeper .vaag = true: dan telt een woord ook als het erop lijkt (een of twee
+  // letters anders, verwisseld, ij/ei/y, ph/f, c/k, dubbele letters), ook bij een half getypt woord.
+  const kaalZoek = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/['’`´]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const klank = (w) => w.replace(/ch/g, "g").replace(/ij|ei|ey|y/g, "i").replace(/ph/g, "f").replace(/ck|c(?![ei])/g, "k").replace(/th/g, "t")
+    .replace(/ou|au/g, "o").replace(/dt\b/g, "t").replace(/z/g, "s").replace(/(.)\1+/g, "$1");
+  // Afstand tussen twee woorden (letters erbij, eraf, anders of verwisseld), met een maximum.
+  const afstandW = (a, b, max) => {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    let p2 = null, p = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const c = [i]; let min = i;
+      for (let j = 1; j <= b.length; j++) {
+        let v = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (p2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+        c[j] = v; if (v < min) min = v;
+      }
+      if (min > max) return max + 1;
+      p2 = p; p = c;
+    }
+    return p[b.length];
+  };
+  const marge = (n) => (n < 4 ? 0 : n < 7 ? 1 : 2);
+  const lijktOp = (w, t) => {
+    if (t.startsWith(w) || (w.length > 3 && t.includes(w))) return true;
+    const m = marge(w.length);
+    if (!m) return false;
+    if (afstandW(w, t, m) <= m) return true;
+    // Half getypt: vergelijk met het begin van het woord.
+    return t.length > w.length && afstandW(w, t.slice(0, w.length), m) <= m;
+  };
+  const woordCache = new Map();
+  const woordenVan = (tekst) => {
+    let w = woordCache.get(tekst);
+    if (!w) {
+      const k = kaalZoek(tekst);
+      const kl = [...new Set(k.split(" ").filter(Boolean).map(klank))];
+      w = { kaal: k, plat: k.replace(/ /g, ""), klank: kl, klankTekst: kl.join(" ") };
+      if (woordCache.size > 30000) woordCache.clear();
+      woordCache.set(tekst, w);
+    }
+    return w;
+  };
+  const zoeker = (q) => {
+    const k = kaalZoek(q), woorden = k.split(" ").filter(Boolean), plat = k.replace(/ /g, "");
+    const klanken = woorden.map(klank).filter(Boolean);
+    const f = (tekst) => {
+      if (!woorden.length) return true;
+      const t = woordenVan(tekst);
+      // Streng: elk woord staat erin, of klinkt hetzelfde (Myjer/Meijer, Carré/Kare), of alles aan elkaar geschreven.
+      if (woorden.every((w) => t.kaal.includes(w)) || klanken.every((w) => t.klankTekst.includes(w)) || (plat.length > 3 && t.plat.includes(plat))) return true;
+      if (!f.vaag) return false;
+      return klanken.every((w) => t.klank.some((x) => lijktOp(w, x)));
+    };
+    f.leeg = !woorden.length;
+    f.kanVaag = plat.length >= 4; // te korte zoekopdrachten lijken op alles
+    f.vaag = false;
+    return f;
+  };
+  // Filtert een lijst; past er streng niets, dan nog een keer met tikfouten. Geeft { lijst, vaag }.
+  const zoekIn = (items, tekstVan, q, ookPassend = () => true) => {
+    const z = zoeker(q);
+    let lijst = items.filter((x) => ookPassend(x) && z(tekstVan(x)));
+    if (!lijst.length && z.kanVaag) { z.vaag = true; lijst = items.filter((x) => ookPassend(x) && z(tekstVan(x))); }
+    return { lijst, vaag: z.vaag && lijst.length > 0, z };
+  };
+  // Een melding boven de lijst als de treffers met tikfouten zijn gevonden.
+  const meldVaag = (veld, vaag, voor) => {
+    if (!veld || !voor) return;
+    let m = veld._vaag;
+    if (!vaag) { if (m) m.hidden = true; return; }
+    if (!m) {
+      m = veld._vaag = document.createElement("p"); m.className = "zoek-vaag"; m.setAttribute("role", "status");
+      voor.before(m);
+    }
+    m.textContent = `Niets gevonden voor "${veld.value.trim()}". Dit lijkt erop:`;
+    m.hidden = false;
+  };
+
   // Voorstellingen die sinds de laatste build zijn geweest, verbergen.
   document.querySelectorAll(".gig[data-datum], .poster[data-datum]").forEach((el) => {
     if (el.dataset.datum < today) el.hidden = true;
@@ -73,17 +155,13 @@
   if (zoekArtiest) {
     const items = [...document.querySelectorAll("#az li[data-naam]")];
     const leeg = document.getElementById("az-leeg");
-    const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
     zoekArtiest.addEventListener("input", () => {
-      const q = norm(zoekArtiest.value.trim());
-      let n = 0;
-      for (const li of items) {
-        const ok = !q || norm(li.dataset.naam).includes(q);
-        li.hidden = !ok;
-        if (ok) n++;
-      }
+      const { lijst, vaag } = zoekIn(items, (li) => li.dataset.naam, zoekArtiest.value);
+      const raak = new Set(lijst);
+      for (const li of items) li.hidden = !raak.has(li);
       document.querySelectorAll(".az-group").forEach((g) => { g.hidden = !g.querySelector("li:not([hidden])"); });
-      leeg.hidden = n > 0;
+      leeg.hidden = lijst.length > 0;
+      meldVaag(zoekArtiest, vaag, document.getElementById("az"));
     });
 
     // Sorteren (/artiesten/, /alle-cabaretiers/, /theaters/): elke knop behalve A-Z zet alle items in één lijst in de
@@ -219,15 +297,11 @@
     if (!zoek || !box) return;
     const items = [...box.querySelectorAll("li[data-zoek]")];
     const leeg = document.getElementById(leegId);
-    const norm = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     zoek.addEventListener("input", () => {
-      const q = norm(zoek.value.trim());
-      let n = 0;
-      for (const li of items) {
-        const ok = !q || norm(li.dataset.zoek).includes(q);
-        li.hidden = !ok;
-        if (ok) n++;
-      }
+      const { lijst, vaag } = zoekIn(items, (li) => li.dataset.zoek, zoek.value);
+      const raak = new Set(lijst), n = lijst.length;
+      for (const li of items) li.hidden = !raak.has(li);
+      meldVaag(zoek, vaag, box);
       // Een stad of land zonder treffers verdwijnt helemaal.
       box.querySelectorAll(".stad").forEach((d) => { d.hidden = !d.querySelector("li:not([hidden])"); });
       box.querySelectorAll(":scope > div").forEach((d) => { d.hidden = !d.querySelector("li:not([hidden])"); });
@@ -729,7 +803,9 @@
         invoer.value = naam; zoek(); return;
       }
       adresWaarde = ""; alternatief = null;
-      const sleutel = Object.keys(coords).find((p) => p.toLowerCase() === waarde.trim().toLowerCase());
+      let sleutel = Object.keys(coords).find((p) => p.toLowerCase() === waarde.trim().toLowerCase());
+      // Een tikfout in de plaatsnaam: neem de plaats die erop lijkt (met de meeste voorstellingen).
+      if (!sleutel && waarde.trim()) { const z = zoeker(waarde); if (z.kanVaag) { z.vaag = true; sleutel = plaatsNamen.find((p) => coords[p] && z(p)); } }
       if (!sleutel) { if (waarde.trim()) status.textContent = `"${waarde.trim()}" kennen we niet. Kies een plaats uit de lijst of typ een postcode.`; return; }
       punt = coords[sleutel]; naam = sleutel; invoer.value = sleutel; zoek();
     };
@@ -765,6 +841,8 @@
       if (!q || /^\d/.test(q)) { sluitLijst(); return; }
       const begin = [], midden = [];
       for (const p of plaatsNamen) { const z = zonderTeken(p); if (z.startsWith(q)) begin.push(p); else if (z.includes(q)) midden.push(p); }
+      // Niets gevonden? Dan plaatsen die erop lijken (tikfout, zoals "Utrect" of "Den Bosh").
+      if (!begin.length && !midden.length) { const z = zoeker(q); if (z.kanVaag) { z.vaag = true; begin.push(...plaatsNamen.filter((p) => z(p))); } }
       const vondst = [...begin, ...midden].slice(0, 8);
       if (!vondst.length || (vondst.length === 1 && zonderTeken(vondst[0]) === q)) { sluitLijst(); return; }
       sugLijst.innerHTML = vondst.map((p, i) => `<li role="option" id="buurt-optie-${i}" aria-selected="false">${p.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`)}</li>`).join("");
@@ -818,7 +896,6 @@
     const q = document.getElementById("f-q"), vinkUit = document.getElementById("f-uitverkocht");
     const regel = document.getElementById("result-line"), leeg = document.getElementById("empty");
     const laadMeer = document.getElementById("laad-meer"), laadKnop = document.getElementById("laad-week"), naarMaand = document.getElementById("naar-maand");
-    const kaal = (t) => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
     const nl = (o) => new Intl.DateTimeFormat("nl-NL", o);
     const fDag = nl({ day: "numeric", month: "long" }), fVol = nl({ day: "numeric", month: "long", year: "numeric" }), fKort = nl({ weekday: "short" });
@@ -828,7 +905,7 @@
     const label = (van, tot) => van === tot ? fDag.format(d(van)) : van.slice(0, 7) === tot.slice(0, 7) ? `${d(van).getDate()} – ${fDag.format(d(tot))}` : `${fDag.format(d(van))} – ${fDag.format(d(tot))}`;
     const aantal = (n) => `${n} ${n === 1 ? "voorstelling" : "voorstellingen"}`;
 
-    let data = null, laden = null;
+    let data = null, laden = null, vaagGevonden = false;
     const haal = () => laden || (laden = fetch(alles.dataset.alles).then((r) => r.json())
       .then((j) => (j.z.some((z) => z.length > 6) ? j : fetch(alles.dataset.alles, { cache: "reload" }).then((r) => r.json())))
       .then((j) => (data = leesAlles(j))));
@@ -888,7 +965,7 @@
       const rest = totaal - zichtbaar;
       laadMeer.hidden = rest <= 0;
       if (rest > 0) laadKnop.textContent = `Toon meer voorstellingen (${Math.min(PORTIE, rest)} van ${rest})`;
-      regel.textContent = gefilterd() ? `${aantal(lijst.length)} gevonden${kmGekozen() ? ` binnen ${kmGekozen()} km van jouw locatie` : ""}${rest > 0 ? `, ${zichtbaar} getoond` : ""}` : `${zichtbaar} van ${aantal(totaal)}`;
+      regel.textContent = gefilterd() ? `${vaagGevonden ? `Niets gevonden voor "${stand.q.trim()}". Wel ${aantal(lijst.length)} die erop ${lijst.length === 1 ? "lijkt" : "lijken"}` : `${aantal(lijst.length)} gevonden`}${kmGekozen() ? ` binnen ${kmGekozen()} km van jouw locatie` : ""}${rest > 0 ? `, ${zichtbaar} getoond` : ""}` : `${zichtbaar} van ${aantal(totaal)}`;
       if (leeg) leeg.hidden = !gefilterd() || lijst.length > 0;
       if (naarMaand) naarMaand.hidden = gefilterd();
     };
@@ -899,10 +976,12 @@
       history.replaceState(null, "", p.toString() ? `?${adres(p)}` : location.pathname);
       if (!gefilterd() && uitPagina) { if (genre) genre.aantal(genre.totaal); return begin(); }
       await haal();
-      const naald = kaal(stand.q.trim()), kies = new Set(leesGenres(stand.genre));
+      const kies = new Set(leesGenres(stand.genre));
       const inGenre = (g) => (kies.size ? g.genres.some((x) => kies.has(x)) : !genre || genre.standaard(g.genres));
       if (genre) genre.aantal(kies.size ? data.rijen.filter((g) => g.datum >= today && inVast(g) && inGenre(g)).length : genre.totaal);
-      lijst = data.rijen.filter((g) => g.datum >= today && inVast(g) && inDatum(g) && (!naald || g.zoek.includes(naald)) && inGenre(g) && (!stand.soort || g.soort === stand.soort) && (!stand.uitverkocht || g.status !== "uitverkocht") && (!kmGekozen() || afstandVan(g) <= kmGekozen()));
+      // Zoeken met tikfouten: past er streng niets, dan de voorstellingen die erop lijken.
+      const gevonden = zoekIn(data.rijen, (g) => g.zoek, stand.q, (g) => g.datum >= today && inVast(g) && inDatum(g) && inGenre(g) && (!stand.soort || g.soort === stand.soort) && (!stand.uitverkocht || g.status !== "uitverkocht") && (!kmGekozen() || afstandVan(g) <= kmGekozen()));
+      lijst = gevonden.lijst; vaagGevonden = gevonden.vaag;
       uitPagina = false; getoond = 0;
       alles.innerHTML = "";
       toonTot(PORTIE);
@@ -1029,20 +1108,21 @@
 
   // Op een artiestpagina zoekt het veld alleen in plaats en zaal (data-waar), elders in alles (data-zoek).
   const zoekVeld = q?.dataset.veld || "zoek";
-  const kaal = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   function apply() {
-    const needle = kaal(state.q.trim()), kies = new Set(leesGenres(state.genre));
+    const kies = new Set(leesGenres(state.genre));
+    const zoekt = zoeker(state.q);
     const inGenre = (r) => (kies.size ? (r.dataset.genre || "").split(" ").some((x) => kies.has(x)) : !genre || genre.standaard((r.dataset.genre || "").split(" ")));
     if (genre) genre.aantal(rows.filter(inGenre).length);
     let shown = 0, passend = 0;
     const max = perWeek ? Infinity : limiet;
+    const overig = (r) => (!state.maand || r.dataset.datum.startsWith(state.maand)) &&
+      inGenre(r) &&
+      (!state.uitverkocht || r.dataset.status !== "uitverkocht") &&
+      (!kmGekozen() || afstandRij(r) <= kmGekozen());
+    // Zoeken met tikfouten: past er streng niets, dan de rijen die erop lijken.
+    if (!zoekt.leeg && zoekt.kanVaag && !rows.some((r) => overig(r) && zoekt(r.dataset[zoekVeld] || ""))) zoekt.vaag = true;
     for (const r of rows) {
-      const ok =
-        (!state.maand || r.dataset.datum.startsWith(state.maand)) &&
-        inGenre(r) &&
-        (!state.uitverkocht || r.dataset.status !== "uitverkocht") &&
-        (!needle || kaal(r.dataset[zoekVeld] || "").includes(needle)) &&
-        (!kmGekozen() || afstandRij(r) <= kmGekozen());
+      const ok = overig(r) && zoekt(r.dataset[zoekVeld] || "");
       toonAfstand(r, kmGekozen() && afstandRij(r));
       r.hidden = !ok || passend >= max;
       if (ok) { passend++; if (passend <= max) shown++; }
@@ -1052,6 +1132,7 @@
     if (perWeek && (Object.values(state).some((v) => v) || kmGekozen())) toonWeken(Infinity);
     syncGroups();
     resultLine.textContent = shown < passend ? `${shown} van ${passend} voorstellingen` : telling(shown);
+    if (zoekt.vaag && passend) resultLine.textContent = `Niets gevonden voor "${state.q.trim()}". Wel ${passend} ${passend === 1 ? "voorstelling die erop lijkt" : "voorstellingen die erop lijken"}${shown < passend ? `, ${shown} getoond` : ""}`;
     if (kmGekozen()) resultLine.textContent = `${passend} ${passend === 1 ? "voorstelling" : "voorstellingen"} binnen ${kmGekozen()} km van jouw locatie${shown < passend ? `, ${shown} getoond` : ""}`;
     if (empty) empty.hidden = shown > 0;
 
@@ -1317,8 +1398,7 @@
         clearTimeout(wacht);
         wacht = setTimeout(async () => {
           try { await haal(); } catch { return; }
-          const q = zoek.value.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-          gevonden = q ? alles.filter((x) => x.t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(q)) : null;
+          gevonden = zoek.value.trim() ? zoekIn(alles, (x) => x.t, zoek.value).lijst : null;
           getoond = PER;
           teken();
         }, 150);
