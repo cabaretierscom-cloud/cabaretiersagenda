@@ -7,7 +7,8 @@
   document.querySelectorAll(".gig[data-datum], .poster[data-datum]").forEach((el) => {
     if (el.dataset.datum < today) el.hidden = true;
   });
-  const syncGroups = () => document.querySelectorAll(".month-group").forEach((m) => {
+  // Ook de blokken op een festivalpagina (Comedy Talent Award eerst, daarna de rest).
+  const syncGroups = () => document.querySelectorAll(".month-group, .fest-blok").forEach((m) => {
     m.hidden = !m.querySelector(".gig:not([hidden])");
   });
   syncGroups();

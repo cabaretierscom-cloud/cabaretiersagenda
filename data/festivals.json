@@ -85,6 +85,8 @@
   {
     "id": "utrecht-international-comedy-festival",
     "herkomst": "uicf",
+    "vooraan": { "titel": "Comedy Talent Award", "zoek": "comedy talent award" },
+    "foto": { "bestand": "/fotos/festivals/utrecht-international-comedy-festival.jpg", "alt": "Logo van het Utrecht International Comedy Festival", "breedte": 800, "hoogte": 600, "promo": true, "van": "Eigenaar van Cabaretiers.com", "toestemming": "Logo door de eigenaar aangeleverd (december 2026), na de mail van het festival aan de eigenaar", "bron": "https://utrechtinternationalcomedyfestival.nl/" },
     "kleur": "oranje",
     "naam": "Utrecht International Comedy Festival",
     "plaats": "Utrecht",
@@ -92,7 +94,7 @@
     "soort": "regionaal",
     "website": "https://utrechtinternationalcomedyfestival.nl/",
     "artiesten": ["utrechts-international-comedy-festival"],
-    "titels": ["international comedy festival"]
+    "titels": ["international comedy festival", "comedy talent award"]
   },
   {
     "id": "keistad-cabaret-festival",

@@ -3376,23 +3376,32 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       f.website ? `<li><a href="${esc(metUtm(f.website))}" rel="noopener">Website${ICON.extern}<span class="visually-hidden"> van ${esc(f.naam)}</span></a></li>` : "",
     ].join("");
     const jaren = list.length ? [...new Set([list[0].datum.slice(0, 4), list.at(-1).datum.slice(0, 4)])].join("-") : "";
+    // `vooraan` in festivals.json (UICF, verzoek van de eigenaar december 2026): de voorstellingen met die woorden in de
+    // titel (de Comedy Talent Award) eerst onder een eigen kop, daaronder de andere voorstellingen.
+    const va = f.vooraan;
+    const eerst = va ? list.filter((g) => V.get(g.voorstelling).titel.toLowerCase().includes(va.zoek)) : [];
+    const gigsBlokken = eerst.length && eerst.length < list.length
+      ? `<section class="fest-blok"><h3 class="sub-head fest-blok-kop">${esc(va.titel)}</h3>${monthGroups(eerst)}</section>
+        <section class="fest-blok"><h3 class="sub-head fest-blok-kop">Overige voorstellingen</h3>${monthGroups(list.filter((g) => !eerst.includes(g)))}</section>`
+      : monthGroups(list);
     // Een comedyfestival (UICF) heeft geen finales of finalistentournee: eigen titel en omschrijving (december 2026).
     const comedy = /comedy/i.test(f.naam);
     const zalen = new Set(list.map((g) => g.theater)).size;
     const body = `<div class="detail-hero zaal-kop festival-pagina-kop" style="${ink(festivalKleur(f))}">
       <!--kruimelpad-->
-      <div class="wrap">
+      <div class="wrap${f.foto ? " hero-met-foto" : ""}">
         <div>
         <h1>${esc(f.naam)}</h1>
         <ul class="zaal-feiten">${feiten}</ul>
         <p class="zaal-aantal">${list.length ? `${comedy ? "Comedyfestival" : "Cabaretfestival"} met ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden, "plaats", "plaatsen")}.` : "Op dit moment staan er geen speeldata in de agenda."}</p>
         ${podcastKnop({ ...f, festival: true })}
         </div>
+        ${f.foto ? kopFoto(f, "theater-foto") : ""}
       </div></div>
       <div class="wrap detail-body zaal-lijst">
         ${list.length ? `<h2 class="sub-head speellijst-kop">Programma ${jaren}</h2>` : ""}
         ${list.length > 12 ? filters(list, { maand: true, genre: false, icoon: true, voorbeeld: "Zoek een artiest, plaats of theater", afstand: steden > 1 }) : ""}
-        <div id="gigs">${monthGroups(list)}</div>
+        <div id="gigs">${gigsBlokken}</div>
         ${list.length > 12 ? leegBlok : ""}
         ${podcastBlok({ ...f, festival: true })}
         ${festivalTekst(f, list)}

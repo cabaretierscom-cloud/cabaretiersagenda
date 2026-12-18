@@ -2380,3 +2380,9 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Evenveel ruimte tussen de festival- en clubkaarten als tussen de podcasttegels (26 px), op de computer en de
    telefoon, op de homepage en op /festivals/ en /comedy-clubs/ (verzoek van de eigenaar 16 december 2026). */
 .strip:has(.artist-card), .festival-kaarten { gap: 26px; }
+
+/* Festivalpagina met blokken (UICF, december 2026): Comedy Talent Award eerst, daaronder de overige voorstellingen;
+   de maandkop staat dicht onder de blokkop. */
+.fest-blok + .fest-blok { margin-top: 40px; }
+.fest-blok-kop { margin-bottom: 0; }
+.fest-blok > .month-group:first-of-type > h3 { margin-top: 0; padding-top: 6px; }

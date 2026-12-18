@@ -3,6 +3,7 @@
 // volgt uit de weekdag. Comedyhuis speelt ook op andere plekken in Utrecht en Houten; die zalen zoeken
 // we op zoals bij een speellijst. Cursussen en masterclasses laten we weg, net als de avonden van het
 // Utrecht International Comedy Festival (die komen via het festival en de theaters).
+import { ctaTitel } from "./uicf.mjs";
 import { getText } from "../lib/http.mjs";
 import { stripTags } from "../lib/html.mjs";
 import { herkenGenre, herkenSoort } from "../lib/normaliseer.mjs";
@@ -86,6 +87,9 @@ export default {
       if (x) { artiesten = [artiesten[0], x[1]]; wat = ""; }
       // "Solo", "Solo (matinee)" en "Dubbelshow" zijn geen titel: dan heet de voorstelling naar de artiest.
       if (artiesten.length && (!wat || /^(solo|dubbelshow)\b/i.test(wat))) wat = artiesten.join(" & ");
+      // De voorrondes van de Comedy Talent Award horen bij het Utrecht International Comedy Festival (december 2026):
+      // dezelfde titel als in uicf.mjs, zodat elke ronde één voorstelling is en op de festivalpagina staat.
+      if (/comedy talent award/i.test(titel)) { artiesten = ["Utrechts International Comedy Festival"]; wat = ctaTitel(titel); }
       const omschrijving = veld(blok, "el-ih3lsq");
       out.push({
         theater,

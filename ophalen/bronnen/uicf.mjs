@@ -11,6 +11,9 @@ import { getText } from "../lib/http.mjs";
 
 const BASIS = "https://utrechtinternationalcomedyfestival.nl";
 const LIJST = `${BASIS}/programma/shows/`;
+// De voorrondes van de Comedy Talent Award (try-outs, kwartfinales, halve finales) staan niet in het showsoverzicht,
+// alleen de finale; zelfde opmaak (verzoek van de eigenaar, december 2026).
+const CTA = `${BASIS}/programma/comedy-talent-award/`;
 const FESTIVAL = "Utrechts International Comedy Festival";
 const MAANDEN = ["jan", "feb", "mrt", "apr", "mei", "jun", "jul", "aug", "sep", "okt", "nov", "dec"];
 // Geen voorstellingen: bijeenkomsten voor de vakwereld.
@@ -44,6 +47,17 @@ function schoon(titel, namen) {
   return t;
 }
 
+// "TRY OUT COMEDY TALENT AWARD KWART FINALISTEN" en "COMEDY TALENT AWARD – KWARTFINALE 1" netjes, zonder
+// volgnummer, zodat elke ronde één voorstelling is ("Comedy Talent Award – Kwartfinale").
+export function ctaTitel(t) {
+  if (!/comedy talent award/i.test(t) || /finale$/i.test(t.trim()) && !/halve|kwart/i.test(t)) return t;
+  const r = t.toLowerCase();
+  const ronde = /try[- ]?out/.test(r)
+    ? `Try-out ${/kwart/.test(r) ? "kwartfinalisten" : /halve/.test(r) ? "halvefinalisten" : "finalisten"}`
+    : /kwart/.test(r) ? "Kwartfinale" : /halve/.test(r) ? "Halve finale" : null;
+  return ronde ? `Comedy Talent Award – ${ronde}` : t;
+}
+
 export default {
   id: "uicf",
   naam: "Programma van het Utrecht International Comedy Festival",
@@ -51,9 +65,10 @@ export default {
   theaters: [],
 
   async ophalen({ log, vandaag }) {
-    const html = await getText(LIJST);
+    const html = (await getText(LIJST)) + (await getText(CTA));
     const [vj, vm] = vandaag.split("-").map(Number);
     const out = [];
+    const gezien = new Set();
     for (const blok of html.split(/<div class="fwpl-result r\d+">/).slice(1)) {
       const d = tekst(blok.match(/el-6w1do6">([\s\S]*?)<\/div>/)?.[1] || "").toLowerCase().match(/(\d{1,2})\s+([a-z]{3})/);
       const mnd = d ? MAANDEN.indexOf(d[2] === "maa" ? "mrt" : d[2]) + 1 : 0;
@@ -66,7 +81,9 @@ export default {
       const titelM = blok.match(/el-zix6h9"><a href="([^"]+)">([\s\S]*?)<\/a>/);
       if (!titelM) continue;
       const [, pagina, ruweTitel] = titelM;
-      const titel = tekst(ruweTitel);
+      if (gezien.has(pagina)) continue;
+      gezien.add(pagina);
+      const titel = ctaTitel(tekst(ruweTitel));
       if (GEEN_SHOW.test(titel)) continue;
       const namen = [...(blok.match(/el-e7k38v">([\s\S]*?)<\/div>/)?.[1] || "").matchAll(/<a [^>]*>([\s\S]*?)<\/a>/g)].map((m) => tekst(m[1])).filter(Boolean);
       const knop = tekst(blok.match(/el-ihmc8a">([\s\S]*?)<\/div>/)?.[1] || "");
@@ -74,7 +91,10 @@ export default {
 
       const show = await getText(pagina);
       const info = show.slice(show.indexOf("Praktische info"));
-      const locatie = tekst(info.match(/<td>Locatie<\/td>\s*<td>([\s\S]*?)<\/td>/)?.[1] || "");
+      // Een paar voorrondes van de Comedy Talent Award hebben een leeg vak Locatie maar zeggen in de tekst
+      // "Comedyhuis is partner, locatie en producent"; zonder zo'n zin geen zaal en dus geen avond.
+      const locatie = tekst(info.match(/<td>Locatie<\/td>\s*<td>([\s\S]*?)<\/td>/)?.[1] || "")
+        || (/Comedyhuis is partner, locatie/.test(show) ? "Comedyhuis" : "");
       if (!locatie) { log(`geen locatie: ${titel} (${datum})`); continue; }
       const genreBlok = show.match(/Genre &amp; style[\s\S]*?(?=Themes|Thema|Bestel tickets)/)?.[0] || "";
       const labels = [...genreBlok.matchAll(/<(?:li|a|span|p)[^>]*>([^<]{3,60})<\//g)].map((m) => tekst(m[1]));
@@ -89,7 +109,7 @@ export default {
         datum,
         tijd,
         status: /uitverkocht/i.test(knop) ? "uitverkocht" : /geannuleerd|afgelast/i.test(knop) ? "geannuleerd" : "gepland",
-        soort: null,
+        soort: /try-?\s?out/i.test(titel) ? "try-out" : null,
         bron: kaart || pagina,
       });
     }

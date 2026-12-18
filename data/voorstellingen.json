@@ -2211,13 +2211,6 @@
     "theater": "amai-comedy-club-gent"
   },
   {
-    "id": "comedy-talent-award-try-out-kwartfinalisten-de-kargadoor-utrecht",
-    "titel": "Comedy Talent Award – try-out kwartfinalisten",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "de-kargadoor-utrecht"
-  },
-  {
     "id": "comedy-talent-award-voorronde-7-comedyhuis-utrecht",
     "titel": "Comedy Talent Award - Voorronde 7",
     "artiesten": [],
@@ -12368,20 +12361,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "try-out-comedy-talent-award-kwart-finalisten-comedyhuis-utrecht",
-    "titel": "Try Out Comedy Talent Award Kwart Finalisten",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedyhuis-utrecht"
-  },
-  {
-    "id": "try-out-comedy-talent-award-kwart-finalisten-de-kargadoor-utrecht",
-    "titel": "Try Out Comedy Talent Award Kwart Finalisten",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "de-kargadoor-utrecht"
-  },
-  {
     "id": "try-out-wie-is-hier-nou-gek-try-out-wie-is-hier-nou-gek",
     "titel": "Try-out: Wie is hier nou gek",
     "artiesten": [
@@ -12475,6 +12454,22 @@
     "genre": "stand-up"
   },
   {
+    "id": "utrechts-international-comedy-festival-comedy-talent-award-kwartfinale",
+    "titel": "Comedy Talent Award – Kwartfinale",
+    "artiesten": [
+      "utrechts-international-comedy-festival"
+    ],
+    "genre": "stand-up"
+  },
+  {
+    "id": "utrechts-international-comedy-festival-comedy-talent-award-try-out-kwartfinalist",
+    "titel": "Comedy Talent Award – Try-out kwartfinalisten",
+    "artiesten": [
+      "utrechts-international-comedy-festival"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "utrechts-international-comedy-festival-dat-wordt-een-hele-grote",
     "titel": "Dat wordt een hele grote!",
     "artiesten": [
@@ -12500,7 +12495,7 @@
   },
   {
     "id": "utrechts-international-comedy-festival-halve-finale-comedy-talent-award",
-    "titel": "Halve Finale - Comedy Talent Award",
+    "titel": "Comedy Talent Award – Halve finale",
     "artiesten": [
       "utrechts-international-comedy-festival"
     ],
