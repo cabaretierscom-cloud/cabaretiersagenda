@@ -50,7 +50,7 @@ export const GESLACHTEN = ["man", "vrouw"];
 export const FESTIVALSOORTEN = {
   landelijk: "Grote nationale cabaretfestivals",
   studenten: "Studentencabaretfestivals",
-  regionaal: "Kleinschalige en regionale festivals",
+  regionaal: "Regionale festivals",
 };
 export const THEATERSOORTEN = ["theater", "cultuurcentrum", "comedyclub", "café", "festivalterrein", "overig"];
 
