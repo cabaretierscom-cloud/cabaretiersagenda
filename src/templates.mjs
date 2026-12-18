@@ -573,6 +573,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const maanden = [...new Set(up.map((g) => g.datum.slice(0, 7)))].sort();
   const perMaand = (m) => up.filter((g) => g.datum.startsWith(m));
   const plaatsen = [...new Set(up.map((g) => T.get(g.theater).plaats))].sort((a, b) => a.localeCompare(b, "nl"));
+  const plaatsSet = new Set(plaatsen);
   const perPlaats = (p) => up.filter((g) => T.get(g.theater).plaats === p);
   // Onthouden per plaats: de plaatspagina's vragen dit voor elke speeldatum op.
   const landPerPlaats = new Map();
@@ -585,6 +586,13 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const festivalsMetData = [...F.values()].map((f) => ({ f, list: db.gigsForFestival(f.id) })).filter((x) => x.list.length)
     .sort((x, y) => x.list[0].datum.localeCompare(y.list[0].datum));
   const festivalKleur = (f) => f.kleur || A.get((f.artiesten || [])[0])?.kleur || "geel";
+  // Heeft deze zaal een eigen pagina? Ook zonder aankomende voorstellingen, als ze ooit in de agenda stond (verzoek van
+  // de eigenaar 18 december 2026); niet als ze zich heeft afgemeld.
+  const zaalPaginaCache = new Map();
+  const zaalHeeftPagina = (id) => {
+    if (!zaalPaginaCache.has(id)) zaalPaginaCache.set(id, T.has(id) && !T.get(id).afgemeld && (db.gigsForTheater(id).length > 0 || db.eerderVoorTheater(id).length > 0));
+    return zaalPaginaCache.get(id);
+  };
   const zalenMetData = [...T.values()].filter((t) => db.gigsForTheater(t.id).length);
   // Interne links in de SEO-teksten en vragen (verzoek van de eigenaar, november 2026): de eerste keer dat een
   // onderwerp (try-outs, premières, comedyclubs, een genre, vanavond, in de buurt …), een zaal, een artiest of
@@ -2590,7 +2598,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   // "Eerder te zien": de laatste voorstellingen uit het archief op een artiestpagina zonder komende voorstellingen,
   // nieuwste eerst, zonder kaartjesknoppen.
   function eerderBlok(a, eerder) {
-    const zaal = (id) => (db.gigsForTheater(id).length ? `<a href="/theaters/${id}/">${esc(T.get(id).naam)}</a>` : esc(T.get(id).naam));
+    const zaal = (id) => (zaalHeeftPagina(id) ? `<a href="/theaters/${id}/">${esc(T.get(id).naam)}</a>` : esc(T.get(id).naam));
     const rijen = eerder.slice(0, 15).map((g) => {
       const t = echteTitel(g.voorstelling);
       return `<li>${esc(fmt.long(g.datum))}: ${t ? `<em>${showLink(g.voorstelling, esc(t))}</em> in ` : ""}${zaal(g.theater)}, ${esc(T.get(g.theater).plaats)}</li>`;
@@ -3610,13 +3618,32 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           ${bereikRijtje(t)}
         </section>`;
   }
+  // "Eerder te zien" op een theaterpagina zonder aankomende voorstellingen: de laatste avonden uit het archief.
+  function eerderZaalBlok(t, eerder) {
+    const rijen = eerder.slice(0, 15).map((g) => {
+      const v = V.get(g.voorstelling);
+      const titel = echteTitel(g.voorstelling);
+      const wie = v.artiesten.filter((x) => A.has(x)).map((x) => (db.gigsForArtist(x).length || db.eerderVoorArtist(x).length) && !festivalVan.has(x) ? `<a href="${artiestPad(x)}">${esc(A.get(x).naam)}</a>` : esc(A.get(x).naam));
+      return `<li>${esc(fmt.long(g.datum))}: ${wie.length ? opsomming(wie) : ""}${titel ? `${wie.length ? " met " : ""}<em>${showLink(g.voorstelling, esc(titel))}</em>` : ""}</li>`;
+    }).join("");
+    return `<section class="seo-tekst prose eerder" aria-labelledby="eerder-titel">
+          <h2 id="eerder-titel">Eerder te zien in ${esc(t.naam)}</h2>
+          <p>Op dit moment staan er geen voorstellingen van ${esc(t.naam)} in de agenda. Zodra er nieuwe voorstellingen zijn, staan ze hier. Dit waren de laatste voorstellingen in onze agenda:</p>
+          <ul>${rijen}</ul>
+          <p>Bekijk ook ${plaatsSet.has(t.plaats) ? `<a href="${plaatsPad(t.plaats)}">wat er nu speelt in ${esc(t.plaats)}</a>` : `<a href="/plaatsen/">alle plaatsen</a>`} of <a href="/agenda/">de hele agenda</a>.</p>
+        </section>`;
+  }
+
   function theaterPage(t) {
     const list = db.gigsForTheater(t.id);
+    // Zonder aankomende voorstellingen blijft de pagina bestaan (verzoek van de eigenaar 18 december 2026), met de
+    // voorstellingen die eerder in de agenda stonden.
+    const eerder = list.length ? [] : db.eerderVoorTheater(t.id);
     // Kop in de eigen kleur van de zaal (dezelfde als het kaartje op de homepage, `zaalKleur`), met het kruimelpad,
     // de naam, de feiten als knopjes en de foto; zoeken en filters onder de stippellijn, met "Zoek een artiest of
     // voorstelling" (plaats en zaal staan al vast) (verzoek van de eigenaar, november 2026).
     const feiten = [
-      `<li><a href="${plaatsPad(t.plaats)}">${ICON.pin}${esc(t.plaats)}, ${LANDEN[t.land]}</a></li>`,
+      `<li><a href="${plaatsSet.has(t.plaats) ? plaatsPad(t.plaats) : "/plaatsen/"}">${ICON.pin}${esc(t.plaats)}, ${LANDEN[t.land]}</a></li>`,
       t.website ? `<li><a href="${esc(metUtm(t.website))}" rel="noopener">Website${ICON.extern}<span class="visually-hidden"> van ${esc(t.naam)}</span></a></li>` : "",
     ].join("");
     // Sociale media van de zaal (data/theater-socials.json, scripts/theatersocials.mjs), als ronde icoonknopjes onder
@@ -3632,7 +3659,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <ul class="zaal-feiten">${feiten}</ul>
         ${socials ? `<ul class="zaal-socials">${socials}</ul>` : ""}
         <p class="zaal-aantal">${list.length ? `${plural(list.length, "aankomende voorstelling", "aankomende voorstellingen")}` : "Op dit moment staan er geen voorstellingen gepland."}</p>
-        ${THEATER_BIOS[t.id] ? `<p class="zaal-bio">${esc(THEATER_BIOS[t.id].tekst)} <span class="zaal-bio-bron">(omschrijving van de <a href="${esc(metUtm(THEATER_BIOS[t.id].bron))}" rel="noopener">website van de zaal</a>)</span></p>` : list.length ? `<p class="zaal-bio">${eigenBio(t, list)}</p>` : ""}
+        ${THEATER_BIOS[t.id] ? `<p class="zaal-bio">${esc(THEATER_BIOS[t.id].tekst)} <span class="zaal-bio-bron">(omschrijving van de <a href="${esc(metUtm(THEATER_BIOS[t.id].bron))}" rel="noopener">website van de zaal</a>)</span></p>` : list.length ? `<p class="zaal-bio">${eigenBio(t, list)}</p>` : eerder.length ? `<p class="zaal-bio">${eigenBio(t, eerder).split(". ")[0].replace(/\.?$/, ".")}</p>` : ""}
         </div>
         ${t.foto ? kopFoto(t, "theater-foto") : ""}
       </div></div>
@@ -3643,16 +3670,17 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <div id="gigs">${monthGroups(list, { showVenue: false })}</div>
         ${list.length > 12 ? leegBlok : ""}
         ${theaterTekst(t, list)}
+        ${eerder.length ? eerderZaalBlok(t, eerder) : ""}
         ${list.length ? faqHtml(theaterVragen(t, list), `Veelgestelde vragen over ${t.naam}`) : ""}
         ${t.foto ? fotoCredit(t.foto) : ""}
       </div>`;
     const desc = list.length
       ? zinnen(`Wat speelt er in ${t.naam}${t.naam.includes(t.plaats) ? "" : ` in ${t.plaats}`}? ${plural(list.length, "voorstelling", "voorstellingen")} cabaret en comedy in seizoen ${SEIZOEN}.`, (() => { const n = [...new Set(list.flatMap((g) => V.get(g.voorstelling).artiesten))].slice(0, 3).map((x) => A.get(x).naam); return n.length ? `Met onder meer ${opsomming(n)}.` : ""; })(), "Met links naar de kaartverkoop.")
-      : `Cabaret en comedy in ${t.naam} (${t.plaats}).`;
-    const beschrijving = t.voorheen ? zinnen(`Wat speelt er in ${t.naam} (voorheen ${t.voorheen.naam}) in ${t.plaats}? ${plural(list.length, "voorstelling", "voorstellingen")} comedy en cabaret in seizoen ${SEIZOEN}.`, "Met links naar de kaartverkoop.") : desc;
+      : zinnen(`${t.naam}${t.naam.includes(t.plaats) ? "" : ` in ${t.plaats}`}: op dit moment staan er geen voorstellingen in de agenda.`, (() => { const n = [...new Set(eerder.flatMap((g) => V.get(g.voorstelling).artiesten))].filter((x) => A.has(x) && !A.get(x).geenArtiest).slice(0, 3).map((x) => A.get(x).naam); return n.length ? `Eerder te zien met onder meer ${opsomming(n)}.` : ""; })(), "Zodra er nieuwe voorstellingen zijn, staan ze hier.");
+    const beschrijving = t.voorheen && list.length ? zinnen(`Wat speelt er in ${t.naam} (voorheen ${t.voorheen.naam}) in ${t.plaats}? ${plural(list.length, "voorstelling", "voorstellingen")} comedy en cabaret in seizoen ${SEIZOEN}.`, "Met links naar de kaartverkoop.") : desc;
     // Titel: "<zaal> <plaats> programma 2026-2027", met de genres als het past.
-    const zaalTitel = `${t.naam}${t.naam.includes(t.plaats) ? "" : ` ${t.plaats}`} programma ${SEIZOEN}`;
-    return layout({ title: `${zaalTitel}: cabaret en comedy`.length <= 62 ? `${zaalTitel}: cabaret en comedy` : zaalTitel, description: beschrijving, path: `/theaters/${t.id}/`, section: "theaters", body, schema: { foto: t.foto ? t : null, kruimels: [["Theaters", "/theaters/"], [t.naam, `/theaters/${t.id}/`]], hoofd: { "@id": zaalLd(t.id)["@id"] }, extra: [{ ...zaalLd(t.id), containedInPlace: plaatsLd(t.plaats) }, ...eventsLd(list), ...(list.length ? [faqLd(theaterVragen(t, list), `/theaters/${t.id}/`)] : [])] } });
+    const zaalTitel = `${t.naam}${t.naam.includes(t.plaats) ? "" : ` ${t.plaats}`} programma${list.length ? ` ${SEIZOEN}` : " en voorstellingen"}`;
+    return layout({ title: list.length && `${zaalTitel}: cabaret en comedy`.length <= 62 ? `${zaalTitel}: cabaret en comedy` : zaalTitel, description: beschrijving, path: `/theaters/${t.id}/`, section: "theaters", body, schema: { foto: t.foto ? t : null, kruimels: [["Theaters", "/theaters/"], [t.naam, `/theaters/${t.id}/`]], hoofd: { "@id": zaalLd(t.id)["@id"] }, extra: [{ ...zaalLd(t.id), containedInPlace: plaatsLd(t.plaats) }, ...eventsLd(list), ...(list.length ? [faqLd(theaterVragen(t, list), `/theaters/${t.id}/`)] : [])] } });
   }
 
   // Verwijderverzoek en disclaimer, op /over/ en /privacy/ (verzoek van de eigenaar 14 december 2026).
@@ -3756,7 +3784,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const g = rapport.geschiedenis || [], gisteren = g.length > 1 ? g[g.length - 2] : null;
     const verschil = (k) => { if (!gisteren) return ""; const d = rapport.totaal[k] - gisteren[k]; return d ? ` <span class="verschil">(${d > 0 ? "+" : ""}${d})</span>` : ""; };
     const tegel = (k, label) => `<div><strong>${rapport.totaal?.[k] ?? "–"}</strong>${verschil(k)}<span>${label}</span></div>`;
-    const theaterLink = (id, naam) => (db.gigsForTheater(id).length ? `<a href="/theaters/${id}/">${esc(naam)}</a>` : esc(naam));
+    const theaterLink = (id, naam) => (zaalHeeftPagina(id) ? `<a href="/theaters/${id}/">${esc(naam)}</a>` : esc(naam));
     const artiestLink = (id, naam) => (db.gigsForArtist(id).length ? `<a href="${artiestPad(id)}">${esc(naam)}</a>` : esc(naam));
     const site = (w) => (w ? `<a href="${esc(w)}" rel="noopener nofollow">${esc(w.replace(/^https?:\/\/(www\.)?/, ""))}</a>` : `<span class="mis">geen</span>`);
     const nieuw = rapport.nieuw || {};
@@ -3957,7 +3985,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const link = (pad, naam, bestaat) => (bestaat ? `<a href="${esc(pad)}">${esc(naam)}</a>` : esc(naam));
     const theaters = tabel("Theater", perId(ga.theaters).map(([id, w]) => {
       const th = T.get(id);
-      return { naam: link(`/theaters/${id}/`, th?.naam || id, th && db.gigsForTheater(id).length), sub: th?.plaats, weergaven: w };
+      return { naam: link(`/theaters/${id}/`, th?.naam || id, th && zaalHeeftPagina(id)), sub: th?.plaats, weergaven: w };
     }));
     const artiesten = tabel("Artiest", perId(ga.artiesten).map(([id, w]) => {
       const a = A.get(id);
@@ -4017,7 +4045,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     geoPlaats,
     adresVan,
     genrePad, controlePagina, dashboardPagina, dashboardPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
-    home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, about, privacy, notFound,
+    home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, zaalHeeftPagina, about, privacy, notFound,
     voorstellingPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
   };
 }

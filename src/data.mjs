@@ -290,6 +290,9 @@ export function loadData(dir, { today }) {
     eerderVoorArtist: (id) => { const ids = [id, ...(A.get(id)?.ookIn || [])]; return gigs.filter((g) => g.datum < today && V.get(g.voorstelling).artiesten.some((a) => ids.includes(a))).sort((x, y) => y.datum.localeCompare(x.datum)); },
     gigsForArtist: (id) => { const ids = [id, ...(A.get(id)?.ookIn || [])]; return upcoming.filter((g) => V.get(g.voorstelling).artiesten.some((a) => ids.includes(a))); },
     gigsForTheater: (id) => upcoming.filter((g) => g.theater === id),
+    // Voorbije speeldata van een zaal, nieuwste eerst: een theaterpagina blijft bestaan als er niets meer gepland staat
+    // (verzoek van de eigenaar 18 december 2026, net als de artiestpagina's).
+    eerderVoorTheater: (id) => gigs.filter((g) => g.datum < today && g.theater === id).sort((x, y) => y.datum.localeCompare(x.datum) || (y.tijd || "").localeCompare(x.tijd || "")),
     festivals: F,
     // Alleen vermeldingen die vandaag lopen.
     uitgelicht: [...U.values()].filter((u) => u.van <= today && today <= u.tot).sort((a, b) => a.van.localeCompare(b.van)),

@@ -108,15 +108,16 @@ write("/alle-cabaretiers/", t.cabaretiersPagina("alle"));
 write("/alle-cabaretiers/vrouwen/", t.cabaretiersPagina("vrouw"));
 write("/alle-cabaretiers/mannen/", t.cabaretiersPagina("man"));
 // Elke artiest die ooit in de agenda stond, houdt een pagina, ook als de tournee voorbij is (verzoek van de eigenaar,
-// december 2026): zonder komende voorstellingen met "Eerder te zien" uit het archief. Zalen alleen met aankomende
-// voorstellingen. Festivalnamen in artiesten.json (zie festivals.json) niet: die staan onder /festivals/
+// december 2026): zonder komende voorstellingen met "Eerder te zien" uit het archief. Zalen ook (zie hieronder). Festivalnamen in artiesten.json (zie festivals.json) niet: die staan onder /festivals/
 // (doorverwijzing hieronder). Ook een artiest met nietOpTournee (uitleg met bronnen, zoals Stefano Keizers).
 for (const a of db.artiesten.values()) if (!t.festivalVan.has(a.id) && (db.gigsForArtist(a.id).length || db.eerderVoorArtist(a.id).length || a.nietOpTournee)) write(`/artiesten/${a.id}/`, t.artistPage(a));
 // Elke voorstelling met een eigen titel: /artiesten/<artiest>/<voorstelling>/.
 for (const [vid, pad] of t.voorstellingPaden) write(pad, t.voorstellingPagina(vid));
 write("/theaters/", t.theaterIndex());
 write("/comedy-clubs/", t.comedyclubsPagina());
-for (const th of db.theaters.values()) if (db.gigsForTheater(th.id).length) write(`/theaters/${th.id}/`, t.theaterPage(th));
+// Zalen houden hun pagina ook zonder aankomende voorstellingen (verzoek van de eigenaar 18 december 2026), met
+// "Eerder te zien" uit het archief; een afgemelde zaal niet (die gaat met een 301 naar /theaters/).
+for (const th of db.theaters.values()) if (t.zaalHeeftPagina(th.id)) write(`/theaters/${th.id}/`, t.theaterPage(th));
 for (const g of t.GENRE_PAGINAS) write(t.genrePad(g), t.genrePagina(g));
 if (t.tryoutLijst.length) write("/agenda/try-outs/", t.tryoutPagina());
 if (t.premiereLijst.length) write("/agenda/premieres/", t.premierePagina());
