@@ -37,11 +37,23 @@
     // Half getypt: vergelijk met het begin van het woord.
     return t.length > w.length && afstandW(w, t.slice(0, w.length), m) <= m;
   };
+  // Andere namen voor een plaats (verzoek van de eigenaar, december 2026): wie "Den Bosch" zoekt, vindt
+  // 's-Hertogenbosch, en andersom. [officiële naam zoals in de agenda, andere naam], allebei als kaalZoek().
+  const BIJNAMEN = [["s hertogenbosch", "den bosch"]];
+  const metBijnamen = (k) => {
+    for (const [a, b] of BIJNAMEN) {
+      const heeft = (x) => (" " + k + " ").includes(" " + x + " ");
+      if (heeft(a) && !heeft(b)) k += " " + b; else if (heeft(b) && !heeft(a)) k += " " + a;
+    }
+    return k;
+  };
+  // De officiële plaatsnaam bij een andere naam ("den bosch" geeft "s hertogenbosch"), voor /in-de-buurt/.
+  const officieleNaam = (q) => BIJNAMEN.find(([, b]) => b === kaalZoek(q))?.[0] || null;
   const woordCache = new Map();
   const woordenVan = (tekst) => {
     let w = woordCache.get(tekst);
     if (!w) {
-      const k = kaalZoek(tekst);
+      const k = metBijnamen(kaalZoek(tekst));
       const kl = [...new Set(k.split(" ").filter(Boolean).map(klank))];
       w = { kaal: k, plat: k.replace(/ /g, ""), klank: kl, klankTekst: kl.join(" ") };
       if (woordCache.size > 30000) woordCache.clear();
@@ -803,7 +815,8 @@
         invoer.value = naam; zoek(); return;
       }
       adresWaarde = ""; alternatief = null;
-      let sleutel = Object.keys(coords).find((p) => p.toLowerCase() === waarde.trim().toLowerCase());
+      const officieel = officieleNaam(waarde);
+      let sleutel = Object.keys(coords).find((p) => p.toLowerCase() === waarde.trim().toLowerCase() || (officieel && kaalZoek(p) === officieel));
       // Een tikfout in de plaatsnaam: neem de plaats die erop lijkt (met de meeste voorstellingen).
       if (!sleutel && waarde.trim()) { const z = zoeker(waarde); if (z.kanVaag) { z.vaag = true; sleutel = plaatsNamen.find((p) => coords[p] && z(p)); } }
       if (!sleutel) { if (waarde.trim()) status.textContent = `"${waarde.trim()}" kennen we niet. Kies een plaats uit de lijst of typ een postcode.`; return; }
@@ -841,6 +854,8 @@
       if (!q || /^\d/.test(q)) { sluitLijst(); return; }
       const begin = [], midden = [];
       for (const p of plaatsNamen) { const z = zonderTeken(p); if (z.startsWith(q)) begin.push(p); else if (z.includes(q)) midden.push(p); }
+      // Een andere naam voor een plaats ("Den Bosch" voor 's-Hertogenbosch) zet die plaats bovenaan.
+      for (const [a, b] of BIJNAMEN) if (b.startsWith(kaalZoek(q))) { const p = plaatsNamen.find((x) => kaalZoek(x) === a); if (p && !begin.includes(p)) begin.unshift(p); }
       // Niets gevonden? Dan plaatsen die erop lijken (tikfout, zoals "Utrect" of "Den Bosh").
       if (!begin.length && !midden.length) { const z = zoeker(q); if (z.kanVaag) { z.vaag = true; begin.push(...plaatsNamen.filter((p) => z(p))); } }
       const vondst = [...begin, ...midden].slice(0, 8);
