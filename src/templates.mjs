@@ -1351,7 +1351,7 @@ ${buurtTekst.html}`;
   function nieuwsPagina() {
     const rijen = tijdlijnItems();
     const filters = [["", "Alles"], ["nieuws", "Nieuws"], ["premiere", "Premières"], ["nieuw", "Nieuw in de agenda"]].filter(([k]) => !k || rijen.some((r) => r.soort === k));
-    const body = `<section class="block wrap nieuws-kop" aria-labelledby="t"><div class="block-head"><h1 id="t">Nieuws</h1><p>Nieuws vanuit de theaters of van de artiesten zelf. Premières, eerste try-outs en nieuwe voorstellingen.</p></div></section>
+    const body = `<section class="block wrap nieuws-kop ruim-boven" aria-labelledby="t"><div class="block-head"><h1 id="t">Nieuws</h1><p>Nieuws vanuit de theaters of van de artiesten zelf. Premières, eerste try-outs en nieuwe voorstellingen.</p></div></section>
 ${netBinnenBlok({ link: false, klein: true })}
 ${podcastRij()}
 <section class="block wrap tijdlijn kleine-kop" aria-labelledby="tijdlijn-titel" data-tijdlijn>
@@ -3327,7 +3327,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   function festivalIndex() {
     const overzicht = festivalsOverzicht();
     const zonder = [...F.values()].filter((f) => !db.gigsForFestival(f.id).length).sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
-    const body = `<section class="block wrap" aria-labelledby="t">
+    const body = `<section class="block wrap ruim-boven" aria-labelledby="t">
       <div class="block-head"><h1 id="t">Cabaretfestivals</h1><p>Concoursen en festivals in Nederland en België, met hun finales en finalistentournees.</p></div>
       ${Object.entries(FESTIVALSOORTEN).map(([soort, kop]) => {
         const hier = festivalsMetData.filter(({ f }) => f.soort === soort);
@@ -3509,7 +3509,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       return hier.length ? `<h2 class="sub-head festival-kop">${esc(LANDEN[land])}</h2>
       <div class="artists festival-kaarten">${kaartenRij(hier, ({ t }) => zaalKleur(t), clubKaart)}</div>` : "";
     }).join("\n      ");
-    const body = `<section class="block wrap" aria-labelledby="t">
+    const body = `<section class="block wrap ruim-boven" aria-labelledby="t">
       <div class="block-head"><h1 id="t">Comedy Clubs</h1><p>Comedyclubs en comedycafés in Nederland en België, met hun stand-up en open mics.</p></div>
       ${kaarten || `<p class="empty">Op dit moment staan er geen voorstellingen in comedyclubs gepland.</p>`}
       ${zonder.length ? `<h2 class="sub-head">Nog geen speeldata bekend</h2>
