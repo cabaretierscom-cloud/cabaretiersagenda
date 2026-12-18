@@ -297,7 +297,8 @@ export function loadData(dir, { today }) {
       const titels = (f.titels || []).map((t) => t.toLowerCase());
       return upcoming.filter((g) => {
         const v = V.get(g.voorstelling);
-        return v.artiesten.some((a) => (f.artiesten || []).includes(a)) || titels.some((t) => v.titel.toLowerCase().includes(t));
+        // `herkomst`: alle avonden uit de eigen programmabron van het festival (UICF, december 2026).
+        return (f.herkomst && g.herkomst === f.herkomst) || v.artiesten.some((a) => (f.artiesten || []).includes(a)) || titels.some((t) => v.titel.toLowerCase().includes(t));
       });
     },
   };

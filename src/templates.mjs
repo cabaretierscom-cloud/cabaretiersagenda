@@ -3376,13 +3376,16 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       f.website ? `<li><a href="${esc(metUtm(f.website))}" rel="noopener">Website${ICON.extern}<span class="visually-hidden"> van ${esc(f.naam)}</span></a></li>` : "",
     ].join("");
     const jaren = list.length ? [...new Set([list[0].datum.slice(0, 4), list.at(-1).datum.slice(0, 4)])].join("-") : "";
+    // Een comedyfestival (UICF) heeft geen finales of finalistentournee: eigen titel en omschrijving (december 2026).
+    const comedy = /comedy/i.test(f.naam);
+    const zalen = new Set(list.map((g) => g.theater)).size;
     const body = `<div class="detail-hero zaal-kop festival-pagina-kop" style="${ink(festivalKleur(f))}">
       <!--kruimelpad-->
       <div class="wrap">
         <div>
         <h1>${esc(f.naam)}</h1>
         <ul class="zaal-feiten">${feiten}</ul>
-        <p class="zaal-aantal">${list.length ? `Cabaretfestival met ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden, "plaats", "plaatsen")}.` : "Op dit moment staan er geen speeldata in de agenda."}</p>
+        <p class="zaal-aantal">${list.length ? `${comedy ? "Comedyfestival" : "Cabaretfestival"} met ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden, "plaats", "plaatsen")}.` : "Op dit moment staan er geen speeldata in de agenda."}</p>
         ${podcastKnop({ ...f, festival: true })}
         </div>
       </div></div>
@@ -3394,11 +3397,13 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${podcastBlok({ ...f, festival: true })}
         ${festivalTekst(f, list)}
       </div>`;
-    const desc = list.length
+    const desc = list.length && comedy
+      ? zinnen(`${f.naam} ${jaren}: ${plural(list.length, "show", "shows")} in ${plural(zalen, "zaal", "zalen")} in ${f.plaats}, van stand-up en improvisatie tot muzikale comedy.`, "Bekijk het hele programma en koop kaarten.")
+      : list.length
       ? zinnen(`${f.naam} (${f.plaats}): ${plural(list.length, "voorstelling", "voorstellingen")}, van finale tot finalistentournee.`, "Bekijk alle speeldata en koop kaarten via het theater.")
       : `${f.naam}, cabaretfestival uit ${f.plaats}.`;
     const pad = `/festivals/${f.id}/`;
-    return layout({ title: `${f.naam}: finales en finalistentournee`, description: desc, path: pad, section: "festivals", body,
+    return layout({ title: comedy && jaren ? `${f.naam} ${jaren}: programma en tickets` : `${f.naam}: finales en finalistentournee`, description: desc, path: pad, section: "festivals", body,
       schema: {
         kruimels: [["Festivals", "/festivals/"], [f.naam, pad]],
         hoofd: { "@id": URL(pad + "#festival") },
