@@ -3384,8 +3384,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       ? `<section class="fest-blok"><h3 class="sub-head fest-blok-kop">${esc(va.titel)}</h3>${monthGroups(eerst)}</section>
         <section class="fest-blok"><h3 class="sub-head fest-blok-kop">Overige voorstellingen</h3>${monthGroups(list.filter((g) => !eerst.includes(g)))}</section>`
       : monthGroups(list);
-    // Een comedyfestival (UICF) heeft geen finales of finalistentournee: eigen titel en omschrijving (december 2026).
-    const comedy = /comedy/i.test(f.naam);
+    // Een comedyfestival (`comedyfestival: true`, UICF) heeft geen finales of finalistentournee: eigen titel en omschrijving (december 2026).
+    const comedy = !!f.comedyfestival;
     const zalen = new Set(list.map((g) => g.theater)).size;
     const body = `<div class="detail-hero zaal-kop festival-pagina-kop" style="${ink(festivalKleur(f))}">
       <!--kruimelpad-->

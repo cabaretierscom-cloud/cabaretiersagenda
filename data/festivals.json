@@ -85,6 +85,7 @@
   {
     "id": "utrecht-international-comedy-festival",
     "herkomst": "uicf",
+    "comedyfestival": true,
     "intro": "Twaalf dagen lang is Utrecht de comedyhoofdstad van Nederland: van 24 februari tot en met 7 maart 2027 staan er ruim veertig shows met meer dan vijftig comedians op het programma. Het festival opent met de finale van de Comedy Talent Award in TivoliVredenburg en sluit af met twee dagen Big Binge of Comedy.",
     "vooraan": { "titel": "Comedy Talent Award", "zoek": "comedy talent award" },
     "foto": { "bestand": "/fotos/festivals/utrecht-international-comedy-festival.jpg", "alt": "Logo van het Utrecht International Comedy Festival", "breedte": 800, "hoogte": 600, "promo": true, "van": "Eigenaar van Cabaretiers.com", "toestemming": "Logo door de eigenaar aangeleverd (december 2026), na de mail van het festival aan de eigenaar", "bron": "https://utrechtinternationalcomedyfestival.nl/" },
@@ -106,5 +107,31 @@
     "website": "https://www.keistadcabaretfestival.nl/",
     "artiesten": [],
     "titels": ["keistad cabaret festival"]
+  },
+  {
+    "id": "griffioen-de-stoep-cabaret-festival",
+    "naam": "Griffioen De Stoep Cabaret Festival",
+    "plaats": "Spijkenisse",
+    "land": "NL",
+    "soort": "regionaal",
+    "website": "https://theaterdestoep.nl/voorstelling/griffioen-de-stoep-2627",
+    "titels": ["griffioen de stoep"]
+  },
+  {
+    "id": "comedy-festival-limburg",
+    "naam": "Comedy Festival Limburg",
+    "plaats": "Heerlen",
+    "land": "NL",
+    "soort": "regionaal",
+    "artiesten": ["comedy-festival-limburg"],
+    "titels": ["comedy festival limburg"]
+  },
+  {
+    "id": "humos-comedy-cup",
+    "naam": "Humo's Comedy Cup",
+    "plaats": "Vlaanderen",
+    "land": "BE",
+    "soort": "regionaal",
+    "titels": ["humo's comedy cup", "humo’s comedy cup"]
   }
 ]
