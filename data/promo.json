@@ -10,7 +10,10 @@
       "bron": "https://utrechtinternationalcomedyfestival.nl/",
       "breedte": 800,
       "hoogte": 600,
-      "focus": [0.5, 0.5]
+      "focus": [
+        0.5,
+        0.5
+      ]
     }
   },
   {
@@ -17898,5 +17901,46 @@
       "focusAutomatisch": false
     },
     "voorstelling": "Cabaret"
+  },
+  {
+    "artiest": "Hetty Helsmoortel",
+    "van": "Eigenaar van Cabaretiers.com",
+    "toestemming": "Algemene toestemming van de eigenaar (november 2026) om promotiebeelden van voorstellingen te gebruiken; dit beeld staat op de voorstellingspagina van janvanbesouw.nl (de zaal vroeg erom, mail december 2026).",
+    "bron": "https://janvanbesouw.nl/voorstelling/hetty-helsmoortel-missie-2026/",
+    "alleenVoorstelling": true,
+    "foto": {
+      "bestand": "/fotos/promo/v-hetty-helsmoortel-missie-2026.jpg",
+      "alt": "Promotiebeeld van Missie 2026 van Hetty Helsmoortel",
+      "bron": "https://janvanbesouw.nl/voorstelling/hetty-helsmoortel-missie-2026/",
+      "breedte": 800,
+      "hoogte": 450,
+      "focus": [
+        0.54,
+        0.2
+      ],
+      "focusAutomatisch": false
+    },
+    "voorstelling": "Missie 2026"
+  },
+  {
+    "artiest": "De Cabaret Club",
+    "van": "Eigenaar van Cabaretiers.com",
+    "toestemming": "Algemene toestemming van de eigenaar (november 2026) om promotiebeelden van voorstellingen te gebruiken; dit beeld staat op de voorstellingspagina van janvanbesouw.nl.",
+    "bron": "https://janvanbesouw.nl/voorstelling/de-cabaret-club-op-zn-brabants/",
+    "alleenVoorstelling": true,
+    "foto": {
+      "bestand": "/fotos/promo/v-de-cabaret-club-op-z-n-brabants.jpg",
+      "alt": "Promotiebeeld van Op z’n Brabants van De Cabaret Club",
+      "maker": "Job Jansen",
+      "bron": "https://janvanbesouw.nl/voorstelling/de-cabaret-club-op-zn-brabants/",
+      "breedte": 800,
+      "hoogte": 533,
+      "focus": [
+        0.66,
+        0.45
+      ],
+      "focusAutomatisch": false
+    },
+    "voorstelling": "Op z’n Brabants"
   }
 ]

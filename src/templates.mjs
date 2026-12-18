@@ -2439,7 +2439,9 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const tryouts = bijzonder(list, "try-out");
     if (tryouts.length) vragen.push([`Zijn er try-outs in ${t.naam}?`, `${tryouts.length === 1 ? `Ja, één: van ${esc(artistNames(tryouts[0].voorstelling))} op ${fmt.full(tryouts[0].datum)}` : `Ja, ${tryouts.length}, onder meer van ${opsomming([...new Set(tryouts.map((g) => esc(artistNames(g.voorstelling))))].filter(Boolean).slice(0, 4))}`}. Bij een try-out is de voorstelling nog in ontwikkeling, en kaartjes zijn vaak goedkoper. Alle try-outs staan op <a href="/agenda/try-outs/">try-outs</a>.`]);
     const uit = list.filter((g) => g.status === "uitverkocht");
-    if (uit.length) vragen.push([`Welke voorstellingen in ${t.naam} zijn uitverkocht?`, `${uit.length} van de ${list.length}, onder meer ${perNaam(uit, 4)}. Soms komen er kaarten vrij via een wachtlijst bij het theater.`]);
+    // Een zaal kan in theaters.json een eigen zin hebben over vrijkomende kaarten (`uitverkochtTip`); zonder die zin de
+    // gewone (Jan van Besouw heeft geen wachtlijst, mail december 2026).
+    if (uit.length) vragen.push([`Welke voorstellingen in ${t.naam} zijn uitverkocht?`, `${uit.length} van de ${list.length}, onder meer ${perNaam(uit, 4)}. ${t.uitverkochtTip ? esc(t.uitverkochtTip.tekst) : "Soms komen er kaarten vrij via een wachtlijst bij het theater."}`]);
     const soort = ZAALSOORT[t.soort];
     const genres = telPer(list.flatMap((g) => genresVanV(V.get(g.voorstelling))), (x) => x).filter(([k]) => GENRE_MEERVOUD[k]);
     if (genres.length > 1) vragen.push([`Welke voorstellingen zijn er in ${t.naam} te zien?`, `${plural(list.length, "voorstelling", "voorstellingen")}: ${opsomming(genreLinks(genres.slice(0, 6)))}.`]);
