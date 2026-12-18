@@ -2621,6 +2621,12 @@
         "sterren": null,
         "citaat": "David van Rosmalen speelde de Leidse Schouwburg plat met een intelligente mengeling van (woord)grappen, spoken word, pianoliedjes en nederhiphop.",
         "bron": "https://kunstlinie.nl/programma/david-van-rosmalen/"
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "De cabaretier is echter zó’n behendige woordkunstenaar, dat hij voortdurend weet te verrassen. Veel zinnen nemen een onverwachte afslag.",
+        "bron": "https://theaterdestoep.nl/voorstelling/david-van-rosmalen-2627"
       }
     ],
     "ookGenres": [
@@ -3832,8 +3838,8 @@
       {
         "medium": "de Volkskrant",
         "sterren": null,
-        "citaat": "Theatermaker Elfie Tromp stelt het lot van vrouwen aan de kaak met humor in een intrigerende monoloog",
-        "bron": "https://kunstlinie.nl/programma/blind-date-14/"
+        "citaat": "Elfie Tromp staat in het theater bekend om haar woede jegens het patriarchaat en haar liefde voor muziek (voor het lied Snackbar ontving ze dit jaar een Annie M.G. Schmidtprijs-nominatie). Ook in Aai poesje aai poesje neemt Tromp alle ruimte om vrouwelijk leed, van zichzelf en van anderen, op een spannende wijze aan te kaarten.",
+        "bron": "https://castellum.nl/theater/elfie-tromp-aai-poesje"
       },
       {
         "medium": "NRC",
@@ -6014,10 +6020,16 @@
     "genre": "cabaret",
     "recensies": [
       {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Aan fantasie geen gebrek bij Joosen en de Jager.",
+        "bron": "https://theaterdestoep.nl/voorstelling/joosen-en-de-jager-2627"
+      },
+      {
         "medium": "Theaterparadijs",
         "sterren": null,
-        "citaat": "Joosen en de Jager overtreffen zichzelf in alles.",
-        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/niks-aan-het-handje-joosen-en-de-jager"
+        "citaat": "De timing van alle onderdelen in iedere scène is zo extreem strak dat het meteenopvalt wanneer iets niet helemaal goed zou vallen.",
+        "bron": "https://theaterdestoep.nl/voorstelling/joosen-en-de-jager-2627"
       }
     ],
     "ookGenres": [
@@ -6677,9 +6689,9 @@
     "artiesten": [
       "knock-out-comedy-crew"
     ],
-    "genre": "stand-up",
+    "genre": "cabaret",
     "ookGenres": [
-      "cabaret"
+      "stand-up"
     ]
   },
   {
@@ -9501,14 +9513,6 @@
       "preuteleute"
     ],
     "genre": "stand-up"
-  },
-  {
-    "id": "preuteleute-v-laatste-tickets",
-    "titel": "V - laatste tickets!",
-    "artiesten": [
-      "preuteleute"
-    ],
-    "genre": "cabaret"
   },
   {
     "id": "propop-de-taartendief",
@@ -13107,5 +13111,12 @@
       "zoe-bizoe"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "zondagmiddagshow-feestdageneditie-comedyhuis-utrecht",
+    "titel": "Zondagmiddagshow – feestdageneditie",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedyhuis-utrecht"
   }
 ]

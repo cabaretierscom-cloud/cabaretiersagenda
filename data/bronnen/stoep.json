@@ -1,7 +1,7 @@
 {
   "bron": "stoep",
   "naam": "Theater de Stoep",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [
     {
       "id": "theater-de-stoep",
@@ -226,7 +226,7 @@
       "genre": "cabaret",
       "datum": "2027-03-18",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://theaterdestoep.nl/voorstelling/david-van-rosmalen-2627"
     },
@@ -554,19 +554,6 @@
     {
       "theater": "theater-de-stoep",
       "artiesten": [
-        "Fieke Opdam"
-      ],
-      "titel": "Non-Actief",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://theaterdestoep.nl/voorstelling/fieke-opdam-2627"
-    },
-    {
-      "theater": "theater-de-stoep",
-      "artiesten": [
         "Roué Verveer"
       ],
       "titel": "Vanzelfsprekend",
@@ -770,6 +757,18 @@
         "citaat": "Merijn Scholten brengt een hilarische ode aan de lanterfantende kudde"
       }
     ],
+    "https://theaterdestoep.nl/voorstelling/joosen-en-de-jager-2627": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": null,
+        "citaat": "De timing van alle onderdelen in iedere scène is zo extreem strak dat het meteenopvalt wanneer iets niet helemaal goed zou vallen."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Aan fantasie geen gebrek bij Joosen en de Jager."
+      }
+    ],
     "https://theaterdestoep.nl/voorstelling/kasper-van-der-laan-2627": [
       {
         "medium": "NRC",
@@ -792,6 +791,13 @@
         "medium": "NRC",
         "sterren": null,
         "citaat": "De leuk acterende broers laten zien dat de beste grappen vaak zitten in ogenschijnlijk kleine dingen."
+      }
+    ],
+    "https://theaterdestoep.nl/voorstelling/david-van-rosmalen-2627": [
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "De cabaretier is echter zó’n behendige woordkunstenaar, dat hij voortdurend weet te verrassen. Veel zinnen nemen een onverwachte afslag."
       }
     ],
     "https://theaterdestoep.nl/voorstelling/ronald-snijders-2627": [

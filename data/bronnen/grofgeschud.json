@@ -2,7 +2,7 @@
   "bron": "grofgeschud",
   "naam": "Speellijst van Grof Geschud",
   "soort": "speellijst",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [],
   "speeldata": [
     {
@@ -22,24 +22,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/kl/flow/oltrivierenhof?event=108488212713&l=nl#!/addtickets"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "CC Schoten",
-        "plaats": "Schoten",
-        "land": "BE"
-      },
-      "artiesten": [
-        "Grof Geschud"
-      ],
-      "titel": "Vieren",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://apps.ticketmatic.com/widgets/cc_schoten/addtickets?returnurl=https%3A%2F%2Fwww.ccschoten.be%2Fprogramma%2Fvieren-door-grof-geschud&edit=yes&skinid=1&saleschannelid=2&oncompletion=return&event=11971&flow=basketwithcheckout&extraevents=&extraproducts=&accesskey=3e60d7d9b9a7710611139e9e&signature=f47b7feab44d373df630b5ee8b5f5d81c550d939b5a1e8968f11e717534dc9a1#!/addtickets"
     },
     {
       "theater": {
@@ -202,6 +184,24 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.ekersetheaterzaal.be/details/?id=6219"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Ekerse Theaterzaal",
+        "plaats": "Ekeren",
+        "land": "BE"
+      },
+      "artiesten": [
+        "Grof Geschud"
+      ],
+      "titel": "Vieren",
+      "genre": "cabaret",
+      "datum": "2027-01-19",
+      "tijd": null,
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.grofgeschud.eu/events/ekerse-theaterzaal-ekeren-2/"
     }
   ],
   "recensies": {}

@@ -1,7 +1,7 @@
 {
   "bron": "hnt",
   "naam": "Het Nationale Theater",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [
     {
       "id": "koninklijke-schouwburg",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "koninklijke-schouwburg",
-      "artiesten": [
-        "Yentl en de Boer"
-      ],
-      "titel": "Rekhalzen",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/yentl-en-de-boer-9j2d"
-    },
     {
       "theater": {
         "id": "theater-aan-het-spui-den-haag",
@@ -557,15 +544,27 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.hnt.nl/nl/voorstellingen/kerst-met-perpoc-reuzenpoppen-ybkk"
+    },
+    {
+      "theater": {
+        "id": "theater-aan-het-spui-den-haag",
+        "naam": "Theater aan het Spui",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Studio Figur | Dawn Collective"
+      ],
+      "titel": "Kakek, opa & ik (8+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-22",
+      "tijd": "14:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/kakek-opa-ik-8-x8b9"
     }
   ],
-  "recensies": {
-    "https://www.hnt.nl/nl/voorstellingen/yentl-en-de-boer-9j2d": [
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "Het is een groot, goed verzorgd feest van het begin tot het eind.’ Keuze van de criticus"
-      }
-    ]
-  }
+  "recensies": {}
 }

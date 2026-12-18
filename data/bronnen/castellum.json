@@ -1,7 +1,7 @@
 {
   "bron": "castellum",
   "naam": "Castellum",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [
     {
       "id": "castellum",
@@ -168,19 +168,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://castellum.nl/theater/jeroens-clan-juk"
-    },
-    {
-      "theater": "castellum",
-      "artiesten": [
-        "Remko Vrijdag"
-      ],
-      "titel": "Marko Maandag",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://castellum.nl/theater/remko-vrijdag-marko-maandag"
     },
     {
       "theater": "castellum",
@@ -673,7 +660,7 @@
       "genre": "cabaret",
       "datum": "2027-03-04",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://castellum.nl/theater/david-van-rosmalen-als-ik-jou-was"
     },
@@ -749,6 +736,13 @@
         "medium": "Het Parool",
         "sterren": null,
         "citaat": "Verrukkelijk theatraal en bewegelijk - wat een geweldigekomiek."
+      }
+    ],
+    "https://castellum.nl/theater/elfie-tromp-aai-poesje": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Elfie Tromp staat in het theater bekend om haar woede jegens het patriarchaat en haar liefde voor muziek (voor het lied Snackbar ontving ze dit jaar een Annie M.G. Schmidtprijs-nominatie). Ook in Aai poesje aai poesje neemt Tromp alle ruimte om vrouwelijk leed, van zichzelf en van anderen, op een spannende wijze aan te kaarten."
       }
     ],
     "https://castellum.nl/theater/introdans-swan-lake": [

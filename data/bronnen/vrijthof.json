@@ -1,7 +1,7 @@
 {
   "bron": "vrijthof",
   "naam": "Theater aan het Vrijthof",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [
     {
       "id": "theater-aan-het-vrijthof",
@@ -21,6 +21,45 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "ainsi-maastricht",
+      "artiesten": [
+        "Klaas van der Eerden"
+      ],
+      "titel": "Imperfect",
+      "genre": "cabaret",
+      "datum": "2027-01-21",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/imperfect-klaas-van-der-eerden"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "Kasper van der Laan"
+      ],
+      "titel": "Nieuw programma",
+      "genre": "cabaret",
+      "datum": "2027-01-11",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/nieuw-programma-kasper-van-der-laan"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "Alex Agnew"
+      ],
+      "titel": "No More Heroes",
+      "genre": "cabaret",
+      "datum": "2027-01-15",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/no-more-heroes-alex-agnew"
+    },
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
@@ -50,19 +89,6 @@
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
-        "Saïd El Hassnaoui"
-      ],
-      "titel": "Saïd lacht met liefde",
-      "genre": "cabaret",
-      "datum": "2027-03-24",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/said-lacht-met-liefde-said-el-hassnaoui"
-    },
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
         "Arjan Kleton"
       ],
       "titel": "Ongewenst",
@@ -76,15 +102,15 @@
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
-        "Alex Agnew"
+        "Saïd El Hassnaoui"
       ],
-      "titel": "No More Heroes",
+      "titel": "Saïd lacht met liefde",
       "genre": "cabaret",
-      "datum": "2027-01-15",
-      "tijd": "20:00",
+      "datum": "2027-03-24",
+      "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/no-more-heroes-alex-agnew"
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/said-lacht-met-liefde-said-el-hassnaoui"
     },
     {
       "theater": "theater-aan-het-vrijthof",
@@ -258,19 +284,6 @@
     {
       "theater": "ainsi-maastricht",
       "artiesten": [
-        "Klaas van der Eerden"
-      ],
-      "titel": "Imperfect",
-      "genre": "cabaret",
-      "datum": "2027-01-21",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/imperfect-klaas-van-der-eerden"
-    },
-    {
-      "theater": "ainsi-maastricht",
-      "artiesten": [
         "Grof Geschud"
       ],
       "titel": "Vieren",
@@ -332,19 +345,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/alles-onder-controle-van-vleuten-en-van-muiswinkel"
-    },
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
-        "Kasper van der Laan"
-      ],
-      "titel": "Nieuw programma",
-      "genre": "cabaret",
-      "datum": "2027-01-11",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/nieuw-programma-kasper-van-der-laan"
     },
     {
       "theater": "theater-aan-het-vrijthof",
@@ -455,8 +455,8 @@
       ],
       "titel": "Aajdjaorscabberèt: Eve oonder us",
       "genre": "cabaret",
-      "datum": "2026-12-29",
-      "tijd": "14:00",
+      "datum": "2026-12-27",
+      "tijd": "20:30",
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/aajdjaorscabberet-eve-oonder-us-veldeke-theater"

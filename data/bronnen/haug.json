@@ -1,7 +1,7 @@
 {
   "bron": "haug",
   "naam": "Comedy Club Haug",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [
     {
       "id": "comedy-club-haug-rotterdam",
@@ -13,6 +13,31 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "René van Meurs",
+        "Ruud Smulders"
+      ],
+      "titel": "René van Meurs & Ruud Smulders",
+      "genre": "stand-up",
+      "datum": "2027-05-19",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/rene-van-meurs-ruud-smulders-111732791"
+    },
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [],
+      "titel": "Best of Stand-Up",
+      "genre": "stand-up",
+      "datum": "2026-12-30",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/best-of-stand-up-111735400"
+    },
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [
@@ -36,7 +61,7 @@
       "genre": "stand-up",
       "datum": "2027-05-19",
       "tijd": "21:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://comedyclubhaug.com/shows/rene-van-meurs-ruud-smulders-111732790"
     },
@@ -596,7 +621,7 @@
       "artiesten": [],
       "titel": "English Open Mic",
       "genre": "open-mic",
-      "datum": "2027-01-26",
+      "datum": "2027-01-28",
       "tijd": "20:15",
       "status": "gepland",
       "soort": null,
@@ -1042,19 +1067,6 @@
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [
-        "Nadine Froughi"
-      ],
-      "titel": "Nadine Froughi",
-      "genre": "stand-up",
-      "datum": "2026-12-17",
-      "tijd": "18:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/nadine-froughi-111717143"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [
         "Josh Thomas"
       ],
       "titel": "Josh Thomas",
@@ -1320,17 +1332,6 @@
     },
     {
       "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [],
-      "titel": "Best of Stand-Up",
-      "genre": "stand-up",
-      "datum": "2026-12-17",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/best-of-stand-up-111710895"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
       "artiesten": [
         "Earl Okin"
       ],
@@ -1354,17 +1355,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyclubhaug.com/shows/patrick-spicer-111693684"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [],
-      "titel": "Uurtje Finn",
-      "genre": "stand-up",
-      "datum": "2026-12-17",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/uurtje-finn-111703397"
     },
     {
       "theater": "comedy-club-haug-rotterdam",
@@ -1411,17 +1401,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyclubhaug.com/shows/best-of-queer-111696128"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [],
-      "titel": "Best of Queer",
-      "genre": "stand-up",
-      "datum": "2026-12-17",
-      "tijd": "21:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/best-of-queer-111696127"
     },
     {
       "theater": "comedy-club-haug-rotterdam",

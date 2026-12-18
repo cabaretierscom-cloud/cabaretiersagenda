@@ -1,7 +1,7 @@
 {
   "bron": "vlaardingen",
   "naam": "Stadsgehoorzaal Vlaardingen",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [
     {
       "id": "stadsgehoorzaal-vlaardingen",
@@ -42,6 +42,71 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
+        "Krulmuziek"
+      ],
+      "titel": "Babykerstconcert (0+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-19",
+      "tijd": "10:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/babykerstconcert"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Maya Show (1+)"
+      ],
+      "titel": "Samen picknicken",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-17",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/maya-show"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Maya Show (1+)"
+      ],
+      "titel": "Samen picknicken",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-17",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/maya-show"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "De Broers van Arkel"
+      ],
+      "titel": "Zeg maar u",
+      "genre": "cabaret",
+      "datum": "2027-02-13",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/de-broers-van-arkel"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "David van Rosmalen"
+      ],
+      "titel": "Als ik jou was",
+      "genre": "cabaret",
+      "datum": "2027-01-29",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/david-van-rosmalen"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
         "Teun van den Elzen"
       ],
       "titel": "Ze moesten eens weten",
@@ -68,15 +133,41 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
-        "De Broers van Arkel"
+        "Marie Koet"
       ],
-      "titel": "Zeg maar u",
+      "titel": "Eindspel",
       "genre": "cabaret",
-      "datum": "2027-02-13",
+      "datum": "2027-01-22",
       "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/de-broers-van-arkel"
+      "bron": "https://stadsgehoorzaal.nl/programma/marie-koet"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Krulmuziek"
+      ],
+      "titel": "Peuter- en kleuterkerstconcert (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-19",
+      "tijd": "11:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/peuter-en-kleuterkerstconcert"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Krulmuziek"
+      ],
+      "titel": "Dreumeskerstconcert (1+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-19",
+      "tijd": "09:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/dreumeskerstconcert"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -90,19 +181,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/de-cabaret-club"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Marie Koet"
-      ],
-      "titel": "Eindspel",
-      "genre": "cabaret",
-      "datum": "2027-01-22",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/marie-koet"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -129,6 +207,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/umi"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Juf Braaksel - De Musical (6+)"
+      ],
+      "titel": "Een swingend en spannend avontuur voor het hele gezin",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-10",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/juf-braaksel-de-musical"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -172,32 +263,6 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
-        "Krulmuziek"
-      ],
-      "titel": "Babykerstconcert (0+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "10:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/babykerstconcert"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Krulmuziek"
-      ],
-      "titel": "Peuter- en kleuterkerstconcert (2+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "11:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/peuter-en-kleuterkerstconcert"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
         "Valentina Tóth"
       ],
       "titel": "Revue Revanche",
@@ -207,19 +272,6 @@
       "status": "gepland",
       "soort": "try-out",
       "bron": "https://stadsgehoorzaal.nl/programma/valentina-toth"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Krulmuziek"
-      ],
-      "titel": "Dreumeskerstconcert (1+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "09:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/dreumeskerstconcert"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -302,32 +354,6 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
-        "Maya Show (1+)"
-      ],
-      "titel": "Samen picknicken",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-17",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/maya-show"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Maya Show (1+)"
-      ],
-      "titel": "Samen picknicken",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-17",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/maya-show"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
         "Freek de Jonge"
       ],
       "titel": "Wisten wij veel",
@@ -337,19 +363,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/freek-de-jonge"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Juf Braaksel - De Musical (6+)"
-      ],
-      "titel": "Een swingend en spannend avontuur voor het hele gezin",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-10",
-      "tijd": "14:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/juf-braaksel-de-musical"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -445,19 +458,6 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
-        "De KinderPraatPaal Praatshow (4+)"
-      ],
-      "titel": "Door Camie Bonger",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-26",
-      "tijd": "13:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/de-kinderpraatpaal-praatshow-feb"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
         "Anouscha Fajdiga",
         "Fiep Mulderije"
       ],
@@ -468,6 +468,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/duoprogramma-podium-putman-6-6-27"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "De KinderPraatPaal Praatshow (4+)"
+      ],
+      "titel": "Door Camie Bonger",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-26",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/de-kinderpraatpaal-praatshow-feb"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -494,19 +507,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/remko-vrijdag"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "David van Rosmalen"
-      ],
-      "titel": "Als ik jou was",
-      "genre": "cabaret",
-      "datum": "2027-01-29",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/david-van-rosmalen"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",

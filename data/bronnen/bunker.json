@@ -3,7 +3,7 @@
   "naam": "Agenda van Bunker Theaterzaken",
   "soort": "speellijst",
   "leidend": true,
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [],
   "speeldata": [
     {
@@ -1031,25 +1031,6 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://stadsschouwburghaarlem.nl/agenda/daniel-arends-dubbelact-haarlem"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "AGORA",
-        "plaats": "Lelystad",
-        "land": "NL",
-        "website": "https://www.agora-lelystad.nl"
-      },
-      "artiesten": [
-        "Lisa Ostermann"
-      ],
-      "titel": "De Baas",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.agora-lelystad.nl/agenda/lisa-ostermann-b5l3"
     },
     {
       "theater": {
@@ -2175,25 +2156,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "De Tamboer",
-        "plaats": "Hoogeveen",
-        "land": "NL",
-        "website": "https://detamboer.nl"
-      },
-      "artiesten": [
-        "Kasper van der Laan"
-      ],
-      "titel": "Ruim",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://detamboer.nl/programma/kasper-van-der-laan-ruim-2026"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Flint",
         "plaats": "Amersfoort",
         "land": "NL",
@@ -3277,25 +3239,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Stadsschouwburg Nijmegen en Concertgebouw De Vereeniging",
-        "plaats": "Nijmegen",
-        "land": "NL",
-        "website": "https://www.stadsschouwburgendevereeniging.nl"
-      },
-      "artiesten": [
-        "Merijn Scholten"
-      ],
-      "titel": "Lemming",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/8458/lemming/merijn-scholten"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Leidse Schouwburg",
         "plaats": "Leiden",
         "land": "NL",
@@ -4014,25 +3957,6 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/lemming-merijn-scholten"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Stadsgehoorzaal Kampen",
-        "plaats": "Kampen",
-        "land": "NL",
-        "website": "https://www.stadsgehoorzaalkampen.nl"
-      },
-      "artiesten": [
-        "David Linszen"
-      ],
-      "titel": "Striptease Van De Dood",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsgehoorzaalkampen.nl/voorstellingen/david-linszen/"
     },
     {
       "theater": {
@@ -6560,25 +6484,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/van-vleuten-en-van-muiswinkel"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "De Kleine Komedie",
-        "plaats": "Amsterdam",
-        "land": "NL",
-        "website": "https://www.dekleinekomedie.nl"
-      },
-      "artiesten": [
-        "Martijn Koning"
-      ],
-      "titel": "Overprikkeld",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.dekleinekomedie.nl/agenda/martijn-koning-ry2d"
     },
     {
       "theater": {
@@ -11339,6 +11244,13 @@
         "medium": "de Volkskrant",
         "sterren": 5,
         "citaat": "De virtuoze komiek Merijn Scholten speelt in ‘Lemming’ op de toppen van zijn kunnen."
+      }
+    ],
+    "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/welkom-ongemak-wim-helsen": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Wim Helsen weet er een mooie, geestige en gevoelige theatermonoloog van te maken. Hij zet hierbij zijn hele gereedschapskist als theatermaker in: zijn eigenzinnige humor en zijn bijzondere mimiek."
       }
     ]
   }

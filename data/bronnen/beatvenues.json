@@ -1,7 +1,7 @@
 {
   "bron": "beatvenues",
   "naam": "Stadsschouwburg Antwerpen en Capitole Gent",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [
     {
       "id": "stadsschouwburg-antwerpen",
@@ -229,17 +229,30 @@
       "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/dan-and-phil-32e15f80"
     },
     {
-      "theater": "stadsschouwburg-antwerpen",
+      "theater": "capitole-gent",
       "artiesten": [
-        "Kamal Kharmach"
+        "Hans Cools"
       ],
-      "titel": "Mag ik even? 2026",
+      "titel": "Zolang de voorraad strekt",
       "genre": "stand-up",
-      "datum": "2026-12-17",
+      "datum": "2027-02-20",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/kamal-kharmach-8beb47fd"
+      "bron": "https://www.capitole-gent.be/evenement/hans-cools-49186d72"
+    },
+    {
+      "theater": "capitole-gent",
+      "artiesten": [
+        "Hans Cools"
+      ],
+      "titel": "Zolang de voorraad strekt",
+      "genre": "stand-up",
+      "datum": "2027-12-16",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/hans-cools-49186d72"
     },
     {
       "theater": "capitole-gent",
@@ -468,19 +481,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.capitole-gent.be/evenement/xander-de-rycke-46a78cca"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [
-        "Hans Cools"
-      ],
-      "titel": "Zolang de voorraad strekt",
-      "genre": "stand-up",
-      "datum": "2027-02-20",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/hans-cools-49186d72"
     },
     {
       "theater": "capitole-gent",

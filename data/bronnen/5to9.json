@@ -2,85 +2,9 @@
   "bron": "5to9",
   "naam": "Agenda van 5to9",
   "soort": "speellijst",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [],
   "speeldata": [
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "corso",
-        "plaats": "Berchem",
-        "land": "BE",
-        "website": "https://www.corso.be"
-      },
-      "artiesten": [
-        "Pieter Verelst"
-      ],
-      "titel": "Altijd Aan",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.corso.be/nl/event/altijd-aan"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Aan Zee",
-        "plaats": "De Panne",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Bert Gabriëls"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2026-12-17",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.uitinvlaanderen.be/agenda/e/comedyavond-met-bert-gabriels/6cf277c1-3397-43ca-91e1-79feab335a0a"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "ArtA'A Theater",
-        "plaats": "Aalter",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Dries Heyneman"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2026-12-17",
-      "tijd": null,
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.your-tickets.be/events/DriesHeyneman"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "CC Gildhof",
-        "plaats": "Tielt",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Seppe Toremans"
-      ],
-      "titel": "Stand-up",
-      "genre": "stand-up",
-      "datum": "2026-12-17",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://tickets.gildhof.be/nl/buyingflow/tickets/45136/91769/"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -461,25 +385,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "GC 't Heilaar",
-        "plaats": "Beerse",
-        "land": "BE",
-        "website": null
-      },
-      "artiesten": [
-        "Steven Mahieu"
-      ],
-      "titel": "STABIELER",
-      "genre": "stand-up",
-      "datum": "2027-01-06",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedyshows.be/kalender/steven-mahieu/2027-01-06/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "CC Het Perron",
         "plaats": "Ieper",
         "land": "BE",
@@ -760,7 +665,7 @@
       "tijd": null,
       "status": "gepland",
       "soort": null,
-      "bron": "https://shop.utick.net/?pos=TTOEXT2&module=ACTIVITYSERIEDETAILS&s=C269A330-D1DB-3640-3896-CD75DC5FFFD4"
+      "bron": "https://shop.utick.net/?pos=TTO&module=ACTIVITYSERIEDETAILS&s=C269A330-D1DB-3640-3896-CD75DC5FFFD4"
     },
     {
       "theater": {
@@ -1043,7 +948,7 @@
       "genre": "stand-up",
       "datum": "2027-01-16",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.comedyshows.be/kalender/hans-cools/2027-01-16/"
     },
@@ -1217,6 +1122,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.cultureelcentrumelckerlyc.nl/programma/altijd-aan/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "St. Christophe",
+        "plaats": "Ieper",
+        "land": "BE",
+        "website": "https://www.stc-comedycafe.be"
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-01-21",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.stc-comedycafe.be/event/wintercomedy-bert-gabriels-24/register"
     },
     {
       "theater": {
@@ -1556,7 +1480,7 @@
       "genre": "stand-up",
       "datum": "2027-01-26",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.devidange.be/events"
     },
@@ -2582,7 +2506,7 @@
       "genre": "stand-up",
       "datum": "2027-02-14",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.comedyshows.be/kalender/arnout-van-den-bosche/2027-02-14/"
     },
@@ -2969,6 +2893,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "De Kokkerelle",
+        "plaats": "Dadizele",
+        "land": "BE",
+        "website": null
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-02-26",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.uitinvlaanderen.be/agenda/e/6de-comedy-avond/e33bd978-02e6-49df-af4e-7c90c7e21452"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "GC De Groene Meersen",
         "plaats": "Zedelgem",
         "land": "BE",
@@ -3079,6 +3022,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.cultuurhuisbilzenhoeselt.be/activiteiten/pieter-verelst"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Domein Leiedal",
+        "plaats": "Bissegem",
+        "land": "BE",
+        "website": "https://www.domeinleiedal.be"
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-02-27",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.domeinleiedal.be/activiteit/comedy-night/"
     },
     {
       "theater": {
@@ -3216,6 +3178,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Comedy Living",
+        "plaats": "Melsele",
+        "land": "BE",
+        "website": "https://www.livingcomedy.be"
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-03-03",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.livingcomedy.be/kalender/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "De Zeepziederij",
         "plaats": "Bree",
         "land": "BE",
@@ -3254,7 +3235,7 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Minard",
+        "naam": "Minardschouwburg",
         "plaats": "Gent",
         "land": "BE",
         "website": "https://www.minard.be"
@@ -4299,6 +4280,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Het Smiske",
+        "plaats": "Asse",
+        "land": "BE",
+        "website": "https://tsmiske.be"
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-03-26",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://tsmiske.be/programma/comedy-bert-gabriels-voorprogramma-jeroen-dyck"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "Capitole",
         "plaats": "Gent",
         "land": "BE",
@@ -4375,6 +4375,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Het Veerhuis",
+        "plaats": "Willebroek",
+        "land": "BE",
+        "website": "https://www.tveerhuis.be"
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-03-27",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.tveerhuis.be/optredens/bert-gabriels-try-out"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "Leietheater",
         "plaats": "Deinze",
         "land": "BE",
@@ -4390,6 +4409,44 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.leietheater.be/deinzelacht-pieter-verelst-altijd-aan"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "'t Loze Vissertje",
+        "plaats": "Kruibeke",
+        "land": "BE",
+        "website": null
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-03-29",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedy-loze-visser.eventsquare.store/nl/oit27ctaeydv/lbtrtedjklpg"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "'t Loze Vissertje",
+        "plaats": "Kruibeke",
+        "land": "BE",
+        "website": null
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-03-30",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedy-loze-visser.eventsquare.store/nl/oit27ctaeydv/lbtrtedjklpg"
     },
     {
       "theater": {
@@ -4881,7 +4938,7 @@
       "genre": "stand-up",
       "datum": "2027-04-14",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/twee-procent-bas-birker"
     },
@@ -6047,6 +6104,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "Ter Walle",
+        "plaats": "Roeselare",
+        "land": "BE",
+        "website": null
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-05-08",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.wicket.be/triporteur/comedy-by-triporteur-events-bert-gabrils"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "Schouwburg Noord",
         "plaats": "Merksem",
         "land": "BE",
@@ -6370,6 +6446,25 @@
     {
       "theater": {
         "zoeken": true,
+        "naam": "The Pitch",
+        "plaats": "Heule",
+        "land": "BE",
+        "website": "https://thepitch.be"
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-05-18",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://thepitch.be/comedy/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
         "naam": "Minardschouwburg",
         "plaats": "Gent",
         "land": "BE",
@@ -6404,6 +6499,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedyshows.be/kalender/dries-heyneman/2027-05-19/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Minardschouwburg",
+        "plaats": "Gent",
+        "land": "BE",
+        "website": "https://www.minard.be"
+      },
+      "artiesten": [
+        "Pieter Verelst"
+      ],
+      "titel": "Altijd Aan",
+      "genre": "cabaret",
+      "datum": "2027-05-20",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.minard.be/agenda/pieter-verelst-m5sx"
     },
     {
       "theater": {
@@ -6781,7 +6895,7 @@
       "genre": "stand-up",
       "datum": "2027-05-28",
       "tijd": null,
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.natlab.nl/nl/programma/twee-procent-jvr8"
     },
@@ -6936,6 +7050,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedyshows.be/kalender/hans-cools/2027-06-03/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Verdieping",
+        "plaats": "Eeklo",
+        "land": "BE",
+        "website": "https://thepitch.be"
+      },
+      "artiesten": [
+        "Bert Gabriëls"
+      ],
+      "titel": "Stand-up",
+      "genre": "stand-up",
+      "datum": "2027-06-03",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://thepitch.be/comedy/"
     },
     {
       "theater": {
@@ -7620,6 +7753,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedyshows.be/kalender/hans-cools/2027-10-14/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Capitole",
+        "plaats": "Gent",
+        "land": "BE",
+        "website": null
+      },
+      "artiesten": [
+        "Hans Cools"
+      ],
+      "titel": "Zolang de voorraad strekt",
+      "genre": "stand-up",
+      "datum": "2027-12-16",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedyshows.be/kalender/hans-cools/2027-12-16/"
     }
   ],
   "recensies": {}

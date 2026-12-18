@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-18",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -1675,19 +1675,6 @@
     {
       "theater": "oude-luxor",
       "artiesten": [
-        "Rayen Panday & Friends"
-      ],
-      "titel": "Wonderful Christmastime",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/rayen-panday-59668/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
         "Dolf Jansen"
       ],
       "titel": "Oudejaarsconference 2026",
@@ -1746,7 +1733,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-18",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
     },
@@ -1759,7 +1746,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-19",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
     },
@@ -1801,19 +1788,6 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/ronald-goedemondt-57447/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "Wim Helsen"
-      ],
-      "titel": "Welkom Ongemak",
-      "genre": "cabaret",
-      "datum": "2027-02-12",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/wim-helsen-55815/"
     },
     {
       "theater": "oude-luxor",
@@ -2009,6 +1983,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/efteling-vertelt-baron-1898-57456/"
+    },
+    {
+      "theater": "oude-luxor",
+      "artiesten": [
+        "Wim Helsen"
+      ],
+      "titel": "Welkom Ongemak",
+      "genre": "cabaret",
+      "datum": "2027-02-12",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/wim-helsen-55815/"
     }
   ],
   "recensies": {}
