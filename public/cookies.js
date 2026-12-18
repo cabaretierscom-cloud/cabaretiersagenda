@@ -31,6 +31,29 @@
         pagina_type: (location.pathname.split("/")[1] || "home").replace(/^theaters-in-.*/, "plaatsen"), link_domain: domein,
       });
     }, true);
+    // Zoekopdrachten in zoekvelden die de zoekterm niet in het adres zetten (artiesten, cabaretiers en theaters van A tot Z,
+    // plaatsen, in de buurt, podcastafleveringen). De zoekvelden boven de agendalijsten zetten ?q= in het adres; die telt
+    // Google Analytics zelf al als view_search_results. Dit stuurt hetzelfde event, zodat alles in één lijst optelt op
+    // /dashboard/. Pas als iemand anderhalve seconde niet typt, op Enter drukt of het veld verlaat, en elke term per veld
+    // maar één keer achter elkaar (dus geen halve woorden).
+    const ZOEKVELDEN = "#f-artiest, #f-plaatsnaam, .buurt-plaats input, .pod-zoek input";
+    const laatst = new WeakMap();
+    const wacht = new WeakMap();
+    const stuurZoek = (veld) => {
+      clearTimeout(wacht.get(veld));
+      const term = veld.value.replace(/\s+/g, " ").trim();
+      if (term.length < 2 || laatst.get(veld) === term.toLowerCase() || !window.gtag) return;
+      laatst.set(veld, term.toLowerCase());
+      window.gtag("event", "view_search_results", { search_term: term, zoekveld: veld.id || veld.closest("label")?.className || "zoekveld" });
+    };
+    document.addEventListener("input", (e) => {
+      const veld = e.target.closest?.(ZOEKVELDEN);
+      if (!veld) return;
+      clearTimeout(wacht.get(veld));
+      wacht.set(veld, setTimeout(() => stuurZoek(veld), 1500));
+    }, true);
+    document.addEventListener("change", (e) => { const veld = e.target.closest?.(ZOEKVELDEN); if (veld) stuurZoek(veld); }, true);
+    document.addEventListener("keydown", (e) => { const veld = e.key === "Enter" && e.target.closest?.(ZOEKVELDEN); if (veld) stuurZoek(veld); }, true);
     // Klikmeting van de advertentiekaart van bol (bolBlok()): welk product, vanaf welke pagina.
     document.addEventListener("click", (e) => {
       const a = e.target.closest?.("a.bol-knop");

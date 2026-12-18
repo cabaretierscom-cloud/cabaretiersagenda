@@ -3668,7 +3668,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       <div class="prose">
         <p>Cabaretiers.com is een agenda: je hoeft geen account te maken en we vragen je geen gegevens. Wat we wel doen, staat hieronder.</p>
         <h2 id="analytics">Bezoekersstatistieken (Google Analytics)</h2>
-        <p>Alleen als je in de cookiemelding op <em>Akkoord</em> klikt, meten we met Google Analytics hoe de site wordt gebruikt: welke pagina's je bekijkt, via welke site of zoekterm je binnenkomt, het soort apparaat en browser, en ongeveer in welk land of welke plaats je bent. We tellen ook op welke knop <em>Tickets</em> of <em>Meer info</em> je klikt (bij welk theater, welke artiest en welke voorstelling), zodat we theaters en artiesten kunnen laten zien hoeveel bezoekers we naar hun kaartverkoop sturen. Google Analytics zet daarvoor cookies (<code>_ga</code>). Klik je op <em>Liever niet</em>, dan laden we Google Analytics niet en worden er geen cookies gezet.</p>
+        <p>Alleen als je in de cookiemelding op <em>Akkoord</em> klikt, meten we met Google Analytics hoe de site wordt gebruikt: welke pagina's je bekijkt, via welke site of zoekterm je binnenkomt, het soort apparaat en browser, en ongeveer in welk land of welke plaats je bent. We tellen ook wat je in de zoekvelden op de site intypt, zodat we zien waar bezoekers naar zoeken. We tellen ook op welke knop <em>Tickets</em> of <em>Meer info</em> je klikt (bij welk theater, welke artiest en welke voorstelling), zodat we theaters en artiesten kunnen laten zien hoeveel bezoekers we naar hun kaartverkoop sturen. Google Analytics zet daarvoor cookies (<code>_ga</code>). Klik je op <em>Liever niet</em>, dan laden we Google Analytics niet en worden er geen cookies gezet.</p>
         <h2 id="bol">Advertenties van bol</h2>
         <p>Op sommige artiest- en voorstellingspagina's staat een advertentie voor een boek of ander product bij bol. Dat is een gewone link: we laden niets van bol op onze pagina's en zetten er geen cookies voor. Klik je erop, dan ga je naar bol.com; bol ziet dan dat je via Cabaretiers.com komt, en koop je iets, dan krijgen wij een kleine vergoeding. Wat bol op zijn eigen site doet, staat in de privacyverklaring van bol. Heb je op <em>Akkoord</em> geklikt, dan tellen we met Google Analytics ook hoe vaak er op zo'n kaartje wordt geklikt.</p>
         <p>Google bewaart de gegevens maximaal 14 maanden. Google kan gegevens verwerken in de Verenigde Staten, onder het EU-VS-gegevensprivacykader.</p>
@@ -4007,7 +4007,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div>
 
       <div class="ga-twee ga-half">
-        <section class="ga-kaart"><h2 class="sub-head">Meest gezocht op de site</h2><p class="ga-noot">De 20 zoekopdrachten die bezoekers het vaakst intypten in de zoekbalk op de homepage en bovenaan de pagina. Hoofdletters tellen niet mee.</p>${zoekopdrachten}</section>
+        <section class="ga-kaart"><h2 class="sub-head">Meest gezocht op de site</h2><p class="ga-noot">De 20 zoekopdrachten die bezoekers het vaakst intypten, in alle zoekvelden van de site samen: de zoekbalk op de homepage en bovenaan, de agenda, artiesten, theaters, plaatsen en in de buurt. Hoofdletters tellen niet mee.</p>${zoekopdrachten}</section>
       </div>
     </section>`;
     return layout({ title: `Bezoekerscijfers ${ga.naam.toLowerCase()}`, description: "Bezoekcijfers van de agenda.", path: pad, body, noindex: true });
