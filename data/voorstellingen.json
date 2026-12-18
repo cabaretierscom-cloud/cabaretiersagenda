@@ -1206,6 +1206,13 @@
     "genre": "stand-up"
   },
   {
+    "id": "biecht-maar-op-holy-moly-comedy-club-breda",
+    "titel": "Biecht maar op",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "holy-moly-comedy-club-breda"
+  },
+  {
     "id": "bies-theater-bellevue",
     "titel": "Bies",
     "artiesten": [],
@@ -2234,6 +2241,13 @@
       "comedy-vibe"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "comedy-with-the-grinch-holy-moly-comedy-club-breda",
+    "titel": "Comedy with the Grinch",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "holy-moly-comedy-club-breda"
   },
   {
     "id": "comedyavond-met-marco-lopes-piet-als-mc-piet-en-zijn-matties",
@@ -5418,6 +5432,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "holy-moly-comedy-club-holy-moly-comedy-club-breda",
+    "titel": "Holy Moly Comedy Club",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "holy-moly-comedy-club-breda"
+  },
+  {
     "id": "hoorn-lacht-theater-het-pakhuis",
     "titel": "Hoorn Lacht",
     "artiesten": [],
@@ -5794,6 +5815,22 @@
         "bron": "https://kunstlinie.nl/programma/jawad-es-soufi-4/"
       }
     ]
+  },
+  {
+    "id": "jay-francis",
+    "titel": "",
+    "artiesten": [
+      "jay-francis"
+    ],
+    "genre": "stand-up"
+  },
+  {
+    "id": "jay-francis-jay-francis",
+    "titel": "Jay Francis",
+    "artiesten": [
+      "jay-francis"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "jay-francis-tunnelvisie",
@@ -11211,6 +11248,15 @@
     "theater": "comedy-cafe-amsterdam"
   },
   {
+    "id": "steff-balm-kor-hoebe-duoshow",
+    "titel": "Duoshow",
+    "artiesten": [
+      "steff-balm",
+      "kor-hoebe"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "steffie-de-baerdemaeker-in-mijn-hoofd-klonk-het-beter",
     "titel": "In mijn hoofd klonk het beter",
     "artiesten": [
@@ -12330,6 +12376,13 @@
       "toneelmakerij-en-dox"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "tonpraten-holy-moly-comedy-club-breda",
+    "titel": "Tonpraten",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "holy-moly-comedy-club-breda"
   },
   {
     "id": "tony-knollt-in-concert-de-spil",
