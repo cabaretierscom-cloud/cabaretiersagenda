@@ -2183,6 +2183,13 @@
     "theater": "capitole-gent"
   },
   {
+    "id": "comedy-night-comedy-club-de-burcht-leiden",
+    "titel": "Comedy Night",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedy-club-de-burcht-leiden"
+  },
+  {
     "id": "comedy-night-in-cinema-gouda-goudse-schouwburg",
     "titel": "Comedy Night in Cinema Gouda",
     "artiesten": [],
@@ -4096,6 +4103,14 @@
     "genre": "stand-up"
   },
   {
+    "id": "esther-van-der-voort",
+    "titel": "",
+    "artiesten": [
+      "esther-van-der-voort"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "esther-van-der-voort-esther-van-der-voort",
     "titel": "Esther van der Voort",
     "artiesten": [
@@ -4180,6 +4195,15 @@
       "fabian-franciscus"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "fabian-franciscus-teun-van-den-elzen",
+    "titel": "",
+    "artiesten": [
+      "fabian-franciscus",
+      "teun-van-den-elzen"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "familieconcert-rhythmix-philzuid-en-percossa",
@@ -5532,6 +5556,13 @@
     "artiesten": [],
     "genre": "stand-up",
     "theater": "kartoffel-utrecht"
+  },
+  {
+    "id": "international-show-comedy-club-de-burcht-leiden",
+    "titel": "International Show",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedy-club-de-burcht-leiden"
   },
   {
     "id": "introdans-swan-lake",
@@ -6897,6 +6928,15 @@
   {
     "id": "kor-hoebe-steff-balm-kor-hoebe-en-steff-balm",
     "titel": "Kor Hoebe & Steff Balm",
+    "artiesten": [
+      "kor-hoebe",
+      "steff-balm"
+    ],
+    "genre": "stand-up"
+  },
+  {
+    "id": "kor-hoebe-steff-balm-korrelatie",
+    "titel": "Korrelatie",
     "artiesten": [
       "kor-hoebe",
       "steff-balm"
@@ -8786,6 +8826,13 @@
     "genre": "stand-up"
   },
   {
+    "id": "oneliners-comedy-club-de-burcht-leiden",
+    "titel": "Oneliners",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedy-club-de-burcht-leiden"
+  },
+  {
     "id": "onias-landveld-jorgen-raymann-emiel-van-der-logt-howard-komproe-joshua-timisela",
     "titel": "Papa Zonder Handleiding XL",
     "artiesten": [
@@ -9804,6 +9851,15 @@
     "ookGenres": [
       "cabaret"
     ]
+  },
+  {
+    "id": "raoul-heertje-davine-perik",
+    "titel": "",
+    "artiesten": [
+      "raoul-heertje",
+      "davine-perik"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "raoul-heertje-davine-perik-raoul-heertje-en-davine-perik",
@@ -11248,15 +11304,6 @@
     "theater": "comedy-cafe-amsterdam"
   },
   {
-    "id": "steff-balm-kor-hoebe-duoshow",
-    "titel": "Duoshow",
-    "artiesten": [
-      "steff-balm",
-      "kor-hoebe"
-    ],
-    "genre": "stand-up"
-  },
-  {
     "id": "steffie-de-baerdemaeker-in-mijn-hoofd-klonk-het-beter",
     "titel": "In mijn hoofd klonk het beter",
     "artiesten": [
@@ -11429,6 +11476,13 @@
     "artiesten": [],
     "genre": "improvisatie",
     "theater": "amai-comedy-club-gent"
+  },
+  {
+    "id": "sunday-open-mic-comedy-club-de-burcht-leiden",
+    "titel": "Sunday Open Mic",
+    "artiesten": [],
+    "genre": "open-mic",
+    "theater": "comedy-club-de-burcht-leiden"
   },
   {
     "id": "sven-de-ridder-fokke-van-der-meulen-een-verrassende-gast-be-de-moppenkoning",

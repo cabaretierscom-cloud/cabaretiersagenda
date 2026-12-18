@@ -54,9 +54,10 @@ export default {
       if (gezien.has(sleutel)) continue;
       gezien.add(sleutel);
       let artiesten = [];
-      // "Duoshow: Steff Balm & Kor Hoebe": de namen zijn de artiesten.
+      // "Duoshow: Steff Balm & Kor Hoebe": de namen zijn de artiesten, zonder titel (dan hoort de avond bij hun
+      // voorstelling, Korrelatie).
       const duo = titel.match(/^(Duoshow|Solo(?:show)?):\s*(.+)$/i);
-      if (duo) { artiesten = duo[2].split(/\s*&\s*|\s*,\s*/); titel = duo[1]; }
+      if (duo) { artiesten = duo[2].split(/\s*&\s*|\s*,\s*/); titel = ""; }
       // De gewone woensdagavond: diner en een verrassingsline-up.
       else if (/^comedy club$/i.test(titel)) titel = "Holy Moly Comedy Club";
       // Alleen een naam ("Jay Francis"): een avond van die comedian met gasten.
