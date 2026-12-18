@@ -2390,3 +2390,6 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Nieuws, Festivals en Comedy Clubs: meer ruimte boven de titel (verzoek van de eigenaar december 2026). */
 main > .block.ruim-boven:first-child { padding-top: 40px; }
 @media (max-width: 760px) { main > .block.ruim-boven:first-child { padding-top: 32px; } }
+
+/* Dashboard: "Meest gezocht op de site" alleen in een rij, even breed als de tabellen erboven (december 2026). */
+@media (min-width: 900px) { .dashboard .ga-twee.ga-half { grid-template-columns: 1fr 1fr; } }

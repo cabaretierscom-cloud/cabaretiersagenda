@@ -3939,10 +3939,10 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div></div>`;
 
     // Tabel met een balkje bij de weergaven; rijen: { naam (HTML), sub (tekst), weergaven, bezoekers? }.
-    const tabel = (kop, rijen, metBezoekers) => {
+    const tabel = (kop, rijen, metBezoekers, getalKop = "Weergaven", leeg = "Nog geen weergaven.") => {
       const max = Math.max(...rijen.map((r) => r.weergaven), 1);
-      return `<div class="tabel ga-tabel"><table><thead><tr><th>${kop}</th><th class="ga-num">Weergaven</th>${metBezoekers ? `<th class="ga-num ga-smal-weg">Bezoekers</th>` : ""}</tr></thead><tbody>${rijen.map((r) => `<tr><td class="ga-pad">${r.naam}${r.sub ? ` <span class="mis">${esc(r.sub)}</span>` : ""}</td>
-        <td class="ga-num"><span class="ga-celbalk" style="width:${((3.5 * r.weergaven) / max).toFixed(2)}rem"></span>${getal(r.weergaven)}</td>${metBezoekers ? `<td class="ga-num ga-smal-weg">${getal(r.bezoekers)}</td>` : ""}</tr>`).join("") || `<tr><td colspan="3" class="mis">Nog geen weergaven.</td></tr>`}</tbody></table></div>`;
+      return `<div class="tabel ga-tabel"><table><thead><tr><th>${kop}</th><th class="ga-num">${getalKop}</th>${metBezoekers ? `<th class="ga-num ga-smal-weg">Bezoekers</th>` : ""}</tr></thead><tbody>${rijen.map((r) => `<tr><td class="ga-pad">${r.naam}${r.sub ? ` <span class="mis">${esc(r.sub)}</span>` : ""}</td>
+        <td class="ga-num"><span class="ga-celbalk" style="width:${((3.5 * r.weergaven) / max).toFixed(2)}rem"></span>${getal(r.weergaven)}</td>${metBezoekers ? `<td class="ga-num ga-smal-weg">${getal(r.bezoekers)}</td>` : ""}</tr>`).join("") || `<tr><td colspan="3" class="mis">${leeg}</td></tr>`}</tbody></table></div>`;
     };
     const paginas = tabel("Pagina", (ga.paginas || []).map((p) => ({ naam: `<a href="${esc(p.pagePath)}">${esc(p.pagePath)}</a>`, weergaven: p.screenPageViews, bezoekers: p.activeUsers })), true);
     // Weergaven per id opgeteld: /artiesten/<id>/ telt ook de voorstellingspagina's eronder mee, /theaters-in-<plaats>/ (en het oude /plaatsen/<plaats>/) ook vanavond en dit weekend.
@@ -3964,6 +3964,23 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       return { naam: link(artiestPad(id), a?.naam || id, a && db.gigsForArtist(id).length), weergaven: w };
     }));
     const kaart = bezoekersKaart(ga.steden || [], getal);
+    // Wat bezoekers in een zoekveld typten (GA: view_search_results met searchTerm), hoofdletters en spaties gelijkgetrokken;
+    // de meest gebruikte schrijfwijze blijft staan. Verzoek van de eigenaar 18 december 2026.
+    const zoekTop = (() => {
+      const m = new Map();
+      for (const r of ga.zoekopdrachten || []) {
+        const term = String(r.searchTerm || "").replace(/\s+/g, " ").trim();
+        if (!term || term === "(not set)") continue;
+        const k = term.toLowerCase();
+        const x = m.get(k) || { keer: 0, bezoekers: 0, vormen: new Map() };
+        x.keer += r.eventCount; x.bezoekers += r.totalUsers || 0;
+        x.vormen.set(term, (x.vormen.get(term) || 0) + r.eventCount);
+        m.set(k, x);
+      }
+      return [...m.values()].sort((a, b) => b.keer - a.keer).slice(0, 20)
+        .map((x) => ({ term: [...x.vormen].sort((a, b) => b[1] - a[1])[0][0], keer: x.keer, bezoekers: x.bezoekers }));
+    })();
+    const zoekopdrachten = tabel("Zoekopdracht", zoekTop.map((z) => ({ naam: `<a href="/agenda/?q=${encodeURIComponent(z.term)}">${esc(z.term)}</a>`, weergaven: z.keer, bezoekers: z.bezoekers })), true, "Keer gezocht", "Nog geen zoekopdrachten.");
 
     const body = `<section class="block wrap dashboard" aria-labelledby="t">
       ${kop}
@@ -3987,6 +4004,10 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       <div class="ga-twee">
         <section class="ga-kaart"><h2 class="sub-head">Meest bekeken artiesten</h2><p class="ga-noot">Artiestpagina en voorstellingspagina's samen.</p>${artiesten}</section>
         <section class="ga-kaart"><h2 class="sub-head">Meest bekeken theaters</h2><p class="ga-noot">Weergaven van de theaterpagina's.</p>${theaters}</section>
+      </div>
+
+      <div class="ga-twee ga-half">
+        <section class="ga-kaart"><h2 class="sub-head">Meest gezocht op de site</h2><p class="ga-noot">De 20 zoekopdrachten die bezoekers het vaakst intypten in de zoekbalk op de homepage en bovenaan de pagina. Hoofdletters tellen niet mee.</p>${zoekopdrachten}</section>
       </div>
     </section>`;
     return layout({ title: `Bezoekerscijfers ${ga.naam.toLowerCase()}`, description: "Bezoekcijfers van de agenda.", path: pad, body, noindex: true });

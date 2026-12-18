@@ -99,6 +99,9 @@ const VERZOEKEN = {
   // het product als subid vooraan in de partnerlink (bolUrl() in src/templates.mjs). De boekenplank op de homepage
   // zet hiermee de best geklikte boeken vooraan.
   bol: { dimensions: [{ name: "linkUrl" }], metrics: [{ name: "eventCount" }], dimensionFilter: { andGroup: { expressions: [{ filter: { fieldName: "eventName", stringFilter: { value: "click" } } }, { filter: { fieldName: "linkUrl", stringFilter: { matchType: "CONTAINS", value: "partner.bol.com" } } }] } }, orderBys: [{ metric: { metricName: "eventCount" }, desc: true }], limit: 200 },
+  // Wat bezoekers in een zoekveld op de site typen (de zoekbalk op de homepage en in de kop gaan naar /agenda/?q=…).
+  // GA meet dat zelf als view_search_results (verbeterde meting, zoekparameter q) met de dimensie searchTerm.
+  zoekopdrachten: { dimensions: [{ name: "searchTerm" }], metrics: [{ name: "eventCount" }, { name: "totalUsers" }], dimensionFilter: { filter: { fieldName: "eventName", stringFilter: { value: "view_search_results" } } }, orderBys: [{ metric: { metricName: "eventCount" }, desc: true }], limit: 200 },
 };
 // Zijn de eigen dimensies (nog) niet geregistreerd, dan alleen het totaal per pagina.
 const TICKETS_EENVOUDIG = { dimensions: [{ name: "pagePath" }], metrics: [{ name: "eventCount" }], dimensionFilter: tickets, orderBys: [{ metric: { metricName: "eventCount" }, desc: true }], limit: 100 };
@@ -119,7 +122,7 @@ async function dashboardPeriode(token, bereik) {
   for (const naam of Object.keys(VERZOEKEN)) {
     let r;
     try { r = await rapport(token, { ...VERZOEKEN[naam], dateRanges: bereik }); } catch (e) {
-      if (naam !== "tickets" && naam !== "google" && naam !== "bol") throw e;
+      if (!["tickets", "google", "bol", "zoekopdrachten"].includes(naam)) throw e;
       r = { rows: [] };
     }
     uit[naam] = alsRijen(r);
