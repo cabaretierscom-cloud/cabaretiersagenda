@@ -2307,7 +2307,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const vrij = list.filter((g) => g.status === "gepland");
     vragen.push([`Is ${a.naam} uitverkocht?`, !uit.length
       ? "Bij geen van de voorstellingen meldt het theater dat ze uitverkocht zijn. Kijk voor de beschikbaarheid bij de zaal."
-      : uit.length === list.length ? `Ja, ${list.length === 1 ? "de voorstelling is" : "alle voorstellingen in de agenda zijn"} uitverkocht. Soms komen er kaarten vrij via een wachtlijst bij het theater.`
+      : uit.length === list.length ? `Ja, ${list.length === 1 ? "de voorstelling is" : "alle voorstellingen in de agenda zijn"} uitverkocht. Soms komen er last minute kaarten vrij, dus houd de website en de sociale media van het theater in de gaten.`
         : `${uit.length} van de ${list.length} voorstellingen ${uit.length === 1 ? "is" : "zijn"} uitverkocht.${vrij.length ? ` De eerstvolgende voorstelling zonder melding van uitverkocht is op ${fmt.full(vrij[0].datum)} in ${theaterLink(vrij[0].theater)}.` : ""}`]);
     vragen.push([`Hoe koop ik kaarten voor ${a.naam}?`, "Kaarten koop je bij het theater zelf. Klik bij een speeldatum op de knop <em>Tickets</em>: die opent de speellijst van de zaal, waar je kaarten kunt bestellen."]);
     return vragen;
@@ -2439,9 +2439,9 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const tryouts = bijzonder(list, "try-out");
     if (tryouts.length) vragen.push([`Zijn er try-outs in ${t.naam}?`, `${tryouts.length === 1 ? `Ja, één: van ${esc(artistNames(tryouts[0].voorstelling))} op ${fmt.full(tryouts[0].datum)}` : `Ja, ${tryouts.length}, onder meer van ${opsomming([...new Set(tryouts.map((g) => esc(artistNames(g.voorstelling))))].filter(Boolean).slice(0, 4))}`}. Bij een try-out is de voorstelling nog in ontwikkeling, en kaartjes zijn vaak goedkoper. Alle try-outs staan op <a href="/agenda/try-outs/">try-outs</a>.`]);
     const uit = list.filter((g) => g.status === "uitverkocht");
-    // Een zaal kan in theaters.json een eigen zin hebben over vrijkomende kaarten (`uitverkochtTip`); zonder die zin de
-    // gewone (Jan van Besouw heeft geen wachtlijst, mail december 2026).
-    if (uit.length) vragen.push([`Welke voorstellingen in ${t.naam} zijn uitverkocht?`, `${uit.length} van de ${list.length}, onder meer ${perNaam(uit, 4)}. ${t.uitverkochtTip ? esc(t.uitverkochtTip.tekst) : "Soms komen er kaarten vrij via een wachtlijst bij het theater."}`]);
+    // Niet elke zaal heeft een wachtlijst (Jan van Besouw, mail december 2026), dus voor alle zalen dezelfde zin over
+    // last minute kaarten (verzoek van de eigenaar 18 december 2026).
+    if (uit.length) vragen.push([`Welke voorstellingen in ${t.naam} zijn uitverkocht?`, `${uit.length} van de ${list.length}, onder meer ${perNaam(uit, 4)}. Soms komen er last minute kaarten vrij, dus houd de website en de sociale media van ${esc(t.naam)} in de gaten.`]);
     const soort = ZAALSOORT[t.soort];
     const genres = telPer(list.flatMap((g) => genresVanV(V.get(g.voorstelling))), (x) => x).filter(([k]) => GENRE_MEERVOUD[k]);
     if (genres.length > 1) vragen.push([`Welke voorstellingen zijn er in ${t.naam} te zien?`, `${plural(list.length, "voorstelling", "voorstellingen")}: ${opsomming(genreLinks(genres.slice(0, 6)))}.`]);
@@ -2568,7 +2568,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const tryouts = bijzonder(list, "try-out");
     if (tryouts.length) vragen.push([`Zijn er try-outs in ${p}?`, `Ja, ${tryouts.length === 1 ? `één: van ${esc(artistNames(tryouts[0].voorstelling))} op ${fmt.full(tryouts[0].datum)}` : `${tryouts.length}, onder meer van ${opsomming([...new Set(tryouts.map((g) => esc(artistNames(g.voorstelling))))].filter(Boolean).slice(0, 4))}`}. Bij een try-out is de voorstelling nog in ontwikkeling, en kaartjes zijn vaak goedkoper. Alle try-outs staan op <a href="/agenda/try-outs/">try-outs</a>.`]);
     const uit = list.filter((g) => g.status === "uitverkocht");
-    if (uit.length) vragen.push([`Welke voorstellingen in ${p} zijn uitverkocht?`, `${uit.length} van de ${list.length}, onder meer ${perNaam(uit, 4)}. Soms komen er kaarten vrij via een wachtlijst bij het theater.`]);
+    if (uit.length) vragen.push([`Welke voorstellingen in ${p} zijn uitverkocht?`, `${uit.length} van de ${list.length}, onder meer ${perNaam(uit, 4)}. Soms komen er last minute kaarten vrij, dus houd de website en de sociale media van de theaters in de gaten.`]);
     vragen.push([`Hoe koop ik theaterkaarten in ${p}?`, `Kaarten koop je bij het theater zelf. Klik bij een voorstelling op de knop <em>Tickets</em>: die opent de speellijst van het theater of de artiest, waar je kaarten kunt bestellen.`]);
     return vragen;
   }
