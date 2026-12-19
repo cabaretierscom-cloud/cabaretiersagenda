@@ -8,8 +8,9 @@ import { writeFileSync } from "node:fs";
 const AANMELDINGEN = [
   {
     // Mail van Michel de Jong (Comedy Club Uitgeest · Café 't Portiertje), december 2026, met poster (foto Viktor Bentley).
+    // Comedy Club Uitgeest is Puncher Uitgeest (verzoek van de eigenaar, 19 december 2026): de avond staat bij die zaal.
     van: "Comedy Club Uitgeest",
-    theater: { zoeken: true, naam: "Comedy Club Uitgeest", plaats: "Uitgeest", land: "NL", website: null, soort: "comedyclub" },
+    theater: { zoeken: true, naam: "Puncher Comedy Club Uitgeest", plaats: "Uitgeest", land: "NL", website: "https://puncher.nl/uitgeest/", soort: "comedyclub" },
     avonden: [
       { artiesten: ["Kees Meerman"], titel: "De Kracht van Zacht", genre: "cabaret", datum: "2027-02-13", tijd: "20:00", bron: "https://www.ticketkantoor.nl/shop/ComedyClubUitgeest" },
     ],
