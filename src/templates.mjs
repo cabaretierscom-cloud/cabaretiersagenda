@@ -669,6 +669,35 @@ ${kruimelpadHtml(schema?.kruimels)}${body}
     return videos;
   }
 
+  // Video's en carrousels voor één genre (SOCIAL_GENRE=oudejaarsconference): alle voorstellingen van dat genre
+  // met beeld, zoals de rij op de homepage (ook een voorstelling zonder titel met de foto van de artiest, zoals de
+  // Vrouwejaars), eerstvolgende speeldatum eerst, in één groep met de genrenaam.
+  function socialGenre(genre, perVideo = 5) {
+    const gezien = new Set();
+    const fotoVan = (v) => v.foto || (!voorstellingPad.has(v.id) && !v.titel ? A.get(v.artiesten[0])?.foto : null);
+    const lijst = [...V.values()].filter((v) => v.artiesten.length && fotoVan(v)?.bestand && genresVanV(v).includes(genre))
+      .map((v) => ({ v, list: up.filter((g) => g.voorstelling === v.id && g.status !== "geannuleerd") }))
+      .filter(({ list }) => list.length)
+      .sort((x, y) => x.list[0].datum.localeCompare(y.list[0].datum))
+      .filter(({ v }) => !gezien.has(v.artiesten[0]) && gezien.add(v.artiesten[0]));
+    const videos = [], aantal = Math.ceil(lijst.length / perVideo);
+    for (let n = 0, i = 0; n < aantal; n++) {
+      const tot = Math.round(((n + 1) * lijst.length) / aantal);
+      const stuk = afwisselend(lijst.slice(i, tot), ({ v }) => A.get(v.artiesten[0]).kleur);
+      i = tot;
+      videos.push({
+        van: GENRES[genre] || genre,
+        affiches: stuk.map(({ x, kleur }) => ({
+          html: affiche(x, kleur, 0, { social: true, foto: fotoVan(x.v) }),
+          titel: echteTitel(x.v.id) || x.v.titel || GENRES[genre],
+          artiest: artistNames(x.v.id),
+          maker: fotoVan(x.v).maker,
+        })),
+      });
+    }
+    return videos;
+  }
+
   // Persquote voor op de affiche (alleen in de beelden voor sociale media): de meeste sterren eerst, dan de
   // kortste; langer dan 220 tekens past niet.
   const besteCitaat = (v) => [...(v.recensies || [])].filter((r) => r.citaat && r.citaat.length <= 220)
@@ -3024,6 +3053,6 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   return {
     genrePad, controlePagina, dashboardPagina, dashboardPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
     home, agendaIndex, agendaData, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, about, privacy, notFound,
-    voorstellingPagina, festivalIndex, festivalPagina, socialVideos, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad,
+    voorstellingPagina, festivalIndex, festivalPagina, socialVideos, socialGenre, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad,
   };
 }

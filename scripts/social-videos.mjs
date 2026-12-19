@@ -23,7 +23,9 @@ const playwright = await import(process.env.PLAYWRIGHT || "playwright");
 const chromium = playwright.chromium || playwright.default.chromium;
 
 const db = loadData(join(root, "data"), { today });
-const videos = createTemplates(db).socialVideos(5);
+const videos = (process.env.SOCIAL_GENRE
+  ? createTemplates(db).socialGenre(process.env.SOCIAL_GENRE, 5)
+  : createTemplates(db).socialVideos(5));
 
 // Tijden in seconden: opening, per affiche (waarvan het verschuiven), slot.
 const FPS = 30, INTRO = 1.2, PER = 3, SCHUIF = 0.8, SLOT = 2.6;

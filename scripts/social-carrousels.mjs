@@ -21,7 +21,9 @@ const playwright = await import(process.env.PLAYWRIGHT || "playwright");
 const chromium = playwright.chromium || playwright.default.chromium;
 
 const db = loadData(join(root, "data"), { today });
-const groepen = createTemplates(db).socialVideos(5);
+const groepen = (process.env.SOCIAL_GENRE
+  ? createTemplates(db).socialGenre(process.env.SOCIAL_GENRE, 5)
+  : createTemplates(db).socialVideos(5));
 
 // Breedte en hoogte in CSS-pixels; op 1,5x opgenomen.
 const FORMATEN = { instagram: [720, 900], tiktok: [720, 1280], youtube: [720, 720] };
