@@ -2,7 +2,7 @@
   "bron": "fris",
   "naam": "Agenda van Theaterbureau Fr!S",
   "soort": "speellijst",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-19",
   "theaters": [],
   "speeldata": [
     {
@@ -426,25 +426,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Het Werftheater",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": "https://www.werftheater.nl"
-      },
-      "artiesten": [
-        "Kiki Schippers"
-      ],
-      "titel": "De Grote Hoop – Oudejaarsconference",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-17",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.werftheater.nl/product/kiki-schippers/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Theater De Toegift",
         "plaats": "Den Hoorn - Texel",
         "land": "NL",
@@ -730,25 +711,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Theater Hof 88",
-        "plaats": "Almelo",
-        "land": "NL",
-        "website": "https://www.hof88.nl"
-      },
-      "artiesten": [
-        "Pieter Jouke"
-      ],
-      "titel": "Uit Stilstand",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hof88.nl/voorstellingen/uit-stilstand-pieter-jouke/17-12-2026-20-15"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Schaffelaartheater",
         "plaats": "Barneveld",
         "land": "NL",
@@ -847,7 +809,7 @@
         "naam": "Het Behouden Huis",
         "plaats": "Oudkarspel",
         "land": "NL",
-        "website": "https://www.behoudenhuisoudkarspel.nl"
+        "website": "https://behoudenhuisoudkarspel.nl"
       },
       "artiesten": [
         "Pieter Jouke"
@@ -858,7 +820,7 @@
       "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.behoudenhuisoudkarspel.nl"
+      "bron": "https://behoudenhuisoudkarspel.nl/tc-events/uit-stilstand/"
     },
     {
       "theater": {
@@ -2060,25 +2022,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Schouwburg Amphion",
-        "plaats": "Doetinchem",
-        "land": "NL",
-        "website": "https://www.amphion.nl"
-      },
-      "artiesten": [
-        "Andries Tunru & Stefan Hendrikx"
-      ],
-      "titel": "De nogal hyperbijzondere oudejaars-improvisatie-extravaganza",
-      "genre": "improvisatie",
-      "datum": "2026-12-17",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.amphion.nl/theater/beperkt-houdbaar-oudejaars-improvisatie-experivaganza-2026/17-12-2026-20-00/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Theater De Maaspoort",
         "plaats": "Venlo",
         "land": "NL",
@@ -2514,5 +2457,18 @@
       "bron": "https://www.theaterbellevue.nl/agenda/finalistentournee-jp2h"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx": [
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Het talent van Tunru en Hendrikx is onmiskenbaar."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Voor Hendrikx en Tunru bestaat er geen alledaagsheid. Ze kijken naar de wereld door een bril van soapseries, misdaadthrillers en musicals."
+      }
+    ]
+  }
 }

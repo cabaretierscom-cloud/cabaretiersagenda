@@ -2,7 +2,7 @@
   "bron": "grofgeschud",
   "naam": "Speellijst van Grof Geschud",
   "soort": "speellijst",
-  "opgehaald": "2026-12-18",
+  "opgehaald": "2026-12-19",
   "theaters": [],
   "speeldata": [
     {
@@ -22,24 +22,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://apps.ticketmatic.com/widgets/kl/flow/oltrivierenhof?event=108488212713&l=nl#!/addtickets"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "CC Binder",
-        "plaats": "Puurs-Sint-Amands",
-        "land": "BE"
-      },
-      "artiesten": [
-        "Grof Geschud"
-      ],
-      "titel": "Vieren",
-      "genre": "cabaret",
-      "datum": "2026-12-18",
-      "tijd": null,
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.puurs-sint-amands.be/activiteiten/vieren-grof-geschud"
     },
     {
       "theater": {
@@ -202,6 +184,24 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.grofgeschud.eu/events/ekerse-theaterzaal-ekeren-2/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Kattendans",
+        "plaats": "Bergeijk",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Grof Geschud"
+      ],
+      "titel": "Vieren",
+      "genre": "cabaret",
+      "datum": "2027-01-22",
+      "tijd": null,
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://apps.ticketmatic.com/widgets/kattendans/flow/tickets?event=561651837619#!/addtickets"
     }
   ],
   "recensies": {}

@@ -1,7 +1,7 @@
 {
   "bron": "comedytrain",
   "naam": "Comedytrain",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-19",
   "theaters": [
     {
       "id": "comedytrain",
@@ -13,6 +13,160 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Try-Out",
+      "genre": "stand-up",
+      "datum": "2027-01-27",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2027-01-27/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Spoor Bijster",
+      "genre": "stand-up",
+      "datum": "2027-01-16",
+      "tijd": "21:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/spoor-bijster-2027-01-16/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Open Podium",
+      "genre": "open-mic",
+      "datum": "2027-01-12",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/open-podium-2027-01-12/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Line-up",
+      "genre": "stand-up",
+      "datum": "2027-01-09",
+      "tijd": "21:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-01-09-3/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Ivo Graham – ORANGE CRUSH",
+      "genre": "stand-up",
+      "datum": "2027-04-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/ivo-graham-orange-crush-2027-04-25/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Line-up",
+      "genre": "stand-up",
+      "datum": "2027-03-26",
+      "tijd": "22:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-03-26/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Line-up",
+      "genre": "stand-up",
+      "datum": "2027-03-19",
+      "tijd": "22:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-03-19/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Line-up",
+      "genre": "stand-up",
+      "datum": "2027-03-27",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-03-27-2/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Open Podium",
+      "genre": "open-mic",
+      "datum": "2027-03-09",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/open-podium-2027-03-09/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Line-up",
+      "genre": "stand-up",
+      "datum": "2027-03-27",
+      "tijd": "19:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-03-27/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Try-Out",
+      "genre": "stand-up",
+      "datum": "2027-03-31",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2027-03-31/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Try-Out",
+      "genre": "stand-up",
+      "datum": "2027-03-10",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2027-03-10/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Try-Out",
+      "genre": "stand-up",
+      "datum": "2027-03-17",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2027-03-17/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Line-up",
+      "genre": "stand-up",
+      "datum": "2027-03-25",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-03-25/"
+    },
     {
       "theater": "comedytrain",
       "artiesten": [],
@@ -78,17 +232,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-matinee-2027-03-07/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Line-up Matinee",
-      "genre": "stand-up",
-      "datum": "2027-03-28",
-      "tijd": "15:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-matinee-2027-03-28/"
     },
     {
       "theater": "comedytrain",
@@ -701,17 +844,6 @@
       "titel": "Comedytrain Line-up",
       "genre": "stand-up",
       "datum": "2027-01-09",
-      "tijd": "21:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-01-09-3/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Line-up",
-      "genre": "stand-up",
-      "datum": "2027-01-09",
       "tijd": "19:00",
       "status": "gepland",
       "soort": null,
@@ -727,17 +859,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-01-08/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Open Podium",
-      "genre": "open-mic",
-      "datum": "2026-12-17",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/open-podium-2026-12-17/"
     },
     {
       "theater": "comedytrain",
@@ -830,28 +951,6 @@
     {
       "theater": "comedytrain",
       "artiesten": [],
-      "titel": "Comedytrain Line-up",
-      "genre": "stand-up",
-      "datum": "2026-12-18",
-      "tijd": "19:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2026-12-18/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Try-Out",
-      "genre": "stand-up",
-      "datum": "2027-01-27",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2027-01-27/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
       "titel": "Comedytrain Try-Out",
       "genre": "stand-up",
       "datum": "2027-01-13",
@@ -903,41 +1002,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-01-02-2/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Line-up",
-      "genre": "stand-up",
-      "datum": "2026-12-18",
-      "tijd": "22:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2026-12-18-2/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Line-up",
-      "genre": "stand-up",
-      "datum": "2026-12-17",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2026-12-17/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Ivo Graham"
-      ],
-      "titel": "Ivo Graham",
-      "genre": "stand-up",
-      "datum": "2027-04-25",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-presents-ivo-graham-2027-04-25/"
     },
     {
       "theater": "comedytrain",
@@ -1070,17 +1134,6 @@
     {
       "theater": "comedytrain",
       "artiesten": [],
-      "titel": "Spoor Bijster",
-      "genre": "stand-up",
-      "datum": "2027-01-16",
-      "tijd": "21:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/spoor-bijster-2027-01-16/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
       "titel": "Open Podium",
       "genre": "open-mic",
       "datum": "2027-01-05",
@@ -1124,17 +1177,6 @@
     },
     {
       "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Open Podium",
-      "genre": "open-mic",
-      "datum": "2027-01-12",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/open-podium-2027-01-12/"
-    },
-    {
-      "theater": "comedytrain",
       "artiesten": [
         "Dave Felida",
         "René van Meurs"
@@ -1157,17 +1199,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-comedy-op-zolder-2026-12-19-2/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Comedy op zolder",
-      "genre": "stand-up",
-      "datum": "2026-12-18",
-      "tijd": "21:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-comedy-op-zolder-2026-12-18/"
     }
   ],
   "recensies": {}

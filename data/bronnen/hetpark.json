@@ -1,7 +1,7 @@
 {
   "bron": "hetpark",
   "naam": "Schouwburg Het Park",
-  "opgehaald": "2026-12-18",
+  "opgehaald": "2026-12-19",
   "theaters": [
     {
       "id": "schouwburg-het-park",
@@ -21,19 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [
-        "Richard Groenendijk"
-      ],
-      "titel": "Gelukkig heb je mij nog",
-      "genre": "cabaret",
-      "datum": "2026-12-18",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://hetpark.nl/agenda/richard-groenendijk-10348361/"
-    },
     {
       "theater": "schouwburg-het-park",
       "artiesten": [
@@ -219,19 +206,6 @@
     {
       "theater": "schouwburg-het-park",
       "artiesten": [
-        "GRRR… ik ben een boze dino! (4+)"
-      ],
-      "titel": "Nationaal Theaterweekend 2027",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-31",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://hetpark.nl/agenda/grrr-ik-ben-een-boze-dino-4-10386098/"
-    },
-    {
-      "theater": "schouwburg-het-park",
-      "artiesten": [
         "JoepTube 8+"
       ],
       "titel": "Nationaal Theaterweekend 2027",
@@ -241,6 +215,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://hetpark.nl/agenda/joeptube-8-10386097/"
+    },
+    {
+      "theater": "schouwburg-het-park",
+      "artiesten": [
+        "GRRR… ik ben een boze dino! (4+)"
+      ],
+      "titel": "Nationaal Theaterweekend 2027",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-31",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://hetpark.nl/agenda/grrr-ik-ben-een-boze-dino-4-10386098/"
     },
     {
       "theater": "schouwburg-het-park",
@@ -698,7 +685,7 @@
       "genre": "cabaret",
       "datum": "2027-04-14",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://hetpark.nl/agenda/alex-ploeg-try-out-10355565/"
     },

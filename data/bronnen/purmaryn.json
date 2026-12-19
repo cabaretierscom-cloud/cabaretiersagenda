@@ -1,7 +1,7 @@
 {
   "bron": "purmaryn",
   "naam": "Theater De Purmaryn",
-  "opgehaald": "2026-12-18",
+  "opgehaald": "2026-12-19",
   "theaters": [
     {
       "id": "de-purmaryn",
@@ -142,6 +142,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://depurmaryn.nl/agenda/seizoen-2026-2027/joost-spijkers-ziel-zalig/"
+    },
+    {
+      "theater": "de-purmaryn",
+      "artiesten": [
+        "Lebbis"
+      ],
+      "titel": "Satan is moe",
+      "genre": "cabaret",
+      "datum": "2027-03-09",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://depurmaryn.nl/agenda/seizoen-2026-2027/lebbis/"
     },
     {
       "theater": "de-purmaryn",
@@ -501,7 +514,7 @@
       ],
       "titel": "Korrelatie",
       "genre": "cabaret",
-      "datum": "2027-09-30",
+      "datum": "2027-09-29",
       "tijd": "20:15",
       "status": "gepland",
       "soort": null,

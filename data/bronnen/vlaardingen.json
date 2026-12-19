@@ -1,7 +1,7 @@
 {
   "bron": "vlaardingen",
   "naam": "Stadsgehoorzaal Vlaardingen",
-  "opgehaald": "2026-12-18",
+  "opgehaald": "2026-12-19",
   "theaters": [
     {
       "id": "stadsgehoorzaal-vlaardingen",
@@ -38,45 +38,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/mees-kees"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Krulmuziek"
-      ],
-      "titel": "Babykerstconcert (0+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "10:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/babykerstconcert"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Maya Show (1+)"
-      ],
-      "titel": "Samen picknicken",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-17",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/maya-show"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Maya Show (1+)"
-      ],
-      "titel": "Samen picknicken",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-17",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/maya-show"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -120,6 +81,19 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
+        "Krulmuziek"
+      ],
+      "titel": "Peuter- en kleuterkerstconcert (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-19",
+      "tijd": "11:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/peuter-en-kleuterkerstconcert"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
         "Janice Blok"
       ],
       "titel": "Had je kenne weten",
@@ -129,6 +103,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/janice-blok"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Maya Show (1+)"
+      ],
+      "titel": "Samen picknicken",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-17",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/maya-show"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Maya Show (1+)"
+      ],
+      "titel": "Samen picknicken",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-17",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/maya-show"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -146,32 +146,6 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
-        "Krulmuziek"
-      ],
-      "titel": "Peuter- en kleuterkerstconcert (2+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "11:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/peuter-en-kleuterkerstconcert"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Krulmuziek"
-      ],
-      "titel": "Dreumeskerstconcert (1+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "09:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/dreumeskerstconcert"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
         "De Cabaret Club"
       ],
       "titel": "Vier korte cabaretvoorstellingen",
@@ -185,41 +159,15 @@
     {
       "theater": "stadsgehoorzaal-vlaardingen",
       "artiesten": [
-        "Wonderland Collectief en Makiko Ito"
+        "Krulmuziek"
       ],
-      "titel": "Umi (0+)",
+      "titel": "Dreumeskerstconcert (1+)",
       "genre": "kindervoorstellingen",
-      "datum": "2027-05-23",
-      "tijd": "10:00",
+      "datum": "2026-12-19",
+      "tijd": "09:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/umi"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Wonderland Collectief en Makiko Ito"
-      ],
-      "titel": "Umi (0+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-23",
-      "tijd": "11:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/umi"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Juf Braaksel - De Musical (6+)"
-      ],
-      "titel": "Een swingend en spannend avontuur voor het hele gezin",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-10",
-      "tijd": "14:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/juf-braaksel-de-musical"
+      "bron": "https://stadsgehoorzaal.nl/programma/dreumeskerstconcert"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -259,6 +207,71 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://stadsgehoorzaal.nl/programma/ricky-koole"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Wonderland Collectief en Makiko Ito"
+      ],
+      "titel": "Umi (0+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-23",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/umi"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Wonderland Collectief en Makiko Ito"
+      ],
+      "titel": "Umi (0+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-23",
+      "tijd": "11:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/umi"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Glijbaan (1,5+)"
+      ],
+      "titel": "Dt DaalRuit",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-21",
+      "tijd": "11:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/glijbaan-1-5-21-2-27"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Krulmuziek"
+      ],
+      "titel": "Babykerstconcert (0+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-19",
+      "tijd": "10:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/babykerstconcert"
+    },
+    {
+      "theater": "stadsgehoorzaal-vlaardingen",
+      "artiesten": [
+        "Juf Braaksel - De Musical (6+)"
+      ],
+      "titel": "Een swingend en spannend avontuur voor het hele gezin",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-10",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://stadsgehoorzaal.nl/programma/juf-braaksel-de-musical"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",
@@ -520,19 +533,6 @@
       "status": "gepland",
       "soort": "try-out",
       "bron": "https://stadsgehoorzaal.nl/programma/titus-fien"
-    },
-    {
-      "theater": "stadsgehoorzaal-vlaardingen",
-      "artiesten": [
-        "Glijbaan (1,5+)"
-      ],
-      "titel": "Dt DaalRuit",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-21",
-      "tijd": "11:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsgehoorzaal.nl/programma/glijbaan-1-5-21-2-27"
     },
     {
       "theater": "stadsgehoorzaal-vlaardingen",

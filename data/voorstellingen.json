@@ -86,6 +86,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "act-voorronde-1-amai-comedy-club-gent",
+    "titel": "ACT - Voorronde 1",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "amai-comedy-club-gent"
+  },
+  {
     "id": "adi-parmar-adi-parmar",
     "titel": "Adi Parmar",
     "artiesten": [
@@ -1295,6 +1302,13 @@
     ]
   },
   {
+    "id": "bluebird-improv-brad-en-matt-comedy-club-haug-rotterdam",
+    "titel": "Bluebird Improv: Brad & Matt",
+    "artiesten": [],
+    "genre": "improvisatie",
+    "theater": "comedy-club-haug-rotterdam"
+  },
+  {
     "id": "bob-koomen-peer",
     "titel": "Peer",
     "artiesten": [
@@ -2258,13 +2272,6 @@
     "theater": "amai-comedy-club-gent"
   },
   {
-    "id": "comedy-performance-reeks-amai-comedy-club-gent",
-    "titel": "Comedy-performance reeks",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "amai-comedy-club-gent"
-  },
-  {
     "id": "comedy-showcase-amai-comedy-club-gent",
     "titel": "Comedy Showcase",
     "artiesten": [],
@@ -3215,14 +3222,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "de-sitcomeback-de-hoe",
-    "titel": "De hoe",
-    "artiesten": [
-      "de-sitcomeback"
-    ],
-    "genre": "komedie"
-  },
-  {
     "id": "de-spiegel-battoe",
     "titel": "Battoe",
     "artiesten": [
@@ -3349,14 +3348,6 @@
     "titel": "JoepTube",
     "artiesten": [
       "de-zaak-a"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "dear-t-ridder-robin",
-    "titel": "Ridder Robin",
-    "artiesten": [
-      "dear-t"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -4599,6 +4590,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "george-tobal-producties-samar-en-de-bange-koning",
+    "titel": "Samar en de bange koning",
+    "artiesten": [
+      "george-tobal-producties"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "georgi-kyuchukov-and-dimitar-donski-stand-up-southend-comedy-club",
     "titel": "Georgi Kyuchukov and Dimitar Donski Stand-Up",
     "artiesten": [],
@@ -4898,7 +4897,6 @@
     "genre": "oudejaarsconference",
     "ookGenres": [
       "actueel",
-      "cabaret",
       "stand-up"
     ]
   },
@@ -5606,14 +5604,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "ida-van-dril-whizzkid-of-oz",
-    "titel": "Whizzkid of Oz",
-    "artiesten": [
-      "ida-van-dril"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "impro-tastisch-amai-comedy-club-gent",
     "titel": "Impro-tastisch",
     "artiesten": [],
@@ -5682,8 +5672,8 @@
     ]
   },
   {
-    "id": "ivo-graham-ivo-graham",
-    "titel": "Ivo Graham",
+    "id": "ivo-graham-orange-crush",
+    "titel": "ORANGE CRUSH",
     "artiesten": [
       "ivo-graham"
     ],
@@ -7841,6 +7831,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "mark-van-vliet-toetie",
+    "titel": "Toetie",
+    "artiesten": [
+      "mark-van-vliet"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "mark-waumans-mark-waumans",
     "titel": "Mark Waumans",
     "artiesten": [
@@ -8055,14 +8053,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "mc-jeffrey-spalburg-en-dj-phantom-fatu-010",
-    "titel": "Fatu 010",
-    "artiesten": [
-      "mc-jeffrey-spalburg-en-dj-phantom"
-    ],
-    "genre": "stand-up"
-  },
-  {
     "id": "medammecour-on-tour",
     "titel": "",
     "artiesten": [
@@ -8091,14 +8081,6 @@
     "titel": "De Husselrace",
     "artiesten": [
       "mees-kees"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "mees-kees-de-husselrace-theater-lampegiet",
-    "titel": "Mees Kees de husselrace",
-    "artiesten": [
-      "trend-media"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -8647,6 +8629,14 @@
       "nederlands-theater-festival-heerlen"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "nederlands-theater-festival-heerlen-de-sitcomeback-de-hoe",
+    "titel": "De Sitcomeback | de Hoe",
+    "artiesten": [
+      "nederlands-theater-festival-heerlen"
+    ],
+    "genre": "komedie"
   },
   {
     "id": "nederlands-theater-festival-heerlen-saman-amini-s-integratieplan-2-alles-is-pers",
@@ -10710,9 +10700,6 @@
         "citaat": "Je kunt hier echt mensen zien waarvan we nog veel gaan horen, zoals comedian Said El Hassnaoui",
         "bron": "https://www.arenberg.be/nl/programma/said-el-hassnaoui/a0NP500000YaLYbMAN"
       }
-    ],
-    "ookGenres": [
-      "stand-up"
     ]
   },
   {
@@ -11602,13 +11589,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "sunday-improv-toast-improv-jam-en-improv-show-amai-comedy-club-gent",
-    "titel": "Sunday Improv toast- Improv jam & improv show",
-    "artiesten": [],
-    "genre": "improvisatie",
-    "theater": "amai-comedy-club-gent"
-  },
-  {
     "id": "sunday-open-mic-comedy-club-de-burcht-leiden",
     "titel": "Sunday Open Mic",
     "artiesten": [],
@@ -12040,14 +12020,6 @@
         "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/supermens-gezocht-6-theater-sonnevanck/"
       }
     ]
-  },
-  {
-    "id": "theater-stof-de-wondertuin",
-    "titel": "De Wondertuin",
-    "artiesten": [
-      "theater-stof"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "theater-stof-kiekeboe",
@@ -12905,14 +12877,6 @@
     "theater": "theater-lampegiet"
   },
   {
-    "id": "veldeke-theater-aajdjaorscabberet-eve-oonder-us",
-    "titel": "Aajdjaorscabberèt: Eve oonder us",
-    "artiesten": [
-      "veldeke-theater"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "veldhuis-en-kemper-nieuw-programma",
     "titel": "Nieuw programma",
     "artiesten": [
@@ -13025,6 +12989,14 @@
         "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/vlamousse"
       }
     ]
+  },
+  {
+    "id": "voice-events-wij-zijn-cabo-kids",
+    "titel": "Wij zijn Cabo Kids",
+    "artiesten": [
+      "voice-events"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "voorstelling-comedy-cafe-amsterdam",

@@ -1,7 +1,7 @@
 {
   "bron": "plt",
   "naam": "PLT (Parkstad Limburg Theaters)",
-  "opgehaald": "2026-12-17",
+  "opgehaald": "2026-12-19",
   "theaters": [
     {
       "id": "theater-heerlen",
@@ -710,32 +710,6 @@
       ],
       "titel": "Clara’s Krismes",
       "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/clara-zoerbier-jack-vinders/17-12-2026-20-00"
-    },
-    {
-      "theater": "theater-kerkrade",
-      "artiesten": [
-        "Clara Zoerbier / Jack Vinders"
-      ],
-      "titel": "Clara’s Krismes",
-      "genre": "cabaret",
-      "datum": "2026-12-18",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/clara-zoerbier-jack-vinders/18-12-2026-20-00"
-    },
-    {
-      "theater": "theater-kerkrade",
-      "artiesten": [
-        "Clara Zoerbier / Jack Vinders"
-      ],
-      "titel": "Clara’s Krismes",
-      "genre": "cabaret",
       "datum": "2026-12-19",
       "tijd": "20:00",
       "status": "gepland",
@@ -754,32 +728,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/clara-zoerbier-jack-vinders/20-12-2026-20-00"
-    },
-    {
-      "theater": "theater-heerlen",
-      "artiesten": [
-        "Luuk Ransijn"
-      ],
-      "titel": "Uitkijk",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/luuk-ransijn-uitkijk/17-12-2026-20-30"
-    },
-    {
-      "theater": "toon-hermans-theater-sittard",
-      "artiesten": [
-        "Kamagurka"
-      ],
-      "titel": "Op zekere dag",
-      "genre": "cabaret",
-      "datum": "2026-12-18",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/kamagurka-op-zekere-dag/18-12-2026-20-30"
     },
     {
       "theater": "toon-hermans-theater-sittard",
@@ -2946,9 +2894,9 @@
     {
       "theater": "theater-heerlen",
       "artiesten": [
-        "DE SITCOMEBACK | NTF Heerlen"
+        "Nederlands Theater Festival Heerlen"
       ],
-      "titel": "De hoe",
+      "titel": "De Sitcomeback | de Hoe",
       "genre": "komedie",
       "datum": "2027-01-22",
       "tijd": "20:30",

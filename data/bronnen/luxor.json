@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-18",
+  "opgehaald": "2026-12-19",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -1675,19 +1675,6 @@
     {
       "theater": "oude-luxor",
       "artiesten": [
-        "Dolf Jansen"
-      ],
-      "titel": "Oudejaarsconference 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-18",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/dolf-jansen-57528/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
         "Ernst & Bobbie (3+)"
       ],
       "titel": "hebben geen idee",
@@ -1731,22 +1718,9 @@
       ],
       "titel": "Oudejaarsconference 2026",
       "genre": "oudejaarsconference",
-      "datum": "2026-12-18",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "Claudia de Breij"
-      ],
-      "titel": "Oudejaarsconference 2026",
-      "genre": "oudejaarsconference",
       "datum": "2026-12-19",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/claudia-de-breij-56039/"
     },

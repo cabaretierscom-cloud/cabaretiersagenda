@@ -1,7 +1,7 @@
 {
   "bron": "haug",
   "naam": "Comedy Club Haug",
-  "opgehaald": "2026-12-18",
+  "opgehaald": "2026-12-19",
   "theaters": [
     {
       "id": "comedy-club-haug-rotterdam",
@@ -13,6 +13,17 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [],
+      "titel": "Bluebird Improv: Brad & Matt",
+      "genre": "improvisatie",
+      "datum": "2027-01-13",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/bluebird-improv-brad-matt-111735970"
+    },
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [
@@ -687,7 +698,7 @@
       "artiesten": [],
       "titel": "English Open Mic",
       "genre": "open-mic",
-      "datum": "2027-01-05",
+      "datum": "2027-01-07",
       "tijd": "20:15",
       "status": "gepland",
       "soort": null,
@@ -1067,19 +1078,6 @@
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [
-        "Josh Thomas"
-      ],
-      "titel": "Josh Thomas",
-      "genre": "stand-up",
-      "datum": "2026-12-18",
-      "tijd": "19:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/josh-thomas-111707256"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [
         "Anu Vaidyanathan"
       ],
       "titel": "Anu Vaidyanathan",
@@ -1289,17 +1287,6 @@
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [],
-      "titel": "Chuckle-Up! in English",
-      "genre": "stand-up",
-      "datum": "2026-12-18",
-      "tijd": "21:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/chuckle-up-in-english-111710911"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [],
       "titel": "Best of Stand-Up Early Show",
       "genre": "stand-up",
       "datum": "2026-12-19",
@@ -1318,17 +1305,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyclubhaug.com/shows/best-of-stand-up-111710903"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [],
-      "titel": "Best of Stand-Up",
-      "genre": "stand-up",
-      "datum": "2026-12-18",
-      "tijd": "21:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyclubhaug.com/shows/best-of-stand-up-111710902"
     },
     {
       "theater": "comedy-club-haug-rotterdam",
