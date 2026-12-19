@@ -3849,8 +3849,9 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       <h2 class="sub-head" id="hoe">Hoe werkt de agenda</h2>
       <ol class="ov-kaarten">${STAPPEN.map(([k, t], i) => `<li><span class="ov-nr" aria-hidden="true">${i + 1}</span><b>${k}</b><span>${t}</span></li>`).join("")}</ol>
       <div class="ov-ticket" id="aanmelden"><div><h2>Zelf voorstellingen aanmelden</h2><p>Speel je zelf, of programmeer je een zaal of comedyclub? Mail je speellijst of de link naar je agenda naar <a href="mailto:${SITE.email}">${SITE.email}</a>, dan nemen we je voorstellingen op. Persfoto's en voorstellingsteksten zijn ook welkom.</p></div></div>
-      <div class="prose"><h2 class="sub-head" id="contact">Contact</h2><p>Vragen, een fout gezien in de agenda, of een tip voor een zaal die nog ontbreekt? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>
-      <h2 class="sub-head" id="bronnen">Waar de gegevens vandaan komen</h2><p>Elke voorstelling linkt naar de bron: de site van het theater, de comedyclub of de artiest.</p></div>
+      <h2 class="sub-head" id="contact">Contact</h2>
+      <div class="ov-contact"><img src="/fotos/over/contact.png" width="160" height="160" alt="Foto van de maker van Cabaretiers.com" loading="lazy"><p>Vragen, een fout gezien in de agenda, of een tip voor een zaal die nog ontbreekt? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p></div>
+      <div class="prose"><h2 class="sub-head" id="bronnen">Waar de gegevens vandaan komen</h2><p>Elke voorstelling linkt naar de bron: de site van het theater, de comedyclub of de artiest.</p></div>
       <details class="ov-bronnen"><summary><span>Bekijk alle ${n(bronnen.length)} zalen in ${n(perPlaats.size)} plaatsen</span></summary>
         <dl class="ov-plaatsen">${[...perPlaats].map(([p, ts]) => `<div><dt>${esc(p)}</dt>${ts.map((t) => `<dd><a href="${esc(metUtm(t.website))}" rel="noopener">${esc(t.naam)}</a></dd>`).join("")}</div>`).join("")}</dl></details>
       <div class="prose">${DISCLAIMER}</div>
