@@ -2244,6 +2244,20 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
   .js .nav { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
   .cookies { bottom: calc(76px + env(safe-area-inset-bottom)); }
 }
+/* Geen flikkering bij het wisselen van pagina (19 december 2026, verzoek van de eigenaar): de browser gaat met een
+   view transition van de ene pagina naar de andere en laat het menu onderin op zijn plek staan; alleen het rondje
+   van de huidige pagina vloeit over. De rest van de pagina wisselt meteen, zoals altijd. Browsers zonder view
+   transitions (Firefox) negeren dit. */
+@view-transition { navigation: auto; }
+::view-transition-group(root), ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+@media (max-width: 760px) {
+  .tabbalk { view-transition-name: tabbalk; }
+  ::view-transition-group(tabbalk) { animation: none; }
+  ::view-transition-old(tabbalk), ::view-transition-new(tabbalk) { animation-duration: .15s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(tabbalk), ::view-transition-new(tabbalk) { animation: none; }
+}
 @media (max-width: 359px) {
   .tabbalk { left: 8px; right: 8px; }
   .tabbalk a { font-size: .62rem; }
