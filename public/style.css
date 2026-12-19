@@ -279,7 +279,7 @@ details.keuze:not([open]) .keuze-lijst { display: none; }
 /* ---------- Affichewand ---------- */
 .wall { padding-block: 16px 0; }
 .wall-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 6px 16px; margin-bottom: 8px; }
-.wall-head :is(h1, h2) { font-family: var(--font-display); font-weight: 900; font-size: var(--step-3); line-height: .95; letter-spacing: -0.015em; }
+.wall-head :is(h1, h2) { font-family: var(--font-display); font-weight: 900; font-size: var(--step-3); line-height: 1.12; letter-spacing: -0.015em; }
 .wall-head p { color: var(--ink-2); max-width: 34ch; margin: 0; }
 .strip-wrap { position: relative; }
 .strip {
@@ -470,7 +470,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .az-blok > .sub-head:first-child { margin-top: 0; }
 .wall-sub { padding-top: 24px; }
 .wall-sub .wall-head h2 { font-weight: 800; font-size: var(--step-2); line-height: 1.1; }
-.block-head h1, .block-head h2 { font-family: var(--font-display); font-weight: 900; font-size: var(--step-3); line-height: .95; }
+.block-head h1, .block-head h2 { font-family: var(--font-display); font-weight: 900; font-size: var(--step-3); line-height: 1.12; }
 .block-head p { margin: 0; color: var(--ink-2); }
 @media (max-width: 600px) { .block-head h1 { font-size: clamp(1.6rem, 8.4vw, 2.1rem); } }
 
@@ -817,7 +817,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .home-kop > .wall .wall-head :is(h2, p, a) { color: var(--kop-inkt); }
 .home-intro { padding-block: 44px 18px; }
 .home-intro-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 48px; align-items: end; }
-.home-intro h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.1rem, 5.2vw, 3.9rem); line-height: .92; letter-spacing: -.015em; margin: 0; color: var(--kop-inkt); }
+.home-intro h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.1rem, 5.2vw, 3.9rem); line-height: 1.12; letter-spacing: -.015em; margin: 0; color: var(--kop-inkt); }
 .home-intro h1 em { font-style: normal; }
 .home-intro .intro { max-width: 52ch; margin: 12px 0 0; font-size: 1.125rem; line-height: 1.45; color: var(--kop-inkt); }
 /* Zoekveld met de zoekknop erin, daarnaast de knop In de buurt (verzoek van de eigenaar, november 2026). */
@@ -1005,7 +1005,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 /* Het knopje gaat mee omhoog met de foto. */
 .az-group .ac { transition: transform .2s; }
 .az-group li a:hover .ac, .az-group li a:focus-visible .ac { transform: translateY(-6px); }
-.az-group .an { font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; line-height: 1.02; text-transform: uppercase; overflow-wrap: anywhere; }
+.az-group .an { font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; line-height: 1.12; text-transform: uppercase; overflow-wrap: anywhere; }
 .az-group .ad { margin-top: 4px; color: var(--ink-2); font-size: .86rem; }
 .az-group li a:hover .an { text-decoration: underline; }
 @media (max-width: 600px) {
@@ -1364,7 +1364,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 
 /* Nieuwsbericht (/nieuws/<bericht>/) */
 .nieuws-bericht{max-width:760px}
-.nieuws-bericht h1{font-family:var(--font-display);font-weight:900;font-size:var(--step-3);line-height:.95;margin:10px 0 18px}
+.nieuws-bericht h1{font-family:var(--font-display);font-weight:900;font-size:var(--step-3);line-height:1.12;margin:10px 0 18px}
 .nb-foto{margin:0 0 22px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);overflow:hidden;aspect-ratio:4/3}
 .nb-foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 /* Een staand beeld (filmaffiche) heel, niet bijgesneden tot 4:3 (december 2026). */
@@ -1777,7 +1777,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .zaal-kop .kruimelpad a:hover { opacity: 1; color: var(--fg); }
 .zaal-kop > .wrap { padding-block: 14px 34px; }
 .zaal-kop .hero-met-foto { align-items: center; }
-.zaal-kop h1 { text-transform: none; font-size: clamp(2.6rem, 7vw, 5rem); line-height: .9; margin-top: 4px; }
+.zaal-kop h1 { text-transform: none; font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.12; margin-top: 4px; }
 .zaal-kop p { font-size: var(--step-0); margin-top: 10px; }
 .zaal-feiten { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; }
 .zaal-feiten li { display: inline-flex; }
