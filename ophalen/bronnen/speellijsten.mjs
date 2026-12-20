@@ -37,6 +37,16 @@ function jaarErbij(html) {
   });
 }
 
+// Met seizoen: de rijen hebben alleen dag en maand ("25 sep") en de pagina noemt het seizoen ("seizoen 2026/2027",
+// Buğra Gedik, december 2026). Augustus tot en met december krijgt het eerste jaar, januari tot en met juli het tweede.
+function seizoenJaar(html) {
+  const s = html.match(/seizoen\s+(20\d\d)\s*[/-]\s*(20\d\d)/i);
+  if (!s) return html;
+  const tweede = /^(jan|feb|mrt|maa|apr|mei|jun|jul)/i;
+  return html.replace(/>(\s*)(\d{1,2}\s+(jan|feb|mrt|maa|apr|mei|jun|jul|aug|sep|sept|okt|nov|dec)[a-z]*\.?)(\s*)</gi,
+    (m, voor, dagMaand, mnd, na) => `>${voor}${dagMaand} ${tweede.test(mnd) ? s[2] : s[1]}${na}<`);
+}
+
 const PZ = ["plaats", "zaal"], ZP = ["zaal", "plaats"];
 const PZT = ["plaats", "zaal", "titel"], ZPT = ["zaal", "plaats", "titel"];
 const TPZ = ["titel", "plaats", "zaal"], TZP = ["titel", "zaal", "plaats"], PTZ = ["plaats", "titel", "zaal"];
@@ -65,6 +75,7 @@ const ARTIESTEN = [
   { naam: "Blauwe Vinkjes", url: "https://blauwevinkjes.nl/agenda/", volgorde: PZ },
   { naam: "Bob Koomen", url: "https://bobkoomen.nl/", volgorde: PZ, titel: "Peer", jaarUitMaandkop: true },
   { naam: "Boban Braspenning", url: "https://www.bobanbraspenning.nl/", volgorde: PZ },
+  { naam: "Buğra Gedik", url: "https://bugragedik.nl/agenda/", volgorde: PZ, titel: "Ğelukkig Ğeboren", seizoen: true, overslaan: /benefit|dubbelen|extra show|cabaretcombi/i },
   { naam: "Christel de Laat", url: "https://www.christeldelaat.nl/speellijst/", volgorde: ZP },
   { naam: "Claudia de Breij", url: "https://www.claudiadebreij.nl/", volgorde: PZT },
   { naam: "Daan van der Hoeven", url: "https://www.daanvanderhoeven.nl/", volgorde: PZ },
@@ -76,9 +87,12 @@ const ARTIESTEN = [
   { naam: "De Volksjury", url: "https://www.devolksjury.be/", volgorde: TPZ, land: "BE", splits: /\s*\(B\)\s*|\s+[-–—/|]\s+|,\s+/, ruis: /^read more|^sold out$|^laatste tickets$/i },
   { naam: "Die Verdammte Spielerei", url: "https://www.dieverdammtespielerei.be/agenda-and-tickets", volgorde: TPZ, land: "BE", scheiding: /\s*✦\s*/g, alleen: /Porselijm/ },
   { naam: "Dolf Jansen", url: "https://dolfjansen.com/schaamteloos/", volgorde: ZP, titel: "Schaamteloos" },
+  { naam: "Dorine Wiersma", url: "https://www.dorinewiersma.nl/speellijst", volgorde: PZ, titel: "Gaandeweg" },
   { naam: "Elfie Tromp", url: "https://elfietromp.nl/speellijst/", volgorde: ZPT },
+  { naam: "Erhan Demirci", url: "https://www.erhandemirci.be/", volgorde: PZ, titel: "Made in cité", land: "BE", deel: [/Speeldata Made In Cit/i, null] },
   { naam: "Esther van der Voort", url: "https://esthervandervoort.com/", volgorde: ZP },
   { naam: "Fabian Franciscus", url: "https://www.fabianfranciscus.nl/", volgorde: TZP, ruis: /^(grote|kleine|middel)\s*zaal$/i },
+  { naam: "Femke Vernij", url: "https://www.femkevernij.nl/adhd", volgorde: ["plaats", "-", "-", "zaal"], titel: "Alle Dagen Heel Divers", ruis: /^(jan|feb|mrt|apr|april|mei|jun|juni|jul|juli|aug|sep|sept|okt|nov|dec|theaterdiner|matinee)\b/i },
   { naam: "Fieke Opdam", url: "https://www.fiekeopdam.nl/", volgorde: ZP },
   { naam: "Firma Frictie", url: "https://firmafrictie.nl/speellijst/", volgorde: PZT, ruis: /^voorstelling:?$|tickets/i },
   { naam: "Freek de Jonge", url: "https://www.freekdejonge.nl/", volgorde: TZP, overslaan: /hella|verzetsmuseum|voorlezen|signeren|filmvertoning|rondleiding/i },
@@ -86,6 +100,7 @@ const ARTIESTEN = [
   { naam: "Gewoon Aans", url: "https://gewoonaans.nl/speellijst/", volgorde: ZP, ruis: /^bestel kaarten$/i },
   { naam: "Glodi Lugungu", url: "https://www.glodilugungu.nl/", volgorde: PZ },
   // labloemen.nl/renaissance-2-0-reprise/ toont de speellijst van Impact Entertainment (zelfde opmaak als Greg Shapiro).
+  { naam: "Han Solo", url: "https://www.hansolo.be/", volgorde: PZ, titel: "Psycho Solo: Lof der Zotheid", land: "BE", deel: [null, /Reeds gespeelde shows/i], overslaan: /kerstspecial|comedy ?avond/i, herschrijf: [[/\s(\d{1,2})U(?=\s*<)/g, " ($1u00)"]] },
   { naam: "Karin Bloemen", url: "https://www.impactentertainment.nl/voorstelling/karin_bloemen_renaissance_2.0-2627/speellijst-iframe", volgorde: PZ, titel: "Renaissance 2.0", belgisch: /\bGeel\b|De Werft/, ruis: /data-sales|^\d{9,}$|kaarten reserveren|laatste kaarten!?|^uitverkocht!?$|^\d{3,4}-\d{3,}$/i },
   { naam: "Greg Shapiro", url: "https://www.impactentertainment.nl/voorstelling/greg_shapiro_king_me-2627/speellijst-iframe", volgorde: PZ, titel: "King Me - 250 years of Donald Trump", ruis: /data-sales|^\d{9,}$|kaarten reserveren|^uitverkocht!?$|^\d{3,4}-\d{5,}$/i },
   // Grof Geschud: eigen bron grofgeschud.mjs (de site toont maar tien avonden, de rest via "Toon meer").
@@ -136,6 +151,7 @@ const ARTIESTEN = [
   { naam: "Max van den Burg", url: "https://maxvandenburg.nl/", volgorde: PTZ },
   { naam: "Merijn Scholten", url: "https://merijnscholten.nl/", volgorde: PTZ },
   { naam: "Micha Wertheim", url: "https://www.michawertheim.nl/agenda/", volgorde: TPZ, splits: /,\s+/, ruis: /^sold out/i, overslaan: /echt gebeurd|brievenbus/i },
+  { naam: "Michael Van Peel", url: "https://www.michaelvanpeel.be/", volgorde: TPZ, land: "BE" },
   { naam: "Mike Boddé", url: "https://www.mikebodde.nl/", volgorde: ZP },
   { naam: "Mohsin Abbas", url: "https://www.mohsinabbas.be/speellijst", volgorde: TZP, land: "BE" },
   { naam: "Nabil Aoulad Ayad", url: "https://www.nabil.eu/speellijst", volgorde: PZ, titel: "Daar is hij weer!", belgisch: /Antwerpen/, scheiding: /\b\d{1,2}-\d{1,2}-20\d\d\s+\d{1,2}:\d{2}\b/g },
@@ -146,20 +162,26 @@ const ARTIESTEN = [
   { naam: "Niet Schieten!", url: "https://nietschieten.nl/speellijst-het-hoogtepunt-26-27/", volgorde: ZP, titel: "Het Hoogtepunt", ruis: /^www\.|^\d{3,4}-\d{5,}$|^l$/i },
   { naam: "Niki Jacobs", url: "https://www.nikijacobs.nl/speellijst/", volgorde: TZP, ruis: /^bestel kaarten$/i },
   { naam: "Nilgün Yerli", url: "https://www.nilgunyerli.nl/speellijst", volgorde: PZ },
+  { naam: "Patrick Nederkoorn", url: "https://patricknederkoorn.nl/speellijst/", volgorde: TZP },
   { naam: "Pepijn Schoneveld", url: "https://www.pepijnschoneveld.nl/speellijst/", volgorde: PZ },
   { naam: "Peter Pannekoek", url: "https://peterpannekoek.nl/", volgorde: PZT },
   { naam: "Peter van Ewijk", url: "https://www.petervanewijk.nl/speellijst", volgorde: TZP },
   { naam: "Piet van Eeghen", url: "https://www.pietvaneeghen.nl/", volgorde: PZ },
   { naam: "Plien en Bianca", url: "https://plienenbianca.nl/speellijsten/", volgorde: ZP },
+  { naam: "Preuteleute", url: "https://www.preuteleute.be/shows", volgorde: PZ, titel: "V", land: "BE", ruis: /^(try-?out|V|(laatste )?tickets)$/i },
   { naam: "Rachid Larouz", url: "https://www.rachidlarouz.nl/", volgorde: ZP },
   // Eigenaar van Cabaretiers.com, november 2026. Per avond "DILIGENTIA Den Haag" in één regel (zaal in kapitalen, dan
   // de plaats) en "Raoul Heertje begrijpt steeds minder (solo)"; line-ups in comedyclubs blijven weg.
   { naam: "Raoul Heertje", url: "https://www.raoulheertje.nl/waar-dan/", volgorde: ZP, vast: true, titel: "Begrijpt steeds minder", alleen: /begrijpt steeds minder/i, splits: /(?<=\p{Lu}{2,}[’']?)\s+(?=\p{Lu}[\p{Ll}’'])/u },
   { naam: "Remy Evers", url: "https://www.remyevers.nl/speellijst-2/", volgorde: PZ },
+  { naam: "René Oskam", url: "https://reneoskam.nl/theatertour/", volgorde: ZP, titel: "Carrousel", ruis: /^Ik wil naar/i },
   { naam: "René van Meurs", url: "https://www.renevanmeurs.nl/", volgorde: PZ, titel: "Noodzakelijk kwaad", jaarUitMaandkop: true },
   { naam: "Richard Groenendijk", url: "https://richardgroenendijk.nl/", volgorde: PZ },
   { naam: "Ricky Koole", url: "https://rickykoole.nl/shows/", volgorde: ZP },
+  { naam: "Ricky Risolles", url: "https://rickyrisolles.nl/theatershow/", volgorde: PZ, titel: "Niet zo Indiscreet…" },
   { naam: "Rob Scheepers", url: "https://www.robscheepers.com/speellijst", volgorde: ZPT },
+  { naam: "Robrecht Vanden Thoren", url: "https://robrechtvandenthoren.be/agenda/", volgorde: ["-", "zaal", "plaats"], titel: "Ten Minste Houdbaar Tot", land: "BE", ruis: /^(nieuwe solo|tickets$|meer info$)/i, herschrijf: [[/\s*\(([^()<]+)\)\s*</g, " – $1<"]] },
+  { naam: "Robrecht Vanden Thoren", url: "https://robrechtvandenthoren.be/agenda/page/2/", volgorde: ["-", "zaal", "plaats"], titel: "Ten Minste Houdbaar Tot", land: "BE", ruis: /^(nieuwe solo|tickets$|meer info$)/i, herschrijf: [[/\s*\(([^()<]+)\)\s*</g, " – $1<"]] },
   { naam: "Roel C. Verburg", url: "https://roelcverburg.nl/tourdata/", volgorde: TZP },
   // Verbroedering is een voorstelling van Roel én Jos Maalderink; solovoorstellingen blijven van Roel (eigenaar, november 2026).
   { naam: "Roel Maalderink", url: "https://www.roelmaalderink.nl/", volgorde: ZPT, artiestPerTitel: [[/verbroedering/i, "Roel & Jos Maalderink"]] },
@@ -175,6 +197,7 @@ const ARTIESTEN = [
   { naam: "Valentina Tóth", url: "https://valentinatoth.nl/agenda/", volgorde: TZP },
   { naam: "Van Vleuten & Van Muiswinkel", url: "https://www.bunkertheaterzaken.nl/artiesten/van-vleuten-van-muiswinkel/", volgorde: TPZ },
   { naam: "Warre Verlinden", url: "https://www.warreverlinden.be/", volgorde: TZP, land: "BE", titel: "Zeker Onzeker", splits: /\s+·\s+(?:[^·]*?\d{4}\s+)?/ },
+  { naam: "William Boeva", url: "https://www.williamboeva.be/", volgorde: ZP, titel: "Drift", land: "BE", ruis: /^DRIFT$/ },
   { naam: "Wim Helsen", url: "https://wimhelsen.be/agenda/", volgorde: TZP, land: "BE" },
   { naam: "Wina Ricardo", url: "https://winaricardo.nl/", volgorde: PZT },
   { naam: "Wouter Deprez", url: "https://www.wouterdeprez.be/", volgorde: PZ, land: "BE" },
@@ -222,7 +245,7 @@ export default {
     const werker = async () => { for (let a; (a = rij.shift());) await artiest(a); };
     const artiest = async (a) => {
       let html;
-      try { html = await getText(a.url); if (a.scheiding) html = html.replace(a.scheiding, "<br>"); if (a.jaarUitMaandkop) html = jaarErbij(html); if (a.deel) html = stuk(html, a.deel); for (const [re, n] of a.herschrijf || []) html = html.replace(re, n); } catch (e) {
+      try { html = await getText(a.url); if (a.scheiding) html = html.replace(a.scheiding, "<br>"); if (a.jaarUitMaandkop) html = jaarErbij(html); if (a.seizoen) html = seizoenJaar(html); if (a.deel) html = stuk(html, a.deel); for (const [re, n] of a.herschrijf || []) html = html.replace(re, n); } catch (e) {
         // Site niet bereikbaar: de vorige speeldata van deze artiest (vanaf vandaag) blijven staan,
         // anders verdwijnen ze tot de volgende nacht uit de agenda.
         const oud = vorige.filter((r) => r.artiesten[0] === a.naam && r.datum >= vandaag);

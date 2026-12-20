@@ -93,6 +93,14 @@
     }
   },
   {
+    "id": "bourla-antwerpen",
+    "naam": "Bourla",
+    "plaats": "Antwerpen",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "de-studio-antwerpen",
     "naam": "De Studio",
     "plaats": "Antwerpen",
@@ -291,6 +299,14 @@
     "foto": null
   },
   {
+    "id": "cultuurzaal-oud-gasthuis-asse",
+    "naam": "Cultuurzaal Oud Gasthuis",
+    "plaats": "Asse",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://www.ccasse.be"
+  },
+  {
     "id": "het-smiske-asse",
     "naam": "Het Smiske",
     "plaats": "Asse",
@@ -346,6 +362,14 @@
     "land": "BE",
     "soort": "theater",
     "website": "https://www.demeent.be"
+  },
+  {
+    "id": "oc-de-wervel-bellegem",
+    "naam": "OC De Wervel",
+    "plaats": "Bellegem",
+    "land": "BE",
+    "soort": "theater",
+    "website": false
   },
   {
     "id": "corso-berchem",
@@ -620,7 +644,7 @@
     "plaats": "Brugge",
     "land": "BE",
     "soort": "theater",
-    "website": null
+    "website": "https://www.ccbrugge.be"
   },
   {
     "id": "espace-lumen-brussel",
@@ -685,6 +709,14 @@
     "land": "BE",
     "soort": "theater",
     "website": null
+  },
+  {
+    "id": "vaudevilletheater-brussel",
+    "naam": "Vaudevilletheater",
+    "plaats": "Brussel",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://theatreduvaudeville.be"
   },
   {
     "id": "gc-de-pit-buggenhout",
@@ -775,6 +807,14 @@
     "land": "BE",
     "soort": "theater",
     "website": null
+  },
+  {
+    "id": "cc-belgica-dendermonde",
+    "naam": "CC Belgica",
+    "plaats": "Dendermonde",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://www.ccbelgica.be"
   },
   {
     "id": "pc-witgoor-dessel",
@@ -885,6 +925,14 @@
     "website": "https://www.cultuurhuisherbakker.be"
   },
   {
+    "id": "cc-nova-eke",
+    "naam": "CC NOVA",
+    "plaats": "Eke",
+    "land": "BE",
+    "soort": "theater",
+    "website": false
+  },
+  {
     "id": "ekerse-theaterzaal-ekeren",
     "naam": "Ekerse Theaterzaal",
     "plaats": "Ekeren",
@@ -977,6 +1025,14 @@
   {
     "id": "c-mine-genk",
     "naam": "C-mine",
+    "plaats": "Genk",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://c-mine.be"
+  },
+  {
+    "id": "limburghal-genk",
+    "naam": "Limburghal",
     "plaats": "Genk",
     "land": "BE",
     "soort": "theater",
@@ -1112,6 +1168,14 @@
     "land": "BE",
     "soort": "theater",
     "website": "https://www.ccdeabdij.be"
+  },
+  {
+    "id": "cc-de-abdij-geraardsbergen",
+    "naam": "CC De Abdij",
+    "plaats": "Geraardsbergen",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "den-belgiek-geraardsbergen",
@@ -1611,7 +1675,7 @@
     "plaats": "Kuurne",
     "land": "BE",
     "soort": "theater",
-    "website": null
+    "website": "https://www.kuurne.be"
   },
   {
     "id": "cultuurcentrum-lanaken",
@@ -1921,12 +1985,28 @@
     "website": null
   },
   {
+    "id": "theaterzaal-merelbeke-melle",
+    "naam": "Theaterzaal",
+    "plaats": "Merelbeke-Melle",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://www.cultuurhuis.merelbeke-melle.be"
+  },
+  {
     "id": "schouwburg-noord-merksem",
     "naam": "Schouwburg Noord",
     "plaats": "Merksem",
     "land": "BE",
     "soort": "theater",
     "website": "https://www.schouwburgnoord.be"
+  },
+  {
+    "id": "oc-vondel-meulebeke",
+    "naam": "OC Vondel",
+    "plaats": "Meulebeke",
+    "land": "BE",
+    "soort": "theater",
+    "website": false
   },
   {
     "id": "de-branding-middelkerke",
@@ -2098,6 +2178,14 @@
     "website": null
   },
   {
+    "id": "coretec-dome-oostende",
+    "naam": "Coretec Dôme",
+    "plaats": "Oostende",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "de-grote-post-oostende",
     "naam": "De Grote Post",
     "plaats": "Oostende",
@@ -2198,6 +2286,14 @@
     "id": "gc-hof-ten-hemelrijk-opwijk",
     "naam": "GC Hof ten Hemelrijk",
     "plaats": "Opwijk",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
+  },
+  {
+    "id": "oc-de-djoelen-oud-turnhout",
+    "naam": "OC De Djoelen",
+    "plaats": "Oud-Turnhout",
     "land": "BE",
     "soort": "theater",
     "website": null
@@ -2463,6 +2559,14 @@
     "website": null
   },
   {
+    "id": "de-cultuurfabriek-sijsele",
+    "naam": "De Cultuurfabriek",
+    "plaats": "Sijsele",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "de-rostune-sijsele",
     "naam": "De Rostune",
     "plaats": "Sijsele",
@@ -2477,6 +2581,14 @@
     "land": "BE",
     "soort": "theater",
     "website": null
+  },
+  {
+    "id": "gc-de-boesdaalhoeve-sint-genesius-rhode",
+    "naam": "GC de Boesdaalhoeve",
+    "plaats": "Sint-Genesius Rhode",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://www.deboesdaalhoeve.be"
   },
   {
     "id": "de-boesdaalhoeve-sint-genesius-rode",
@@ -2551,6 +2663,14 @@
     "website": "https://www.stabroek.be"
   },
   {
+    "id": "de-corren-steenokkerzeel",
+    "naam": "De Corren",
+    "plaats": "Steenokkerzeel",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://www.steenokkerzeel.be"
+  },
+  {
     "id": "cultuurhuis-stekene",
     "naam": "Cultuurhuis Stekene",
     "plaats": "Stekene",
@@ -2566,6 +2686,14 @@
     "soort": "theater",
     "website": "https://www.ccstrombeek.be",
     "foto": null
+  },
+  {
+    "id": "cultuurcentrum-strombeek-strombeek-bever",
+    "naam": "Cultuurcentrum Strombeek",
+    "plaats": "Strombeek-Bever",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "festivel-temse",
@@ -2826,7 +2954,7 @@
     "plaats": "Westerlo",
     "land": "BE",
     "soort": "theater",
-    "website": null
+    "website": "https://www.westerlo.be"
   },
   {
     "id": "nova-wetteren",
@@ -2914,7 +3042,7 @@
     "plaats": "Wommelgem",
     "land": "BE",
     "soort": "theater",
-    "website": null
+    "website": "https://www.brieleke.be"
   },
   {
     "id": "gc-kadans-wuustwezel",
@@ -3800,6 +3928,14 @@
     "website": null
   },
   {
+    "id": "theater-het-hof-arnhem",
+    "naam": "Theater het Hof",
+    "plaats": "Arnhem",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "de-nieuwe-kolk",
     "naam": "De Nieuwe Kolk",
     "plaats": "Assen",
@@ -4490,6 +4626,14 @@
       },
       "datum": "2009-05-21"
     }
+  },
+  {
+    "id": "greens-in-the-park-den-haag",
+    "naam": "Greens in the Park",
+    "plaats": "Den Haag",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "het-nationale-theater-den-haag",
@@ -6067,6 +6211,14 @@
     "website": "https://go-leerdam.nl"
   },
   {
+    "id": "de-binder-leersum",
+    "naam": "De Binder",
+    "plaats": "Leersum",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "de-harmonie",
     "naam": "De Harmonie",
     "plaats": "Leeuwarden",
@@ -6592,6 +6744,14 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://demuze.nl"
+  },
+  {
+    "id": "vlechttheater-noordwolde",
+    "naam": "Vlechttheater",
+    "plaats": "Noordwolde",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "cultura-en-zo-nootdorp",
