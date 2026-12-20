@@ -1,7 +1,7 @@
 {
   "bron": "amstelveen",
   "naam": "Schouwburg Amstelveen",
-  "opgehaald": "2026-12-19",
+  "opgehaald": "2026-12-20",
   "theaters": [
     {
       "id": "schouwburg-amstelveen",
@@ -165,7 +165,7 @@
       "genre": "cabaret",
       "datum": "2027-01-27",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/freek-de-jonge/"
     },
@@ -256,7 +256,7 @@
       "genre": "cabaret",
       "datum": "2027-02-04",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/klaas-van-der-eerden/"
     },
@@ -519,19 +519,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/double-dutch/"
-    },
-    {
-      "theater": "schouwburg-amstelveen",
-      "artiesten": [
-        "Boys won't be boys"
-      ],
-      "titel": "Oudejaars met Rikkert",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-19",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/oudejaars-met-rikkert/"
     }
   ],
   "recensies": {

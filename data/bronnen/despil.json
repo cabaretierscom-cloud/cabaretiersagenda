@@ -1,7 +1,7 @@
 {
   "bron": "despil",
   "naam": "CC De Spil",
-  "opgehaald": "2026-12-16",
+  "opgehaald": "2026-12-20",
   "theaters": [
     {
       "id": "de-spil",
@@ -107,28 +107,80 @@
     {
       "theater": "de-spil",
       "artiesten": [
-        "Steven Mahieu"
+        "Natalia's"
       ],
-      "titel": "Stabieler (Herneming)",
+      "titel": "Han Solo's Comedy Café",
       "genre": "stand-up",
-      "datum": "2027-06-19",
+      "datum": "2027-04-14",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.despil.be/agenda/stabieler-herneming-ts2h"
+      "bron": "https://www.despil.be/agenda/natalia-s-f7hy"
     },
     {
       "theater": "de-spil",
       "artiesten": [
-        "Kamal Kharmach"
+        "DDT houdt uitverkoop"
       ],
-      "titel": "Mag ik even? 2027",
+      "titel": "Comedyshows presenteert:",
       "genre": "stand-up",
-      "datum": "2027-12-09",
+      "datum": "2027-04-22",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.despil.be/agenda/mag-ik-even-2027-xn2w"
+      "bron": "https://www.despil.be/agenda/ddt-houdt-uitverkoop-1jpf"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [
+        "Kommil Foo"
+      ],
+      "titel": "Babel",
+      "genre": "stand-up",
+      "datum": "2027-06-02",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.despil.be/agenda/babel-y3vn"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [
+        "Kommil Foo"
+      ],
+      "titel": "Babel",
+      "genre": "stand-up",
+      "datum": "2027-06-03",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.despil.be/agenda/babel-y3vn"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [
+        "Moortelvet (Première) - in 't Roeselaars"
+      ],
+      "titel": "Dagmar Verfaillie",
+      "genre": "stand-up",
+      "datum": "2027-06-04",
+      "tijd": "20:30",
+      "status": "uitverkocht",
+      "soort": "première",
+      "bron": "https://www.despil.be/agenda/moortelvet-premiere-in-t-roeselaars-c2hp"
+    },
+    {
+      "theater": "de-spil",
+      "artiesten": [
+        "Moortelvet (Première) - in 't Roeselaars"
+      ],
+      "titel": "Dagmar Verfaillie",
+      "genre": "stand-up",
+      "datum": "2027-06-05",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "première",
+      "bron": "https://www.despil.be/agenda/moortelvet-premiere-in-t-roeselaars-c2hp"
     }
   ],
   "recensies": {}

@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-12-19",
+  "opgehaald": "2026-12-20",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -13,64 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Glühwein & Comedy",
-      "genre": "stand-up",
-      "datum": "2026-12-19",
-      "tijd": "18:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/gluhwein-comedy-19-december-2026/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Moira",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": null
-      },
-      "artiesten": [
-        "De Interventie"
-      ],
-      "titel": "De Interventie",
-      "genre": "improvisatie",
-      "datum": "2026-12-19",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/de-interventie-improvisatie-comedy-utrecht-19-december/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "De Kargadoor",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": "https://www.kargadoor.nl"
-      },
-      "artiesten": [],
-      "titel": "All English Comedy Night",
-      "genre": "stand-up",
-      "datum": "2026-12-19",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/all-english-comedy-night-utrecht-19-december-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Zaterdagavondshow",
-      "genre": "stand-up",
-      "datum": "2026-12-19",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/zaterdagavondshow-19-december/"
-    },
     {
       "theater": {
         "zoeken": true,
@@ -245,6 +187,56 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/zondagmiddagshow-27-december-2026/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "English Talent Pool",
+      "genre": "stand-up",
+      "datum": "2026-12-27",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/english-talent-pool-27-december-2026/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Oneliner Extravaganza, oudejaars editie: 2026 In Oneliners.",
+      "genre": "oudejaarsconference",
+      "datum": "2026-12-28",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/maandagavondshow-feestdageneditie-28-december-2026/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "De Jongejaars",
+      "genre": "stand-up",
+      "datum": "2026-12-29",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/de-jongejaars-29-december-2026/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "TivoliVredenburg",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.tivolivredenburg.nl"
+      },
+      "artiesten": [],
+      "titel": "Comedy Cloud",
+      "genre": "stand-up",
+      "datum": "2026-12-30",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedycloud-kerstspecial-30-december-2026/"
     }
   ],
   "recensies": {}

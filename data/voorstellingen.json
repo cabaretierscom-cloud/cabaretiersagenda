@@ -1507,7 +1507,21 @@
     "artiesten": [
       "de-broers-van-arkel"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Een goed ingespeeld komisch duo (…) dat met hun toneelmatige, theatraal goed uitgedachte voorstelling kan rekenen op de hardste lachmomenten",
+        "bron": "https://denieuwekolk.nl/theater/agenda/de-broers-van-arkel"
+      },
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "De leuk acterende broers laten zien dat de beste grappen vaak zitten in ogenschijnlijk kleine dingen",
+        "bron": "https://denieuwekolk.nl/theater/agenda/de-broers-van-arkel"
+      }
+    ]
   },
   {
     "id": "broko-kiek-broko-kiek",
@@ -2089,6 +2103,21 @@
     "artiesten": [],
     "genre": "stand-up",
     "theater": "hertz-tivoli-vredenburg-utrecht"
+  },
+  {
+    "id": "comedy-cloud-tivolivredenburg-utrecht",
+    "titel": "Comedy Cloud",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "tivolivredenburg-utrecht"
+  },
+  {
+    "id": "comedy-club-2-met-kjen-descheemaecker",
+    "titel": "met Kjen Descheemaecker",
+    "artiesten": [
+      "comedy-club-2"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "comedy-club-2-met-raf-coppens-en-nigel-williams",
@@ -3175,13 +3204,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "de-plaats-die-ik-inneem-de-warande-turnhout",
-    "titel": "De plaats die ik inneem",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "de-warande-turnhout"
-  },
-  {
     "id": "de-poes-van-usi-loes-joshua-timisela",
     "titel": "Joshua Timisela",
     "artiesten": [
@@ -3601,6 +3623,13 @@
       "donnie-wil-de-hoofdrol"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "dood-hoezo-dood-westrand-dilbeek",
+    "titel": "DOOD hoezo DOOD",
+    "artiesten": [],
+    "genre": "cabaret",
+    "theater": "westrand-dilbeek"
   },
   {
     "id": "dorine-wiersma-gaandeweg",
@@ -4440,10 +4469,10 @@
     "genre": "stand-up"
   },
   {
-    "id": "frames-alexander-vantournhout-not-standing",
-    "titel": "Alexander Vantournhout / Not Standing",
+    "id": "franciscus-de-familiemusical-koemi",
+    "titel": "Koemi",
     "artiesten": [
-      "frames"
+      "franciscus-de-familiemusical"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -4774,33 +4803,7 @@
     "artiesten": [
       "grof-geschud"
     ],
-    "genre": "cabaret",
-    "recensies": [
-      {
-        "medium": "De Morgen",
-        "sterren": 5,
-        "citaat": "De exen van Grof Geschud laten hun nieuwe levens in razend tempo met elkaar botsen.",
-        "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/vieren-grof-geschud"
-      },
-      {
-        "medium": "De Standaard",
-        "sterren": 5,
-        "citaat": "Deze volbloed cabaretvoorstelling is een verademing.",
-        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/vieren-grof-geschud"
-      },
-      {
-        "medium": "Humo",
-        "sterren": 5,
-        "citaat": "Ruim een uur wervelend uptempocabaret.",
-        "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/vieren-grof-geschud"
-      },
-      {
-        "medium": "Knack",
-        "sterren": 4,
-        "citaat": "Vieren is een topvoorstelling die doet lachen, huilen, in elke seconde ontwapenend en warm is.",
-        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/vieren-grof-geschud"
-      }
-    ]
+    "genre": "cabaret"
   },
   {
     "id": "groninger-studenten-cabaret-festival-finalistentour-40e-editie",
@@ -5137,6 +5140,14 @@
     "titel": "Meiden & Prinsen",
     "artiesten": [
       "het-filiaal"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "het-filiaal-theatermakers-de-jongen-die-van-de-wereld-hield",
+    "titel": "De jongen die van de wereld hield",
+    "artiesten": [
+      "het-filiaal-theatermakers"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -5684,6 +5695,14 @@
     "titel": "Het Beste Ooit",
     "artiesten": [
       "iwein-segers"
+    ],
+    "genre": "stand-up"
+  },
+  {
+    "id": "jacques-vermeire-comedyshows-presenteert",
+    "titel": "Comedyshows presenteert:",
+    "artiesten": [
+      "jacques-vermeire"
     ],
     "genre": "stand-up"
   },
@@ -8367,6 +8386,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "moortelvet-premiere-dagmar-verfaillie",
+    "titel": "Dagmar Verfaillie",
+    "artiesten": [
+      "moortelvet-premiere"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "morgan-jay-stadsschouwburg-antwerpen",
     "titel": "Morgan Jay",
     "artiesten": [],
@@ -8547,6 +8574,14 @@
       "nat-theaterweekend"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "natalia-s-han-solo-s-comedy-cafe",
+    "titel": "Han Solo's Comedy Café",
+    "artiesten": [
+      "natalia-s"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "nathalie-baartman-de-bossels-van-baartman-ii",
@@ -8861,13 +8896,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "nuff-said-de-warande-turnhout",
-    "titel": "'Nuff Said",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "de-warande-turnhout"
-  },
-  {
     "id": "nuff-said-schouwburg-kortrijk",
     "titel": "'Nuff Said",
     "artiesten": [],
@@ -8903,6 +8931,16 @@
       "olga-koch"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "oneliner-extravaganza-oudejaars-editie-2026-in-oneliners-comedyhuis-utrecht",
+    "titel": "Oneliner Extravaganza, oudejaars editie: 2026 In Oneliners",
+    "artiesten": [],
+    "genre": "oudejaarsconference",
+    "theater": "comedyhuis-utrecht",
+    "ookGenres": [
+      "actueel"
+    ]
   },
   {
     "id": "oneliners-comedy-club-de-burcht-leiden",
@@ -9257,7 +9295,7 @@
     "artiesten": [
       "pepijn-schoneveld"
     ],
-    "genre": "cabaret",
+    "genre": "kleinkunst",
     "recensies": [
       {
         "medium": "I Love Theater",
@@ -9277,9 +9315,6 @@
         "citaat": "Door situaties beeldend of licht ironisch te beschrijven, maakt hij ze komisch, tragisch of allebei tegelijk.\" en \"Leren alleen te zijn dus, een lange weg waarover Schoneveld smakelijk weet te vertellen.",
         "bron": "https://theaterdestoep.nl/voorstelling/pepijn-schoneveld-2627"
       }
-    ],
-    "ookGenres": [
-      "kleinkunst"
     ]
   },
   {
@@ -11647,10 +11682,7 @@
     "artiesten": [
       "ta-joela"
     ],
-    "genre": "cabaret",
-    "ookGenres": [
-      "stand-up"
-    ]
+    "genre": "cabaret"
   },
   {
     "id": "taal-op-zijn-kop-bibliotheek-turnhout",
@@ -11956,14 +11988,6 @@
     "titel": "Paniek in de Pietenfabriek",
     "artiesten": [
       "theater-de-kroon"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "theater-froefroe-trix",
-    "titel": "Trix",
-    "artiesten": [
-      "theater-froefroe"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -12563,6 +12587,14 @@
     "theater": "arenberg"
   },
   {
+    "id": "trend-media-mees-kees-de-husselrace",
+    "titel": "Mees Kees - de husselrace",
+    "artiesten": [
+      "trend-media"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "trevor-wallace-trevor-wallace",
     "titel": "Trevor Wallace",
     "artiesten": [
@@ -12623,13 +12655,6 @@
       "two-of-a-kind"
     ],
     "genre": "stand-up"
-  },
-  {
-    "id": "uit-het-donker-audiovisueel-parcours-de-warande-turnhout",
-    "titel": "Uit het Donker audiovisueel parcours",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "de-warande-turnhout"
   },
   {
     "id": "urbanus-non-stop",
@@ -12991,14 +13016,6 @@
     ]
   },
   {
-    "id": "voice-events-wij-zijn-cabo-kids",
-    "titel": "Wij zijn Cabo Kids",
-    "artiesten": [
-      "voice-events"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "voorstelling-comedy-cafe-amsterdam",
     "titel": "ΤΟΣΟ ΟΣΟ | ΑΜΣΤΕΡΝΤΑΜ",
     "artiesten": [
@@ -13054,7 +13071,8 @@
     "genre": "oudejaarsconference",
     "ookGenres": [
       "actueel",
-      "cabaret"
+      "cabaret",
+      "stand-up"
     ]
   },
   {
@@ -13358,6 +13376,13 @@
       "woezel-en-pip"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "wolf-collective-theater-zuidplein",
+    "titel": "Wolf Collective",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "theater-zuidplein"
   },
   {
     "id": "wonderland-collectief-en-makiko-ito-umi",

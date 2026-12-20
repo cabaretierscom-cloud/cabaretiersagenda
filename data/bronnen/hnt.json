@@ -1,7 +1,7 @@
 {
   "bron": "hnt",
   "naam": "Het Nationale Theater",
-  "opgehaald": "2026-12-19",
+  "opgehaald": "2026-12-20",
   "theaters": [
     {
       "id": "koninklijke-schouwburg",
@@ -14,24 +14,43 @@
   ],
   "speeldata": [
     {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
+      "theater": "koninklijke-schouwburg",
       "artiesten": [
-        "Banger dan ik (7+)"
+        "Theatergroep De Horde"
       ],
-      "titel": "HNTjong | regie Dimphna van Kempen",
+      "titel": "Het koffertje (4+)",
       "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "15:00",
+      "datum": "2026-12-20",
+      "tijd": "11:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/banger-dan-ik-7-5y92"
+      "bron": "https://www.hnt.nl/nl/voorstellingen/het-koffertje-4-tztf"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Theatergroep De Horde"
+      ],
+      "titel": "Het koffertje (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-20",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/het-koffertje-4-tztf"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Theatergroep De Horde"
+      ],
+      "titel": "Het koffertje (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-20",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/het-koffertje-4-tztf"
     },
     {
       "theater": {
@@ -496,45 +515,6 @@
     {
       "theater": "koninklijke-schouwburg",
       "artiesten": [
-        "Theatergroep De Horde"
-      ],
-      "titel": "Het koffertje (4+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-20",
-      "tijd": "11:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/het-koffertje-4-tztf"
-    },
-    {
-      "theater": "koninklijke-schouwburg",
-      "artiesten": [
-        "Theatergroep De Horde"
-      ],
-      "titel": "Het koffertje (4+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-20",
-      "tijd": "13:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/het-koffertje-4-tztf"
-    },
-    {
-      "theater": "koninklijke-schouwburg",
-      "artiesten": [
-        "Theatergroep De Horde"
-      ],
-      "titel": "Het koffertje (4+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-20",
-      "tijd": "14:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/het-koffertje-4-tztf"
-    },
-    {
-      "theater": "koninklijke-schouwburg",
-      "artiesten": [
         "Kerst met PerPoc Reuzenpoppen"
       ],
       "titel": "Sinfonia Rotterdam | PerPoc Poppentheater",
@@ -564,6 +544,26 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.hnt.nl/nl/voorstellingen/kakek-opa-ik-8-x8b9"
+    },
+    {
+      "theater": {
+        "id": "theater-aan-het-spui-den-haag",
+        "naam": "Theater aan het Spui",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Het Filiaal theatermakers"
+      ],
+      "titel": "De jongen die van de wereld hield (9+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-03",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/de-jongen-die-van-de-wereld-hield-9-ngsz"
     }
   ],
   "recensies": {}

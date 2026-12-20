@@ -1,7 +1,7 @@
 {
   "bron": "stoep",
   "naam": "Theater de Stoep",
-  "opgehaald": "2026-12-19",
+  "opgehaald": "2026-12-20",
   "theaters": [
     {
       "id": "theater-de-stoep",
@@ -710,19 +710,6 @@
     {
       "theater": "theater-de-stoep",
       "artiesten": [
-        "Pepijn Schoneveld"
-      ],
-      "titel": "Welkom dat je luistert",
-      "genre": "cabaret",
-      "datum": "2026-12-19",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://theaterdestoep.nl/voorstelling/pepijn-schoneveld-2627"
-    },
-    {
-      "theater": "theater-de-stoep",
-      "artiesten": [
         "Stefan Hendrikx"
       ],
       "titel": "In Persperctief",
@@ -853,18 +840,6 @@
         "medium": "Theaterparadijs",
         "sterren": null,
         "citaat": "Hij combineert muzikaal vakmanschap met humor, ontroering en een aanstekelijk enthousiasme. Het resultaat is een voorstelling die je niet alleen laat lachen, maar je ook raakt en nog lang bijblijft."
-      }
-    ],
-    "https://theaterdestoep.nl/voorstelling/pepijn-schoneveld-2627": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": null,
-        "citaat": "Pepijn Schoneveld lijkt in ‘Welkom dat je luistert’ zijn ideale stijl als cabaretier te hebben gevonden"
-      },
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "Door situaties beeldend of licht ironisch te beschrijven, maakt hij ze komisch, tragisch of allebei tegelijk.\" en \"Leren alleen te zijn dus, een lange weg waarover Schoneveld smakelijk weet te vertellen."
       }
     ]
   }

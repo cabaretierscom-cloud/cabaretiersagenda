@@ -1,7 +1,7 @@
 {
   "bron": "lampegiet",
   "naam": "Theater Lampegiet",
-  "opgehaald": "2026-12-19",
+  "opgehaald": "2026-12-20",
   "theaters": [
     {
       "id": "theater-lampegiet",
@@ -16,15 +16,54 @@
     {
       "theater": "theater-lampegiet",
       "artiesten": [
-        "Meneer Monster"
+        "Franciscus – De Familiemusical"
       ],
-      "titel": "De waanzinnige boomhut van 78 verdiepingen (6+)",
+      "titel": "Koemi",
       "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
+      "datum": "2026-12-20",
       "tijd": "15:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.lampegiet.nl/agenda/de-waanzinnige-boomhut-van-78-verdiepingen-6-9119"
+      "bron": "https://www.lampegiet.nl/agenda/franciscus-de-familiemusical-qs75"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Nigel Otermans"
+      ],
+      "titel": "De Tijdreiziger (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-07",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/de-tijdreiziger-6-zmxj"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Kees van Amstel"
+      ],
+      "titel": "Mogen we eerder weg?",
+      "genre": "cabaret",
+      "datum": "2027-02-18",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/kees-van-amstel-917n"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Kees van Amstel"
+      ],
+      "titel": "Mogen we eerder weg?",
+      "genre": "cabaret",
+      "datum": "2027-02-19",
+      "tijd": "20:15",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/kees-van-amstel-917n"
     }
   ],
   "recensies": {}

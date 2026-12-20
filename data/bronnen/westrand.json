@@ -1,7 +1,7 @@
 {
   "bron": "westrand",
   "naam": "Westrand",
-  "opgehaald": "2026-12-16",
+  "opgehaald": "2026-12-20",
   "theaters": [
     {
       "id": "westrand-dilbeek",
@@ -13,32 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "westrand-dilbeek",
-      "artiesten": [
-        "Livia Jouan / Cie Studio T"
-      ],
-      "titel": "Meneer T (8-108)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-18",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.westrand.be/programma/meneer-t-8-108-b7hy"
-    },
-    {
-      "theater": "westrand-dilbeek",
-      "artiesten": [
-        "De Super-Elfkins (6+)"
-      ],
-      "titel": "Ute von Münchow-Pohl",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "17:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.westrand.be/programma/de-super-elfkins-6-tgvw"
-    },
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
@@ -133,106 +107,80 @@
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
-        "Rosalie Custers"
+        "Comedy Club #3"
       ],
-      "titel": "Vaas",
+      "titel": "met Kjen Descheemaecker",
       "genre": "comedy",
-      "datum": "2027-05-19",
+      "datum": "2027-02-04",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.westrand.be/programma/rosalie-custers-tgkp"
+      "bron": "https://www.westrand.be/programma/comedy-club-3-1zk9"
     },
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
-        "Frames"
+        "Steven Mahieu"
       ],
-      "titel": "Alexander Vantournhout / Not Standing",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-22",
-      "tijd": "17:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.westrand.be/programma/frames-tgkk"
-    },
-    {
-      "theater": "westrand-dilbeek",
-      "artiesten": [
-        "Frames"
-      ],
-      "titel": "Alexander Vantournhout / Not Standing",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-22",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.westrand.be/programma/frames-tgkk"
-    },
-    {
-      "theater": "westrand-dilbeek",
-      "artiesten": [
-        "Frames"
-      ],
-      "titel": "Alexander Vantournhout / Not Standing",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-23",
-      "tijd": "17:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.westrand.be/programma/frames-tgkk"
-    },
-    {
-      "theater": "westrand-dilbeek",
-      "artiesten": [
-        "Dries Heyneman"
-      ],
-      "titel": "Voor normale mensen",
+      "titel": "Stabieler",
       "genre": "comedy",
-      "datum": "2027-05-26",
+      "datum": "2027-02-05",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.westrand.be/programma/dries-heyneman-mcjy"
+      "bron": "https://www.westrand.be/programma/stabieler-nj46"
     },
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
-        "Rust Roest"
+        "Urbanus"
       ],
-      "titel": "Het Prethuis en Safier",
+      "titel": "Non-Stop",
       "genre": "comedy",
-      "datum": "2027-05-28",
+      "datum": "2027-03-24",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.westrand.be/programma/rust-roest-x1sg"
+      "bron": "https://www.westrand.be/programma/urbanus-qlbg"
     },
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
-        "Theater FroeFroe"
+        "Urbanus"
       ],
-      "titel": "Trix (4+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-30",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.westrand.be/programma/trix-4-r4b8"
-    },
-    {
-      "theater": "westrand-dilbeek",
-      "artiesten": [
-        "DDT Houdt Uitverkoop"
-      ],
-      "titel": "DDT (Jacques Vermeire)",
+      "titel": "Non-Stop",
       "genre": "comedy",
-      "datum": "2027-06-06",
-      "tijd": "15:00",
+      "datum": "2027-05-02",
+      "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.westrand.be/programma/ddt-houdt-uitverkoop-r49v"
+      "bron": "https://www.westrand.be/programma/urbanus-qlbg"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Kukeleku! De Grote Boerderijshow"
+      ],
+      "titel": "Kapitein Winokio",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-27",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/kukeleku-de-grote-boerderijshow-6r42"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "DOOD hoezo DOOD"
+      ],
+      "titel": "Another Hero / Ilse de Koe, Hendrik Van Doorn, Julie Delrue",
+      "genre": "comedy",
+      "datum": "2027-04-29",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/dood-hoezo-dood-ymq1"
     }
   ],
   "recensies": {

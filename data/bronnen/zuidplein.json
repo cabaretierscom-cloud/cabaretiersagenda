@@ -1,7 +1,7 @@
 {
   "bron": "zuidplein",
   "naam": "Theater Zuidplein",
-  "opgehaald": "2026-12-19",
+  "opgehaald": "2026-12-20",
   "theaters": [
     {
       "id": "theater-zuidplein",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Ta Joela"
-      ],
-      "titel": "Je hebt geen idee",
-      "genre": "stand-up",
-      "datum": "2026-12-19",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": "première",
-      "bron": "https://www.theaterzuidplein.nl/agenda/je-hebt-geen-idee-premiere-lpjq"
-    },
     {
       "theater": "theater-zuidplein",
       "artiesten": [
@@ -133,15 +120,93 @@
     {
       "theater": "theater-zuidplein",
       "artiesten": [
-        "Voice Events"
+        "Jasper van der Veen"
       ],
-      "titel": "Wij zijn Cabo Kids",
+      "titel": "Op Scherp",
+      "genre": "comedy",
+      "datum": "2027-01-16",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/op-scherp-m5v9"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Jaski & Groenteman"
+      ],
+      "titel": "De musical zonder billen (4+)",
       "genre": "kindervoorstellingen",
-      "datum": "2026-12-29",
+      "datum": "2027-01-24",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/de-musical-zonder-billen-4-q85p"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Wolf Collective"
+      ],
+      "titel": "De wereldwijde, grote, uiterst belangrijke, lang verwachte ‘’wie ben ik - show’’ (10+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-24",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/de-wereldwijde-grote-uiterst-belangrijke-lang-verwachte-wie-ben-ik-show-10-t2yg"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Achref Adhadi"
+      ],
+      "titel": "Wonder (3+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-03",
+      "tijd": "10:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/wonder-3-8gr7"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Achref Adhadi"
+      ],
+      "titel": "Wonder (3+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-03",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/wonder-3-8gr7"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Trend Media"
+      ],
+      "titel": "Mees Kees - de husselrace (7+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-24",
       "tijd": "13:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/wij-zijn-cabo-kids-qs25"
+      "bron": "https://www.theaterzuidplein.nl/agenda/mees-kees-de-husselrace-7-xnmt"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Trend Media"
+      ],
+      "titel": "Mees Kees - de husselrace (7+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-24",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/mees-kees-de-husselrace-7-xnmt"
     }
   ],
   "recensies": {}
