@@ -707,7 +707,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     <div class="field search">
       ${waar ? `<label for="f-q">Zoek op plaats of theater</label>
       <input id="f-q" name="q" type="search" autocomplete="off" data-veld="waar" placeholder="${esc(voorbeeld || `Bijvoorbeeld: ${voorbeeldWaar(list)}`)}">` : `<label for="f-q">Zoek op artiest, voorstelling, plaats of theater</label>
-      <input id="f-q" name="q" type="search" autocomplete="off" placeholder="${esc(voorbeeld || "Jochem Myjer, Eindhoven of Carré")}">`}${icoon ? `<span class="zoek-icoon">${ICON_ZOEK}</span>` : ""}
+      <input id="f-q" name="q" type="search" autocomplete="off" placeholder="${esc(voorbeeld || "Patrick Laureij, Eindhoven of Carré")}">`}${icoon ? `<span class="zoek-icoon">${ICON_ZOEK}</span>` : ""}
     </div>
     ${maand && months.length > 1 ? `<div class="field">
       <label for="f-maand">Maand</label>
