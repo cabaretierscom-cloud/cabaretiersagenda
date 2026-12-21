@@ -1087,6 +1087,11 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const ARTIEST_BIOS = (() => {
     try { return Object.fromEntries(Object.entries(JSON.parse(readFileSync(new globalThis.URL("../data/artiest-bios.json", import.meta.url), "utf8"))).filter(([, b]) => !b.fout && b.alineas?.length)); } catch { return {}; }
   })();
+  // Korte intro van de eigen website van de artiest, voor wie geen Wikipedia-artikel heeft (data/artiest-omschrijvingen.json,
+  // gemaakt door scripts/artiestomschrijving.mjs en met het oog nagelopen).
+  const ARTIEST_OMSCHRIJVINGEN = (() => {
+    try { return JSON.parse(readFileSync(new globalThis.URL("../data/artiest-omschrijvingen.json", import.meta.url), "utf8")); } catch { return {}; }
+  })();
   // Vaste kleur per plaats (data/plaats-kleuren.json, gemaakt door scripts/plaats-kleuren.mjs): de kop van de plaatspagina
   // en de stip op de kaart van /plaatsen/. Een plaats die er (nog) niet in staat, krijgt een kleur uit haar naam.
   const PLAATS_KLEUREN = (() => {
@@ -2622,6 +2627,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   function artiestIntro(a, list) {
     const b = ARTIEST_BIOS[a.id];
     if (b) return `<p class="zaal-bio">${esc(b.intro)} <span class="zaal-bio-bron">(<a href="${esc(b.bron)}" rel="noopener">Wikipedia</a>)</span></p>`;
+    const o = ARTIEST_OMSCHRIJVINGEN[a.id];
+    if (o) return `<p class="zaal-bio">${esc(o.tekst)} <span class="zaal-bio-bron">(<a href="${esc(metUtm(o.bron))}" rel="noopener">omschrijving van de eigen website</a>)</span></p>`;
     if (!list.length) return "";
     const titels = [...new Set(list.map((g) => echteTitel(g.voorstelling)).filter(Boolean))];
     const genres = telPer(list.flatMap((g) => genresVanV(V.get(g.voorstelling))), (x) => x).map(([x]) => GENRE_TEKST[x]).filter(Boolean).slice(0, 2);
