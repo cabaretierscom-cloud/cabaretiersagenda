@@ -1,7 +1,7 @@
 {
   "bron": "zwolle",
   "naam": "Zwolse Theaters",
-  "opgehaald": "2026-12-20",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "theater-de-spiegel",
@@ -152,19 +152,6 @@
       "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/jan-beuving"
     },
     {
-      "theater": "odeon-zwolle",
-      "artiesten": [
-        "Vrouwejaars 2026"
-      ],
-      "titel": "Katinka Polderman, Kiki Schippers e.v.a. | Theater Overdag",
-      "genre": "cabaret",
-      "datum": "2026-12-20",
-      "tijd": "14:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/vrouwejaars"
-    },
-    {
       "theater": "theater-de-spiegel",
       "artiesten": [
         "De Grote Oudejaars Kwis 2026"
@@ -173,7 +160,7 @@
       "genre": "cabaret",
       "datum": "2026-12-21",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/de-grote-oudejaars-kwis-2026"
     },
@@ -892,9 +879,26 @@
         "citaat": "Remko Vrijdag overtuigt … als vanouds met zijn sterke spel en de tomeloze energie waarmee hij steeds schakelt tussen personages."
       },
       {
-        "medium": "Perool",
+        "medium": "Het Parool",
         "sterren": null,
         "citaat": "Vrijdag heeft het intellectueel fantastisch in elkaar getimmerd."
+      }
+    ],
+    "https://www.zwolsetheaters.nl/programma/2026-2027/david-van-rosmalen": [
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Behendige woordkunstenaar die voortdurend weet te verrassen"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Een sterke eerste kennismaking met deze intrigerende"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Puntgaaf opgebouwde voorstelling"
       }
     ],
     "https://www.zwolsetheaters.nl/programma/2026-2027/hokjesdenker": [

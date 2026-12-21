@@ -1,7 +1,7 @@
 {
   "bron": "nijmegen",
   "naam": "Stadsschouwburg & De Vereeniging Nijmegen",
-  "opgehaald": "2026-12-16",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "stadsschouwburg-nijmegen",
@@ -21,32 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Merijn Scholten"
-      ],
-      "titel": "Lemming",
-      "genre": "cabaret",
-      "datum": "2026-12-16",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": "reprise",
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/merijn-scholten-92fp"
-    },
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Merijn Scholten"
-      ],
-      "titel": "Lemming",
-      "genre": "cabaret",
-      "datum": "2026-12-17",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": "reprise",
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/merijn-scholten-92fp"
-    },
     {
       "theater": "stadsschouwburg-nijmegen",
       "artiesten": [
@@ -102,158 +76,67 @@
     {
       "theater": "stadsschouwburg-nijmegen",
       "artiesten": [
-        "Theaterpresentatie Lab Oost (14+)"
+        "Wim Helsen"
       ],
-      "titel": "Joeri Heegstra - Doomscroller",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-11",
-      "tijd": "12:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/theaterpresentatie-lab-oost-14-5jgd"
-    },
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Theaterpresentatie Lab Oost (14+)"
-      ],
-      "titel": "Joeri Heegstra - Doomscroller",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-11",
-      "tijd": "14:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/theaterpresentatie-lab-oost-14-5jgd"
-    },
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Theaterpresentatie Lab Oost (4+)"
-      ],
-      "titel": "Noah Janssen - De Mond",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-12",
-      "tijd": "10:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/theaterpresentatie-lab-oost-4-qg4f"
-    },
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Theaterpresentatie Lab Oost (4+)"
-      ],
-      "titel": "Noah Janssen - De Mond",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-12",
-      "tijd": "12:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/theaterpresentatie-lab-oost-4-qg4f"
-    },
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Bon dia in de jungle (4+)"
-      ],
-      "titel": "Izaline Calister & Thijs Borsten",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-02",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/bon-dia-in-de-jungle-4-r335"
-    },
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Kasper van der Laan"
-      ],
-      "titel": "Ruim",
+      "titel": "Welkom Ongemak",
       "genre": "cabaret",
-      "datum": "2027-05-07",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/kasper-van-der-laan-nys3"
-    },
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Kasper van der Laan"
-      ],
-      "titel": "Ruim",
-      "genre": "cabaret",
-      "datum": "2027-05-08",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/kasper-van-der-laan-nys3"
-    },
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Djumabala (2+)"
-      ],
-      "titel": "Oorkaan & Vernon Chatlein",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-09",
-      "tijd": "11:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/djumabala-2-thyj"
-    },
-    {
-      "theater": "stadsschouwburg-nijmegen",
-      "artiesten": [
-        "Rayen Panday"
-      ],
-      "titel": "Grip",
-      "genre": "cabaret",
-      "datum": "2027-05-15",
+      "datum": "2027-01-23",
       "tijd": "20:15",
       "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/rayen-panday-z992"
+      "soort": "reprise",
+      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/wim-helsen-5jqh"
     },
     {
       "theater": "stadsschouwburg-nijmegen",
       "artiesten": [
-        "Cabarestafette"
+        "Tuimelaar (6- 18 maanden)"
       ],
-      "titel": "Nieuw geluid!",
-      "genre": "cabaret",
-      "datum": "2027-05-20",
-      "tijd": "20:15",
+      "titel": "Frisse Oren",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-24",
+      "tijd": "10:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/cabarestafette-8wpg"
+      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/tuimelaar-6-18-maanden-fl2f"
     },
     {
       "theater": "stadsschouwburg-nijmegen",
       "artiesten": [
-        "Martijn Koning"
+        "Tuimelaar (6- 18 maanden)"
       ],
-      "titel": "Overprikkeld",
-      "genre": "cabaret",
-      "datum": "2027-05-26",
-      "tijd": "20:15",
+      "titel": "Frisse Oren",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-24",
+      "tijd": "11:45",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/martijn-koning-144t"
+      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/tuimelaar-6-18-maanden-fl2f"
     },
     {
       "theater": "stadsschouwburg-nijmegen",
       "artiesten": [
-        "Martijn Crins"
+        "Tuimelaar (6- 18 maanden)"
       ],
-      "titel": "Kooiapen",
-      "genre": "cabaret",
-      "datum": "2027-05-29",
-      "tijd": "20:00",
+      "titel": "Frisse Oren",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-24",
+      "tijd": "13:30",
       "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/martijn-crins-qggf"
+      "soort": null,
+      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/tuimelaar-6-18-maanden-fl2f"
+    },
+    {
+      "theater": "stadsschouwburg-nijmegen",
+      "artiesten": [
+        "Beth & Flo"
+      ],
+      "titel": "Zoveel meer",
+      "genre": "cabaret",
+      "datum": "2027-02-04",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/beth-flo-qgld"
     },
     {
       "theater": "stadsschouwburg-nijmegen",
@@ -332,55 +215,44 @@
       "status": "gepland",
       "soort": "reprise",
       "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/merijn-scholten-r3kq"
+    },
+    {
+      "theater": "stadsschouwburg-nijmegen",
+      "artiesten": [
+        "David van Rosmalen"
+      ],
+      "titel": "Als ik jou was",
+      "genre": "cabaret",
+      "datum": "2028-03-03",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/david-van-rosmalen-hdfw"
     }
   ],
   "recensies": {
-    "https://www.stadsschouwburgendevereeniging.nl/programma/merijn-scholten-92fp": [
-      {
-        "medium": "Trouw",
-        "sterren": 4,
-        "citaat": "Komiek Merijn Scholten heeft een hoop kritiek op de maatschappij, maar is vooral enorm grappig"
-      },
+    "https://www.stadsschouwburgendevereeniging.nl/programma/wim-helsen-5jqh": [
       {
         "medium": "NRC",
-        "sterren": 4,
-        "citaat": "Hij creëert, grappig en ontroerend, een beter bij de tijd passend genre: sad hardcore."
+        "sterren": 5,
+        "citaat": "Wim Helsen flikt het opnieuw. De Vlaamse cabaretier toont zich weer eens een onvolprezen Ti Ta Tovenaar, de man die zonder dat je het doorhebt de tijd stilzet in het theater. En je meeneemt op een reis die je niet ziet aankomen. Tegelijk blijft Helsen een fascinerende podiumpersoonlijkheid, naar wie je met open mond kijkt als hij gul en onophoudelijk zijn fratsen over het publiek uitstort."
       },
-      {
-        "medium": "Het Parool",
-        "sterren": null,
-        "citaat": "Merijn Scholten brengt in Lemming een vaak hilarische ode aan kuddegedrag"
-      }
-    ],
-    "https://www.stadsschouwburgendevereeniging.nl/programma/kasper-van-der-laan-nys3": [
       {
         "medium": "de Volkskrant",
         "sterren": 4,
-        "citaat": "Kasper van der Laan vervolmaakt zijn geheel eigen comedystijl in zijn derde voorstelling; Ruim."
+        "citaat": "Wim Helsen weet er een mooie, geestige en gevoelige theatermonoloog van te maken. Hij zet hierbij zijn hele gereedschapskist als theatermaker in: zijn eigenzinnige humor en zijn bijzondere mimiek."
       }
     ],
-    "https://www.stadsschouwburgendevereeniging.nl/programma/rayen-panday-z992": [
-      {
-        "medium": "Trouw",
-        "sterren": 4,
-        "citaat": "Eindelijk laat de altijd vriendelijke Rayen Panday het achterste van zijn tong zien."
-      },
+    "https://www.stadsschouwburgendevereeniging.nl/programma/beth-flo-qgld": [
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "Rayen Panday laat zien hoe vrolijke ongein en serieuze verhalen elkaar mooi versterken."
-      }
-    ],
-    "https://www.stadsschouwburgendevereeniging.nl/programma/martijn-crins-qggf": [
-      {
-        "medium": "NRC",
-        "sterren": null,
-        "citaat": "Met zijn opgeschroefd absurdisme toont Martijn Crins zijn talent als cabaretier."
+        "citaat": "Hun missie blijft ook in dit derde programma prijzenswaardig: ze tonen de reikwijdte van klassieke muziek"
       },
       {
-        "medium": "Theaterkrant",
+        "medium": "I Love Theater",
         "sterren": null,
-        "citaat": "Met Crins hebben we een potentieel grote comedian in huis."
+        "citaat": "Zonder twijfel knap gemaakt en muzikaal ijzersterk"
       }
     ],
     "https://www.stadsschouwburgendevereeniging.nl/programma/merijn-scholten-r3kq": [
@@ -398,6 +270,13 @@
         "medium": "Het Parool",
         "sterren": null,
         "citaat": "Merijn Scholten brengt in Lemming een vaak hilarische ode aan kuddegedrag"
+      }
+    ],
+    "https://www.stadsschouwburgendevereeniging.nl/programma/david-van-rosmalen-hdfw": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "in de pers “David van Rosmalen speelde de Leidse Schouwburg plat met een intelligente mengeling van (woord)grappen, spoken word, pianoliedjes en nederhiphop."
       }
     ]
   }

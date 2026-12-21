@@ -1,7 +1,7 @@
 {
   "bron": "delamar",
   "naam": "DeLaMar",
-  "opgehaald": "2026-12-20",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "delamar",
@@ -124,19 +124,6 @@
       ],
       "titel": "Cabaret",
       "genre": "toneel",
-      "datum": "2026-12-20",
-      "tijd": "14:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/cabaret/"
-    },
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "Chantal Janzen"
-      ],
-      "titel": "Cabaret",
-      "genre": "toneel",
       "datum": "2026-12-22",
       "tijd": "20:00",
       "status": "gepland",
@@ -230,7 +217,7 @@
       "genre": "toneel",
       "datum": "2026-12-30",
       "tijd": "15:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -282,7 +269,7 @@
       "genre": "toneel",
       "datum": "2027-01-03",
       "tijd": "14:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -802,19 +789,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/nienke-plas/"
-    },
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "De Circusbroers (4+)"
-      ],
-      "titel": "Een knotsgekke circusshow",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-20",
-      "tijd": "14:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/de-circusbroers/"
     },
     {
       "theater": "delamar",

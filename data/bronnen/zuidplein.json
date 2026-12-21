@@ -1,7 +1,7 @@
 {
   "bron": "zuidplein",
   "naam": "Theater Zuidplein",
-  "opgehaald": "2026-12-20",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "theater-zuidplein",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Marja van Katendrecht X Theater Zuidplein"
-      ],
-      "titel": "Marja's Very Merry Christmas",
-      "genre": "comedy",
-      "datum": "2026-12-20",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/marja-s-very-merry-christmas-1jt6"
-    },
     {
       "theater": "theater-zuidplein",
       "artiesten": [
@@ -64,19 +51,6 @@
       "status": "geannuleerd",
       "soort": null,
       "bron": "https://www.theaterzuidplein.nl/agenda/marja-s-very-merry-christmas-1jt6"
-    },
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Nesim El Ahmadi"
-      ],
-      "titel": "Iedereen komt aan de beurt",
-      "genre": "stand-up",
-      "datum": "2026-12-20",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://www.theaterzuidplein.nl/agenda/iedereen-komt-aan-de-beurt-try-out-qss9"
     },
     {
       "theater": "theater-zuidplein",
@@ -120,94 +94,426 @@
     {
       "theater": "theater-zuidplein",
       "artiesten": [
-        "Jasper van der Veen"
+        "Voice Events"
       ],
-      "titel": "Op Scherp",
-      "genre": "comedy",
-      "datum": "2027-01-16",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/op-scherp-m5v9"
-    },
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Jaski & Groenteman"
-      ],
-      "titel": "De musical zonder billen (4+)",
+      "titel": "Wij zijn Cabo Kids",
       "genre": "kindervoorstellingen",
-      "datum": "2027-01-24",
-      "tijd": "14:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/de-musical-zonder-billen-4-q85p"
-    },
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Wolf Collective"
-      ],
-      "titel": "De wereldwijde, grote, uiterst belangrijke, lang verwachte ‘’wie ben ik - show’’ (10+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-24",
-      "tijd": "14:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/de-wereldwijde-grote-uiterst-belangrijke-lang-verwachte-wie-ben-ik-show-10-t2yg"
-    },
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Achref Adhadi"
-      ],
-      "titel": "Wonder (3+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-03",
-      "tijd": "10:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/wonder-3-8gr7"
-    },
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Achref Adhadi"
-      ],
-      "titel": "Wonder (3+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-03",
-      "tijd": "14:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/wonder-3-8gr7"
-    },
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Trend Media"
-      ],
-      "titel": "Mees Kees - de husselrace (7+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-24",
+      "datum": "2026-12-29",
       "tijd": "13:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/mees-kees-de-husselrace-7-xnmt"
+      "bron": "https://www.theaterzuidplein.nl/agenda/wij-zijn-cabo-kids-qs25"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "REP Entertainment"
+      ],
+      "titel": "Juf Braaksel - De Musical (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-02",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/juf-braaksel-de-musical-6-nrdy"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "REP Entertainment"
+      ],
+      "titel": "Juf Braaksel - De Musical (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-02",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/juf-braaksel-de-musical-6-nrdy"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Theatergroep Knars"
+      ],
+      "titel": "Uitblinkers (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-03",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/uitblinkers-4-f79g"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Theater Stof"
+      ],
+      "titel": "De Wondertuin (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-03",
+      "tijd": "10:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/de-wondertuin-2-nr5y"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Theater Stof"
+      ],
+      "titel": "De Wondertuin (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-03",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/de-wondertuin-2-nr5y"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Marja van Katendrecht"
+      ],
+      "titel": "Heel holland hoopt",
+      "genre": "comedy",
+      "datum": "2027-03-03",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/heel-holland-hoopt-hvpl"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Klein Amsterdam producties"
+      ],
+      "titel": "nijntje op de fiets (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-07",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/nijntje-op-de-fiets-2-f7nz"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Klein Amsterdam producties"
+      ],
+      "titel": "nijntje op de fiets (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-07",
+      "tijd": "15:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/nijntje-op-de-fiets-2-f7nz"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Vanaf2 Producties"
+      ],
+      "titel": "Anansi de spin en de Gulzige Tijger (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-07",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/anansi-de-spin-en-de-gulzige-tijger-4-nr5g"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Remko Vrijdag"
+      ],
+      "titel": "Marko Maandag",
+      "genre": "comedy",
+      "datum": "2027-03-12",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/marko-maandag-ry1v"
     },
     {
       "theater": "theater-zuidplein",
       "artiesten": [
         "Trend Media"
       ],
-      "titel": "Mees Kees - de husselrace (7+)",
+      "titel": "Bing is jarig (1+)",
       "genre": "kindervoorstellingen",
-      "datum": "2027-02-24",
+      "datum": "2027-03-13",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/bing-is-jarig-1-q8fk"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Trend Media"
+      ],
+      "titel": "Bing is jarig (1+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-13",
       "tijd": "16:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/mees-kees-de-husselrace-7-xnmt"
+      "bron": "https://www.theaterzuidplein.nl/agenda/bing-is-jarig-1-q8fk"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Gavin Reijnders"
+      ],
+      "titel": "Jazzebelle",
+      "genre": "comedy",
+      "datum": "2027-03-13",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/jazzebelle-5194"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "MC Jeffrey Spalburg & DJ Phantom"
+      ],
+      "titel": "Fatu 010",
+      "genre": "stand-up",
+      "datum": "2027-03-14",
+      "tijd": "15:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/fatu-010-bqm6"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Jawad Es Soufi"
+      ],
+      "titel": "Tnawies",
+      "genre": "comedy",
+      "datum": "2027-03-19",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/tnawies-1jcb"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Jawad Es Soufi"
+      ],
+      "titel": "Tnawies",
+      "genre": "comedy",
+      "datum": "2027-03-20",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/tnawies-1jcb"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Ida van Dril"
+      ],
+      "titel": "Whizzkid of Oz (7+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-21",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/whizzkid-of-oz-7-9cdk"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "De Toneelmakerij"
+      ],
+      "titel": "De Koka Kola Rivier (9+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-28",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/de-koka-kola-rivier-9-4mzy"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Kijk je Kop"
+      ],
+      "titel": "Kijk je Kop",
+      "genre": "comedy",
+      "datum": "2027-04-02",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/kijk-je-kop-1jqx"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [],
+      "titel": "'Nuff Said",
+      "genre": "stand-up",
+      "datum": "2027-04-03",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/nuff-said-c2qr"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Theater Terra"
+      ],
+      "titel": "Pippi en de piraten (8+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-04",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/pippi-en-de-piraten-8-6fxv"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Marja van Katendrecht"
+      ],
+      "titel": "Marja's Spetterende Bingoshow",
+      "genre": "comedy",
+      "datum": "2027-04-04",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/marja-s-spetterende-bingoshow-4mg2"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Marja van Katendrecht"
+      ],
+      "titel": "Marja's Spetterende Bingoshow",
+      "genre": "comedy",
+      "datum": "2027-05-30",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/marja-s-spetterende-bingoshow-4mg2"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Klein Amsterdam producties"
+      ],
+      "titel": "Gewoon zoals je bent (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-07",
+      "tijd": "10:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/gewoon-zoals-je-bent-2-ry1c"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Klein Amsterdam producties"
+      ],
+      "titel": "Gewoon zoals je bent (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-07",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/gewoon-zoals-je-bent-2-ry1c"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Cameretten"
+      ],
+      "titel": "Cameretten Finalistentournee 60e editie",
+      "genre": "comedy",
+      "datum": "2027-04-07",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/cameretten-finalistentournee-60e-editie-dtdd"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Rachid Larouz"
+      ],
+      "titel": "Wakker Worden",
+      "genre": "comedy",
+      "datum": "2027-04-16",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/wakker-worden-8g78"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Drumdrumdrum"
+      ],
+      "titel": "BoomBOOMwhakalaa! (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-18",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/boomboomwhakalaa-6-tstr"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Leids Cabaret Festival on Tour"
+      ],
+      "titel": "Finalistentour 2027",
+      "genre": "comedy",
+      "datum": "2027-04-21",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/finalistentour-2027-c2c8"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Lloydscompany"
+      ],
+      "titel": "Klein, klein vogeltje (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-25",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/klein-klein-vogeltje-4-j4j3"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://www.theaterzuidplein.nl/agenda/heel-holland-hoopt-hvpl": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Praatjes, daar is ze heel erg goed in. In Aan boord bij Marja trekt ze enkele toeschouwers het podium op om te laten zien hóe goed precies. Het is knap hoe Van Katendrecht een ernstige ondertoon vasthoudt over eenzaamheid en escapisme."
+      }
+    ],
+    "https://www.theaterzuidplein.nl/agenda/anansi-de-spin-en-de-gulzige-tijger-4-nr5g": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Een aanstekelijke voorstelling waarin tekst, muziek, poppenspel en vormgeving naadloos in elkaar passen. Het laat kleuters zien dat je ook weleens de slimste mag zijn en je eigen kracht mag gebruiken om iets te bereiken in het leven."
+      }
+    ],
+    "https://www.theaterzuidplein.nl/agenda/marko-maandag-ry1v": [
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Vrijdag heeft het intellectueel fantastisch in elkaar getimmerd"
+      }
+    ]
+  }
 }

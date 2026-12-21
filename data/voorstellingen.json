@@ -1136,8 +1136,8 @@
       {
         "medium": "I Love Theater",
         "sterren": null,
-        "citaat": "Zonder twijfel knap gemaakt en muzikaal ijzersterk.",
-        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/zoveel-meer-beth-flo"
+        "citaat": "Zonder twijfel knap gemaakt en muzikaal ijzersterk",
+        "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/beth-flo-qgld"
       },
       {
         "medium": "Musicalnieuws",
@@ -1148,8 +1148,8 @@
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "Hun missie blijft ook in dit derde programma prijzenswaardig: ze tonen de reikwijdte van klassieke muziek.",
-        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/zoveel-meer-beth-flo"
+        "citaat": "Hun missie blijft ook in dit derde programma prijzenswaardig: ze tonen de reikwijdte van klassieke muziek",
+        "bron": "https://www.stadsschouwburgendevereeniging.nl/programma/beth-flo-qgld"
       }
     ],
     "ookGenres": [
@@ -1386,13 +1386,6 @@
       "bolder-en-van-santen"
     ],
     "genre": "cabaret"
-  },
-  {
-    "id": "bon-dia-in-de-jungle-stadsschouwburg-nijmegen",
-    "titel": "Bon dia in de jungle",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "stadsschouwburg-nijmegen"
   },
   {
     "id": "bonte-hond-wauw",
@@ -2815,8 +2808,14 @@
       {
         "medium": "Het Parool",
         "sterren": null,
-        "citaat": "De cabaretier is echter zó’n behendige woordkunstenaar, dat hij voortdurend weet te verrassen. Veel zinnen nemen een onverwachte afslag.",
-        "bron": "https://theaterdestoep.nl/voorstelling/david-van-rosmalen-2627"
+        "citaat": "Behendige woordkunstenaar die voortdurend weet te verrassen.",
+        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/als-ik-jou-was-david-van-rosmalen"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Een sterke eerste kennismaking met deze intrigerende",
+        "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/david-van-rosmalen"
       }
     ],
     "ookGenres": [
@@ -3290,6 +3289,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "de-plaats-die-ik-inneem-de-warande-turnhout",
+    "titel": "De plaats die ik inneem",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "de-warande-turnhout"
+  },
+  {
     "id": "de-poes-van-usi-loes-joshua-timisela",
     "titel": "Joshua Timisela",
     "artiesten": [
@@ -3497,14 +3503,6 @@
     "theater": "theater-bellevue"
   },
   {
-    "id": "derek-mitchell-double-dutch-3",
-    "titel": "Double Dutch 3",
-    "artiesten": [
-      "derek-mitchell"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "derek-mitchell-double-dutch-two",
     "titel": "Double Dutch: Two",
     "artiesten": [
@@ -3632,14 +3630,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "djumabala-oorkaan-en-vernon-chatlein",
-    "titel": "Oorkaan & Vernon Chatlein",
-    "artiesten": [
-      "djumabala"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "djumbala-oorkaan-en-podium-mozaiek",
     "titel": "Oorkaan & Podium Mozaïek",
     "artiesten": [
@@ -3710,6 +3700,13 @@
     ]
   },
   {
+    "id": "dolfje-weerwolfje-cc-de-schakel",
+    "titel": "Dolfje Weerwolfje",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "cc-de-schakel"
+  },
+  {
     "id": "donderdagavondshow-comedyhuis-utrecht",
     "titel": "Donderdagavondshow",
     "artiesten": [],
@@ -3723,13 +3720,6 @@
       "donnie-wil-de-hoofdrol"
     ],
     "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "dood-hoezo-dood-westrand-dilbeek",
-    "titel": "DOOD hoezo DOOD",
-    "artiesten": [],
-    "genre": "cabaret",
-    "theater": "westrand-dilbeek"
   },
   {
     "id": "dorine-wiersma-gaandeweg",
@@ -3843,6 +3833,14 @@
     "artiesten": [],
     "genre": "kindervoorstellingen",
     "theater": "schouwburg-de-lawei"
+  },
+  {
+    "id": "drumdrumdrum-boomboomwhakalaa",
+    "titel": "BoomBOOMwhakalaa!",
+    "artiesten": [
+      "drumdrumdrum"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "dubbel-jochen-otten-x-alina-sharipova-kleine-walhalla",
@@ -4095,6 +4093,13 @@
     "artiesten": [],
     "genre": "stand-up",
     "theater": "comedy-cafe-amsterdam"
+  },
+  {
+    "id": "eindshow-wintercourse-comedyhuis-utrecht",
+    "titel": "Eindshow wintercourse",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "comedyhuis-utrecht"
   },
   {
     "id": "elfie-tromp-aai-poesje-aai-poesje",
@@ -5785,6 +5790,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "ida-van-dril-whizzkid-of-oz",
+    "titel": "Whizzkid of Oz",
+    "artiesten": [
+      "ida-van-dril"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "impro-tastisch-amai-comedy-club-gent",
     "titel": "Impro-tastisch",
     "artiesten": [],
@@ -6161,14 +6174,6 @@
     "ookGenres": [
       "komedie"
     ]
-  },
-  {
-    "id": "jelle-amersfoort-maarten-cima-e-a-de-gele-duikmachine-beatles-voor-kinderen",
-    "titel": "De Gele Duikmachine | Beatles voor kinderen",
-    "artiesten": [
-      "jelle-amersfoort-maarten-cima-e-a"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "jennifer-evenhuis-renate-reijnders-margot-ros-familiegeheimen",
@@ -6729,6 +6734,14 @@
     ]
   },
   {
+    "id": "karolien-verlinden-de-formatie-en-zonzo-compagnie-re-beat",
+    "titel": "Re:Beat",
+    "artiesten": [
+      "karolien-verlinden-de-formatie-en-zonzo-compagnie"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "kasper-van-der-laan-ruim",
     "titel": "Ruim",
     "artiesten": [
@@ -7078,6 +7091,22 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "klein-amsterdam-producties-gewoon-zoals-je-bent",
+    "titel": "Gewoon zoals je bent",
+    "artiesten": [
+      "klein-amsterdam-producties"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "klein-amsterdam-producties-gonnie-en-gijsje-samen-op-stap",
+    "titel": "Gonnie en Gijsje samen op stap",
+    "artiesten": [
+      "klein-amsterdam-producties"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "klein-amsterdam-producties-nijntje-op-de-fiets",
     "titel": "nijntje op de fiets",
     "artiesten": [
@@ -7160,9 +7189,9 @@
     "artiesten": [
       "knock-out-comedy-crew"
     ],
-    "genre": "cabaret",
+    "genre": "stand-up",
     "ookGenres": [
-      "stand-up"
+      "cabaret"
     ]
   },
   {
@@ -7280,6 +7309,14 @@
     "theater": "de-warande-turnhout"
   },
   {
+    "id": "kunst-in-zicht-plantartica",
+    "titel": "Plantartica",
+    "artiesten": [
+      "kunst-in-zicht"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "kunstendag-voor-kinderen-sprookjes-enzo-sssstt",
     "titel": "Sprookjes enzo - Sssstt!",
     "artiesten": [
@@ -7315,6 +7352,14 @@
     "artiesten": [],
     "genre": "cabaret",
     "theater": "stadsgehoorzaal-leiden"
+  },
+  {
+    "id": "laros-en-de-jong-beeldmakerij-mis-poes",
+    "titel": "Mis Poes",
+    "artiesten": [
+      "laros-en-de-jong-beeldmakerij"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "late-night-comedians-in-paniek-comedyhuis-utrecht",
@@ -7718,6 +7763,14 @@
       "luuk-ransijn"
     ],
     "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Authentieke podiumpersoonlijkheid",
+        "bron": "https://www.orpheus.nl/voorstellingen/luuk-ransijn-84n9"
+      }
+    ],
     "ookGenres": [
       "kleinkunst"
     ]
@@ -8290,6 +8343,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "mc-jeffrey-spalburg-en-dj-phantom-fatu-010",
+    "titel": "Fatu 010",
+    "artiesten": [
+      "mc-jeffrey-spalburg-en-dj-phantom"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "medammecour-on-tour",
     "titel": "",
     "artiesten": [
@@ -8398,8 +8459,8 @@
       {
         "medium": "Het Parool",
         "sterren": null,
-        "citaat": "Merijn Scholten brengt in Lemming een vaak hilarische ode aan kuddegedrag",
-        "bron": "https://www.maaspoort.nl/programma/lemming-merijn-scholten/"
+        "citaat": "Het bloedserieuze verhaal is fantastisch geschreven en laat zien dat Scholten ook kan boeien zónder gekke stemmetjes of ironie.",
+        "bron": "https://www.schouwburghengelo.nl/merijn-scholten-lemming"
       },
       {
         "medium": "Theaterkrant",
@@ -9182,11 +9243,25 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "nuff-said-de-warande-turnhout",
+    "titel": "'Nuff Said",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "de-warande-turnhout"
+  },
+  {
     "id": "nuff-said-schouwburg-kortrijk",
     "titel": "'Nuff Said",
     "artiesten": [],
     "genre": "cabaret",
     "theater": "schouwburg-kortrijk"
+  },
+  {
+    "id": "nuff-said-theater-zuidplein",
+    "titel": "'Nuff Said",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "theater-zuidplein"
   },
   {
     "id": "nye-stand-up-show-en-party-comedy-club-haug-rotterdam",
@@ -9929,6 +10004,9 @@
         "citaat": "Pieter Verelst bewijst opnieuw tot de strafste cabaretiers van Vlaanderen te behoren: een show die tegelijk bulderlach, chaos en ontroering serveert.",
         "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/altijd-aan-pieter-verelst"
       }
+    ],
+    "ookGenres": [
+      "stand-up"
     ]
   },
   {
@@ -10347,8 +10425,8 @@
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "Rayen Panday laat zien hoe vrolijke ongein en serieuze verhalen elkaar mooi versterken.",
-        "bron": "https://www.schouwburghengelo.nl/grip-rayen-panday"
+        "citaat": "Karma; negentig minuten ambachtelijke en vermakelijke comedy.",
+        "bron": "https://www.musisenstadstheater.nl/nl/agenda/rayen-panday-grip/10209"
       }
     ]
   },
@@ -11203,6 +11281,14 @@
     ]
   },
   {
+    "id": "schater-cabaretfestival-schater-cabaretfestival",
+    "titel": "SCHATER Cabaretfestival",
+    "artiesten": [
+      "schater-cabaretfestival"
+    ],
+    "genre": "cabaret"
+  },
+  {
     "id": "seda-yuz-seda-yuz",
     "titel": "Seda Yüz",
     "artiesten": [
@@ -11383,14 +11469,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "silas-neumann-en-joeso-peters-graven",
-    "titel": "Graven",
-    "artiesten": [
-      "silas-neumann-en-joeso-peters"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "silvesters-comedy-club-comedy-night-in-orpheus",
     "titel": "Comedy Night in Orpheus!",
     "artiesten": [
@@ -11554,14 +11632,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "soraya-de-bakker-help-ik-ga-trouwen",
-    "titel": "Help, ik ga trouwen",
-    "artiesten": [
-      "soraya-de-bakker"
-    ],
-    "genre": "cabaret"
-  },
-  {
     "id": "soula-notos-angela-bra-mad-cow-s-queer-laughternoon",
     "titel": "Mad Cow’s Queer Laughternoon",
     "artiesten": [
@@ -11621,6 +11691,14 @@
   {
     "id": "sprookjes-enzo-wit",
     "titel": "Wit",
+    "artiesten": [
+      "sprookjes-enzo"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "sprookjes-enzo-zee",
+    "titel": "Zee",
     "artiesten": [
       "sprookjes-enzo"
     ],
@@ -11871,6 +11949,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "stormopkomst-dagpas-de-warande-turnhout",
+    "titel": "Stormopkomst dagpas",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "de-warande-turnhout"
+  },
+  {
     "id": "strijkersensemble-waterviool-e-a-concertzaal-tilburg",
     "titel": "Strijkersensemble Waterviool e.a",
     "artiesten": [],
@@ -12074,6 +12159,13 @@
     "ookGenres": [
       "muzikaal"
     ]
+  },
+  {
+    "id": "tegenwoordig-heet-iedereen-sorry-cc-de-schakel",
+    "titel": "Tegenwoordig heet iedereen sorry",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "cc-de-schakel"
   },
   {
     "id": "terrible-tiran-8-108-geannuleerd-frieda",
@@ -12394,6 +12486,14 @@
     ]
   },
   {
+    "id": "theater-stof-de-wondertuin",
+    "titel": "De Wondertuin",
+    "artiesten": [
+      "theater-stof"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "theater-stof-kiekeboe",
     "titel": "Kiekeboe!",
     "artiesten": [
@@ -12482,6 +12582,22 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "theater-tieret-en-walrus-meneer-beer-de-terugkeer",
+    "titel": "Meneer Beer, De terugkeer",
+    "artiesten": [
+      "theater-tieret-en-walrus"
+    ],
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Gazet van Antwerpen",
+        "sterren": null,
+        "citaat": "Een pareltje en must-see-muziektheater. Dankzij deze warme voorstelling zal u het zeker niet koud hebben.",
+        "bron": "https://www.westrand.be/programma/meneer-beer-de-terugkeer-5-jvnq"
+      }
+    ]
+  },
+  {
     "id": "theatercompagnie-de-kroon-paniek-in-de-pietenfabriek",
     "titel": "Paniek in de Pietenfabriek",
     "artiesten": [
@@ -12529,6 +12645,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "theatergroep-knars-uitblinkers",
+    "titel": "Uitblinkers",
+    "artiesten": [
+      "theatergroep-knars"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "theaterlab-de-proefkeuken-en-de-wc-van-tijd-alleen-voor-kinderen-ouders-zijn-ver",
     "titel": "Alleen voor kinderen. Ouders zijn verboden",
     "artiesten": [
@@ -12541,22 +12665,6 @@
     "titel": "Alleen voor kinderen. Ouders zijn verboden",
     "artiesten": [
       "theaterlab-grondtonen"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "theaterpresentatie-lab-oost-joeri-heegstra-doomscroller",
-    "titel": "Joeri Heegstra - Doomscroller",
-    "artiesten": [
-      "theaterpresentatie-lab-oost"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "theaterpresentatie-lab-oost-noah-janssen-de-mond",
-    "titel": "Noah Janssen - De Mond",
-    "artiesten": [
-      "theaterpresentatie-lab-oost"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -13005,6 +13113,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "tuimelaar-frisse-oren",
+    "titel": "Frisse Oren",
+    "artiesten": [
+      "tuimelaar"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "tussen-kunst-en-kids-theater-walhalla",
     "titel": "Tussen Kunst en Kids",
     "artiesten": [],
@@ -13041,6 +13157,13 @@
       "two-of-a-kind"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "uit-het-donker-audiovisueel-parcours-de-warande-turnhout",
+    "titel": "Uit het Donker audiovisueel parcours",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "de-warande-turnhout"
   },
   {
     "id": "urbanus-non-stop",
@@ -13247,7 +13370,15 @@
     "artiesten": [
       "van-mij"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Door het gedetailleerde spel van de acteurs en de geweldige soundtrack word je in een aanstekelijke kinderlogica meegenomen.",
+        "bron": "https://www.orpheus.nl/voorstellingen/van-mij-mq4w"
+      }
+    ]
   },
   {
     "id": "van-vleuten-en-van-muiswinkel-alles-onder-controle",
@@ -13279,6 +13410,13 @@
         "bron": "https://www.theaterzuidplein.nl/agenda/anansi-de-spin-en-de-gulzige-tijger-4-nr5g"
       }
     ]
+  },
+  {
+    "id": "veenendaal-lacht-comedy-night-theater-lampegiet",
+    "titel": "Veenendaal Lacht - Comedy Night",
+    "artiesten": [],
+    "genre": "cabaret",
+    "theater": "theater-lampegiet"
   },
   {
     "id": "veenendaal-lacht-talent-night-theater-lampegiet",
@@ -13400,6 +13538,14 @@
         "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/vlamousse"
       }
     ]
+  },
+  {
+    "id": "voice-events-wij-zijn-cabo-kids",
+    "titel": "Wij zijn Cabo Kids",
+    "artiesten": [
+      "voice-events"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "voorstelling-comedy-cafe-amsterdam",
@@ -13778,13 +13924,6 @@
         "bron": "https://castellum.nl/theater/woezel-en-pip-feest-in-de-tovertuin"
       }
     ]
-  },
-  {
-    "id": "wolf-collective-theater-zuidplein",
-    "titel": "Wolf Collective",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "theater-zuidplein"
   },
   {
     "id": "wonderland-collectief-en-makiko-ito-umi",

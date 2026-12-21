@@ -1,7 +1,7 @@
 {
   "bron": "utrecht",
   "naam": "Stadsschouwburg Utrecht",
-  "opgehaald": "2026-12-20",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "stadsschouwburg-utrecht",
@@ -141,7 +141,7 @@
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/we-zien-het-wel-even-hokjesdenker",
       "datum": "2027-03-14",
       "tijd": "20:30",
-      "status": "gepland"
+      "status": "geannuleerd"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -284,7 +284,7 @@
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-baas-lisa-ostermann",
       "datum": "2027-01-15",
       "tijd": "20:00",
-      "status": "uitverkocht"
+      "status": "gepland"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -336,7 +336,7 @@
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/micha-wertheim-voor-iedereen-micha-wertheim",
       "datum": "2027-01-23",
       "tijd": "20:00",
-      "status": "uitverkocht"
+      "status": "gepland"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -1012,7 +1012,7 @@
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-orde-van-de-dag-16-het-nut",
       "datum": "2027-01-11",
       "tijd": "20:30",
-      "status": "gepland"
+      "status": "uitverkocht"
     },
     {
       "theater": "stadsschouwburg-utrecht",
@@ -1407,6 +1407,18 @@
         "medium": "Theaterparadijs",
         "sterren": 4,
         "citaat": "Verrassend, vernieuwend, puur en vooral ontzettend grappig."
+      }
+    ],
+    "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/als-ik-jou-was-david-van-rosmalen": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 5,
+        "citaat": "Puntgaaf opgebouwde voorstelling."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Behendige woordkunstenaar die voortdurend weet te verrassen."
       }
     ],
     "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/poeha-blauwe-vinkjes": [

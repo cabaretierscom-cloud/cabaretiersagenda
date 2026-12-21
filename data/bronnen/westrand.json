@@ -1,7 +1,7 @@
 {
   "bron": "westrand",
   "naam": "Westrand",
-  "opgehaald": "2026-12-20",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "westrand-dilbeek",
@@ -133,54 +133,28 @@
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
-        "Urbanus"
+        "Meneer Beer, De terugkeer (5+)"
       ],
-      "titel": "Non-Stop",
-      "genre": "comedy",
-      "datum": "2027-03-24",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.westrand.be/programma/urbanus-qlbg"
-    },
-    {
-      "theater": "westrand-dilbeek",
-      "artiesten": [
-        "Urbanus"
-      ],
-      "titel": "Non-Stop",
-      "genre": "comedy",
-      "datum": "2027-05-02",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.westrand.be/programma/urbanus-qlbg"
-    },
-    {
-      "theater": "westrand-dilbeek",
-      "artiesten": [
-        "Kukeleku! De Grote Boerderijshow"
-      ],
-      "titel": "Kapitein Winokio",
+      "titel": "Theater Tieret & Walrus",
       "genre": "kindervoorstellingen",
-      "datum": "2027-03-27",
-      "tijd": "14:00",
+      "datum": "2027-02-06",
+      "tijd": "17:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.westrand.be/programma/kukeleku-de-grote-boerderijshow-6r42"
+      "bron": "https://www.westrand.be/programma/meneer-beer-de-terugkeer-5-jvnq"
     },
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
-        "DOOD hoezo DOOD"
+        "DDT Houdt Uitverkoop"
       ],
-      "titel": "Another Hero / Ilse de Koe, Hendrik Van Doorn, Julie Delrue",
+      "titel": "DDT (Jacques Vermeire)",
       "genre": "comedy",
-      "datum": "2027-04-29",
-      "tijd": "20:00",
+      "datum": "2027-06-06",
+      "tijd": "15:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.westrand.be/programma/dood-hoezo-dood-ymq1"
+      "bron": "https://www.westrand.be/programma/ddt-houdt-uitverkoop-r49v"
     }
   ],
   "recensies": {
@@ -189,6 +163,13 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Recensie X tot de zoveelste (8+) door Compagnie Frieda"
+      }
+    ],
+    "https://www.westrand.be/programma/meneer-beer-de-terugkeer-5-jvnq": [
+      {
+        "medium": "Gazet van Antwerpen",
+        "sterren": null,
+        "citaat": "Een pareltje en must-see-muziektheater. Dankzij deze warme voorstelling zal u het zeker niet koud hebben."
       }
     ]
   }
