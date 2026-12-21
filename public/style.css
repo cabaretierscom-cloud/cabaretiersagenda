@@ -2440,5 +2440,4 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .bio .sub-head { margin-top: 0; }
 .bio-meer summary { cursor: pointer; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; margin: 4px 0 12px; width: fit-content; }
 .bio-meer[open] summary { margin-bottom: 16px; }
-.bio-bron { font-size: var(--step--1); color: var(--ink-2); margin-top: 16px; }
 .artiest-kop .zaal-bio { margin-bottom: 4px; }

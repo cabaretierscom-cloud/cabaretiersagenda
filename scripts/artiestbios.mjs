@@ -1,7 +1,9 @@
 // Biografieën van artiesten (verzoek van de eigenaar, december 2026: "een korte intro op de artiestpagina's en een
 // uitgebreide biografie onder de voorstellingen en podcasts").
-// Bron: het artikel op de Nederlandstalige Wikipedia. De tekst valt onder CC BY-SA 4.0, dus de pagina noemt
-// Wikipedia, het artikel en de licentie. Het artikel komt via Wikidata (sitelink nlwiki) als we het item van de
+// Bron: het artikel op de Nederlandstalige Wikipedia. Dit script verzamelt alleen de brontekst; de site toont alleen
+// biografieën die daarna met de hand in eigen woorden zijn herschreven (alleen de feiten, eigen zinnen en opbouw) en
+// `herschreven` (datum) hebben, zonder Wikipedia-vermelding (verzoek van de eigenaar 21 december 2026). Een
+// herschreven regel wordt nooit overschreven, ook niet met --opnieuw, --alleen of --intro. Het artikel komt via Wikidata (sitelink nlwiki) als we het item van de
 // artiest kennen, anders op naam; het moet over cabaret of comedy gaan (`VAK`), anders is het misschien een naamgenoot.
 // Een doorverwijspagina telt niet. Alleen alinea's (geen lijsten met voorstellingen of prijzen), uit de inleiding en
 // de secties over het leven en de loopbaan; secties als Theatervoorstellingen, Prijzen, Filmografie en Externe
@@ -95,7 +97,7 @@ async function bioVan(a) {
 
 // --intro: alleen de intro's opnieuw maken uit de eerste alinea (zonder iets op te halen).
 if (process.argv.includes("--intro")) {
-  for (const b of Object.values(bios)) if (b.alineas?.length) b.intro = introVan(b.alineas[0]);
+  for (const b of Object.values(bios)) if (b.alineas?.length && !b.herschreven) b.intro = introVan(b.alineas[0]);
   writeFileSync(bestand, JSON.stringify(bios, null, 2) + "\n");
   process.exit(0);
 }
@@ -104,7 +106,7 @@ const redenen = {};
 let n = 0;
 for (const a of artiesten) {
   if (alleen ? !alleen.includes(a.id) : (a.geenArtiest || (bios[a.id] && !opnieuw))) continue;
-  if (bios[a.id]?.fout) continue;
+  if (bios[a.id]?.fout || bios[a.id]?.herschreven) continue;
   try {
     const r = await bioVan(a);
     if (r.bio) { bios[a.id] = r.bio; n++; console.log(`✓ ${a.naam}: ${r.bio.intro.slice(0, 110)}`); }

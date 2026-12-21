@@ -1082,10 +1082,12 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const THEATER_BIOS = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/theater-bios.json", import.meta.url), "utf8")); } catch { return {}; }
   })();
-  // Biografieën van artiesten (data/artiest-bios.json, gemaakt door scripts/artiestbios.mjs uit de Nederlandstalige
-  // Wikipedia, CC BY-SA 4.0; verzoek van de eigenaar december 2026). "fout": true houdt een artiest leeg.
+  // Biografieën van artiesten (data/artiest-bios.json; verzoek van de eigenaar december 2026). De brontekst komt van
+  // de Nederlandstalige Wikipedia (scripts/artiestbios.mjs), maar alleen de in eigen woorden herschreven regels
+  // (`herschreven`) verschijnen, zonder Wikipedia-vermelding (verzoek van de eigenaar 21 december 2026).
+  // "fout": true houdt een artiest leeg.
   const ARTIEST_BIOS = (() => {
-    try { return Object.fromEntries(Object.entries(JSON.parse(readFileSync(new globalThis.URL("../data/artiest-bios.json", import.meta.url), "utf8"))).filter(([, b]) => !b.fout && b.alineas?.length)); } catch { return {}; }
+    try { return Object.fromEntries(Object.entries(JSON.parse(readFileSync(new globalThis.URL("../data/artiest-bios.json", import.meta.url), "utf8"))).filter(([, b]) => !b.fout && b.herschreven && b.alineas?.length)); } catch { return {}; }
   })();
   // Korte intro van de eigen website van de artiest, voor wie geen Wikipedia-artikel heeft (data/artiest-omschrijvingen.json,
   // gemaakt door scripts/artiestomschrijving.mjs en met het oog nagelopen).
@@ -2626,7 +2628,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   // aantallen; verzoek van de eigenaar december 2026).
   function artiestIntro(a, list) {
     const b = ARTIEST_BIOS[a.id];
-    if (b) return `<p class="zaal-bio">${esc(b.intro)} <span class="zaal-bio-bron">(<a href="${esc(b.bron)}" rel="noopener">Wikipedia</a>)</span></p>`;
+    if (b) return `<p class="zaal-bio">${esc(b.intro)}</p>`;
     const o = ARTIEST_OMSCHRIJVINGEN[a.id];
     if (o) return `<p class="zaal-bio">${esc(o.tekst)} <span class="zaal-bio-bron">(<a href="${esc(metUtm(o.bron))}" rel="noopener">omschrijving van de eigen website</a>)</span></p>`;
     if (!list.length) return "";
@@ -2640,20 +2642,18 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const zin = wat ? `${esc(a.naam)} speelt ${wat}${genreZin} ${waar}` : `${esc(a.naam)} staat ${waar} op het podium${genreZin}`;
     return `<p class="zaal-bio">${zin}${zalen.length ? `, onder meer in ${opsomming(zalen)}` : ""}.</p>`;
   }
-  // Biografie onder de speellijst, recensies, podcast en video's: de alinea's uit Wikipedia, de eerste drie zichtbaar,
-  // de rest achter "Lees de hele biografie"; met artikel, datum en licentie.
+  // Biografie onder de speellijst, recensies, podcast en video's: in eigen woorden geschreven (op basis van de feiten
+  // uit Wikipedia, zonder vermelding), de eerste drie alinea's zichtbaar, de rest achter "Lees de hele biografie".
   function artiestBio(a) {
     const b = ARTIEST_BIOS[a.id];
     if (!b) return "";
-    // De intro staat al in de kop: zonder die zinnen aan het begin.
-    const al = [b.alineas[0].startsWith(b.intro) ? b.alineas[0].slice(b.intro.length).trim() : b.alineas[0], ...b.alineas.slice(1)].filter((x) => x.length >= 40);
+    const al = b.alineas.filter((x) => x.length >= 40);
     if (!al.length) return "";
     const p = (x) => `<p>${esc(x)}</p>`;
     return `<section class="bio prose" aria-labelledby="bio-titel">
           <h2 id="bio-titel" class="sub-head">Biografie van ${esc(a.naam)}</h2>
           ${al.slice(0, 3).map(p).join("")}
           ${al.length > 3 ? `<details class="bio-meer"><summary>Lees de hele biografie</summary>${al.slice(3).map(p).join("")}</details>` : ""}
-          <p class="bio-bron">Deze tekst komt uit het artikel <a href="${esc(b.bron)}" rel="noopener">${esc(b.artikel)}</a> op Wikipedia (bekeken ${esc(fmt.long(b.opgehaald))}), zonder de lijsten met voorstellingen en prijzen. De tekst valt onder de licentie <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl" rel="license noopener">CC BY-SA 4.0</a>.</p>
         </section>`;
   }
   function artistPage(a) {
