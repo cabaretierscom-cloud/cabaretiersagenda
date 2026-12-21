@@ -55,7 +55,7 @@ export default {
       gezien.add(sleutel);
       let artiesten = [];
       // "Duoshow: Steff Balm & Kor Hoebe": de namen zijn de artiesten, zonder titel (dan hoort de avond bij hun
-      // voorstelling, Korrelatie).
+      // voorstelling, het Try-out dubbelprogramma).
       const duo = titel.match(/^(Duoshow|Solo(?:show)?):\s*(.+)$/i);
       if (duo) { artiesten = duo[2].split(/\s*&\s*|\s*,\s*/); titel = ""; }
       // De gewone woensdagavond: diner en een verrassingsline-up.
