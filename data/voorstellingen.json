@@ -626,8 +626,8 @@
       {
         "medium": "Het Parool",
         "sterren": null,
-        "citaat": "Rasimprovisator Tunru schakelt snel, is zeer ad rem.",
-        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/ravot-andries-tunru"
+        "citaat": "Rasimprovisator Tunru schakelt snel, is zeer ad rem",
+        "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/andries-tunru/"
       }
     ]
   },
@@ -1322,7 +1322,15 @@
     "artiesten": [
       "bob-koomen"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "filosoferend als Tim Fransen of Theo Maassen dat ook wel doen, snijdt de ontspannen Koomen zijn onderwerpen aan.",
+        "bron": "https://castellum.nl/theater/bob-koomen-peer"
+      }
+    ]
   },
   {
     "id": "boban-braspenning-bruto",
@@ -1573,12 +1581,6 @@
         "bron": "https://kunstlinie.nl/programma/brrrothers-6/"
       },
       {
-        "medium": "Javier López Piñón, Theaterkrant",
-        "sterren": null,
-        "citaat": "De koppeling broederliefde aan broedertwist als metaforen voor maatschappelijke ontwikkelingen in deze bellicose tijden verleent een interessante ondertoon aan deze aanvankelijk amusante dans/mime-voorstelling.",
-        "bron": "https://kunstlinie.nl/programma/brrrothers-6/"
-      },
-      {
         "medium": "Joost Groenebuur, Dans Magazine",
         "sterren": null,
         "citaat": "Van begin tot het eind houden de brrrothers met mime, dans, kung fu, slapstick en heel veel humor de aandacht van de kinderen vast.",
@@ -1588,6 +1590,12 @@
         "medium": "Kinderreporter Jolie, Kidsproof",
         "sterren": null,
         "citaat": "Ze poseerden de hele tijd alsof ze héél sterk waren in die pakken, dat vond ik echt grappig!",
+        "bron": "https://kunstlinie.nl/programma/brrrothers-6/"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "De koppeling broederliefde aan broedertwist als metaforen voor maatschappelijke ontwikkelingen in deze bellicose tijden verleent een interessante ondertoon aan deze aanvankelijk amusante dans/mime-voorstelling.",
         "bron": "https://kunstlinie.nl/programma/brrrothers-6/"
       }
     ]
@@ -1833,7 +1841,15 @@
     "artiesten": [
       "cezanne-tegelberg-en-company-duits-gesproken"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch.",
+        "bron": "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-15-06"
+      }
+    ]
   },
   {
     "id": "cezanne-tegelberg-en-company-engels-gesproken-het-meisje-dat-de-wereld-schreef",
@@ -1841,7 +1857,15 @@
     "artiesten": [
       "cezanne-tegelberg-en-company-engels-gesproken"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch.",
+        "bron": "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-13-30"
+      }
+    ]
   },
   {
     "id": "cezanne-tegelberg-en-company-het-meisje-dat-de-wereld-schreef",
@@ -1849,7 +1873,15 @@
     "artiesten": [
       "cezanne-tegelberg-en-company"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch.",
+        "bron": "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-19-00"
+      }
+    ]
   },
   {
     "id": "cezanne-tegelberg-en-company-turks-gesproken-het-meisje-dat-de-wereld-schreef",
@@ -1857,7 +1889,15 @@
     "artiesten": [
       "cezanne-tegelberg-en-company-turks-gesproken"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch.",
+        "bron": "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-14-18"
+      }
+    ]
   },
   {
     "id": "cezanne-tegelberg-het-meisje-dat-de-wereld-schreef",
@@ -1904,6 +1944,18 @@
     "genre": "cabaret",
     "recensies": [
       {
+        "medium": "de Volkskrant",
+        "sterren": 3,
+        "citaat": "De manier van vertellen en grappen plaatsen doet soms denken aan die van Herman Finkers.",
+        "bron": "https://www.plt.nl/programma/chris-verlaan/26-02-2027-20-30"
+      },
+      {
+        "medium": "NRC",
+        "sterren": 3,
+        "citaat": "Verlaans kalme, bij vlagen gortdroge toon en zijn puntige en gevatte grapjes maken De Kringloper tot een degelijke en vaak vermakelijke voorstelling.",
+        "bron": "https://www.plt.nl/programma/chris-verlaan/26-02-2027-20-30"
+      },
+      {
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Het eind van zijn slim geconstrueerde voorstelling is een ontroerende uppercut en een wake-up call ineen.",
@@ -1927,6 +1979,12 @@
     ],
     "genre": "cabaret",
     "recensies": [
+      {
+        "medium": "I Love Theater",
+        "sterren": 4,
+        "citaat": "Een avond vol verrassingen en diepgang. Een absolute aanrader.",
+        "bron": "https://www.plt.nl/programma/christian-van-eijkelenburg-small-talk/08-04-2027-20-30"
+      },
       {
         "medium": "Theaterparadijs",
         "sterren": 4,
@@ -2554,16 +2612,16 @@
     "genre": "cabaret",
     "recensies": [
       {
-        "medium": "Het Parool",
-        "sterren": null,
-        "citaat": "Er zit precies genoeg bindmiddel tussen de verschillende verhalen, zonder dat Mensenmens geforceerd cabaretesk overkomt. Het is eerder een stand-upsymfonie, waarin ieder woord uit de losse pols lijkt te stromen en waarachtig aanvoelt. Van der Hoeven een talent noemen, zou een belediging zijn.",
-        "bron": "https://www.kampanje.nl/voorstellingen/daan-van-der-hoeven-qy6j"
+        "medium": "I Love Theater",
+        "sterren": 5,
+        "citaat": "Een avond die je met een lach én iets om over na te denken de foyer in stuurt — en dat is misschien wel precies wat goede cabaret moet doen.",
+        "bron": "https://castellum.nl/theater/daan-van-der-hoeven-mensenmens"
       },
       {
-        "medium": "I Love Theater",
+        "medium": "Het Parool",
         "sterren": null,
-        "citaat": "Mensenmens is een warme, grappige en eerlijke voorstelling waarin Daan van der Hoeven laat zien dat hij niet alleen een sterke stand-up comedian is, maar ook een sterke verteller.",
-        "bron": "https://theaterdestoep.nl/voorstelling/daan-van-der-hoeven-2627"
+        "citaat": "Kun je in één voorstelling zowel de euthanasie van je vader kwijt als een doldrieste drugstrip? Het antwoord is ja, bewijst Daan van der Hoeven. Als het maar allebei uit je tenen komt.",
+        "bron": "https://castellum.nl/theater/daan-van-der-hoeven-mensenmens"
       }
     ],
     "ookGenres": [
@@ -2752,7 +2810,7 @@
         "medium": "de Volkskrant",
         "sterren": null,
         "citaat": "David van Rosmalen speelde de Leidse Schouwburg plat met een intelligente mengeling van (woord)grappen, spoken word, pianoliedjes en nederhiphop.",
-        "bron": "https://kunstlinie.nl/programma/david-van-rosmalen/"
+        "bron": "https://castellum.nl/theater/david-van-rosmalen-als-ik-jou-was"
       },
       {
         "medium": "Het Parool",
@@ -3116,6 +3174,18 @@
     "genre": "cabaret",
     "recensies": [
       {
+        "medium": "Musicalsites",
+        "sterren": 4,
+        "citaat": "Een nieuwe generatie theatermakers die weten waar ze mee bezig zijn.",
+        "bron": "https://castellum.nl/theater/de-meute-presenteert-we-hebben-het-gezellig"
+      },
+      {
+        "medium": "I Love Theater",
+        "sterren": null,
+        "citaat": "Met scherpe timing en herkenbare situaties zorgen ze regelmatig voor luchtige momenten, die mooi in balans zijn met het thema van de voorstelling.",
+        "bron": "https://castellum.nl/theater/de-meute-presenteert-we-hebben-het-gezellig"
+      },
+      {
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "De scène waarin het viertal perfect synchroon in tekst en beweging is niet alleen supergrappig, maar ook technisch indrukwekkend.",
@@ -3233,7 +3303,21 @@
     "artiesten": [
       "pieter-hulst-en-willem-voogd"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "… jeugdtheater in de leukste zin van het woord. Het borduurt voort op de traditie van Pieter Kramers houtje-touwtjefamilievoorstellingen, maar voegt daar een flinke smak weerbarstige eigenzinnigheid, droogkomische taalvondsten en balsturige onzin aan toe.",
+        "bron": "https://www.plt.nl/programma/de-proefkeuken-en-de-wc-van-tijd/29-01-2027-19-00"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Hilarisch knutseltoneel vol poepgrappen, woordspelingen en rommelvondsten",
+        "bron": "https://www.plt.nl/programma/de-proefkeuken-en-de-wc-van-tijd/29-01-2027-19-00"
+      }
+    ]
   },
   {
     "id": "de-proefkeuken-en-de-wc-van-tijd-de-proefkeuken-en-de-wc-van-tijd",
@@ -3967,7 +4051,27 @@
     "artiesten": [
       "efteling"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Musicalsites",
+        "sterren": 4,
+        "citaat": "Efteling vertelt: Baron 1898 ademt Efteling.",
+        "bron": "https://www.plt.nl/programma/efteling-vertelt-baron-1898/13-06-2027-13-30"
+      },
+      {
+        "medium": "Theatersinnederland.nl",
+        "sterren": 4,
+        "citaat": "Efteling vertelt… Baron 1898 is een gouden vondst voor jong en oud.",
+        "bron": "https://www.plt.nl/programma/efteling-vertelt-baron-1898/13-06-2027-13-30"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Hartverwarmende musical brengt een van de spannendste attracties van de Efteling tot leven.",
+        "bron": "https://www.plt.nl/programma/efteling-vertelt-baron-1898/13-06-2027-13-30"
+      }
+    ]
   },
   {
     "id": "efteling-vertelt-baron-1898",
@@ -4001,9 +4105,15 @@
     "genre": "cabaret",
     "recensies": [
       {
+        "medium": "AD",
+        "sterren": null,
+        "citaat": "Liedjes met een stem, zo warm, zo diep. Tromp boeit vanaf de eerste seconde.",
+        "bron": "https://castellum.nl/theater/elfie-tromp-aai-poesje"
+      },
+      {
         "medium": "de Volkskrant",
         "sterren": null,
-        "citaat": "Elfie Tromp staat in het theater bekend om haar woede jegens het patriarchaat en haar liefde voor muziek (voor het lied Snackbar ontving ze dit jaar een Annie M.G. Schmidtprijs-nominatie). Ook in Aai poesje aai poesje neemt Tromp alle ruimte om vrouwelijk leed, van zichzelf en van anderen, op een spannende wijze aan te kaarten.",
+        "citaat": "Zinderende muziek, mooie liedjes, slimme overgangen en observaties.",
         "bron": "https://castellum.nl/theater/elfie-tromp-aai-poesje"
       },
       {
@@ -5393,9 +5503,15 @@
     "genre": "komedie",
     "recensies": [
       {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Een filmische, absurde en vaak hilarische tocht door de eenzaamheid.",
+        "bron": "https://www.plt.nl/programma/silence-of-the-dogs-het-zuidelijk-toneel/29-01-2027-20-30"
+      },
+      {
         "medium": "NRC",
         "sterren": 4,
-        "citaat": "Hoe onheilspellend de sfeer ook is, Silence of the Dogs is vaak ook heel grappig. Soms zit dat in de tekst, maar nog vaker in het geweldige spel.’ Lees de volledige recensie",
+        "citaat": "Een ongerijmde horrorpastiche over eenzaamheid.",
         "bron": "https://www.plt.nl/programma/silence-of-the-dogs-het-zuidelijk-toneel/29-01-2027-20-30"
       }
     ]
@@ -5486,7 +5602,21 @@
     "artiesten": [
       "hntjong"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Piet Kooij is fenomenaal als stuiterbal Zeno.",
+        "bron": "https://www.schouwburghengelo.nl/alleen-maar-lieve-jongens-8--hntjong"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Hartverscheurende, liefdevolle jeugdvoorstelling over (niet) normaal willen zijn.",
+        "bron": "https://www.schouwburghengelo.nl/alleen-maar-lieve-jongens-8--hntjong"
+      }
+    ]
   },
   {
     "id": "hntjong-banger-dan-ik",
@@ -5548,7 +5678,15 @@
     "artiesten": [
       "hoge-fronten"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Wat een feest voor jonge theaterbezoekers om zich zo onder te mogen dompelen in de veelkleurige theatrale wereld van Benders en Van Leeuwen.",
+        "bron": "https://www.plt.nl/programma/heb-je-mijn-zusje-gezien/21-02-2027-13-00"
+      }
+    ]
   },
   {
     "id": "hokjesdenker-we-zien-het-wel-even-geannuleerd",
@@ -5564,7 +5702,15 @@
     "artiesten": [
       "holland-opera-new-european-ensemble-en-cat-smits-company"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Met de familievoorstelling Reinaert de V. bewijst Holland Opera dat het bijna 800 jaar oude verhaal nog steeds actueel én grappig is",
+        "bron": "https://www.plt.nl/programma/pinokkio-holland-opera/17-01-2027-15-00"
+      }
+    ]
   },
   {
     "id": "holy-moly-comedy-club-holy-moly-comedy-club-breda",
@@ -5674,7 +5820,19 @@
       {
         "medium": "de Volkskrant",
         "sterren": null,
-        "citaat": "Na de succesvolle tournee die volgde, brengt Introdans het wereldberoemde ballet van Celis nu terug op de planken. Het is een groots opgezet en meeslepend spektakel waarin het volledige Introdans-ensemble schittert in een indrukwekkend decor, gedragen door de majestueuze en ontroerende muziek van Tsjaikovski. De danstaal is krachtig en expressief, rijk aan poëzie, groteske humor en verbeeldingskracht. “Deze vrije versie van ‘Het Zwanenmeer’ zit vol vrolijke verrassingen.",
+        "citaat": "Boksbewegingen en dierenmanieren: deze vrije versie van ‘Het Zwanenmeer’ zit vol vrolijke verrassingen.",
+        "bron": "https://castellum.nl/theater/introdans-swan-lake"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Deze ‘Swan Lake’ is erg levendig. De kostuums zijn kleurrijk en feestelijk, de conventies van de klassieke ballettaal worden humoristisch ondermijnd en de bewegingen van de zwanen zijn intrigerend: eerder dierlijk grillig dan romantisch sierlijk.",
+        "bron": "https://castellum.nl/theater/introdans-swan-lake"
+      },
+      {
+        "medium": "Theaterparadijs",
+        "sterren": null,
+        "citaat": "De nieuwe moderne versie van Swan Lake bij Introdans oogt jeugdig en fris.",
         "bron": "https://castellum.nl/theater/introdans-swan-lake"
       }
     ]
@@ -5952,8 +6110,8 @@
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "Jawad Es Soufi laat zijn divers publiek samen lachen om alle culturele verschillen",
-        "bron": "https://kunstlinie.nl/programma/jawad-es-soufi-4/"
+        "citaat": "Ontwapenend, ongefilterd en onmogelijk te negeren",
+        "bron": "https://www.arenberg.be/nl/programma/jawad-es-soufi/a0NP500000Z8msvMAB"
       }
     ]
   },
@@ -6424,6 +6582,14 @@
     "ookGenres": [
       "kleinkunst",
       "muzikaal"
+    ],
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Juliet bezingt, met flair, gevatte 30- secondenliedjes, bijvoorbeeld – in de categorie ademstokkend herkenbaar – over de ‘kutzittende string’ die iedereen heeft en die je om de een of andere reden maar niet weggooit.",
+        "bron": "https://www.plt.nl/programma/juliet-ik-beloof-je-eeuwige-twijfel/13-05-2027-20-30"
+      }
     ]
   },
   {
@@ -6798,10 +6964,28 @@
     "genre": "kindervoorstellingen",
     "recensies": [
       {
+        "medium": "Musicalworld",
+        "sterren": 4,
+        "citaat": "Een onvervalst feestje deze voorstelling voor de hele familie waarbij alles uit de kast wordt gehaald",
+        "bron": "https://castellum.nl/theater/kim-van-zeben-beuk"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Rogier in ’t Hout en Kim van Zeben hakken, schieten, zagen, vallen, vechten en zingen voortreffelijk.",
+        "bron": "https://castellum.nl/theater/kim-van-zeben-beuk"
+      },
+      {
         "medium": "Het Parool",
         "sterren": null,
         "citaat": "Heerlijke, dolkomische slapstick, die de fantasie prikkelt. (…) Voor zowel kinderen als ouders is er genoeg te lachen, zonder dat het oppervlakkig wordt.",
-        "bron": "https://www.hnt.nl/nl/voorstellingen/beuk-4-c4tn"
+        "bron": "https://castellum.nl/theater/kim-van-zeben-beuk"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Buitengewoon enerverende, cartooneske slapstickvoorstelling.",
+        "bron": "https://castellum.nl/theater/kim-van-zeben-beuk"
       }
     ]
   },
@@ -7395,16 +7579,10 @@
     "genre": "cabaret",
     "recensies": [
       {
-        "medium": "De Trouw",
+        "medium": "Trouw",
         "sterren": 5,
         "citaat": "Wat valt alles weer prachtig samen in de nieuwe voorstelling van Lisa Ostermann. (…) Ontzettend grappig.",
         "bron": "https://kunstlinie.nl/programma/lisa-ostermann-4/"
-      },
-      {
-        "medium": "Trouw",
-        "sterren": 5,
-        "citaat": "Wat valt alles weer prachtig samen in de nieuwe voorstelling van Lisa Ostermann",
-        "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/de-baas-lisa-ostermann"
       },
       {
         "medium": "de Volkskrant",
@@ -7475,20 +7653,20 @@
       {
         "medium": "NRC",
         "sterren": 5,
-        "citaat": "Korthals heeft een erg geslaagde en opwindende vorm gevonden om deze chaotische worsteling invoelbaar én zichtbaar te maken.",
-        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/louise-korthals-korthals-in-stukken/"
+        "citaat": "Een geweldige en uiterst muzikale voorstelling.",
+        "bron": "https://castellum.nl/theater/louise-korthals-korthals-in-stukken"
       },
       {
         "medium": "Theaterparadijs",
         "sterren": 4,
-        "citaat": "Alles klopt aan deze voorstelling: muzikaal, verbaal en visueel vormt het een compleet geheel.",
-        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/louise-korthals-korthals-in-stukken/"
+        "citaat": "Met deze comeback bevestigt ze haar plek in de top van de Nederlandse kleinkunst.",
+        "bron": "https://castellum.nl/theater/louise-korthals-korthals-in-stukken"
       },
       {
         "medium": "Trouw",
         "sterren": 4,
         "citaat": "Louise Korthals koppelt eenzaam moederschap knap aan vrouwenrechten wereldwijd.",
-        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/louise-korthals-korthals-in-stukken/"
+        "bron": "https://castellum.nl/theater/louise-korthals-korthals-in-stukken"
       },
       {
         "medium": "de Volkskrant",
@@ -7601,26 +7779,26 @@
       {
         "medium": "Theaterparadijs",
         "sterren": 5,
-        "citaat": "Een slimme, muzikaal sterke en verrassend gelaagde voorstelling over toeval, keuzes en geluk. [..] Emotioneel, grappig en bovenal origineel. De meest eigenzinnige en muzikale cabaretiers van dit moment.",
-        "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/maartje-kine-de-bingo-show"
+        "citaat": "Een slimme, muzikaal sterke en verrassend gelaagde voorstelling. (…) Emotioneel, grappig en bovenal origineel. De meest eigenzinnige en muzikale cabaretiers van dit moment.",
+        "bron": "https://castellum.nl/theater/maartje-en-kine-de-bingo-show"
       },
       {
         "medium": "I Love Theater",
         "sterren": 4,
-        "citaat": "Maartje & Kine bewijzen tot de top van de Nederlandse kleinkunst te behoren. [..] Kolderieke scenes vloeien organisch over in ontroerende momenten. Hun timing is feilloos.",
-        "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/maartje-kine-de-bingo-show"
+        "citaat": "Maartje en Kine bewijzen tot de top van de Nederlandse kleinkunst te behoren.",
+        "bron": "https://castellum.nl/theater/maartje-en-kine-de-bingo-show"
       },
       {
         "medium": "Scènes",
         "sterren": null,
-        "citaat": "Mooie melodieën, intelligente teksten en zalige stemmen. [..] Dit keer nog een flinke slag persoonlijker, beter, mooier en indrukwekkender.",
-        "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/maartje-kine-de-bingo-show"
+        "citaat": "Mooie melodieën, intelligente teksten en zalige stemmen.",
+        "bron": "https://castellum.nl/theater/maartje-en-kine-de-bingo-show"
       },
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "Met opvallend hoog aantal ontroerende liedjes twijfelen Maartje & Kine aan het hoopvolle idee dat mensen kunnen krijgen wat ze verdienen.",
-        "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/maartje-kine-de-bingo-show"
+        "citaat": "Met een opvallend hoog aantal ontroerende liedjes twijfelen Maartje en Kine aan het hoopvolle idee dat mensen kunnen krijgen wat ze verdienen.",
+        "bron": "https://castellum.nl/theater/maartje-en-kine-de-bingo-show"
       }
     ],
     "ookGenres": [
@@ -8173,7 +8351,15 @@
     "artiesten": [
       "meneer-monster"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Onvoorspelbaar, onvoorstelbaar, onnavolgbaar",
+        "bron": "https://www.plt.nl/programma/de-waanzinnige-boomhut-van-78-verdiepingen-meneer-monster/21-12-2026-15-00"
+      }
+    ]
   },
   {
     "id": "meneer-monster-over-een-kleine-mol",
@@ -8195,19 +8381,19 @@
         "medium": "de Volkskrant",
         "sterren": 5,
         "citaat": "De virtuoze komiek Merijn Scholten speelt in ‘Lemming’ op de toppen van zijn kunnen.",
-        "bron": "https://kunstlinie.nl/programma/merijn-scholten-3/"
+        "bron": "https://www.schouwburghengelo.nl/merijn-scholten-lemming"
       },
       {
         "medium": "NRC",
         "sterren": 4,
-        "citaat": "Hij creëert, grappig en ontroerend, een beter bij de tijd passend genre: sad hardcore.",
-        "bron": "https://www.maaspoort.nl/programma/lemming-merijn-scholten/"
+        "citaat": "Een flitsende voorstelling, vol leuk en expressief acteerwerk.",
+        "bron": "https://www.schouwburghengelo.nl/merijn-scholten-lemming"
       },
       {
         "medium": "Trouw",
         "sterren": 4,
         "citaat": "Komiek Merijn Scholten heeft een hoop kritiek op de maatschappij, maar is vooral enorm grappig.",
-        "bron": "https://kunstlinie.nl/programma/merijn-scholten-3/"
+        "bron": "https://www.schouwburghengelo.nl/merijn-scholten-lemming"
       },
       {
         "medium": "Het Parool",
@@ -8218,8 +8404,8 @@
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "Merijn Scholten brengt een hilarische ode aan de lanterfantende kudde",
-        "bron": "https://theaterdestoep.nl/voorstelling/merijn-scholten-2627"
+        "citaat": "Merijn Scholten brengt een hilarische ode aan de lanterfantende kudde.",
+        "bron": "https://www.schouwburghengelo.nl/merijn-scholten-lemming"
       }
     ],
     "ookGenres": [
@@ -8450,7 +8636,39 @@
     "artiesten": [
       "sterke-verhalen"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Kidsweek",
+        "sterren": 5,
+        "citaat": "Kapitein Kwaadbaard gromt er lekker op los, maar weet ondertussen zowel Mus als het publiek steeds meer voor zich te winnen.",
+        "bron": "https://www.plt.nl/programma/mus-kapitein-kwaadbaard-en-de-5-slangen/25-04-2027-13-30"
+      },
+      {
+        "medium": "Musicalsites",
+        "sterren": 5,
+        "citaat": "Niets leidt af van het verhaal en de acteurs, die met hun sterke spel de geliefde personages tot leven brengen en de kinderen helemaal meenemen in het avontuur.",
+        "bron": "https://www.plt.nl/programma/mus-kapitein-kwaadbaard-en-de-5-slangen/25-04-2027-13-30"
+      },
+      {
+        "medium": "Musicalworld",
+        "sterren": 4,
+        "citaat": "Wat er met alle doeken en lijnen op het toneel wordt gedaan grenst aan het ongelofelijke.",
+        "bron": "https://www.plt.nl/programma/mus-kapitein-kwaadbaard-en-de-5-slangen/25-04-2027-13-30"
+      },
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "Een voorstelling die kinderen meeneemt op avontuur en tegelijkertijd laat zien hoeveel er op het toneel mogelijk is wanneer verhaal, spel en verbeeldingskracht samenkomen.",
+        "bron": "https://www.plt.nl/programma/mus-kapitein-kwaadbaard-en-de-5-slangen/25-04-2027-13-30"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Al met al is Mus & kapitein Kwaadbaard een avontuurlijke familiemusical, leuk voor zowel fans als hen die het verhaal nog zullen ontdekken.",
+        "bron": "https://www.schouwburghengelo.nl/mus-kapitein-kwaadbaard-8--sterke-verhalen"
+      }
+    ]
   },
   {
     "id": "mus-en-kapitein-kwaadbaard-en-de-5-slangen-sterke-verhalen",
@@ -8703,7 +8921,15 @@
     "artiesten": [
       "nederlands-theater-festival-heerlen"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "…een bijzonder slimme en ontroerende theaterervaring, waarin de relatie tussen kracht en kwetsbaarheid op alle manieren centraal staat.",
+        "bron": "https://www.plt.nl/programma/achilles-10---het-nut-nederlands-theater-festival-heerlen/23-01-2027-16-00"
+      }
+    ]
   },
   {
     "id": "nederlands-theater-festival-heerlen-de-sitcomeback-de-hoe",
@@ -8719,7 +8945,27 @@
     "artiesten": [
       "nederlands-theater-festival-heerlen"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "NRC",
+        "sterren": 5,
+        "citaat": "Saman Amini drukt je met zachte hand glimlachend kopje-onder in de derrie van de Nederlandse samenleving",
+        "bron": "https://www.plt.nl/programma/saman-aminis-integratieplan-2-alles-is-perspectief-nederlands-theater-festival-heerlen/23-01-2027-20-30"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Een zeer relevante cabaretshow, die het verdient om gezien te worden door een divers publiek van Nederlanders met verschillende politieke voorkeur.",
+        "bron": "https://www.plt.nl/programma/saman-aminis-integratieplan-2-alles-is-perspectief-nederlands-theater-festival-heerlen/23-01-2027-20-30"
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Amini zoekt radicaal naar nuance en werpt zich op als inspirerende verbinder.",
+        "bron": "https://www.plt.nl/programma/saman-aminis-integratieplan-2-alles-is-perspectief-nederlands-theater-festival-heerlen/23-01-2027-20-30"
+      }
+    ]
   },
   {
     "id": "nele-bauwens-en-de-zeven-schlagers",
@@ -10081,10 +10327,16 @@
     "genre": "cabaret",
     "recensies": [
       {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "In Grip toont Rayen Panday dat hij een complete cabaretier is geworden.",
+        "bron": "https://www.schouwburghengelo.nl/grip-rayen-panday"
+      },
+      {
         "medium": "Trouw",
-        "sterren": 3,
-        "citaat": "Rayen Panday is misschien wel de vriendelijkste cabaretier van Nederland.",
-        "bron": "https://www.musisenstadstheater.nl/nl/agenda/rayen-panday-grip/10209"
+        "sterren": 4,
+        "citaat": "Panday blijft zichzelf vernieuwen en uitdagen. Wat een welkome, ambitieuze stap zet hij met Grip.",
+        "bron": "https://www.schouwburghengelo.nl/grip-rayen-panday"
       },
       {
         "medium": "Het Parool",
@@ -10095,8 +10347,8 @@
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "Karma; negentig minuten ambachtelijke en vermakelijke comedy.",
-        "bron": "https://www.musisenstadstheater.nl/nl/agenda/rayen-panday-grip/10209"
+        "citaat": "Rayen Panday laat zien hoe vrolijke ongein en serieuze verhalen elkaar mooi versterken.",
+        "bron": "https://www.schouwburghengelo.nl/grip-rayen-panday"
       }
     ]
   },
@@ -10136,22 +10388,34 @@
     "genre": "cabaret",
     "recensies": [
       {
+        "medium": "NRC",
+        "sterren": 5,
+        "citaat": "Geweldig solodebuut.",
+        "bron": "https://www.plt.nl/programma/remko-vrijdag-marko-maandag/26-02-2027-20-30"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Waanzinnig vermakelijk.",
+        "bron": "https://www.plt.nl/programma/remko-vrijdag-marko-maandag/26-02-2027-20-30"
+      },
+      {
         "medium": "Trouw",
         "sterren": 4,
         "citaat": "Een mooie metareflectie op de rol van theater in het hedendaagse politieke en maatschappelijke klimaat",
         "bron": "https://kunstlinie.nl/programma/remko-vrijdag-2/"
       },
       {
+        "medium": "Eindhovens Dagblad",
+        "sterren": null,
+        "citaat": "Hilarische en ontroerende einde der tijden-conference.",
+        "bron": "https://www.plt.nl/programma/remko-vrijdag-marko-maandag/26-02-2027-20-30"
+      },
+      {
         "medium": "Het Parool",
         "sterren": null,
         "citaat": "Vrijdag heeft het intellectueel fantastisch in elkaar getimmerd",
         "bron": "https://kunstlinie.nl/programma/remko-vrijdag-2/"
-      },
-      {
-        "medium": "Perool",
-        "sterren": null,
-        "citaat": "Vrijdag heeft het intellectueel fantastisch in elkaar getimmerd.",
-        "bron": "https://www.zwolsetheaters.nl/programma/2026-2027/remko-vrijdag"
       }
     ]
   },
@@ -10360,6 +10624,14 @@
       "rob-scheepers"
     ],
     "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "Eindhovens Dagblad",
+        "sterren": null,
+        "citaat": "Vijftig of niet; Scheepers blijft vlijmscherp.",
+        "bron": "https://www.plt.nl/programma/rob-scheepers-scheepers-op-zn-scherpst-reprise/02-04-2027-20-00"
+      }
+    ],
     "ookGenres": [
       "stand-up"
     ]
@@ -10575,8 +10847,8 @@
       {
         "medium": "de Volkskrant",
         "sterren": 4,
-        "citaat": "Naast ontzettend grappig ook psychologisch interessant",
-        "bron": "https://delamar.nl/voorstellingen/ronald-goedemondt/"
+        "citaat": "Goedemondt uit zijn onvermogen in prachtig geformuleerde zinnen en levert uitmuntend fysiek spel.",
+        "bron": "https://www.kampanje.nl/voorstellingen/ronald-goedemondt-n24b"
       },
       {
         "medium": "NRC",
@@ -10622,6 +10894,12 @@
     "genre": "cabaret",
     "recensies": [
       {
+        "medium": "Scènes",
+        "sterren": 5,
+        "citaat": "Ronald Snijders heeft iets bereikt wat maar weinig kunstenaars is gegeven. Hij is zijn eigen genre geworden. Razend knap.",
+        "bron": "https://castellum.nl/theater/ronald-snijders-leven-met-humor"
+      },
+      {
         "medium": "Theaterparadijs",
         "sterren": 5,
         "citaat": "Werkelijk briljant",
@@ -10636,8 +10914,8 @@
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "De artiest Snijders blijkt precies te weten wat hij doet (…) en levert een fijne, grappige, rijke, goed geconstrueerde voorstelling af.",
-        "bron": "https://theaterdestoep.nl/voorstelling/ronald-snijders-2627"
+        "citaat": "De geest van Snijders is als een vulkaan waar constant krankzinnigheid uit borrelt.",
+        "bron": "https://castellum.nl/theater/ronald-snijders-leven-met-humor"
       }
     ]
   },
@@ -10782,14 +11060,14 @@
       {
         "medium": "de Volkskrant",
         "sterren": null,
-        "citaat": "Saïd el Hassnaoui, een innemende zaalinpakker met pretogen",
-        "bron": "https://www.arenberg.be/nl/programma/said-el-hassnaoui/a0NP500000YaLYbMAN"
+        "citaat": "… een innemende zaalinpakker met pretogen.",
+        "bron": "https://www.plt.nl/programma/saïd-el-hassnaoui/25-02-2027-20-30"
       },
       {
         "medium": "Het Parool",
         "sterren": null,
-        "citaat": "Je kunt hier echt mensen zien waarvan we nog veel gaan horen, zoals comedian Said El Hassnaoui",
-        "bron": "https://www.arenberg.be/nl/programma/said-el-hassnaoui/a0NP500000YaLYbMAN"
+        "citaat": "… mensen waarvan we nog veel gaan horen, zoals Said El Hassnaoui.",
+        "bron": "https://www.plt.nl/programma/saïd-el-hassnaoui/25-02-2027-20-30"
       }
     ]
   },
@@ -11937,7 +12215,21 @@
     "artiesten": [
       "theater-artemis"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "De jeugdvoorstelling Best wel jammer als je hier niet bij bent blaast ‘fomo’ op tot absurde proporties.",
+        "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/best-wel-jammer-als-je-hier-niet-bij-bent-12/"
+      },
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Als een meestermanipulator laat Batelaan je vóelen hoe je een groep naar iets kan laten verlangen, en welke woede en ressentiment er ontstaat als ze dat vervolgens niet kunnen krijgen.",
+        "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/best-wel-jammer-als-je-hier-niet-bij-bent-12/"
+      }
+    ]
   },
   {
     "id": "theater-artemis-en-benjamin-verdonck-all-before-death-is-life",
@@ -11954,19 +12246,13 @@
         "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/all-before-death-is-life-8-artemis-benjamin-verdonck/"
       },
       {
-        "medium": "“Hier schittert hij als droogkomisch acteur.”",
-        "sterren": null,
-        "citaat": "Hier schittert hij als droogkomisch acteur.",
-        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/all-before-death-is-life-8-artemis-benjamin-verdonck/"
-      },
-      {
-        "medium": "Theaterkrant.nl",
+        "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Benjamin terug op de scène, en hoe!",
         "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/all-before-death-is-life-8-artemis-benjamin-verdonck/"
       },
       {
-        "medium": "www.pzazz.theater",
+        "medium": "pzazz.theater",
         "sterren": null,
         "citaat": "…een briljante clownerie vol cliffhangers.",
         "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/all-before-death-is-life-8-artemis-benjamin-verdonck/"
@@ -11998,20 +12284,26 @@
       {
         "medium": "De Standaard",
         "sterren": null,
-        "citaat": "Jetse Batelaan frustreert weer met plezier",
-        "bron": "https://www.theaterdeveste.nl/programma/nu-is-het-nog-rustig-8-lbsm"
+        "citaat": "Grote emoties gaan van 0 naar 100 in luttele seconden, om dan weer plaats te maken voor iets volstrekt banaals. Alsof je live door Tiktok swipet.",
+        "bron": "https://www.schouwburghengelo.nl/nu-is-het-nog-rustig-8--theater-artemis-het-zuidelijk-toneel-en-het-paleis"
       },
       {
         "medium": "de Volkskrant",
         "sterren": null,
-        "citaat": "Voor wie wél de tijd durft te nemen voor woekerend ongemak en pijnlijke stiltes, is er nog volop hoop.",
-        "bron": "https://www.theaterdeveste.nl/programma/nu-is-het-nog-rustig-8-lbsm"
+        "citaat": "Een mooie, wezenlijke conclusie: voor wie wél de tijd durft te nemen voor woekerend ongemak en pijnlijke stiltes, is er nog volop hoop.",
+        "bron": "https://www.schouwburghengelo.nl/nu-is-het-nog-rustig-8--theater-artemis-het-zuidelijk-toneel-en-het-paleis"
       },
       {
         "medium": "Etcetera",
         "sterren": null,
         "citaat": "Een klassieke Batelaan met maatschappijkritiek en absurde humor.",
         "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/nu-is-het-nog-rustig-theater-artemis-het-zuidelijk"
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "In sneltreinvaart loodst regisseur Jetse Batelaan zijn jonge publiek door de overprikkelende sleur van het volwassen leven.",
+        "bron": "https://www.schouwburghengelo.nl/nu-is-het-nog-rustig-8--theater-artemis-het-zuidelijk-toneel-en-het-paleis"
       }
     ]
   },
@@ -12150,10 +12442,34 @@
     "genre": "kindervoorstellingen",
     "recensies": [
       {
+        "medium": "Musicalsites",
+        "sterren": 4,
+        "citaat": "Deze fantasierijke familievoorstelling is dankzij de sterke cast en de humor zeker de moeite waard.",
+        "bron": "https://www.schouwburghengelo.nl/pippi-en-de-piraten-6--theater-terra"
+      },
+      {
+        "medium": "Musicalsites.nl",
+        "sterren": 4,
+        "citaat": "Deze fantasierijke familievoorstelling is dankzij de sterke cast en de humor zeker de moeite waard.",
+        "bron": "https://www.schouwburghengelo.nl/pippi-en-de-piraten-6--theater-terra"
+      },
+      {
+        "medium": "Musicalworld",
+        "sterren": 4,
+        "citaat": "Pippi en de Piraten is een feest voor jong en oud.",
+        "bron": "https://www.schouwburghengelo.nl/pippi-en-de-piraten-6--theater-terra"
+      },
+      {
         "medium": "I Love Theater",
         "sterren": null,
         "citaat": "Een heerlijk middagje theater voor jong én oud. En na afloop? Grote kans dat je met een liedje in je hoofd en een glimlach op je gezicht weer naar buiten stapt. Ahoy, Pippi!",
         "bron": "https://denieuwekolk.nl/theater/agenda/pippi-en-de-piraten"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "De hele productie is een loflied op de fantasie en vindingrijkheid.",
+        "bron": "https://www.schouwburghengelo.nl/pippi-en-de-piraten-6--theater-terra"
       }
     ]
   },
@@ -12309,7 +12625,21 @@
     "artiesten": [
       "thijs-kemperink"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "Dagblad van het Noorden",
+        "sterren": 4,
+        "citaat": "… neem Thijs Kemperink serieus, nu hij onhoudbaar is doorgeschoten van stand-up comedy naar cabaret.",
+        "bron": "https://www.plt.nl/programma/thijs-kemperink-/14-05-2027-20-30"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Kemperink houdt een goede balans tussen inzichten en gein.",
+        "bron": "https://www.plt.nl/programma/thijs-kemperink-/14-05-2027-20-30"
+      }
+    ]
   },
   {
     "id": "thijs-van-de-meeberg-baby-reindeer",
@@ -13329,14 +13659,14 @@
       {
         "medium": "NRC",
         "sterren": 5,
-        "citaat": "De Vlaamse cabaretier toont zich weer eens een onvolprezen Ti Ta Tovenaar, de man die zonder dat je het doorhebt de tijd stilzet in het theater.",
-        "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/wim-helsen-welkom-ongemak-reprise/"
+        "citaat": "Wim Helsen flikt het opnieuw. De Vlaamse cabaretier toont zich weer eens een onvolprezen Ti Ta Tovenaar, de man die zonder dat je het doorhebt de tijd stilzet in het theater. En je meeneemt op een reis die je niet ziet aankomen.",
+        "bron": "https://www.schouwburghengelo.nl/welkom-ongemak-wim-helsen"
       },
       {
         "medium": "de Volkskrant",
         "sterren": 4,
         "citaat": "Wim Helsen weet er een mooie, geestige en gevoelige theatermonoloog van te maken. Hij zet hierbij zijn hele gereedschapskist als theatermaker in: zijn eigenzinnige humor en zijn bijzondere mimiek.",
-        "bron": "https://www.musisenstadstheater.nl/nl/agenda/wim-helsen-be-welkom-ongemak/10176"
+        "bron": "https://www.schouwburghengelo.nl/welkom-ongemak-wim-helsen"
       }
     ]
   },
@@ -13392,7 +13722,15 @@
     "artiesten": [
       "wirwar-producties"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "… een poëtische kritiek op hoe kinderen die op verschillende manieren leren in eenzelfde onderwijsdwangbuis worden gestopt.",
+        "bron": "https://www.plt.nl/programma/weg-ermee-wirwar/23-05-2027-15-00"
+      }
+    ]
   },
   {
     "id": "woensdagavondshow-feestdageneditie-comedyhuis-utrecht",
@@ -13431,7 +13769,15 @@
     "artiesten": [
       "woezel-en-pip"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "Musicalsites",
+        "sterren": null,
+        "citaat": "Feest in de Tovertuin is vrolijk, interactief en van begin tot eind tot in de puntjes verzorgd — een echte aanrader voor het hele gezin en de perfecte eerste kennismaking met theater.",
+        "bron": "https://castellum.nl/theater/woezel-en-pip-feest-in-de-tovertuin"
+      }
+    ]
   },
   {
     "id": "wolf-collective-theater-zuidplein",

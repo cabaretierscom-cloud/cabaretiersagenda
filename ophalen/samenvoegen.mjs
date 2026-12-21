@@ -623,7 +623,9 @@ for (const v of voorstellingen) {
     ?.filter((k) => !citatenElders.has(citaatSleutel(k.citaat)))
     // Bij een titel met jaartal alleen citaten die dat jaar noemen; de rest gaat over een andere editie.
     ?.filter((k) => !jaar || ((k.citaat.match(/\b20\d\d\b/g) || []).includes(jaar) && !(k.citaat.match(/\b20\d\d\b/g) || []).some((j) => j !== jaar)));
-  if (v.recensies) v.recensies = v.recensies.filter((r) => (!jaar || r.citaat.includes(jaar)) && !citatenElders.has(citaatSleutel(r.citaat)));
+  // Bewaarde recensies krijgen dezelfde schoonmaak van de krantennaam ("De Trouw" -> "Trouw", december 2026).
+  if (v.recensies) v.recensies = v.recensies.filter((r) => recensie(r.medium, r.citaat, r.sterren)).map((r) => ({ ...r, medium: recensie(r.medium, r.citaat, r.sterren).medium }))
+    .filter((r) => (!jaar || r.citaat.includes(jaar)) && !citatenElders.has(citaatSleutel(r.citaat)));
   if (!kandidaten?.length) { if (v.recensies && !v.recensies.length) delete v.recensies; continue; }
   const perMedium = new Map();
   for (const k of kandidaten) perMedium.set(k.medium, [...(perMedium.get(k.medium) || []), k]);

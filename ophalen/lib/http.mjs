@@ -149,7 +149,28 @@ export async function getText(url, opts) {
   const gevonden = vindRecensies(text);
   if (gevonden.length) for (const u of new Set([url, eind])) recensies.set(u, gevonden);
   if (process.env.TEKST_LOG) logTekst(url, eind, text);
+  if (process.env.RECENSIE_LOG && !gevonden.length) logRecensieKandidaat(url, eind, text);
   return text;
+}
+
+// Alleen om nieuwe herkenners te vinden: met RECENSIE_LOG=<bestand> bewaart elke pagina waar geen recensie
+// in gevonden werd maar wel sterren of een bekende krant in staan, de stukjes HTML eromheen.
+const PERS = /★|☆|sterren|recensie|in de pers|volkskrant|parool|\bnrc\b|trouw|telegraaf|theaterkrant|de morgen|de standaard|knack|humo|8weekly|cultuurpers/gi;
+function logRecensieKandidaat(url, eind, html) {
+  const h = String(html);
+  if (!/<html|<body/i.test(h.slice(0, 5000))) return;
+  const schoon = h.replace(/<(script|style|noscript|svg|head)\b[\s\S]*?<\/\1>/gi, " ");
+  const plekken = [...schoon.matchAll(PERS)].map((m) => m.index);
+  if (plekken.length < 2) return;
+  const stukken = [];
+  let tot = -1;
+  for (const p of plekken) {
+    if (p < tot) continue;
+    stukken.push(schoon.slice(Math.max(0, p - 700), p + 700));
+    tot = p + 700;
+    if (stukken.length >= 4) break;
+  }
+  appendFileSync(process.env.RECENSIE_LOG, JSON.stringify({ url, eind, stukken }) + "\n");
 }
 
 // Alleen voor de genreverrijking (scripts/genre-verrijking.mjs): met TEKST_LOG=<bestand> bewaart elke opgehaalde

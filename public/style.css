@@ -2416,3 +2416,21 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 
 /* Zoeken met tikfouten: melding boven de lijst als de treffers erop lijken (verzoek van de eigenaar, december 2026). */
 .zoek-vaag { margin: 12px 0 4px; font-size: 1rem; color: var(--ink); }
+
+/* Recensies van de artiest (artiestpagina, december 2026): samenvatting in een kaart met dikke rand en harde schaduw,
+   daaronder de citaten met de meeste sterren. */
+.rs { margin-top: 40px; }
+.rs-kaart { max-width: 760px; margin: 0 0 20px; padding: 18px 20px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 6px 6px 0 var(--ink); display: grid; gap: 10px; }
+.rs-cijfer { margin: 0; display: flex; align-items: center; gap: 14px; }
+.rs-getal { font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 3.2rem; line-height: 1; }
+.rs-uit { display: grid; gap: 2px; }
+.rs-uit small { font-size: var(--step--1); color: var(--ink-2); }
+.rs-st { letter-spacing: .06em; color: var(--ink); white-space: nowrap; }
+.rs-st span { color: var(--rule); }
+.rs-half { font-style: normal; background: linear-gradient(90deg, var(--ink) 50%, var(--rule) 50%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rs-cijfer .rs-st { font-size: 1.35rem; }
+.rs-zin { margin: 0; font-size: 1.05rem; line-height: 1.5; }
+.rs .rs-shows { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 6px; font-size: var(--step--1); line-height: 1.5; }
+.rs-shows strong { font-weight: 700; }
+.rs-meer { margin: 4px 0 0; font-weight: 700; }
+@media (max-width: 760px) { .rs-kaart { margin-right: 6px; padding: 14px 16px; } .rs-getal { font-size: 2.6rem; } }

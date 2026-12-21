@@ -1,7 +1,7 @@
 {
   "bron": "plt",
   "naam": "PLT (Parkstad Limburg Theaters)",
-  "opgehaald": "2026-12-19",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "theater-heerlen",
@@ -702,84 +702,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/jandino-de-grote-jubileumshow/16-02-2027-20-00"
-    },
-    {
-      "theater": "theater-kerkrade",
-      "artiesten": [
-        "Clara Zoerbier / Jack Vinders"
-      ],
-      "titel": "Clara’s Krismes",
-      "genre": "cabaret",
-      "datum": "2026-12-19",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/clara-zoerbier-jack-vinders/19-12-2026-20-00"
-    },
-    {
-      "theater": "theater-kerkrade",
-      "artiesten": [
-        "Clara Zoerbier / Jack Vinders"
-      ],
-      "titel": "Clara’s Krismes",
-      "genre": "cabaret",
-      "datum": "2026-12-20",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/clara-zoerbier-jack-vinders/20-12-2026-20-00"
-    },
-    {
-      "theater": "toon-hermans-theater-sittard",
-      "artiesten": [
-        "Wildebras"
-      ],
-      "titel": "Overleven In De Jungle (6+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "14:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/wildebras-overleven-in-de-jungle/19-12-2026-14-30"
-    },
-    {
-      "theater": "theater-heerlen",
-      "artiesten": [
-        "Theater als het ware"
-      ],
-      "titel": "Het KADO als het ware (6+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "19:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/het-kado-theater-als-het-ware/19-12-2026-19-00"
-    },
-    {
-      "theater": "theater-heerlen",
-      "artiesten": [
-        "Comedy Festival Limburg"
-      ],
-      "titel": "Oudejaarsconference",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-19",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/comedy-festival-limburg-oudejaarsconference/19-12-2026-20-30"
-    },
-    {
-      "theater": "toon-hermans-theater-sittard",
-      "artiesten": [
-        "Plan-d | Andreas Denk"
-      ],
-      "titel": "Vilt (2+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-20",
-      "tijd": "11:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/vilt-plan-d-andreas-denk/20-12-2026-11-00"
     },
     {
       "theater": "toon-hermans-theater-sittard",
@@ -2985,73 +2907,744 @@
     "https://www.plt.nl/programma/claudia-de-breij-oudejaarsconference-2026/28-12-2026-20-00": [
       {
         "medium": "de Volkskrant",
+        "sterren": 5,
+        "citaat": "2022 was óók het jaar waarin Claudia de Breij haar oudejaarsstijl heeft geperfectioneerd."
+      },
+      {
+        "medium": "Trouw",
         "sterren": null,
-        "citaat": "5 van 5 sterren"
+        "citaat": "Zowel muzikaal als visueel is De Breij’s Oudejaarsconference 2022 rijk bedeeld."
+      },
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Een sterke en afwisselende oudejaarsconference met een goede balans tussen licht en zwaarder."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Nuances aanbrengen, verbinding zoeken en troosten: dat zijn als altijd drie belangrijke pijlers onder De Breij’s werk."
       }
     ],
     "https://www.plt.nl/programma/claudia-de-breij-oudejaarsconference-2026/29-12-2026-20-00": [
       {
         "medium": "de Volkskrant",
+        "sterren": 5,
+        "citaat": "2022 was óók het jaar waarin Claudia de Breij haar oudejaarsstijl heeft geperfectioneerd."
+      },
+      {
+        "medium": "Trouw",
         "sterren": null,
-        "citaat": "5 van 5 sterren"
+        "citaat": "Zowel muzikaal als visueel is De Breij’s Oudejaarsconference 2022 rijk bedeeld."
+      },
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Een sterke en afwisselende oudejaarsconference met een goede balans tussen licht en zwaarder."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Nuances aanbrengen, verbinding zoeken en troosten: dat zijn als altijd drie belangrijke pijlers onder De Breij’s werk."
       }
     ],
     "https://www.plt.nl/programma/claudia-de-breij-oudejaarsconference-2026/30-12-2026-20-00": [
       {
         "medium": "de Volkskrant",
+        "sterren": 5,
+        "citaat": "2022 was óók het jaar waarin Claudia de Breij haar oudejaarsstijl heeft geperfectioneerd."
+      },
+      {
+        "medium": "Trouw",
         "sterren": null,
-        "citaat": "5 van 5 sterren"
+        "citaat": "Zowel muzikaal als visueel is De Breij’s Oudejaarsconference 2022 rijk bedeeld."
+      },
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Een sterke en afwisselende oudejaarsconference met een goede balans tussen licht en zwaarder."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Nuances aanbrengen, verbinding zoeken en troosten: dat zijn als altijd drie belangrijke pijlers onder De Breij’s werk."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-19-00": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-19-12": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-19-24": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-19-36": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-19-48": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-20-12": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-20-24": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-20-36": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-20-48": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/17-04-2027-21-00": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-10-00": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-10-12": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-10-24": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-10-36": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-10-48": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-11-12": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-11-24": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-11-36": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-11-48": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-12-00": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-13-30": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-13-42": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-13-54": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-14-06": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-14-18": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-14-42": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-14-54": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-15-06": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-15-18": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
+      }
+    ],
+    "https://www.plt.nl/programma/het-meisje-dat-de-wereld-schreef-cézanne-tegelberg-company/18-04-2027-15-30": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "zintuiglijk en poëtisch."
       }
     ],
     "https://www.plt.nl/programma/ronald-goedemondt-mijn-lieve-achterdocht-reprise/19-02-2027-20-00": [
       {
         "medium": "de Volkskrant",
-        "sterren": null,
-        "citaat": "4 van 5 sterren"
+        "sterren": 4,
+        "citaat": "Goedemondt uit zijn onvermogen in prachtig geformuleerde zinnen en levert uitmuntend fysiek spel."
       },
       {
         "medium": "Scènes",
-        "sterren": null,
-        "citaat": "5 van 5 sterren"
+        "sterren": 5,
+        "citaat": "Goedemondt is een onweerstaanbare komiek."
       },
       {
         "medium": "NRC",
-        "sterren": null,
-        "citaat": "4 van 5 sterren"
+        "sterren": 4,
+        "citaat": "Geen comedian in Nederland beheerst zijn stem beter dan Goedemondt."
       },
       {
         "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Goedemondt is een meester in het vinden van humor in het alledaagse."
+      },
+      {
+        "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "4 van 5 sterren"
+        "citaat": "Goedemondt toont de tekortschietende mens, en laat zien hoe onweerstaanbaar grappig dat kan zijn."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Ronald Goedemondt overdondert zijn publiek met een tornado aan superieur geacteerde onzin."
       }
     ],
     "https://www.plt.nl/programma/ronald-goedemondt-mijn-lieve-achterdocht-reprise/21-01-2027-20-00": [
       {
         "medium": "de Volkskrant",
-        "sterren": null,
-        "citaat": "4 van 5 sterren"
+        "sterren": 4,
+        "citaat": "Goedemondt uit zijn onvermogen in prachtig geformuleerde zinnen en levert uitmuntend fysiek spel."
       },
       {
         "medium": "Scènes",
-        "sterren": null,
-        "citaat": "5 van 5 sterren"
+        "sterren": 5,
+        "citaat": "Goedemondt is een onweerstaanbare komiek."
       },
       {
         "medium": "NRC",
-        "sterren": null,
-        "citaat": "4 van 5 sterren"
+        "sterren": 4,
+        "citaat": "Geen comedian in Nederland beheerst zijn stem beter dan Goedemondt."
       },
       {
         "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Goedemondt is een meester in het vinden van humor in het alledaagse."
+      },
+      {
+        "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "4 van 5 sterren"
+        "citaat": "Goedemondt toont de tekortschietende mens, en laat zien hoe onweerstaanbaar grappig dat kan zijn."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Ronald Goedemondt overdondert zijn publiek met een tornado aan superieur geacteerde onzin."
+      }
+    ],
+    "https://www.plt.nl/programma/de-waanzinnige-boomhut-van-78-verdiepingen-meneer-monster/21-12-2026-15-00": [
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Onvoorspelbaar, onvoorstelbaar, onnavolgbaar"
+      }
+    ],
+    "https://www.plt.nl/programma/juliet-ik-beloof-je-eeuwige-twijfel/13-05-2027-20-30": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Juliet bezingt, met flair, gevatte 30- secondenliedjes, bijvoorbeeld – in de categorie ademstokkend herkenbaar – over de ‘kutzittende string’ die iedereen heeft en die je om de een of andere reden maar niet weggooit."
+      }
+    ],
+    "https://www.plt.nl/programma/pinokkio-holland-opera/17-01-2027-15-00": [
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Met de familievoorstelling Reinaert de V. bewijst Holland Opera dat het bijna 800 jaar oude verhaal nog steeds actueel én grappig is"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Ook deze moderne operabewerking is aanstekelijk en toegankelijk.",
+        "over": "Bremer Straatmuzikanten"
+      }
+    ],
+    "https://www.plt.nl/programma/de-proefkeuken-en-de-wc-van-tijd/29-01-2027-19-00": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Hilarisch knutseltoneel vol poepgrappen, woordspelingen en rommelvondsten"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "… jeugdtheater in de leukste zin van het woord. Het borduurt voort op de traditie van Pieter Kramers houtje-touwtjefamilievoorstellingen, maar voegt daar een flinke smak weerbarstige eigenzinnigheid, droogkomische taalvondsten en balsturige onzin aan toe."
       }
     ],
     "https://www.plt.nl/programma/silence-of-the-dogs-het-zuidelijk-toneel/29-01-2027-20-30": [
       {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Een filmische, absurde en vaak hilarische tocht door de eenzaamheid."
+      },
+      {
         "medium": "NRC",
         "sterren": 4,
-        "citaat": "Hoe onheilspellend de sfeer ook is, Silence of the Dogs is vaak ook heel grappig. Soms zit dat in de tekst, maar nog vaker in het geweldige spel.’ Lees de volledige recensie"
+        "citaat": "Een ongerijmde horrorpastiche over eenzaamheid."
+      }
+    ],
+    "https://www.plt.nl/programma/swan-lake-introdans/03-02-2027-19-30": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Deze Swan Lake is erg levendig. De kostuums zijn kleurrijk en feestelijk..."
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Boksbewegingen en dierenmanieren: deze vrije versie van ‘Het Zwanenmeer’ zit vol vrolijke verrassingen."
+      },
+      {
+        "medium": "Theaterparadijs",
+        "sterren": null,
+        "citaat": "De nieuwe moderne versie van Swan Lake bij Introdans oogt jeugdig en fris."
+      }
+    ],
+    "https://www.plt.nl/programma/david-van-rosmalen-als-ik-jou-was/04-02-2027-20-30": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "… een intelligente mengeling van (woord)grappen, spoken word, pianoliedjes en nederhiphop."
+      }
+    ],
+    "https://www.plt.nl/programma/heb-je-mijn-zusje-gezien/21-02-2027-13-00": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Wat een feest voor jonge theaterbezoekers om zich zo onder te mogen dompelen in de veelkleurige theatrale wereld van Benders en Van Leeuwen."
+      }
+    ],
+    "https://www.plt.nl/programma/heb-je-mijn-zusje-gezien/21-02-2027-15-30": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Wat een feest voor jonge theaterbezoekers om zich zo onder te mogen dompelen in de veelkleurige theatrale wereld van Benders en Van Leeuwen."
+      }
+    ],
+    "https://www.plt.nl/programma/saïd-el-hassnaoui/25-02-2027-20-30": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "… een innemende zaalinpakker met pretogen."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "… mensen waarvan we nog veel gaan horen, zoals Said El Hassnaoui."
+      }
+    ],
+    "https://www.plt.nl/programma/remko-vrijdag-marko-maandag/26-02-2027-20-30": [
+      {
+        "medium": "NRC",
+        "sterren": 5,
+        "citaat": "Geweldig solodebuut."
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Waanzinnig vermakelijk."
+      },
+      {
+        "medium": "Eindhovens Dagblad",
+        "sterren": null,
+        "citaat": "Hilarische en ontroerende einde der tijden-conference."
+      }
+    ],
+    "https://www.plt.nl/programma/chris-verlaan/26-02-2027-20-30": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Chris Verlaan heeft een bijzondere eigen stem in het cabaretlandschap."
+      },
+      {
+        "medium": "NRC",
+        "sterren": 3,
+        "citaat": "Verlaans kalme, bij vlagen gortdroge toon en zijn puntige en gevatte grapjes maken De Kringloper tot een degelijke en vaak vermakelijke voorstelling."
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": 3,
+        "citaat": "De manier van vertellen en grappen plaatsen doet soms denken aan die van Herman Finkers."
+      }
+    ],
+    "https://www.plt.nl/programma/rob-scheepers-scheepers-op-zn-scherpst-reprise/02-04-2027-20-00": [
+      {
+        "medium": "Eindhovens Dagblad",
+        "sterren": null,
+        "citaat": "Vijftig of niet; Scheepers blijft vlijmscherp."
+      }
+    ],
+    "https://www.plt.nl/programma/rob-scheepers-scheepers-op-zn-scherpst-reprise/03-04-2027-20-00": [
+      {
+        "medium": "Eindhovens Dagblad",
+        "sterren": null,
+        "citaat": "Vijftig of niet; Scheepers blijft vlijmscherp."
+      }
+    ],
+    "https://www.plt.nl/programma/christian-van-eijkelenburg-small-talk/08-04-2027-20-30": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "Modern, hip, absurdistisch en werkelijk ontzettend grappig."
+      },
+      {
+        "medium": "I Love Theater",
+        "sterren": 4,
+        "citaat": "Een avond vol verrassingen en diepgang. Een absolute aanrader."
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Verrassend cabaret met talloze mooie animaties en filmbeelden."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Een groot talent voor absurdisme."
+      }
+    ],
+    "https://www.plt.nl/programma/valentina-tóth-revue-revanche/09-04-2027-20-30": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 5,
+        "citaat": "Wildbloei” is een unieke performance van het megatalent Valentina Tóth.” “Kan er echt zoveel talent in één persoon zitten?"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Valentina Tóth heeft een perfect debuutprogramma afgeleverd, een frisse wind in kleinkunstland, een wervelwind.” “Tóth laat niet alleen haar geest, haar fantasie alle kanten op zwaaien zonder de grote lijn te verliezen, zij beheerst ook het ambacht van pianospel, acteren en zang."
+      },
+      {
+        "medium": "NRC",
+        "sterren": 5,
+        "citaat": "Een overweldigend debuut van cabaretier Valentina Tóth over “de hysterische vrouw”."
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 5,
+        "citaat": "Valentina Tóth brengt een fantastische ode aan de hysterische vrouw."
+      }
+    ],
+    "https://www.plt.nl/programma/spruijt-opperman-altijdloos/09-04-2027-20-30": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "Spruijt & Opperman hebben in hun uitvoering iets ontwapenends. Hierdoor kunnen ze werkelijk ieder onderwerp aansnijden zonder dat je je ongemakkelijk voelt."
+      },
+      {
+        "medium": "I Love Theater",
+        "sterren": null,
+        "citaat": "Ik heb in lange tijd niet zo hard gelachen... Vanaf het eerste moment grijpen ze de aandacht en laten die niet meer los."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Je stapt na anderhalf uur Spruijt en Opperman heel vrolijk en met energie weer naar buiten."
+      }
+    ],
+    "https://www.plt.nl/programma/wijsneuzen-gestrand-op-mars-8/11-04-2027-15-00": [
+      {
+        "medium": "Trouw",
+        "sterren": null,
+        "citaat": "Reuze vermakelijk en je steekt er nog wat van op ook."
+      }
+    ],
+    "https://www.plt.nl/programma/oscar-smit-472.000-/15-04-2027-20-30": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Tussen de vele grappen door, weet Smit raak politiek commentaar te leveren."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "De onbetwiste winnaar van Cameretten."
+      }
+    ],
+    "https://www.plt.nl/programma/kim-schuddeboom-hardleers/22-04-2027-20-30": [
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "De sfeer is al snel ontspannen, gezellig, alsof je niet in een theater zit, maar in een groot café."
+      },
+      {
+        "medium": "Scènes",
+        "sterren": 4,
+        "citaat": "Zij heeft de kneepjes van het comedy vak in de vingers en heeft een vrijwel vlekkeloos programma gemaakt dat diepe indruk maakt."
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": 3,
+        "citaat": "Een knappe balans tussen ernst en relativering."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Schuddeboom is een aangename no-nonsenseverteller, bij wie je onder de soms stevige grappen altijd iets zachts blijft zien."
+      }
+    ],
+    "https://www.plt.nl/programma/mus-kapitein-kwaadbaard-en-de-5-slangen/25-04-2027-13-30": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "Een voorstelling die kinderen meeneemt op avontuur en tegelijkertijd laat zien hoeveel er op het toneel mogelijk is wanneer verhaal, spel en verbeeldingskracht samenkomen."
+      },
+      {
+        "medium": "Musicalworld",
+        "sterren": 4,
+        "citaat": "Wat er met alle doeken en lijnen op het toneel wordt gedaan grenst aan het ongelofelijke."
+      },
+      {
+        "medium": "Kidsweek",
+        "sterren": 5,
+        "citaat": "Kapitein Kwaadbaard gromt er lekker op los, maar weet ondertussen zowel Mus als het publiek steeds meer voor zich te winnen."
+      },
+      {
+        "medium": "Musicalsites",
+        "sterren": 5,
+        "citaat": "Niets leidt af van het verhaal en de acteurs, die met hun sterke spel de geliefde personages tot leven brengen en de kinderen helemaal meenemen in het avontuur."
+      }
+    ],
+    "https://www.plt.nl/programma/mus-kapitein-kwaadbaard-en-de-5-slangen/25-04-2027-16-00": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "Een voorstelling die kinderen meeneemt op avontuur en tegelijkertijd laat zien hoeveel er op het toneel mogelijk is wanneer verhaal, spel en verbeeldingskracht samenkomen."
+      },
+      {
+        "medium": "Musicalworld",
+        "sterren": 4,
+        "citaat": "Wat er met alle doeken en lijnen op het toneel wordt gedaan grenst aan het ongelofelijke."
+      },
+      {
+        "medium": "Kidsweek",
+        "sterren": 5,
+        "citaat": "Kapitein Kwaadbaard gromt er lekker op los, maar weet ondertussen zowel Mus als het publiek steeds meer voor zich te winnen."
+      },
+      {
+        "medium": "Musicalsites",
+        "sterren": 5,
+        "citaat": "Niets leidt af van het verhaal en de acteurs, die met hun sterke spel de geliefde personages tot leven brengen en de kinderen helemaal meenemen in het avontuur."
+      }
+    ],
+    "https://www.plt.nl/programma/de-broers-van-arkel-zeg-maar-u/29-04-2027-20-30": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Een goed ingespeeld komisch duo […] dat met hun toneelmatige, theatraal goed uitgedachte voorstelling kan rekenen op de hardste lachmomenten."
+      },
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "De leuk acterende broers laten zien dat de beste grappen vaak zitten in ogenschijnlijk kleine dingen."
+      }
+    ],
+    "https://www.plt.nl/programma/jawad-es-soufi-tnawies/29-04-2027-20-30": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Ontwapenend, ongefilterd en onmogelijk te negeren."
+      }
+    ],
+    "https://www.plt.nl/programma/thijs-kemperink-/14-05-2027-20-30": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Kemperink houdt een goede balans tussen inzichten en gein."
+      },
+      {
+        "medium": "Dagblad van het Noorden",
+        "sterren": 4,
+        "citaat": "… neem Thijs Kemperink serieus, nu hij onhoudbaar is doorgeschoten van stand-up comedy naar cabaret."
+      }
+    ],
+    "https://www.plt.nl/programma/luuk-weggemans-/21-05-2027-20-30": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Weggemans lijkt overal grappen over te kunnen maken… moeiteloos schakelt hij van een mooi gezongen lied naar een kwartier grappen, grollen en publieksinteractie."
+      }
+    ],
+    "https://www.plt.nl/programma/weg-ermee-wirwar/23-05-2027-15-00": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "… een poëtische kritiek op hoe kinderen die op verschillende manieren leren in eenzelfde onderwijsdwangbuis worden gestopt."
+      }
+    ],
+    "https://www.plt.nl/programma/klaas-van-der-eerden-imperfect/02-06-2027-20-30": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Een gevarieerde en vakkundig in elkaar gezette cabaretvoorstelling."
+      },
+      {
+        "medium": "Theaterparadijs",
+        "sterren": null,
+        "citaat": "De perfecte comedyshow, ruim anderhalf uur ongedwongen lachen om fantastische verhalen."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Van der Eerden wil vermaken en dat doet hij. De amusementswaarde ligt hoog!"
+      }
+    ],
+    "https://www.plt.nl/programma/andries-tunru-ravot/10-06-2027-20-30": [
+      {
+        "medium": "I Love Theater",
+        "sterren": 4,
+        "citaat": "Scherp, intelligent en bijzonder grappig… Hier staat een cabaretier die volledig vertrouwt op zijn vakmanschap."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Rasimprovisator Tunru schakelt snel, is zeer ad rem."
+      }
+    ],
+    "https://www.plt.nl/programma/efteling-vertelt-baron-1898/13-06-2027-13-30": [
+      {
+        "medium": "Musicalsites",
+        "sterren": 4,
+        "citaat": "Efteling vertelt: Baron 1898 ademt Efteling."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Hartverwarmende musical brengt een van de spannendste attracties van de Efteling tot leven."
+      },
+      {
+        "medium": "Theatersinnederland.nl",
+        "sterren": 4,
+        "citaat": "Efteling vertelt… Baron 1898 is een gouden vondst voor jong en oud."
+      }
+    ],
+    "https://www.plt.nl/programma/efteling-vertelt-baron-1898/13-06-2027-16-00": [
+      {
+        "medium": "Musicalsites",
+        "sterren": 4,
+        "citaat": "Efteling vertelt: Baron 1898 ademt Efteling."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Hartverwarmende musical brengt een van de spannendste attracties van de Efteling tot leven."
+      },
+      {
+        "medium": "Theatersinnederland.nl",
+        "sterren": 4,
+        "citaat": "Efteling vertelt… Baron 1898 is een gouden vondst voor jong en oud."
       }
     ],
     "https://www.plt.nl/programma/stilte-club-wauw/27-06-2027-10-00": [
@@ -3066,6 +3659,37 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "van 5 sterren Joost Ramaer"
+      }
+    ],
+    "https://www.plt.nl/programma/achilles-10---het-nut-nederlands-theater-festival-heerlen/23-01-2027-16-00": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "…een bijzonder slimme en ontroerende theaterervaring, waarin de relatie tussen kracht en kwetsbaarheid op alle manieren centraal staat."
+      }
+    ],
+    "https://www.plt.nl/programma/achilles-10---het-nut-nederlands-theater-festival-heerlen/23-01-2027-19-00": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "…een bijzonder slimme en ontroerende theaterervaring, waarin de relatie tussen kracht en kwetsbaarheid op alle manieren centraal staat."
+      }
+    ],
+    "https://www.plt.nl/programma/saman-aminis-integratieplan-2-alles-is-perspectief-nederlands-theater-festival-heerlen/23-01-2027-20-30": [
+      {
+        "medium": "NRC",
+        "sterren": 5,
+        "citaat": "Saman Amini drukt je met zachte hand glimlachend kopje-onder in de derrie van de Nederlandse samenleving"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Een zeer relevante cabaretshow, die het verdient om gezien te worden door een divers publiek van Nederlanders met verschillende politieke voorkeur."
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Amini zoekt radicaal naar nuance en werpt zich op als inspirerende verbinder."
       }
     ]
   }

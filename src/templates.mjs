@@ -2670,6 +2670,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${list.length > 12 ? filters(list, { maand: true, waar: true, icoon: true, voorbeeld: "Zoek op plaats of theater", afstand: new Set(list.map((g) => T.get(g.theater).plaats)).size > 1 }) : ""}
         <div id="gigs">${monthGroups(list, { showArtist: false, geenBeeld: true })}</div>
         ${list.length > 12 ? leegBlok : ""}
+        ${recensieSamenvatting(a, list.length ? list : eerder)}
         ${podcastBlok(a)}
         ${a.videos?.length ? videosHtml(a) : ""}
         ${a.nietOpTournee ? `<section class="seo-tekst prose" aria-labelledby="over-titel">
@@ -2736,6 +2737,51 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${v.promotekst.alineas.map((t) => `<p>${esc(t)}</p>`).join("")}
         <p class="promotekst-bron">Tekst: ${esc(v.promotekst.van)}</p>
       </section>` : "";
+
+  // Samenvatting van de recensies op de artiestpagina (verzoek van de eigenaar, 21 december 2026): alleen wat er in de
+  // recensies staat die de zalen en impresariaten citeren, zonder eigen oordeel. Gemiddelde sterren, welke media, en de
+  // citaten met de meeste sterren (elk medium één keer), met een link naar de voorstelling.
+  function recensieSamenvatting(a, gigs) {
+    const vids = [...new Set(gigs.map((g) => g.voorstelling))].filter((vid) => V.get(vid)?.artiesten[0] === a.id);
+    const alle = vids.flatMap((vid) => (V.get(vid).recensies || []).filter((r) => !r.over).map((r) => ({ ...r, vid })));
+    if (!alle.length) return "";
+    const metSterren = alle.filter((r) => r.sterren);
+    const gem = metSterren.length ? metSterren.reduce((t, r) => t + r.sterren, 0) / metSterren.length : 0;
+    const media = [...new Set(alle.map((r) => r.medium))];
+    const titelVan = (vid) => echteTitel(vid) || V.get(vid).titel;
+    const metTitels = new Set(alle.map((r) => r.vid)).size > 1 || vids.length > 1;
+    const enige = vids.length && vids.every((vid) => vid === alle[0].vid) && enigeVoorstelling(alle[0].vid);
+    const gezien = new Set();
+    const keuze = [...alle].sort((x, y) => (y.sterren || 0) - (x.sterren || 0) || x.citaat.length - y.citaat.length)
+      .filter((r) => !gezien.has(r.medium + r.vid) && !gezien.has(r.citaat) && gezien.add(r.medium + r.vid).add(r.citaat)).slice(0, enige ? 6 : 3);
+    const ster = (n) => `<span class="rs-st" aria-label="${n} van 5 sterren">${"★".repeat(n)}<span aria-hidden="true">${"★".repeat(5 - n)}</span></span>`;
+    // Het gemiddelde op een halve ster: 4,5 is vier en een halve ster, niet vijf.
+    const half = Math.round(gem * 2) / 2, heel = Math.floor(half), metHalf = half > heel;
+    const gemSter = `<span class="rs-st" aria-hidden="true">${"★".repeat(heel)}${metHalf ? '<i class="rs-half">★</i>' : ""}<span>${"★".repeat(5 - heel - (metHalf ? 1 : 0))}</span></span>`;
+    const over = (vid) => voorstellingPad.has(vid) && !enige ? `<a href="${voorstellingPad.get(vid)}">${esc(titelVan(vid))}</a>` : esc(titelVan(vid));
+    const zin = `${plural(alle.length, "recensie", "recensies")} van ${opsomming(media.map(esc))}${metTitels ? "" : titelVan(alle[0].vid) ? ` over ${over(alle[0].vid)}` : ""}.`;
+    const perShow = metTitels ? `<ul class="rs-shows">${vids.filter((vid) => alle.some((r) => r.vid === vid)).map((vid) => {
+      const rs = alle.filter((r) => r.vid === vid);
+      return `<li><strong>${over(vid)}</strong>: ${rs.map((r) => `${esc(r.medium)}${r.sterren ? ` ${ster(r.sterren)}` : ""}`).join(", ")}</li>`;
+    }).join("")}</ul>` : "";
+    const meer = !enige ? vids.filter((vid) => voorstellingPad.has(vid) && alle.filter((r) => r.vid === vid).length > keuze.filter((r) => r.vid === vid).length) : [];
+    return `<section class="recensies rs" aria-labelledby="rs-titel">
+        <h2 id="rs-titel" class="sub-head">Recensies van ${esc(a.naam)}</h2>
+        <div class="rs-kaart">
+          ${gem ? `<p class="rs-cijfer"><span class="rs-getal" aria-label="Gemiddeld ${gem.toFixed(1).replace(".", ",")} van 5 sterren">${gem.toFixed(1).replace(".", ",")}</span><span class="rs-uit">${gemSter}<small>gemiddeld uit ${plural(metSterren.length, "recensie", "recensies")} met sterren</small></span></p>` : ""}
+          <p class="rs-zin">${zin}</p>
+          ${perShow}
+        </div>
+        <ul>${keuze.map((r) => `<li>
+          <figure>
+            ${r.sterren ? `<p class="sterren" aria-label="${r.sterren} van 5 sterren">${"★".repeat(r.sterren)}<span aria-hidden="true">${"★".repeat(5 - r.sterren)}</span></p>` : ""}
+            <blockquote><p>${esc(r.citaat)}</p></blockquote>
+            <figcaption><cite>${esc(r.medium)}</cite>${metTitels && titelVan(r.vid) ? ` over ${over(r.vid)}` : ""}</figcaption>
+          </figure>
+        </li>`).join("")}</ul>
+        ${meer.map((vid) => `<p class="rs-meer"><a href="${voorstellingPad.get(vid)}">Alle recensies van ${esc(titelVan(vid))} ›</a></p>`).join("")}
+      </section>`;
+  }
 
   function recensiesHtml(v, list) {
     if (!v.recensies?.length) return "";

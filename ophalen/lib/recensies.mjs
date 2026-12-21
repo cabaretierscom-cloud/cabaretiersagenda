@@ -9,8 +9,8 @@ import { stripTags, decodeEntities } from "./html.mjs";
 const MEDIA = [
   [/^(de\s+)?vol(ks|s|k)?kr?ant$/i, "de Volkskrant"],
   [/^nrc(\s+handelsblad|\s+next)?$/i, "NRC"],
-  [/^(het\s+)?parool(,.*)?$/i, "Het Parool"],
-  [/^trouw$/i, "Trouw"],
+  [/^(het\s+)?p[ae]rool(,.*)?$/i, "Het Parool"],
+  [/^(de\s+)?trouw$/i, "Trouw"],
   [/^(de\s+)?telegraaf$/i, "De Telegraaf"],
   [/^(ad|algemeen dagblad)$/i, "AD"],
   [/^(de\s+)?theaterkrant$/i, "Theaterkrant"],
@@ -71,7 +71,13 @@ export function recensie(medium, citaat, sterren) {
   const s = Number(sterren);
   // "De Volkskrant over Team Solo": een recensie van een andere voorstelling. We bewaren hem met `over`,
   // zodat samenvoegen.mjs hetzelfde citaat ook op andere theaterpagina's kan weren.
-  const [, naam, over] = m.match(/^(.*?)\s+over\s+(.+)$/i) || [, m, null];
+  if (/^["'“‘„]/.test(m)) return null;
+  let [, naam, over] = m.match(/^(.*?)\s+over\s+(.+)$/i) || [, m, null];
+  // "Theaterkrant.nl", "www.pzazz.theater" en "Javier López Piñón, Theaterkrant": de krant zelf.
+  const zonderWww = naam.replace(/^www\./i, "").replace(/\.(nl|be|com)$/i, "");
+  if (bekendMedium(zonderWww)) naam = zonderWww;
+  const naKomma = naam.split(/,\s*/).pop();
+  if (naKomma !== naam && bekendMedium(naKomma)) naam = naKomma;
   return { medium: bekendMedium(naam) || naam, sterren: Number.isInteger(s) && s >= 1 && s <= 5 ? s : null, citaat: c, ...(over ? { over } : {}) };
 }
 
@@ -113,6 +119,30 @@ const HERKENNERS = [
     const blok = b.split(/<\/p>/)[0];
     return recensie(eerste(blok, /<p>([\s\S]*)$/), eerste(blok, /<blockquote>([\s\S]*?)<\/blockquote>/), tel(blok, /<svg/g));
   }),
+  // PLT en Schouwburg Hengelo: quote-block met een tekst, een cite met de krant en sterren als icoontjes of
+  // "4 van 5 sterren"/"Beoordeling: 4/5" voor schermlezers (december 2026).
+  (h) => blokken(h, /<li class="splide__slide/).filter((b) => /quote-block__/.test(b)).map((b) => {
+    b = b.split(/<li class="splide__slide/)[0];
+    const cite = tekst(eerste(b, /class="quote-block__cite[^"]*">([\s\S]*?)<\/cite>/).replace(/<div class="quote-block__rating[\s\S]*?<\/div>/, ""))
+      .replace(/^[\s\S]*Beoordeling:\s*\d\s*\/\s*5/, "").replace(/^[-–—\s]+/, "").trim();
+    const sterren = Number(eerste(b, /(\d)\s*(?:van\s*5|\/\s*5)/)) || tel(b, /class="(?:plt-star|fa fa-star)"/g) || null;
+    // Hier staan ook uitspraken van collega's ("Theo Maassen") en kleine blogs zonder sterren: alleen bekende media of met sterren.
+    if (!bekendMedium(cite) && !sterren) return null;
+    return recensie(cite, eerste(b, /class="quote-block__text[^"]*">([\s\S]*?)<\/(?:blockquote|p)>/), sterren);
+  }),
+  // Orpheus: <blockquote><p>Citaat ★★★★</p><footer> de Volkskrant </footer></blockquote>. Alleen bekende media.
+  (h) => blokken(h, /<blockquote[^>]*>/).map((b) => {
+    b = b.split("</blockquote>")[0];
+    const medium = eerste(b, /<footer[^>]*>([\s\S]*?)<\/footer>/);
+    return bekendMedium(tekst(medium).trim()) ? recensie(medium, eerste(b, /^\s*<p[^>]*>([\s\S]*?)<\/p>/), null) : null;
+  }),
+  // Castellum: <div class="review"><span class="review__stars" style="--stars: 4.0;"> … <blockquote> … <cite>NRC over …</cite>
+  (h) => blokken(h, /<div class="review">/).map((b) => {
+    const st = Number(eerste(b, /--stars:\s*([\d.]+)/));
+    const r = recensie(eerste(b, /<cite[^>]*>([\s\S]*?)<\/cite>/).replace(/:\s*$/, ""), eerste(b, /<blockquote[^>]*>([\s\S]*?)<\/blockquote>/), Number.isInteger(st) ? st : null);
+    // Een collega ("Kasper van der Laan over Bob Koomen") is geen recensie.
+    return r && (bekendMedium(r.medium) || r.sterren) ? r : null;
+  }),
   // Platte tekst: "'Citaat' – de Volkskrant ★★★★" in één alinea, of het citaat in een kop
   // met daaronder "★★★★ De Volkskrant" (Theater aan het Vrijthof). Alleen bekende media.
   (h) => {
@@ -120,6 +150,11 @@ const HERKENNERS = [
     const regels = h.replace(/<head[\s>][\s\S]*?<\/head>|<title>[\s\S]*?<\/title>|<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, "")
       .split(/<\/(?:p|h\d|li|div|blockquote)>|<br\s*\/?>/i).map((r) => stripTags(r)).filter(Boolean);
     const uit = [];
+    // Staat de krant met sterren onder of boven het citaat? Dat bepaalt de eerste zo'n regel op de pagina.
+    const isCitaat = (x) => /^["'“‘„]/.test((x || "").trim());
+    const kopRe = /^[-–—]?\s*([A-Za-z0-9 ]{2,40}?)\s*(★{1,5})$/;
+    const eersteKop = regels.findIndex((r) => kopRe.test(r) && bekendMedium(r.match(kopRe)[1].trim()));
+    const citaatErna = eersteKop >= 0 && !isCitaat(regels[eersteKop - 1]) && isCitaat(regels[eersteKop + 1]);
     regels.forEach((r, i) => {
       let m = r.match(/^(.{15,600}?)["'”’]?\s+[-–—]\s+([A-Za-z0-9 ]{2,40}?)\s*(★{1,5})?\s*$/);
       if (m && bekendMedium(m[2].trim())) return uit.push(recensie(m[2], m[1], m[3]?.length));
@@ -127,6 +162,13 @@ const HERKENNERS = [
       m = r.match(/^(★{1,5})\s*([A-Za-z0-9 ]{2,40})?$/);
       const medium = m && (m[2] || regels[i + 1] || "").trim();
       if (m && bekendMedium(medium) && i > 0 && /^["'“‘]/.test(regels[i - 1])) uit.push(recensie(medium, regels[i - 1], m[1].length));
+      // Amphion en Wilminktheater: het citaat en daaronder "Theaterparadijs ★★★★★", of eerst "NRC ★★★★" en
+      // daaronder het citaat (december 2026).
+      m = r.match(kopRe);
+      if (m && bekendMedium(m[1].trim())) {
+        const c = citaatErna ? regels[i + 1] : regels[i - 1];
+        if (isCitaat(c)) uit.push(recensie(m[1], c, m[2].length));
+      }
     });
     return uit;
   },

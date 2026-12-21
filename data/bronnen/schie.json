@@ -1,7 +1,7 @@
 {
   "bron": "schie",
   "naam": "Theater aan de Schie",
-  "opgehaald": "2026-12-20",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "theater-aan-de-schie",
@@ -625,5 +625,23 @@
       "bron": "https://theateraandeschie.nl/voorstelling/andre-manuel-de-eenzame-ziel"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://theateraandeschie.nl/voorstelling/kasper-van-der-laan": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "De troef van Kasper van der Laan is het samenvallen van zijn fysiek met zijn absurde vondsten"
+      },
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Na zijn briljante debuut is Kasper van der Laan onstuitbaar op weg een Hele Grote te worden."
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Eigenheid is sowieso Van der Laans grote troef"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "bron": "amstelveen",
   "naam": "Schouwburg Amstelveen",
-  "opgehaald": "2026-12-20",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "schouwburg-amstelveen",
@@ -165,7 +165,7 @@
       "genre": "cabaret",
       "datum": "2027-01-27",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/freek-de-jonge/"
     },
@@ -256,7 +256,7 @@
       "genre": "cabaret",
       "datum": "2027-02-04",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/klaas-van-der-eerden/"
     },
@@ -522,6 +522,30 @@
     }
   ],
   "recensies": {
+    "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/andries-tunru/": [
+      {
+        "medium": "I Love Theater",
+        "sterren": null,
+        "citaat": "Scherp, intelligent en bijzonder grappig… Hier staat een cabaretier die volledig vertrouwt op zijn vakmanschap."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Rasimprovisator Tunru schakelt snel, is zeer ad rem"
+      }
+    ],
+    "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/best-wel-jammer-als-je-hier-niet-bij-bent-12/": [
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Als een meestermanipulator laat Batelaan je vóelen hoe je een groep naar iets kan laten verlangen, en welke woede en ressentiment er ontstaat als ze dat vervolgens niet kunnen krijgen."
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "De jeugdvoorstelling Best wel jammer als je hier niet bij bent blaast ‘fomo’ op tot absurde proporties."
+      }
+    ],
     "https://schouwburgamstelveen.nl/nl/delanding/agenda/seizoen-2026-2027/christian-van-eijkelenburg/": [
       {
         "medium": "Theaterparadijs",

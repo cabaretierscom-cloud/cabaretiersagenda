@@ -1,7 +1,7 @@
 {
   "bron": "hengelo",
   "naam": "Schouwburg Hengelo",
-  "opgehaald": "2026-12-19",
+  "opgehaald": "2026-12-21",
   "theaters": [
     {
       "id": "schouwburg-hengelo",
@@ -142,32 +142,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.schouwburghengelo.nl/alles-onder-controle-van-vleuten-en-van-muiswinkel"
-    },
-    {
-      "theater": "schouwburg-hengelo",
-      "artiesten": [
-        "De Toneelmakerij & Dox"
-      ],
-      "titel": "Alice in Wonderland (8+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-19",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.schouwburghengelo.nl/alice-in-wonderland-8--de-toneelmakerij-dox"
-    },
-    {
-      "theater": "schouwburg-hengelo",
-      "artiesten": [
-        "Roel en Jos Maalderink"
-      ],
-      "titel": "Verbroedering",
-      "genre": "cabaret",
-      "datum": "2026-12-19",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.schouwburghengelo.nl/verbroedering-roel-en-jos-maalderink"
     },
     {
       "theater": "schouwburg-hengelo",
@@ -820,5 +794,190 @@
       "bron": "https://www.schouwburghengelo.nl/de-mega-sint-show-het-geheim-van-de-pakjeskluis"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://www.schouwburghengelo.nl/welkom-ongemak-wim-helsen": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Wim Helsen weet er een mooie, geestige en gevoelige theatermonoloog van te maken. Hij zet hierbij zijn hele gereedschapskist als theatermaker in: zijn eigenzinnige humor en zijn bijzondere mimiek."
+      },
+      {
+        "medium": "NRC",
+        "sterren": 5,
+        "citaat": "Wim Helsen flikt het opnieuw. De Vlaamse cabaretier toont zich weer eens een onvolprezen Ti Ta Tovenaar, de man die zonder dat je het doorhebt de tijd stilzet in het theater. En je meeneemt op een reis die je niet ziet aankomen."
+      }
+    ],
+    "https://www.schouwburghengelo.nl/kasper-van-der-laan-ruim": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Kasper van der Laan vervolmaakt zijn geheel eigen comedystijl in zijn derde voorstelling ‘Ruim’."
+      },
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Kasper van der Laan schotelt je in zijn enerverende voorstelling ‘Ruim’ ongekende logica voor."
+      }
+    ],
+    "https://www.schouwburghengelo.nl/merijn-scholten-lemming": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 5,
+        "citaat": "De virtuoze komiek Merijn Scholten speelt in ‘Lemming’ op de toppen van zijn kunnen."
+      },
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Een flitsende voorstelling, vol leuk en expressief acteerwerk."
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Komiek Merijn Scholten heeft een hoop kritiek op de maatschappij, maar is vooral enorm grappig."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Het bloedserieuze verhaal is fantastisch geschreven en laat zien dat Scholten ook kan boeien zónder gekke stemmetjes of ironie."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Merijn Scholten brengt een hilarische ode aan de lanterfantende kudde."
+      }
+    ],
+    "https://www.schouwburghengelo.nl/nu-is-het-nog-rustig-8--theater-artemis-het-zuidelijk-toneel-en-het-paleis": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Een mooie, wezenlijke conclusie: voor wie wél de tijd durft te nemen voor woekerend ongemak en pijnlijke stiltes, is er nog volop hoop."
+      },
+      {
+        "medium": "De Standaard",
+        "sterren": null,
+        "citaat": "Grote emoties gaan van 0 naar 100 in luttele seconden, om dan weer plaats te maken voor iets volstrekt banaals. Alsof je live door Tiktok swipet."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "In sneltreinvaart loodst regisseur Jetse Batelaan zijn jonge publiek door de overprikkelende sleur van het volwassen leven."
+      }
+    ],
+    "https://www.schouwburghengelo.nl/grip-rayen-panday": [
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Panday blijft zichzelf vernieuwen en uitdagen. Wat een welkome, ambitieuze stap zet hij met Grip."
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "In Grip toont Rayen Panday dat hij een complete cabaretier is geworden."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Rayen Panday laat zien hoe vrolijke ongein en serieuze verhalen elkaar mooi versterken."
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Uitermate soepel roert Panday de grote thema’s door erg grappige verhalen."
+      }
+    ],
+    "https://www.schouwburghengelo.nl/pippi-en-de-piraten-6--theater-terra": [
+      {
+        "medium": "Musicalworld",
+        "sterren": 4,
+        "citaat": "Pippi en de Piraten is een feest voor jong en oud."
+      },
+      {
+        "medium": "Musicalsites.nl",
+        "sterren": 4,
+        "citaat": "Deze fantasierijke familievoorstelling is dankzij de sterke cast en de humor zeker de moeite waard."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "De hele productie is een loflied op de fantasie en vindingrijkheid."
+      }
+    ],
+    "https://www.schouwburghengelo.nl/de-voorleeskampioen-4--jansen-de-boer": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Jansen en De Boer zijn een sterk duo. Ze springen goed in op de reacties van de jonge toeschouwers en ook hun onderlinge samenspel is grappig en scherp."
+      }
+    ],
+    "https://www.schouwburghengelo.nl/alleen-maar-lieve-jongens-8--hntjong": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Piet Kooij is fenomenaal als stuiterbal Zeno."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Hartverscheurende, liefdevolle jeugdvoorstelling over (niet) normaal willen zijn."
+      }
+    ],
+    "https://www.schouwburghengelo.nl/mus-kapitein-kwaadbaard-8--sterke-verhalen": [
+      {
+        "medium": "Musicalsites",
+        "sterren": 5,
+        "citaat": "De voorstelling verveelt geen moment."
+      },
+      {
+        "medium": "Kidsweek",
+        "sterren": 5,
+        "citaat": "Zo komt de kleurrijke verzameling figuren uit het boek écht tot leven en word je het verhaal ingezogen."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Al met al is Mus & kapitein Kwaadbaard een avontuurlijke familiemusical, leuk voor zowel fans als hen die het verhaal nog zullen ontdekken."
+      },
+      {
+        "medium": "Musicalworld",
+        "sterren": 4,
+        "citaat": "Creatief en spannend."
+      },
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "Een spannend en humoristisch avontuur"
+      }
+    ],
+    "https://www.schouwburghengelo.nl/demonen-peter-pannekoek": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Grapdichter kan een voorstelling bijna niet zijn.",
+        "over": "DNA"
+      },
+      {
+        "medium": "De Telegraaf",
+        "sterren": 5,
+        "citaat": "Het is een prestatie van formaat dat Peter Pannekoek bewijst dat zelfs veel te lachen valt om een grimmige wereld vol oorlog en polarisatie.",
+        "over": "De Oudejaarsconference 2025"
+      },
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Een verhaal vertellen kun je wel aan hem overlaten. Pannekoek is een van de besten, zo bewijst hij met DNA."
+      },
+      {
+        "medium": "AD",
+        "sterren": 4,
+        "citaat": "Hij spaart niemand, iedereen krijgt ervanlangs.",
+        "over": "de Oudejaarsconference 2025"
+      },
+      {
+        "medium": "Trouw",
+        "sterren": 4,
+        "citaat": "Voor de souplesse waarmee Pannekoek het publiek anderhalf uur aan zijn lippen laat hangen intussen niets dan lof.",
+        "over": "DNA"
+      }
+    ]
+  }
 }
