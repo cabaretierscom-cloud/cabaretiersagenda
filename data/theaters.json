@@ -402,15 +402,10 @@
     "plaats": "Beveren",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.tervesten.be"
-  },
-  {
-    "id": "cc-ter-vesten-beveren-waas",
-    "naam": "CC Ter Vesten",
-    "plaats": "Beveren-Waas",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
+    "website": "https://www.tervesten.be",
+    "oudeIds": [
+      "cc-ter-vesten-beveren-waas"
+    ]
   },
   {
     "id": "cc-de-borre-bierbeek",
