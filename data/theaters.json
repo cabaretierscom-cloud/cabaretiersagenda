@@ -5,7 +5,10 @@
     "plaats": "Aalbeke",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.schouwburgkortrijk.be"
+    "website": "https://www.schouwburgkortrijk.be",
+    "oudeIds": [
+      "oc-aalbeke-kortrijk"
+    ]
   },
   {
     "id": "sint-corneliuskerk-aalbeke",
@@ -172,7 +175,10 @@
     "plaats": "Antwerpen",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.oltrivierenhof.be"
+    "website": "https://www.oltrivierenhof.be",
+    "oudeIds": [
+      "olt-rivierenhof-deurne"
+    ]
   },
   {
     "id": "stadsschouwburg-antwerpen",
@@ -282,21 +288,16 @@
     "website": null
   },
   {
-    "id": "cc-asse",
-    "naam": "CC Asse",
-    "plaats": "Asse",
-    "land": "BE",
-    "soort": "theater",
-    "website": "https://www.asse.be"
-  },
-  {
     "id": "cultuurcentrum-asse",
     "naam": "Cultuurcentrum Asse",
     "plaats": "Asse",
     "land": "BE",
     "soort": "theater",
     "website": "https://www.ccasse.be",
-    "foto": null
+    "foto": null,
+    "oudeIds": [
+      "cc-asse"
+    ]
   },
   {
     "id": "cultuurzaal-oud-gasthuis-asse",
@@ -417,11 +418,14 @@
   },
   {
     "id": "kimpel-bilzen",
-    "naam": "Kimpel",
+    "naam": "De Kimpel",
     "plaats": "Bilzen",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.cultuurhuisbilzenhoeselt.be"
+    "website": "https://www.cultuurhuisbilzenhoeselt.be",
+    "oudeIds": [
+      "de-kimpel-bilzen-hoeselt"
+    ]
   },
   {
     "id": "cultuurhuis-bilzen-hoeselt",
@@ -430,14 +434,6 @@
     "land": "BE",
     "soort": "theater",
     "website": "http://cultuurhuisbilzenhoeselt.be"
-  },
-  {
-    "id": "de-kimpel-bilzen-hoeselt",
-    "naam": "De Kimpel",
-    "plaats": "Bilzen-Hoeselt",
-    "land": "BE",
-    "soort": "theater",
-    "website": "https://www.cultuurhuisbilzenhoeselt.be"
   },
   {
     "id": "domein-leiedal-bissegem",
@@ -820,14 +816,6 @@
     "website": null
   },
   {
-    "id": "olt-rivierenhof-deurne",
-    "naam": "OLT Rivierenhof",
-    "plaats": "Deurne",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
-  },
-  {
     "id": "pixel-on-stage-deurne",
     "naam": "Pixel on Stage",
     "plaats": "Deurne",
@@ -1205,7 +1193,11 @@
     "land": "BE",
     "soort": "theater",
     "website": "https://www.ccstrombeek.be",
-    "foto": null
+    "foto": null,
+    "oudeIds": [
+      "cultuurcentrum-strombeek",
+      "cultuurcentrum-strombeek-strombeek-bever"
+    ]
   },
   {
     "id": "kaffee-claude-haacht",
@@ -1617,14 +1609,6 @@
     "website": "https://www.kortenberg.be"
   },
   {
-    "id": "oc-aalbeke-kortrijk",
-    "naam": "OC Aalbeke",
-    "plaats": "Kortrijk",
-    "land": "BE",
-    "soort": "theater",
-    "website": "https://www.schouwburgkortrijk.be"
-  },
-  {
     "id": "schouwburg-kortrijk",
     "naam": "Schouwburg Kortrijk",
     "plaats": "Kortrijk",
@@ -1647,14 +1631,6 @@
     "land": "BE",
     "soort": "theater",
     "website": "https://www.delijsterbes.be"
-  },
-  {
-    "id": "t-loze-vissertje-kruibeke",
-    "naam": "'t Loze Vissertje",
-    "plaats": "Kruibeke",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
   },
   {
     "id": "de-ververie-kuurne",
@@ -2074,15 +2050,10 @@
     "plaats": "Nazareth",
     "land": "BE",
     "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "cc-nova-nazareth-de-pinte",
-    "naam": "CC Nova",
-    "plaats": "Nazareth-De Pinte",
-    "land": "BE",
-    "soort": "theater",
-    "website": "https://popallure.be"
+    "website": null,
+    "oudeIds": [
+      "cc-nova-nazareth-de-pinte"
+    ]
   },
   {
     "id": "jh-jokot-niel",
@@ -2363,15 +2334,10 @@
     "plaats": "Puurs",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.uitinpuurssintamands.be"
-  },
-  {
-    "id": "cc-binder-puurs-sint-amands",
-    "naam": "CC Binder",
-    "plaats": "Puurs-Sint-Amands",
-    "land": "BE",
-    "soort": "theater",
-    "website": "https://www.uitinpuurssintamands.be"
+    "website": "https://www.uitinpuurssintamands.be",
+    "oudeIds": [
+      "cc-binder-puurs-sint-amands"
+    ]
   },
   {
     "id": "gc-de-wouwer-ravels",
@@ -2509,7 +2475,10 @@
     "plaats": "Rupelmonde",
     "land": "BE",
     "soort": "theater",
-    "website": null
+    "website": null,
+    "oudeIds": [
+      "t-loze-vissertje-kruibeke"
+    ]
   },
   {
     "id": "gc-den-egger-scherpenheuvel",
@@ -2517,15 +2486,10 @@
     "plaats": "Scherpenheuvel",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.denegger.be"
-  },
-  {
-    "id": "gc-den-egger-scherpenheuvel-zichem",
-    "naam": "GC Den Egger",
-    "plaats": "Scherpenheuvel-Zichem",
-    "land": "BE",
-    "soort": "theater",
-    "website": "https://www.scherpenheuvel-zichem.be"
+    "website": "https://www.denegger.be",
+    "oudeIds": [
+      "gc-den-egger-scherpenheuvel-zichem"
+    ]
   },
   {
     "id": "werf-44-schilde",
@@ -2578,20 +2542,15 @@
     "website": null
   },
   {
-    "id": "gc-de-boesdaalhoeve-sint-genesius-rhode",
-    "naam": "GC de Boesdaalhoeve",
-    "plaats": "Sint-Genesius Rhode",
-    "land": "BE",
-    "soort": "theater",
-    "website": "https://www.deboesdaalhoeve.be"
-  },
-  {
     "id": "de-boesdaalhoeve-sint-genesius-rode",
     "naam": "De Boesdaalhoeve",
     "plaats": "Sint-Genesius-Rode",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.deboesdaalhoeve.be"
+    "website": "https://www.deboesdaalhoeve.be",
+    "oudeIds": [
+      "gc-de-boesdaalhoeve-sint-genesius-rhode"
+    ]
   },
   {
     "id": "gc-de-route-sint-gillis-waas",
@@ -2639,15 +2598,10 @@
     "plaats": "Sint-Truiden",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.debogaard.be"
-  },
-  {
-    "id": "cc-de-boogaard-sint-truiden",
-    "naam": "CC De Boogaard",
-    "plaats": "Sint-Truiden",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
+    "website": "https://www.debogaard.be",
+    "oudeIds": [
+      "cc-de-boogaard-sint-truiden"
+    ]
   },
   {
     "id": "spiegeltent-stabroek",
@@ -2672,23 +2626,6 @@
     "land": "BE",
     "soort": "theater",
     "website": "https://www.cultuurhuisstekene.be"
-  },
-  {
-    "id": "cultuurcentrum-strombeek",
-    "naam": "Cultuurcentrum Strombeek",
-    "plaats": "Strombeek",
-    "land": "BE",
-    "soort": "theater",
-    "website": "https://www.ccstrombeek.be",
-    "foto": null
-  },
-  {
-    "id": "cultuurcentrum-strombeek-strombeek-bever",
-    "naam": "Cultuurcentrum Strombeek",
-    "plaats": "Strombeek-Bever",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
   },
   {
     "id": "festivel-temse",
@@ -3494,7 +3431,10 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.icoontheater.nl",
-    "foto": null
+    "foto": null,
+    "oudeIds": [
+      "icoontheater-den-haag"
+    ]
   },
   {
     "id": "theater-de-kamers-amersfoort",
@@ -3543,6 +3483,17 @@
       },
       "datum": "2017-01-01"
     }
+  },
+  {
+    "id": "bijlmer-parktheater-amsterdam",
+    "naam": "Bijlmer Parktheater",
+    "plaats": "Amsterdam",
+    "land": "NL",
+    "soort": "theater",
+    "website": null,
+    "oudeIds": [
+      "bijlmer-parktheater-den-haag"
+    ]
   },
   {
     "id": "cc-amstel-amsterdam",
@@ -3912,7 +3863,10 @@
     "plaats": "Arnhem",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.musisenstadstheater.nl"
+    "website": "https://www.musisenstadstheater.nl",
+    "oudeIds": [
+      "musis-stadstheater-den-haag"
+    ]
   },
   {
     "id": "theater-de-leeuw-arnhem",
@@ -3952,7 +3906,10 @@
         "taal": "nl"
       },
       "datum": "2021-08-25"
-    }
+    },
+    "oudeIds": [
+      "theater-de-nieuwe-kolk-den-haag"
+    ]
   },
   {
     "id": "podium-zuidhaege-assen",
@@ -4113,15 +4070,10 @@
     "plaats": "Best",
     "land": "NL",
     "soort": "theater",
-    "website": "https://tejaterke.nl"
-  },
-  {
-    "id": "best",
-    "naam": "Best",
-    "plaats": "Best",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://tejaterke.nl"
+    "website": "https://tejaterke.nl",
+    "oudeIds": [
+      "best"
+    ]
   },
   {
     "id": "theater-de-molen-beuningen",
@@ -4583,22 +4535,6 @@
     "website": "https://www.amare.nl"
   },
   {
-    "id": "bijlmer-parktheater-den-haag",
-    "naam": "Bijlmer Parktheater",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "de-oosterpoort-den-haag",
-    "naam": "De Oosterpoort",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
     "id": "diligentia-den-haag",
     "naam": "Diligentia",
     "plaats": "Den Haag",
@@ -4639,14 +4575,6 @@
     "website": "https://www.hnt.nl"
   },
   {
-    "id": "icoontheater-den-haag",
-    "naam": "ICOONtheater",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
     "id": "inter-city-den-haag",
     "naam": "Inter-City",
     "plaats": "Den Haag",
@@ -4679,30 +4607,6 @@
     }
   },
   {
-    "id": "lindenberg-den-haag",
-    "naam": "Lindenberg",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "maaspodium-den-haag",
-    "naam": "Maaspodium",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "musis-stadstheater-den-haag",
-    "naam": "Musis Stadstheater",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
     "id": "pepijn-den-haag",
     "naam": "Pepijn",
     "plaats": "Den Haag",
@@ -4723,22 +4627,6 @@
   {
     "id": "plt-den-haag",
     "naam": "PLT",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "podium-hoge-woerd-den-haag",
-    "naam": "Podium Hoge Woerd",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "schouwburg-kunstmin-den-haag",
-    "naam": "Schouwburg Kunstmin",
     "plaats": "Den Haag",
     "land": "NL",
     "soort": "theater",
@@ -4775,30 +4663,6 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.theaterdakota.nl"
-  },
-  {
-    "id": "theater-de-nieuwe-kolk-den-haag",
-    "naam": "Theater De Nieuwe Kolk",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "theater-kikker-den-haag",
-    "naam": "Theater Kikker",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "theater-speelhuis-den-haag",
-    "naam": "Theater Speelhuis",
-    "plaats": "Den Haag",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
   },
   {
     "id": "theater-de-kampanje",
@@ -4918,7 +4782,10 @@
         "taal": "nl"
       },
       "datum": "2011-09-10"
-    }
+    },
+    "oudeIds": [
+      "schouwburg-kunstmin-den-haag"
+    ]
   },
   {
     "id": "schouwburg-de-lawei",
@@ -5400,7 +5267,10 @@
         "taal": "nl"
       },
       "datum": "2010-05-24"
-    }
+    },
+    "oudeIds": [
+      "de-oosterpoort-den-haag"
+    ]
   },
   {
     "id": "lutherse-kerk-groningen",
@@ -5819,7 +5689,10 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://theaterspeelhuis.nl",
-    "foto": false
+    "foto": false,
+    "oudeIds": [
+      "theater-speelhuis-den-haag"
+    ]
   },
   {
     "id": "cascade-hendrik-ido-ambacht",
@@ -5867,15 +5740,10 @@
     "plaats": "Hillegom",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.kultureleraadhillegom.nl"
-  },
-  {
-    "id": "stichting-cultuur-beleving-hillegom",
-    "naam": "Stichting Cultuur Beleving Hillegom",
-    "plaats": "Hillegom",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://www.kultureleraadhillegom.nl"
+    "website": "https://www.kultureleraadhillegom.nl",
+    "oudeIds": [
+      "stichting-cultuur-beleving-hillegom"
+    ]
   },
   {
     "id": "cc-elckerlyc-hilvarenbeek",
@@ -5919,24 +5787,6 @@
     "foto": null
   },
   {
-    "id": "c-punt-de-kleine-meer-hoofddorp",
-    "naam": "C punt De Kleine meer",
-    "plaats": "Hoofddorp",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://www.cpunt.nl",
-    "foto": {
-      "bestand": "/fotos/theaters/c-punt-de-kleine-meer-hoofddorp.jpg",
-      "alt": "C punt De Kleine meer in Hoofddorp",
-      "promo": true,
-      "van": "Eigenaar van Cabaretiers.com",
-      "toestemming": "Toestemming van de eigenaar (november 2026) om de beelden van de theatersites te gebruiken; dit is het deelbeeld van de homepage van de zaal.",
-      "bron": "https://www.cpunt.nl/",
-      "breedte": 800,
-      "hoogte": 600
-    }
-  },
-  {
     "id": "cpunt",
     "naam": "Cpunt",
     "plaats": "Hoofddorp",
@@ -5952,7 +5802,10 @@
       "bron": "https://www.cpunt.nl/",
       "breedte": 800,
       "hoogte": 600
-    }
+    },
+    "oudeIds": [
+      "c-punt-de-kleine-meer-hoofddorp"
+    ]
   },
   {
     "id": "de-tamboer-hoogeveen",
@@ -6649,7 +6502,10 @@
     "plaats": "Nijmegen",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.delindenberg.com"
+    "website": "https://www.delindenberg.com",
+    "oudeIds": [
+      "lindenberg-den-haag"
+    ]
   },
   {
     "id": "lux-nijmegen",
@@ -6862,15 +6718,11 @@
     "plaats": "Oostknollendam",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.pook-oostknollendam.nl"
-  },
-  {
-    "id": "stichting-pook-oostknollendam",
-    "naam": "Stichting Pook",
-    "plaats": "Oostknollendam",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://www.pook-oostknollendam.nl"
+    "website": "https://www.pook-oostknollendam.nl",
+    "oudeIds": [
+      "stichting-pook-oostknollendam",
+      "pook-oostknollendam"
+    ]
   },
   {
     "id": "de-kunstgreep-oostzaan",
@@ -7293,6 +7145,17 @@
     "foto": null
   },
   {
+    "id": "maaspodium-rotterdam",
+    "naam": "Maaspodium",
+    "plaats": "Rotterdam",
+    "land": "NL",
+    "soort": "theater",
+    "website": null,
+    "oudeIds": [
+      "maaspodium-den-haag"
+    ]
+  },
+  {
     "id": "nieuwe-luxor",
     "naam": "Nieuwe Luxor Theater",
     "plaats": "Rotterdam",
@@ -7535,16 +7398,10 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://ontdekpoort.nl",
-    "foto": null
-  },
-  {
-    "id": "theater-sneek",
-    "naam": "Theater Sneek",
-    "plaats": "Sneek",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://theatersneek.nl",
-    "foto": false
+    "foto": null,
+    "oudeIds": [
+      "theater-sneek"
+    ]
   },
   {
     "id": "theater-sneek-noorderkerkzaal",
@@ -8006,7 +7863,10 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.podiumhogewoerd.nl",
-    "foto": null
+    "foto": null,
+    "oudeIds": [
+      "podium-hoge-woerd-den-haag"
+    ]
   },
   {
     "id": "schiller-theater-utrecht",
@@ -8048,6 +7908,17 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.theaterdemusketon.nl"
+  },
+  {
+    "id": "theater-kikker-utrecht",
+    "naam": "Theater Kikker",
+    "plaats": "Utrecht",
+    "land": "NL",
+    "soort": "theater",
+    "website": null,
+    "oudeIds": [
+      "theater-kikker-den-haag"
+    ]
   },
   {
     "id": "tivolivredenburg-utrecht",

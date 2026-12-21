@@ -31,7 +31,9 @@
     "zwolle|zwolse-theaters-odeon": "odeon-zwolle",
     "rotterdam|tr-schouwburg": "theater-rotterdam",
     "beusichem|theater-heerenlogement-dubbel-met-farida-laan": "het-heerenlogement-beusichem",
-    "kerkrade|plt-theater-kerkrade": "theater-kerkrade"
+    "kerkrade|plt-theater-kerkrade": "theater-kerkrade",
+    "oostknollendam|pook": "dorpshuis-oostknollendam",
+    "oostknollendam|stichting-pook": "dorpshuis-oostknollendam"
   },
   "samenvoegen": {
     "cc-ter-vesten-beveren-waas": "cc-ter-vesten-beveren",
@@ -79,13 +81,47 @@
     "chasse-theater-breda": "chasse",
     "zaantheater-zaandam": "zaantheater",
     "zwolse-theaters-zwolle": "de-zwolse-theaters-zwolle",
-    "theaterkerk-wadway": "theaterkerk-wadway-spanbroek"
+    "theaterkerk-wadway": "theaterkerk-wadway-spanbroek",
+    "oc-aalbeke-kortrijk": "oc-aalbeke",
+    "olt-rivierenhof-deurne": "olt-rivierenhof-antwerpen",
+    "cc-asse": "cultuurcentrum-asse",
+    "de-kimpel-bilzen-hoeselt": "kimpel-bilzen",
+    "cultuurcentrum-strombeek": "cc-strombeek-grimbergen",
+    "cultuurcentrum-strombeek-strombeek-bever": "cc-strombeek-grimbergen",
+    "cc-nova-nazareth-de-pinte": "cc-nova-nazareth",
+    "cc-binder-puurs-sint-amands": "cc-binder-puurs",
+    "gc-den-egger-scherpenheuvel-zichem": "gc-den-egger-scherpenheuvel",
+    "gc-de-boesdaalhoeve-sint-genesius-rhode": "de-boesdaalhoeve-sint-genesius-rode",
+    "cc-de-boogaard-sint-truiden": "cc-de-bogaard-sint-truiden",
+    "t-loze-vissertje-kruibeke": "t-loze-vissertje-rupelmonde",
+    "theater-sneek": "poort-theater-sneek",
+    "best": "t-tejaterke-best",
+    "stichting-pook-oostknollendam": "dorpshuis-oostknollendam",
+    "stichting-cultuur-beleving-hillegom": "kulturele-raad-hillegom",
+    "c-punt-de-kleine-meer-hoofddorp": "cpunt",
+    "theater-de-nieuwe-kolk-den-haag": "de-nieuwe-kolk",
+    "de-oosterpoort-den-haag": "de-oosterpoort",
+    "podium-hoge-woerd-den-haag": "podium-hoge-woerd-utrecht",
+    "schouwburg-kunstmin-den-haag": "kunstmin",
+    "theater-speelhuis-den-haag": "theater-het-speelhuis",
+    "icoontheater-den-haag": "icoontheater-amersfoort",
+    "musis-stadstheater-den-haag": "stadstheater-arnhem",
+    "lindenberg-den-haag": "lindenberg-cultuurhuis-nijmegen",
+    "pook-oostknollendam": "dorpshuis-oostknollendam"
   },
   "verbeteren": {
-    "oc-de-wervel-bellegem": { "website": false },
-    "oc-vondel-meulebeke": { "website": false },
-    "cc-nova-eke": { "website": false },
-    "cultuurcentrum-strombeek-strombeek-bever": { "naam": "Cultuurcentrum Strombeek" },
+    "oc-de-wervel-bellegem": {
+      "website": false
+    },
+    "oc-vondel-meulebeke": {
+      "website": false
+    },
+    "cc-nova-eke": {
+      "website": false
+    },
+    "cultuurcentrum-strombeek-strombeek-bever": {
+      "naam": "Cultuurcentrum Strombeek"
+    },
     "de-pinte-polderbos": {
       "naam": "Polderbos",
       "plaats": "De Pinte",
@@ -187,6 +223,9 @@
     },
     "meervaart-amsterdam": {
       "naam": "De Meervaart"
+    },
+    "kimpel-bilzen": {
+      "naam": "De Kimpel"
     }
   }
 }
