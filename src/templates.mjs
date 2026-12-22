@@ -1003,6 +1003,15 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // (optie C, verzoek van de eigenaar 15 december 2026).
   // `a` is een artiest of een festival (`{ festival: true }`).
   const podcastsVan = (a) => PODCASTS.filter((p) => (a.festival ? p.festivals : p.artiesten).includes(a.id));
+  // Podcasts in de gestructureerde gegevens (verzoek van de eigenaar, december 2026): de reeks met de makers en de feed.
+  const podcastLd = (p) => ({
+    "@type": "PodcastSeries", "@id": URL(podPad(p) + "#podcast-" + p.id), name: p.naam, description: p.omschrijving,
+    url: p.website || p.apple || p.spotify || URL(podPad(p)), inLanguage: p.taal || "nl",
+    ...(p.feed ? { webFeed: p.feed } : {}),
+    ...(() => { const same = [p.apple, p.spotify, p.website].filter(Boolean); return same.length ? { sameAs: same } : {}; })(),
+    ...(p.hoes ? { image: URL(`/fotos/podcasts/${p.hoes.bestand}`) } : {}),
+    ...(p.artiesten.length ? { actor: p.artiesten.map((x) => ({ "@id": artiestLd(x)["@id"] })) } : { publisher: { "@id": URL(`/festivals/${p.festivals[0]}/#festival`) } }),
+  });
   function podcastKnop(a) {
     const lijst = podcastsVan(a);
     if (!lijst.length) return "";
@@ -1426,8 +1435,9 @@ ${podcastRij()}
 </article>`;
     return layout({ title: n.titel, description: zinnen(...n.alineas.join(" ").split(/(?<=\.)\s+/)), path: nieuwsPad(n), section: "nieuws", body,
       schema: { type: "WebPage", foto: metFoto, kruimels: [["Nieuws", "/nieuws/"], [n.titel, nieuwsPad(n)]], hoofd: { "@id": URL(nieuwsPad(n)) + "#bericht" },
-        extra: [{ "@type": "NewsArticle", "@id": URL(nieuwsPad(n)) + "#bericht", headline: n.titel, datePublished: n.datum, inLanguage: "nl", publisher: { "@id": ORG_ID }, author: { "@id": ORG_ID }, isBasedOn: n.bronnen.map(([, url]) => url),
-          ...(metFoto ? { image: URL(metFoto.foto.bestand) } : {}),
+        extra: [{ "@type": "NewsArticle", "@id": URL(nieuwsPad(n)) + "#bericht", headline: n.titel, datePublished: n.datum, dateModified: n.gewijzigd || n.datum, url: URL(nieuwsPad(n)), mainEntityOfPage: { "@id": URL(nieuwsPad(n)) + "#pagina" }, inLanguage: "nl", publisher: { "@id": ORG_ID }, author: { "@id": ORG_ID }, isBasedOn: n.bronnen.map(([, url]) => url),
+          // Google wil bij een nieuwsbericht een beeld: het eigen beeld, anders de foto van de artiest, anders het deelbeeld.
+          image: URL(metFoto?.foto.bestand || (a?.foto ? a.foto.bestand : "/deelafbeelding.png")),
           ...(a ? { about: { "@type": "Person", name: a.naam, url: URL(artiestPad(a.id)) } } : t ? { about: { "@type": "Place", name: t.naam } } : {}) }] } });
   }
 
@@ -2644,6 +2654,18 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
 
   // Korte intro in de kop van de artiestpagina: de eerste zin van Wikipedia, anders uit de agenda (wat en waar, zonder
   // aantallen; verzoek van de eigenaar december 2026).
+  // Op de eigen artiestpagina meer over de artiest (verzoek van de eigenaar, december 2026): de intro als omschrijving
+  // (of de eigen omschrijving van de website) en bij een persoon het vak, uit de genres van de eigen voorstellingen.
+  const COMEDIAN = new Set(["stand-up", "open-mic", "improvisatie", "engelstalig"]);
+  const CABARETIER = new Set(["cabaret", "muzikaal", "satire", "actueel", "oudejaarsconference", "kleinkunst"]);
+  function artiestVolledigLd(a, list) {
+    const ld = artiestLd(a.id);
+    const omschrijving = ARTIEST_BIOS[a.id]?.intro || ARTIEST_OMSCHRIJVINGEN[a.id]?.tekst;
+    const genres = telPer((list.length ? list : db.eerderVoorArtist(a.id)).map((g) => V.get(g.voorstelling)?.genre).filter(Boolean), (x) => x);
+    const hoofd = genres[0]?.[0];
+    const vak = ld["@type"] === "Person" && hoofd ? (COMEDIAN.has(hoofd) ? "Comedian" : CABARETIER.has(hoofd) ? "Cabaretier" : null) : null;
+    return { ...ld, ...(omschrijving ? { description: omschrijving } : {}), ...(vak ? { jobTitle: vak } : {}) };
+  }
   function artiestIntro(a, list) {
     const b = ARTIEST_BIOS[a.id];
     if (b) return `<p class="zaal-bio">${esc(b.intro)}</p>`;
@@ -2762,7 +2784,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       ? [`${a.naam} – ${titles[0]}: speellijst ${jarenTitel} en tickets`, `${a.naam} – ${titles[0]}: speellijst ${jarenTitel}`].find((t) => t.length <= 60) : null;
     const titel = !list.length ? (a.nietOpTournee || eerder.length ? `${a.naam} speellijst en voorstellingen` : a.naam)
       : metShow || [`${a.naam} speellijst ${jarenTitel}: tournee en tickets`, `${a.naam} speellijst ${jarenTitel} en tickets`].find((t, i) => t.length <= [47, 60][i]) || `${a.naam} speellijst ${jarenTitel}`;
-    return layout({ title: titel, description: desc, path: `/artiesten/${a.id}/`, section: "artiesten", body, schema: { type: "ProfilePage", foto: a.foto ? a : null, kruimels: [["Artiesten", "/artiesten/"], [a.naam, `/artiesten/${a.id}/`]], hoofd: { "@id": artiestLd(a.id)["@id"] }, extra: [artiestLd(a.id), ...eventsLd(list), ...(list.length ? [faqLd(artiestVragen(a, list), `/artiesten/${a.id}/`)] : [])] } });
+    return layout({ title: titel, description: desc, path: `/artiesten/${a.id}/`, section: "artiesten", body, schema: { type: "ProfilePage", foto: a.foto ? a : null, kruimels: [["Artiesten", "/artiesten/"], [a.naam, `/artiesten/${a.id}/`]], hoofd: { "@id": artiestLd(a.id)["@id"] }, extra: [artiestVolledigLd(a, list), ...podcastsVan(a).map(podcastLd), ...eventsLd(list), ...(list.length ? [faqLd(artiestVragen(a, list), `/artiesten/${a.id}/`)] : [])] } });
   }
 
   function voorstellingTekst(vid, list) {
@@ -3572,7 +3594,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           ...(f.website ? { sameAs: f.website } : {}),
           location: { "@type": "City", name: f.plaats }, eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
           ...(list.length ? { startDate: isoWithOffset(list[0].datum, list[0].tijd), endDate: isoWithOffset(list.at(-1).datum, list.at(-1).tijd), subEvent: list.slice(0, 100).map((g) => ({ "@id": eventId(g) })) } : {}),
-        }, ...eventsLd(list)],
+        }, ...podcastsVan({ ...f, festival: true }).map(podcastLd), ...eventsLd(list)],
       } });
   }
 
