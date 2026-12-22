@@ -27,11 +27,11 @@ const gekozen = process.env.SPOTLIGHT
   ? process.env.SPOTLIGHT.split(",").map((id) => alle.find((s) => s.id === id) || (() => { throw new Error(`Geen spotlight voor ${id}`); })())
   : alle.slice(0, AANTAL);
 
-// Instagram- en TikTok-namen van artiesten (data/artiest-links.json), om ze in het bijschrift te noemen.
+// Instagram-, TikTok- en YouTube-namen van artiesten (data/artiest-links.json), om ze in het bijschrift te noemen.
 const links = existsSync(join(root, "data/artiest-links.json")) ? JSON.parse(readFileSync(join(root, "data/artiest-links.json"), "utf8")) : {};
 const handle = (id, net) => {
   const url = links[id]?.[net];
-  const m = url && url.match(net === "tiktok" ? /tiktok\.com\/@([\w.]+)/ : /instagram\.com\/([\w.]+)/);
+  const m = url && url.match(net === "tiktok" ? /tiktok\.com\/@([\w.]+)/ : net === "youtube" ? /youtube\.com\/@([\w.-]+)/ : /instagram\.com\/([\w.]+)/);
   return m ? `@${m[1]}` : "";
 };
 
@@ -78,7 +78,7 @@ for (const formaat of FORMATEN) {
       let titel = `${s.artiest}${s.titel ? `: ${s.titel}` : ""} ${sterren(s.quote)}(${s.quote.medium})`;
       if (titel.length > 90) titel = `${s.artiest}${s.titel ? `: ${s.titel}` : ""}`.slice(0, 90);
       teksten.push(`## ${naam}`, "", `**Titel:** ${titel} #Shorts`, "",
-        `**Beschrijving:** ${quote}. ${wie} is nog te zien in ${waar}. Alle speeldata en kaarten op cabaretiers.com.`, "",
+        `**Beschrijving:** ${quote}. ${wie}${handle(s.artiestId, "youtube") ? ` (${handle(s.artiestId, "youtube")})` : ""} is nog te zien in ${waar}. Alle speeldata en kaarten op cabaretiers.com.`, "",
         "#cabaret #comedy #theater #cabaretiers", "");
     } else {
       const tag = handle(s.artiestId, formaat === "tiktok" ? "tiktok" : "instagram");
