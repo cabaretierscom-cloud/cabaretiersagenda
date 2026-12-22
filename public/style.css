@@ -2446,7 +2446,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .bio-meer[open] summary { margin-bottom: 16px; }
 .artiest-kop .zaal-bio { margin-bottom: 4px; }
 
-/* ---------- 404-pagina (voorstel december 2026, tak voorstel-404-pagina) ----------
+/* ---------- 404-pagina (live sinds 22 december 2026, ontwerp op de tak voorstel-404-pagina) ----------
    Geel kopvlak met een scheef toegangskaartje "404", zoekbalk en "Bedoelde je misschien", daaronder de
    snelkoppelingen en de boekenplank (in het licht grijze vlak, op elke schermbreedte). */
 .fout-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 48px; align-items: center; }

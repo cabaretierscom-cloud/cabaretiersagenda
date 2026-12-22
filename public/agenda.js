@@ -97,7 +97,7 @@
     m.hidden = false;
   };
 
-  // ---------- 404: "Bedoelde je misschien" (voorstel december 2026) ----------
+  // ---------- 404: "Bedoelde je misschien" (december 2026) ----------
   // De woorden uit het kapotte adres (/artiesten/theo-maassen/ratatatata-3/ geeft theo maassen ratatatata) gaan in
   // de zoekbalk, en worden vergeleken met de namen van alle pagina's uit /paginas.js (gemaakt door build.mjs).
   // Per pagina telt hoeveel woorden erin staan of erop lijken (tikfouten); de beste vijf staan onder de zoekbalk.

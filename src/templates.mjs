@@ -3993,7 +3993,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   }
 
 
-  // 404 (voorstel december 2026, verzoek van de eigenaar, tak voorstel-404-pagina): het gele kopvlak met een
+  // 404 (live sinds 22 december 2026, verzoek van de eigenaar, ontwerp op de tak voorstel-404-pagina): het gele kopvlak met een
   // toegangskaartje "Rij 4, stoel 04", de zoekbalk, en "Bedoelde je misschien": agenda.js haalt de woorden uit het
   // kapotte adres en zoekt ze in de namen van alle pagina's (/paginas.js, gemaakt door build.mjs). Daaronder de
   // snelkoppelingen en de boekenplank. De server toont deze pagina bij elk onbekend adres, dus alle links zijn absoluut.
