@@ -939,7 +939,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // klikken uit data/ga-dashboard.json, product via subid in de link); bij gelijke stand de volgorde van data/bol.json.
   function lachendLezen(plek) {
     const items = [...new Map(BOL.filter((b) => !["lp", "cd"].includes(b.soort)).map((b) => [b.productId, b])).values()]
-      .map((b, i) => [b, bolKlikken.get(b.productId) || 0, i]).sort((x, y) => y[1] - x[1] || x[2] - y[2]).map(([b]) => b);
+      .map((b, i) => [b, bolKlikken.get(b.productId) || 0, i]).sort((x, y) => (y[0].vooraan ? 1 : 0) - (x[0].vooraan ? 1 : 0) || y[1] - x[1] || x[2] - y[2]).map(([b]) => b);
     if (!items.length) return "";
     const boek = (b) => {
       const wie = b.auteur || (b.artiest && A.get(b.artiest)?.naam) || "";
