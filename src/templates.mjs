@@ -698,6 +698,30 @@ ${kruimelpadHtml(schema?.kruimels)}${body}
     return videos;
   }
 
+  // Spotlight-video's (scripts/social-spotlight.mjs, december 2026): één voorstelling per video, de persquote
+  // vanaf het eerste beeld. Alleen voorstellingen met een promobeeld, een quote en komende speeldata (niet
+  // uitverkocht of geannuleerd); de meeste sterren eerst, dan het aantal speeldata. Met de plaatsen waar
+  // de voorstelling nog staat (meeste avonden eerst), zodat de video ook over een week nog klopt.
+  function socialSpotlight() {
+    const gezien = new Set();
+    return metPromobeeld().map(({ v, list }) => ({ v, list: list.filter((g) => g.status !== "uitverkocht"), quote: besteCitaat(v) }))
+      .filter(({ list, quote }) => list.length && quote)
+      .sort((x, y) => (y.quote.sterren || 0) - (x.quote.sterren || 0) || y.list.length - x.list.length)
+      .filter(({ v }) => !gezien.has(v.artiesten[0]) && gezien.add(v.artiesten[0]))
+      .map(({ v, list, quote }) => {
+        const perPlaats = new Map();
+        for (const g of list) { const p = T.get(g.theater)?.plaats; if (p) perPlaats.set(p, (perPlaats.get(p) || 0) + 1); }
+        const a = A.get(v.artiesten[0]);
+        return {
+          id: v.id, artiestId: a.id, artiest: artistNames(v.id), titel: echteTitel(v.id) || v.titel,
+          kleur: a.kleur, ink: ink(a.kleur), foto: v.foto, quote,
+          plaatsen: [...perPlaats].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], "nl")).map(([p]) => p),
+          aantal: list.length, eerste: list[0].datum, laatste: list.at(-1).datum,
+          pad: voorstellingPad.get(v.id), van: v.foto.van,
+        };
+      });
+  }
+
   // Persquote voor op de affiche (alleen in de beelden voor sociale media): de meeste sterren eerst, dan de
   // kortste; langer dan 220 tekens past niet.
   const besteCitaat = (v) => [...(v.recensies || [])].filter((r) => r.citaat && r.citaat.length <= 220)
@@ -3053,6 +3077,6 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   return {
     genrePad, controlePagina, dashboardPagina, dashboardPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
     home, agendaIndex, agendaData, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, about, privacy, notFound,
-    voorstellingPagina, festivalIndex, festivalPagina, socialVideos, socialGenre, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad,
+    voorstellingPagina, festivalIndex, festivalPagina, socialVideos, socialGenre, socialSpotlight, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad,
   };
 }

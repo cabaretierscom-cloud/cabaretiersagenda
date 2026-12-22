@@ -18,6 +18,7 @@
     "social": "node scripts/social-videos.mjs",
     "carrousels": "node scripts/social-carrousels.mjs",
     "geslacht": "node --no-warnings ophalen/geslacht.mjs",
-    "ga": "node scripts/ga.mjs"
+    "ga": "node scripts/ga.mjs",
+    "spotlight": "node scripts/social-spotlight.mjs"
   }
 }

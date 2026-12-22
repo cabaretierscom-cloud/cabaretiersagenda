@@ -1,0 +1,119 @@
+<!doctype html>
+<!-- Spotlight-video (scripts/social-spotlight.mjs, december 2026): één voorstelling per video, ongeveer 7,5 seconden.
+     De vorige video's (vijf affiches in een carrousel, 16 seconden) werden op TikTok gemiddeld maar 1,6 tot 2,3 seconden
+     bekeken: de eerste seconde was een logo met een kop. Hier staat de persquote met sterren er vanaf het eerste beeld,
+     de foto vult het hele scherm, en het eind loopt over in het begin (de video herhaalt zich naadloos).
+     720x1280 CSS-pixels, op 1,5x opgenomen: 1080x1920. vul() zet de voorstelling erin, zet(t) tekent tijdstip t. -->
+<html lang="nl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/social/affiche.css">
+<style>
+  html, body { width: 720px; height: 1280px; }
+  .foto { position: absolute; inset: 0; overflow: hidden; }
+  .foto img { width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 35%; }
+  /* Donker boven (quote) en onder (kleurvlak), zodat witte tekst op elke foto leesbaar is. */
+  .foto::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,.82) 0%, rgba(0,0,0,.55) 30%, rgba(0,0,0,0) 50%, rgba(0,0,0,0) 62%, rgba(0,0,0,.6) 100%); }
+  .vak { position: absolute; display: flex; flex-direction: column; justify-content: space-between; }
+  .boven { display: flex; flex-direction: column; gap: 14px; }
+  .sterren { font-size: 3.4rem; line-height: 1; color: var(--riso-orange); letter-spacing: .04em; display: flex; align-items: baseline; gap: 14px; }
+  .sterren small { font: 700 1.5rem/1 var(--font-body); color: #fff; letter-spacing: .01em; }
+  .quote { font: italic 700 3.15rem/1.08 var(--font-body); letter-spacing: -.01em; text-wrap: balance; text-shadow: 0 2px 18px rgba(0,0,0,.45); }
+  .quote.lang { font-size: 2.5rem; }
+  .quote.xlang { font-size: 2.05rem; }
+  /* Onderin wisselen drie kaartjes in de kleur van de artiest: wie en wat, waar, en waar de kaarten zijn. */
+  .onder { position: relative; height: 250px; }
+  .kaart { position: absolute; inset: auto 0 0 0; background: var(--bg); color: var(--fg); padding: 22px 26px 24px; border-radius: 6px;
+    box-shadow: 0 14px 40px rgba(0,0,0,.4); transform-origin: 0 100%; }
+  .kaart .artiest { font: 900 4.1rem/.88 var(--font-display); text-transform: uppercase; letter-spacing: .005em; }
+  .kaart .artiest.lang { font-size: 3.2rem; }
+  .kaart .titel { font: italic 600 1.7rem/1.15 var(--font-body); margin-top: 10px; }
+  .kaart .label { font: 700 1.05rem/1 var(--font-body); text-transform: uppercase; letter-spacing: .14em; opacity: .85; }
+  .kaart .plaatsen { font: 900 3rem/.98 var(--font-display); text-transform: uppercase; margin-top: 10px; }
+  .kaart .plaatsen.lang { font-size: 2.4rem; }
+  .kaart .meer { font: 600 1.35rem/1.2 var(--font-body); margin-top: 10px; }
+  .kaart.site { background: #121212; color: #fff; display: flex; align-items: center; gap: 18px; }
+  .kaart.site .merk svg { width: 92px; height: 92px; display: block; }
+  .kaart.site .wordmark { font-size: 3rem; }
+  .kaart.site .wordmark .tld { font-size: 1.3rem; }
+  .kaart.site .oproep { font: 800 1.6rem/1.05 var(--font-display); text-transform: uppercase; color: var(--riso-orange); margin-top: 6px; letter-spacing: .02em; }
+</style>
+</head>
+<body>
+  <div class="foto"><img alt=""></div>
+  <div class="vak">
+    <div class="boven">
+      <div class="sterren"></div>
+      <div class="quote"></div>
+    </div>
+    <div class="onder">
+      <div class="kaart wie"><div class="artiest"></div><div class="titel"></div></div>
+      <div class="kaart waar"><div class="label">Nog te zien in</div><div class="plaatsen"></div><div class="meer"></div></div>
+      <div class="kaart site"><span class="merk"></span><div><span class="wordmark"><span class="woord"></span><span class="tld">.com</span></span><div class="oproep">Speeldata en kaarten</div></div></div>
+    </div>
+  </div>
+<script>
+  // Vrije ruimte per platform, dezelfde maten als video.html (boven, rechts, onder, links in CSS-pixels).
+  const VAK = {
+    tiktok: [87, 93, 323, 40],
+    instagram: [100, 93, 282, 40],
+    youtube: [80, 128, 253, 40],
+    vol: [60, 40, 60, 40],
+  };
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+  window.vul = (s, merk, woord, formaat = "tiktok") => {
+    const [boven, rechts, onder, links] = VAK[formaat];
+    Object.assign($(".vak").style, { top: `${boven + 12}px`, right: `${rechts}px`, bottom: `${onder + 12}px`, left: `${links}px` });
+    document.querySelectorAll(".merk").forEach((el) => (el.innerHTML = merk));
+    document.querySelectorAll(".woord").forEach((el) => (el.outerHTML = woord));
+    const img = $(".foto img");
+    img.src = s.foto.bestand;
+    // Uitsnede: het gezicht (focus) op ongeveer 40% van de hoogte, tussen quote en kaartje in.
+    const [fx, fy] = s.foto.focus || [0.5, 0.3];
+    img.style.objectPosition = `${Math.round(fx * 100)}% ${Math.round(Math.min(1, Math.max(0, fy - 0.08)) * 100)}%`;
+    const q = s.quote;
+    $(".sterren").innerHTML = `${q.sterren ? "★".repeat(q.sterren) : ""}<small>${esc(q.medium)}</small>`;
+    $(".quote").className = `quote${q.citaat.length > 110 ? " xlang" : q.citaat.length > 60 ? " lang" : ""}`;
+    $(".quote").textContent = `“${q.citaat}”`;
+    document.querySelectorAll(".kaart:not(.site)").forEach((el) => el.setAttribute("style", s.ink));
+    $(".artiest").className = `artiest${s.artiest.length > 16 ? " lang" : ""}`;
+    $(".artiest").textContent = s.artiest;
+    $(".titel").textContent = s.titel ? `‘${s.titel}’` : "";
+    const plaatsen = s.plaatsen.slice(0, 3);
+    $(".plaatsen").className = `plaatsen${plaatsen.join("").length > 26 ? " lang" : ""}`;
+    $(".plaatsen").innerHTML = plaatsen.map(esc).join("<br>");
+    const rest = s.plaatsen.length - plaatsen.length;
+    $(".meer").textContent = rest > 0 ? `en nog ${rest} ${rest === 1 ? "plaats" : "plaatsen"}` : "";
+  };
+
+  const zacht = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
+  const veer = (x) => { if (x <= 0) return 0; if (x >= 1) return 1; const c = 1.4, y = x - 1; return 1 + (c + 1) * y ** 3 + c * y ** 2; };
+
+  // Tijdlijn (seconden): 0 tot 3,2 wie en wat, 3,2 tot 5,4 waar, 5,4 tot het eind de site.
+  // De quote staat er het hele filmpje; bij de laatste 0,4 s komt het eerste kaartje alvast terug, zodat de herhaling niet hapert.
+  window.zet = (t, { DUUR }) => {
+    const wissel = (el, aan, uit) => {
+      const inn = veer((t - aan) / 0.45), weg = zacht((t - uit) / 0.3);
+      const zicht = aan <= 0 ? 1 - weg : Math.min(inn, 1 - weg);
+      el.style.opacity = String(Math.max(0, Math.min(1, aan <= 0 ? 1 - weg : zacht((t - aan) / 0.2) * (1 - weg))));
+      el.style.transform = `translateY(${(1 - Math.min(1, zicht)) * 60}px) scale(${0.94 + 0.06 * Math.min(1, inn || (aan <= 0 ? 1 : 0))})`;
+    };
+    const terug = DUUR - 0.4;
+    wissel($(".wie"), 0, 3.2);
+    if (t >= terug) { const x = zacht((t - terug) / 0.4); $(".wie").style.opacity = String(x); $(".wie").style.transform = `translateY(${(1 - x) * 60}px)`; }
+    wissel($(".waar"), 3.25, 5.4);
+    wissel($(".site"), 5.45, terug);
+    // Langzaam inzoomen; aan het eind even snel terug, zodat de herhaling bij het eerste beeld begint.
+    const z = t < terug ? 1 + 0.08 * (t / terug) : 1.08 - 0.08 * zacht((t - terug) / 0.4);
+    $(".foto img").style.transform = `scale(${z})`;
+    // De sterren lichten één keer op.
+    $(".sterren").style.transform = `scale(${1 + 0.08 * Math.sin(Math.PI * zacht((t - 0.3) / 0.6))})`;
+    $(".sterren").style.transformOrigin = "0 50%";
+  };
+</script>
+</body>
+</html>
