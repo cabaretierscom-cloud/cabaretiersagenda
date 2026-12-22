@@ -1,6 +1,7 @@
 // SPOT Groningen (De Oosterpoort, Stadsschouwburg en andere zalen).
 // De programmapagina bevat het hele seizoen; elke kaart heeft genre, zaal, datum met tijd,
-// artiest, titel en verkoopstatus. Eén pagina ophalen is genoeg.
+// artiest, titel en verkoopstatus. Daarna nog de voorstellingspagina's van de cabaretkaarten,
+// alleen voor de recensies (krant, sterren, citaat): getText() bewaart die per pagina.
 import { getText } from "../lib/http.mjs";
 import { stripTags } from "../lib/html.mjs";
 import { lokaleDatumTijd, herkenGenre, herkenSoort } from "../lib/normaliseer.mjs";
@@ -59,6 +60,12 @@ export default {
         bron: url,
       });
     }
+    // Recensies staan alleen op de voorstellingspagina ("– de Volkskrant ★★★★★", december 2026).
+    let gelezen = 0;
+    for (const url of new Set(out.map((r) => r.bron))) {
+      try { await getText(url); gelezen++; } catch { /* geen recensies, de speeldata blijven */ }
+    }
+    log(`${gelezen} voorstellingspagina's gelezen voor recensies`);
     return out;
   },
 };

@@ -632,7 +632,10 @@ for (const v of voorstellingen) {
   const nieuw = [...perMedium].map(([medium, lijst]) => {
     const perSterren = new Map();
     for (const k of lijst) perSterren.set(k.sterren, [...(perSterren.get(k.sterren) || []), k]);
-    const [sterren, groep] = [...perSterren].sort((a, b) => b[1].length - a[1].length || (a[0] == null) - (b[0] == null))[0];
+    // Een pagina zonder sterren spreekt een pagina met sterren niet tegen: noemt een pagina sterren,
+    // dan tellen alleen de pagina's met sterren (december 2026, David van Rosmalen: twee zalen zonder
+    // en SPOT met vijf sterren van de Volkskrant).
+    const [sterren, groep] = [...perSterren].sort((a, b) => (a[0] == null) - (b[0] == null) || b[1].length - a[1].length)[0];
     const citaten = new Map();
     for (const k of groep) { const c = slug(k.citaat).slice(0, 60); citaten.set(c, [...(citaten.get(c) || []), k]); }
     const k = [...citaten.values()].sort((a, b) => b.length - a.length)[0][0];

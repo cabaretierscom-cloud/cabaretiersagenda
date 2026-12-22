@@ -177,7 +177,8 @@ const HERKENNERS = [
 /** @returns {{medium: string, sterren: number|null, citaat: string}[]} per medium één recensie */
 // Waar op een pagina andere voorstellingen beginnen ("Bezoek ook", suggesties): hun citaten
 // horen niet bij deze voorstelling, dus alles vanaf daar laten we weg.
-const ANDERE_VOORSTELLINGEN = /id="suggestions"|class="(?:[^"]*\s)?(?:related|suggestion)[\w-]*[\s"]|>\s*(?:bezoek ook|ook interessant|misschien ook leuk|dit vind je misschien ook leuk|ook leuk|bekijk ook)\s*</i;
+// SPOT Groningen: het blok "Binnenkort bij SPOT" (class destinations) heeft per voorstelling een citaat (december 2026).
+const ANDERE_VOORSTELLINGEN = /id="suggestions"|class="(?:[^"]*\s)?(?:related|suggestion)[\w-]*[\s"]|class="destinations[\s"]|>\s*(?:bezoek ook|ook interessant|misschien ook leuk|dit vind je misschien ook leuk|ook leuk|bekijk ook)\s*</i;
 
 export function vindRecensies(html) {
   if (typeof html !== "string" || !/^\s*</.test(html) || !/<html|<body/i.test(html)) return [];

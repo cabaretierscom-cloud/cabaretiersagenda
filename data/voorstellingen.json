@@ -2812,20 +2812,20 @@
     "recensies": [
       {
         "medium": "de Volkskrant",
-        "sterren": null,
-        "citaat": "David van Rosmalen speelde de Leidse Schouwburg plat met een intelligente mengeling van (woord)grappen, spoken word, pianoliedjes en nederhiphop.",
-        "bron": "https://castellum.nl/theater/david-van-rosmalen-als-ik-jou-was"
+        "sterren": 5,
+        "citaat": "Een puntgaaf opgebouwde voorstelling.",
+        "bron": "https://www.spotgroningen.nl/programma/david-van-rosmalen/"
+      },
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Virtuoze van Rosmalen is een wervelwind.",
+        "bron": "https://www.spotgroningen.nl/programma/david-van-rosmalen/"
       },
       {
         "medium": "Het Parool",
         "sterren": null,
         "citaat": "Behendige woordkunstenaar die voortdurend weet te verrassen.",
-        "bron": "https://www.schouwburghengelo.nl/als-ik-jou-was-david-van-rosmalen"
-      },
-      {
-        "medium": "NRC",
-        "sterren": null,
-        "citaat": "Virtuoze van Rosmalen is een wervelwind.",
         "bron": "https://www.schouwburghengelo.nl/als-ik-jou-was-david-van-rosmalen"
       },
       {
@@ -6471,8 +6471,8 @@
       {
         "medium": "Theaterkrant",
         "sterren": null,
-        "citaat": "Aan fantasie geen gebrek bij Joosen en de Jager.",
-        "bron": "https://theaterdestoep.nl/voorstelling/joosen-en-de-jager-2627"
+        "citaat": "Kandidaat erfgenaam Waardenberg en de Jong",
+        "bron": "https://www.spotgroningen.nl/programma/joosen-en-de-jager-2/"
       },
       {
         "medium": "Theaterparadijs",
@@ -9833,15 +9833,15 @@
         "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-lieve-vrede-piet-van-eeghen"
       },
       {
+        "medium": "Theaterparadijs",
+        "sterren": 3,
+        "citaat": "Met De Lieve Vrede, zijn tweede cabaretvoorstelling, bouwt Piet van Eeghen voort op het succes van zijn liedkunst...in die afwisseling tussen humor en emotie laat Van Eeghen zien wat hij muzikaal in huis heeft.",
+        "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-lieve-vrede-piet-van-eeghen"
+      },
+      {
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Piet van Eeghen maakt van eenzaamheid en ongemak opnieuw een mooie voorstelling…even grappig als ontroerend…[over de liedjes:] Ambachtelijk gemaakt, mooi en geraffineerd van taal en van muziek.",
-        "bron": "https://kunstlinie.nl/programma/piet-van-eeghen-2/"
-      },
-      {
-        "medium": "Theaterparadijs",
-        "sterren": null,
-        "citaat": "Met De Lieve Vrede, zijn tweede cabaretvoorstelling, bouwt Piet van Eeghen voort op het succes van zijn liedkunst…in die afwisseling tussen humor en emotie laat Van Eeghen zien wat hij muzikaal in huis heeft.",
         "bron": "https://kunstlinie.nl/programma/piet-van-eeghen-2/"
       }
     ]
@@ -11098,7 +11098,15 @@
     "artiesten": [
       "saman-amini-s-integratieplan-2"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Een scherpe, humorvolle en empathische ontleding van de gepolariseerde samenleving",
+        "bron": "https://www.spotgroningen.nl/programma/saman-aminis-integratieplan2/"
+      }
+    ]
   },
   {
     "id": "saman-amini-s-integratieplan-2-black-sheep-can-fly",
