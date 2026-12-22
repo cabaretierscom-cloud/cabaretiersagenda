@@ -3,7 +3,7 @@
   "naam": "Agenda van Bunker Theaterzaken",
   "soort": "speellijst",
   "leidend": true,
-  "opgehaald": "2026-12-21",
+  "opgehaald": "2026-12-22",
   "theaters": [],
   "speeldata": [
     {
@@ -1180,7 +1180,7 @@
       "genre": "cabaret",
       "datum": "2027-01-29",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.schouwburgcuijk.nl/agenda/lisa-ostermann-mlmx"
     },
@@ -1902,7 +1902,7 @@
       "genre": "cabaret",
       "datum": "2027-02-13",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/kintsugi-patrick-laureij"
     },
@@ -3460,7 +3460,7 @@
       "genre": "cabaret",
       "datum": "2027-04-29",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.isalatheater.nl/agenda/merijn-scholten-f7w4"
     },
@@ -4144,7 +4144,7 @@
       "genre": "cabaret",
       "datum": "2027-02-06",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/david-linszen-striptease-van-de-dood/"
     },
@@ -4201,7 +4201,7 @@
       "genre": "cabaret",
       "datum": "2027-01-09",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/welkom-ongemak-wim-helsen"
     },
@@ -6557,7 +6557,7 @@
       "genre": "cabaret",
       "datum": "2027-01-30",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.spant.org/voorstellingen/martijn-koning-overprikkeld"
     },
@@ -6671,7 +6671,7 @@
       "genre": "cabaret",
       "datum": "2027-02-19",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://griffioen.vu.nl/voorstellingen/overprikkeld-martijn-koning/19-02-2027-20-00"
     },
@@ -6804,7 +6804,7 @@
       "genre": "cabaret",
       "datum": "2027-03-06",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.wilminktheater.nl/nl/agenda/overprikkeld-lkvj"
     },
@@ -6880,7 +6880,7 @@
       "genre": "cabaret",
       "datum": "2027-03-18",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.westlandtheater.nl/programma/martijn-koning-4d2q"
     },
@@ -7849,7 +7849,7 @@
       "genre": "cabaret",
       "datum": "2027-04-17",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.theaterbellevue.nl/agenda/nieuw-programma-n8nj"
     },
@@ -8248,7 +8248,7 @@
       "genre": "cabaret",
       "datum": "2027-02-03",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://theateraandeschie.nl/voorstelling/lebbis-satan-is-moe"
     },
@@ -8286,7 +8286,7 @@
       "genre": "cabaret",
       "datum": "2027-02-05",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://griffioen.vu.nl/voorstellingen/satan-is-moe-lebbis/05-02-2027-20-00"
     },
@@ -8422,6 +8422,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.junushoff.nl/programma/lebbis-45vy"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theater De Purmaryn",
+        "plaats": "Purmerend",
+        "land": "NL",
+        "website": "https://depurmaryn.nl"
+      },
+      "artiesten": [
+        "Lebbis"
+      ],
+      "titel": "Satan is moe",
+      "genre": "cabaret",
+      "datum": "2027-03-09",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://depurmaryn.nl/agenda/seizoen-2026-2027/lebbis/?eventId=614083841-1761812420"
     },
     {
       "theater": {
@@ -9920,7 +9939,7 @@
       "genre": "cabaret",
       "datum": "2027-02-10",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://stichtingtheaterdeliefde.stager.co/shop/default/events/111618996"
     },
@@ -10797,6 +10816,25 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.junushoff.nl/programma/cabarestafette-r3jv"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Kunstlinie",
+        "plaats": "Almere",
+        "land": "NL",
+        "website": "https://kunstlinie.nl"
+      },
+      "artiesten": [
+        "Cabarestafette"
+      ],
+      "titel": "Cabarestafette",
+      "genre": "cabaret",
+      "datum": "2027-01-30",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/blind-date-17/"
     },
     {
       "theater": {

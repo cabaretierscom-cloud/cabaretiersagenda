@@ -1,7 +1,7 @@
 {
   "bron": "leiden",
   "naam": "Leidse Schouwburg en Stadsgehoorzaal",
-  "opgehaald": "2026-12-21",
+  "opgehaald": "2026-12-22",
   "theaters": [
     {
       "id": "leidse-schouwburg",
@@ -809,7 +809,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2026-12-29",
       "tijd": "13:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/buurman-buurman-bouwen-een-feest-4-bouwen-een-feest/"
     },
@@ -822,7 +822,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2026-12-29",
       "tijd": "15:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/buurman-buurman-bouwen-een-feest-4-bouwen-een-feest/"
     },
@@ -874,7 +874,7 @@
       "genre": "cabaret",
       "datum": "2027-01-29",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/jade-mintjens-bedankt-om-te-komen/"
     },
@@ -1030,7 +1030,7 @@
       "genre": "cabaret",
       "datum": "2027-02-06",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/david-linszen-striptease-van-de-dood/"
     },
@@ -1231,6 +1231,28 @@
         "medium": "Het Parool",
         "sterren": null,
         "citaat": "De voorstelling is tot de nok toe gevuld met mooie zinnen, goede verhalen en geestige intermezzo's."
+      }
+    ],
+    "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/david-van-rosmalen-als-ik-jou-was/": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Een sterke eerste kennismaking met deze intrigerende cabaretaanwinst"
+      },
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Virtuoze van Rosmalen is een wervelwind"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": null,
+        "citaat": "Puntgaaf opgebouwde voorstelling"
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "Behendige woordkunstenaar die voortdurend weet te verrassen"
       }
     ],
     "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/louise-korthals-korthals-in-stukken/": [

@@ -1,7 +1,7 @@
 {
   "bron": "haug",
   "naam": "Comedy Club Haug",
-  "opgehaald": "2026-12-21",
+  "opgehaald": "2026-12-22",
   "theaters": [
     {
       "id": "comedy-club-haug-rotterdam",
@@ -13,6 +13,58 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "Felix van den Berg"
+      ],
+      "titel": "Felix van den Berg",
+      "genre": "stand-up",
+      "datum": "2027-04-29",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/felix-van-den-berg-111736126"
+    },
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "Casey Filips"
+      ],
+      "titel": "Casey Filips",
+      "genre": "stand-up",
+      "datum": "2027-06-24",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/casey-filips-111736297"
+    },
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "Dinara Kerey"
+      ],
+      "titel": "Dinara Kerey",
+      "genre": "stand-up",
+      "datum": "2027-01-08",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/dinara-kerey-111736215"
+    },
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [
+        "Pandji Pragiwaksono Wongsoyudo"
+      ],
+      "titel": "Pandji Pragiwaksono Wongsoyudo",
+      "genre": "stand-up",
+      "datum": "2027-01-24",
+      "tijd": "16:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/pandji-pragiwaksono-wongsoyudo-111735951"
+    },
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [],
@@ -1200,17 +1252,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyclubhaug.com/shows/ed-night-remains-111713382"
-    },
-    {
-      "theater": "comedy-club-haug-rotterdam",
-      "artiesten": [],
-      "titel": "Club Haug regulars try-out",
-      "genre": "stand-up",
-      "datum": "2026-12-21",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://comedyclubhaug.com/shows/club-haug-regulars-try-out-111713347"
     },
     {
       "theater": "comedy-club-haug-rotterdam",

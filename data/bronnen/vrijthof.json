@@ -1,7 +1,7 @@
 {
   "bron": "vrijthof",
   "naam": "Theater aan het Vrijthof",
-  "opgehaald": "2026-12-21",
+  "opgehaald": "2026-12-22",
   "theaters": [
     {
       "id": "theater-aan-het-vrijthof",
@@ -21,6 +21,19 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "Marie Koet"
+      ],
+      "titel": "Eindspel",
+      "genre": "cabaret",
+      "datum": "2027-04-22",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/eindspel-marie-koet"
+    },
     {
       "theater": "ainsi-maastricht",
       "artiesten": [
@@ -89,19 +102,6 @@
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
-        "Arjan Kleton"
-      ],
-      "titel": "Ongewenst",
-      "genre": "cabaret",
-      "datum": "2027-05-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/ongewenst-arjan-kleton"
-    },
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
         "Saïd El Hassnaoui"
       ],
       "titel": "Saïd lacht met liefde",
@@ -111,6 +111,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/said-lacht-met-liefde-said-el-hassnaoui"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "Arjan Kleton"
+      ],
+      "titel": "Ongewenst",
+      "genre": "cabaret",
+      "datum": "2027-05-28",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/ongewenst-arjan-kleton"
     },
     {
       "theater": "theater-aan-het-vrijthof",
@@ -375,19 +388,6 @@
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
-        "Marie Koet"
-      ],
-      "titel": "Eindspel",
-      "genre": "cabaret",
-      "datum": "2027-04-22",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/eindspel-marie-koet"
-    },
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
         "Luuk Weggemans"
       ],
       "titel": "Lach maar om mij",
@@ -436,6 +436,41 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/beperkt-houdbaar-andries-tunru-stefan-hendrikx"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [],
+      "titel": "- Knock Out Comedy Crew",
+      "genre": "cabaret",
+      "datum": "2027-03-09",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/knock-out-comedy-crew"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [],
+      "titel": "- Knock Out Comedy Crew",
+      "genre": "cabaret",
+      "datum": "2027-04-06",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/knock-out-comedy-crew"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "Veldeke Theater"
+      ],
+      "titel": "Aajdjaorscabberèt: Eve oonder us",
+      "genre": "cabaret",
+      "datum": "2026-12-30",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/aajdjaorscabberet-eve-oonder-us-veldeke-theater"
     }
   ],
   "recensies": {
