@@ -26,7 +26,12 @@
   /* Onderin wisselen drie kaartjes in de kleur van de artiest: wie en wat, waar, en waar de kaarten zijn. */
   .onder { position: relative; height: 250px; }
   .kaart { position: absolute; inset: auto 0 0 0; background: var(--bg); color: var(--fg); padding: 22px 26px 24px; border-radius: 6px;
-    box-shadow: 0 14px 40px rgba(0,0,0,.4); transform-origin: 0 100%; }
+    box-shadow: 0 14px 40px rgba(0,0,0,.4); transform-origin: 0 100%; isolation: isolate; overflow: hidden; }
+  /* Rasterpunten zoals op de affiches van de website (.poster-vlak::before in public/style.css). */
+  .kaart:not(.site)::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .22;
+    background-image: radial-gradient(currentColor 1.1px, transparent 1.6px); background-size: 7px 7px;
+    -webkit-mask-image: radial-gradient(circle at 80% 30%, #000 0, #000 22%, transparent 62%);
+            mask-image: radial-gradient(circle at 80% 30%, #000 0, #000 22%, transparent 62%); }
   .kaart .artiest { font: 900 4.1rem/.88 var(--font-display); text-transform: uppercase; letter-spacing: .005em; }
   .kaart .artiest.lang { font-size: 3.2rem; }
   .kaart .titel { font: italic 600 1.7rem/1.15 var(--font-body); margin-top: 10px; }
@@ -38,7 +43,8 @@
   .kaart.site .merk svg { width: 92px; height: 92px; display: block; }
   .kaart.site .wordmark { font-size: 3rem; }
   .kaart.site .wordmark .tld { font-size: 1.3rem; }
-  .kaart.site .oproep { font: 800 1.6rem/1.05 var(--font-display); text-transform: uppercase; color: var(--riso-orange); margin-top: 6px; letter-spacing: .02em; }
+  /* Ondertitel zoals in het logo op de website. */
+  .kaart.site .ondertitel { color: #fff; font-size: 1.05rem; margin-top: 8px; }
 </style>
 </head>
 <body>
@@ -51,11 +57,13 @@
     <div class="onder">
       <div class="kaart wie"><div class="artiest"></div><div class="titel"></div></div>
       <div class="kaart waar"><div class="label">Nog te zien in</div><div class="plaatsen"></div><div class="meer"></div></div>
-      <div class="kaart site"><span class="merk"></span><div><span class="wordmark"><span class="woord"></span><span class="tld">.com</span></span><div class="oproep">Speeldata en kaarten</div></div></div>
+      <div class="kaart site"><span class="merk"></span><div><span class="wordmark"><span class="woord"></span><span class="tld">.com</span></span><div class="ondertitel">De theateragenda</div></div></div>
     </div>
   </div>
 <script>
   // Vrije ruimte per platform, dezelfde maten als video.html (boven, rechts, onder, links in CSS-pixels).
+  // De kaartjes onderin zakken 60 px in de onderste marge (verzoek van de eigenaar, december 2026: anders vielen
+  // ze over de gezichten); daar staat bij een kort bijschrift nog niets.
   const VAK = {
     tiktok: [87, 93, 323, 40],
     instagram: [100, 93, 282, 40],
@@ -67,7 +75,7 @@
 
   window.vul = (s, merk, woord, formaat = "tiktok") => {
     const [boven, rechts, onder, links] = VAK[formaat];
-    Object.assign($(".vak").style, { top: `${boven + 12}px`, right: `${rechts}px`, bottom: `${onder + 12}px`, left: `${links}px` });
+    Object.assign($(".vak").style, { top: `${boven + 12}px`, right: `${rechts}px`, bottom: `${Math.max(40, onder - 60)}px`, left: `${links}px` });
     document.querySelectorAll(".merk").forEach((el) => (el.innerHTML = merk));
     document.querySelectorAll(".woord").forEach((el) => (el.outerHTML = woord));
     const img = $(".foto img");

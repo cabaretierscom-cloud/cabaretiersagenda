@@ -4,7 +4,7 @@
 // de meeste sterren eerst. Uitvoer: ontwerp/social/<datum>/spotlight/<platform>/<voorstelling>.mp4 plus teksten.md.
 // Gebruik: node scripts/social-spotlight.mjs [aantal] [tiktok,instagram,youtube]
 //          SPOTLIGHT=id1,id2 kiest zelf de voorstellingen (ids uit data/voorstellingen.json).
-// Muziek: MUZIEK=/pad/naar/nummer.mp3 zet die eronder (TikTok en YouTube; bij Instagram kies je die in Buffer).
+// Muziek: MUZIEK=/pad/naar/nummer.mp3 zet die eronder (alle platforms; Buffer kan bij Instagram geen muziek kiezen zolang het kanaal niet via Facebook Login gekoppeld is).
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -57,7 +57,7 @@ for (const formaat of FORMATEN) {
     const naam = `${s.id}.mp4`;
     await page.evaluate(([v, merk, woord, f]) => window.vul(v, merk, woord, f), [s, LOGO_OMGEKEERD_SVG, WOORDMERK_SVG, formaat]);
     await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map((i) => i.decode().catch(() => {}))]));
-    const muziek = process.env.MUZIEK && formaat !== "instagram";
+    const muziek = process.env.MUZIEK;
     const ffmpeg = spawn("ffmpeg", ["-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", String(FPS), "-i", "-",
       ...(muziek ? ["-i", process.env.MUZIEK, "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "160k",
         "-af", `afade=t=in:d=0.3,afade=t=out:st=${DUUR - 0.8}:d=0.8`, "-shortest"] : []),
