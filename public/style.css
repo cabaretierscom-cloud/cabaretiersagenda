@@ -2207,6 +2207,10 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .ov-contact img { flex: none; width: 160px; height: 160px; border-radius: 50%; border: 3px solid var(--ink); }
 .ov-contact p { margin: 0; font-size: 1.1rem; }
 @media (max-width: 480px) { .ov-contact { gap: 16px; } .ov-contact img { width: 104px; height: 104px; } .ov-contact p { font-size: 1rem; } }
+.ov-samen { margin-top: 28px; max-width: 68ch; }
+.ov-samen h3 { margin: 0 0 6px; font-family: var(--font-display, inherit); font-size: var(--step-1, 1.4rem); line-height: 1.12; }
+.ov-samen p { margin: 0; font-size: 1.1rem; }
+@media (max-width: 480px) { .ov-samen p { font-size: 1rem; } }
 .ov-bronnen { margin-top: 12px; }
 .ov-bronnen summary { cursor: pointer; display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border: 2px solid var(--ink); border-radius: 999px; font-weight: 700; }
 .ov-bronnen[open] summary { background: var(--ink); color: var(--paper); }
