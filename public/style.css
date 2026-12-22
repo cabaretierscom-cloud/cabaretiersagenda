@@ -2445,3 +2445,38 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .bio-meer summary { cursor: pointer; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; margin: 4px 0 12px; width: fit-content; }
 .bio-meer[open] summary { margin-bottom: 16px; }
 .artiest-kop .zaal-bio { margin-bottom: 4px; }
+
+/* ---------- 404-pagina (voorstel december 2026, tak voorstel-404-pagina) ----------
+   Geel kopvlak met een scheef toegangskaartje "404", zoekbalk en "Bedoelde je misschien", daaronder de
+   snelkoppelingen en de boekenplank (in het licht grijze vlak, op elke schermbreedte). */
+.fout-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 48px; align-items: center; }
+.fout-kicker { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: 1rem; margin: 0 0 6px; color: var(--kop-inkt); }
+.fout-intro h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.3rem, 6vw, 4.2rem); line-height: 1.12; margin: 0; color: var(--kop-inkt); }
+.fout-intro .intro { max-width: 52ch; font-size: 1.1rem; margin: 10px 0 20px; color: var(--kop-inkt); }
+.fout-kaartje { width: 250px; display: flex; flex-direction: column; gap: 6px; padding: 18px 22px 20px; background: #fff; color: #111;
+  border: 3px solid #111; border-radius: 12px; box-shadow: 8px 8px 0 #111; transform: rotate(4deg); font-family: var(--font-display); text-transform: uppercase; }
+.fk-boven { font-weight: 800; letter-spacing: .12em; font-size: .9rem; }
+.fk-nr { font-weight: 900; font-size: 6.2rem; line-height: .9; letter-spacing: -.02em; }
+.fk-regel { font-size: 1.05rem; font-weight: 600; letter-spacing: .04em; }
+.fk-regel b { font-weight: 900; margin-right: 4px; }
+.fk-regel b + b, .fk-regel b:not(:first-child) { margin-left: 10px; }
+.fk-scheur { border-top: 3px dotted #111; margin: 8px -22px; }
+.fout-tips { margin-top: 22px; }
+.fout-tips h2 { font-family: var(--font-display); font-weight: 900; font-size: 1.4rem; margin: 0 0 8px; color: var(--kop-inkt); }
+.fout-tips ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; max-width: 620px; }
+.fout-tips a { display: block; background: var(--paper, #fff); color: var(--ink); border: 2px solid var(--ink); border-radius: 12px; padding: 10px 14px; text-decoration: none; font-weight: 700; box-shadow: 4px 4px 0 var(--ink); transition: transform .1s, box-shadow .1s; }
+.fout-tips a:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+.fout-tips a span { display: block; font-weight: 400; font-size: .85rem; opacity: .7; overflow-wrap: anywhere; }
+.fout-verder .home-snel { margin-top: 4px; }
+.fout-links { margin: 18px 0 0; font-weight: 600; }
+.lees-blok.lees-fout { --paper: #F5F5F5; background: var(--paper); padding-block: 30px 6px; margin-top: 12px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lees-blok.lees-fout { --paper: #1E1D24; } }
+:root[data-theme="dark"] .lees-blok.lees-fout { --paper: #1E1D24; }
+@media (max-width: 760px) {
+  .fout-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .fout-kaartje { order: -1; width: auto; max-width: 260px; flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 12px 16px; transform: rotate(-2deg); margin: 4px 0 22px; box-shadow: 5px 5px 0 #111; }
+  .fk-boven { width: 100%; font-size: .8rem; }
+  .fk-nr { font-size: 3.4rem; }
+  .fk-scheur, .fk-regel:last-child { display: none; }
+}
+.fout-verder .block-head h2 { font-size: var(--step-2); }

@@ -97,6 +97,45 @@
     m.hidden = false;
   };
 
+  // ---------- 404: "Bedoelde je misschien" (voorstel december 2026) ----------
+  // De woorden uit het kapotte adres (/artiesten/theo-maassen/ratatatata-3/ geeft theo maassen ratatatata) gaan in
+  // de zoekbalk, en worden vergeleken met de namen van alle pagina's uit /paginas.js (gemaakt door build.mjs).
+  // Per pagina telt hoeveel woorden erin staan of erop lijken (tikfouten); de beste vijf staan onder de zoekbalk.
+  const foutTips = document.querySelector("[data-fout]");
+  if (foutTips) {
+    const RUIS = new Set(["artiesten", "artiest", "theaters", "theater", "in", "agenda", "festivals", "comedy", "clubs", "nieuws", "plaatsen", "voorstelling", "voorstellingen", "index", "html", "php", "www", "nl", "de", "het", "een", "en", "van", "category", "tag", "page"]);
+    let pad = location.pathname;
+    try { pad = decodeURIComponent(pad); } catch { /* laat het adres zoals het is */ }
+    const woorden = [...new Set(kaalZoek(pad.replace(/[-_/.]+/g, " ")).split(" ").filter((w) => w.length > 1 && !RUIS.has(w) && !/^\d+$/.test(w)))];
+    const veld = document.getElementById("fout-q");
+    if (woorden.length && veld && !veld.value) veld.value = woorden.join(" ");
+    const sectie = pad.split("/")[1] || "";
+    if (woorden.length) fetch("/paginas.js").then((r) => r.json()).then((paginas) => {
+      const klanken = woorden.map(klank);
+      const scores = [];
+      for (const [url, naam] of paginas) {
+        const t = woordenVan(naam + " " + url.replace(/[-/]+/g, " "));
+        let n = 0;
+        for (const w of klanken) if (t.klank.some((x) => x === w)) n += 1; else if (w.length > 3 && t.klank.some((x) => lijktOp(w, x))) n += 0.6;
+        if (!n) continue;
+        // Bij gelijke stand: dezelfde soort pagina als het oude adres, en een kort adres (artiest voor voorstelling).
+        scores.push([n + (url.split("/")[1] === sectie ? 0.3 : 0) - url.split("/").length * 0.01, url, naam]);
+      }
+      scores.sort((a, b) => b[0] - a[0]);
+      const drempel = Math.max(1, woorden.length * 0.5);
+      const top = scores.filter((s) => s[0] >= drempel).slice(0, 5);
+      if (!top.length) return;
+      const ul = foutTips.querySelector("ul");
+      for (const [, url, naam] of top) {
+        const li = document.createElement("li"), a = document.createElement("a");
+        a.href = url; a.textContent = naam;
+        const sub = document.createElement("span"); sub.textContent = url;
+        a.append(sub); li.append(a); ul.append(li);
+      }
+      foutTips.hidden = false;
+    }).catch(() => {});
+  }
+
   // Voorstellingen die sinds de laatste build zijn geweest, verbergen.
   document.querySelectorAll(".gig[data-datum], .poster[data-datum]").forEach((el) => {
     if (el.dataset.datum < today) el.hidden = true;

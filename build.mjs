@@ -82,7 +82,13 @@ const write = (path, html) => {
   // Het hoofdbeeld van de pagina (og:image, niet het algemene deelbeeld) met alt-tekst voor de beeldensitemap.
   const beeld = html.match(/<meta property="og:image" content="([^"]+)">/)?.[1];
   if (beeld && !beeld.endsWith("/deelafbeelding.png")) beelden.set(path, beeld);
+  // Voor de 404-pagina: de naam van elke pagina, zodat die een kapot adres aan een bestaande pagina kan koppelen.
+  if (/^\/(artiesten|theaters|theaters-in-[^/]+|festivals|comedy-clubs|agenda|nieuws)\//.test(path) || /^\/theaters-in-/.test(path)) {
+    const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1].replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, " ").trim();
+    if (h1) paginaNamen.push([path, h1]);
+  }
 };
+const paginaNamen = [];
 const beelden = new Map();
 
 write("/", t.home());
@@ -207,6 +213,8 @@ writeFileSync(join(out, "sitemap.xml"),
   const ht = join(out, ".htaccess");
   writeFileSync(ht, readFileSync(ht, "utf8") + `\n# Oude adressen (gemaakt door build.mjs, niet met de hand aanpassen)\n<IfModule mod_alias.c>\n${regels.join("\n")}\n</IfModule>\n`);
 }
+// De namen van alle pagina's voor de 404-pagina (agenda.js laadt dit pas op een 404); .js zoals alles.js.
+writeFileSync(join(out, "paginas.js"), JSON.stringify(paginaNamen));
 writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /controle/\nDisallow: /dashboard/\nSitemap: ${SITE.url}/sitemap.xml\n`);
 
 // Alleen pagina's die nu bestaan; met de voorbeeldversie (VOORBEELD=1) niets wegschrijven.

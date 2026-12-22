@@ -3993,11 +3993,40 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   }
 
 
+  // 404 (voorstel december 2026, verzoek van de eigenaar, tak voorstel-404-pagina): het gele kopvlak met een
+  // toegangskaartje "Rij 4, stoel 04", de zoekbalk, en "Bedoelde je misschien": agenda.js haalt de woorden uit het
+  // kapotte adres en zoekt ze in de namen van alle pagina's (/paginas.js, gemaakt door build.mjs). Daaronder de
+  // snelkoppelingen en de boekenplank. De server toont deze pagina bij elk onbekend adres, dus alle links zijn absoluut.
   function notFound() {
-    const body = `<section class="block wrap"><div class="block-head"><h1>Deze pagina bestaat niet</h1></div>
-      <p>Misschien is de voorstelling al geweest of is de link veranderd.</p>
-      <p><a class="btn" href="/agenda/">Naar de agenda</a></p></section>`;
-    return layout({ title: "Pagina niet gevonden", path: "/404.html", section: null, body });
+    const body = `
+<div class="home-kop agenda-kop fout-kop">
+  <section class="wrap fout-intro" aria-labelledby="fout-titel">
+    <div class="fout-grid">
+      <div>
+        <p class="fout-kicker">Foutmelding 404</p>
+        <h1 id="fout-titel">Stilte in de zaal…</h1>
+        <p class="intro">Deze pagina bestaat niet (meer). Misschien is de voorstelling al geweest, of is de link veranderd. Geen nood: de show gaat gewoon door.</p>
+        ${zoekFormulier("fout-q")}
+        <div class="fout-tips" data-fout hidden><h2>Bedoelde je misschien</h2><ul></ul></div>
+      </div>
+      <div class="fout-kaartje" aria-hidden="true">
+        <span class="fk-boven">Toegangsbewijs</span>
+        <span class="fk-nr">404</span>
+        <span class="fk-regel"><b>Rij</b> 4 <b>Stoel</b> 04</span>
+        <span class="fk-scheur"></span>
+        <span class="fk-regel"><b>Zaal</b> niet gevonden</span>
+        <span class="fk-regel"><b>Status</b> doek gevallen</span>
+      </div>
+    </div>
+  </section>
+</div>
+<section class="block wrap fout-verder" aria-labelledby="fout-verder">
+  <div class="block-head kleine-kop"><h2 id="fout-verder">Of kijk hier verder</h2></div>
+  ${snelkoppelingen()}
+  <p class="fout-links"><a href="/agenda/">Hele agenda</a> · <a href="/artiesten/">Alle artiesten</a> · <a href="/theaters/">Theaters</a> · <a href="/plaatsen/">Plaatsen</a> · <a href="/">Home</a></p>
+</section>
+${lachendLezen("fout")}`;
+    return layout({ title: "Pagina niet gevonden", path: "/404.html", section: null, body, noindex: true });
   }
 
   // Controlepagina voor de beheerder (/controle/): hoe het ophalen ging en wat er nieuw is.
