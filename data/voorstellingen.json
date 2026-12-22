@@ -1552,7 +1552,15 @@
     "artiesten": [
       "bronks-en-bos"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "De Standaard",
+        "sterren": 4,
+        "citaat": "Kan klimaateducatie nog doel treffen? Dit hilarische gevecht tussen de theaterdieren en de rijkelui om de macht over de groene ruimte, is een slim antwoord.",
+        "bron": "https://www.ccdeschakel.be/voorstellingen/bronks-bos-dfxb"
+      }
+    ]
   },
   {
     "id": "bronks-en-compagnie-tea-tree-antes-de",
@@ -3025,6 +3033,14 @@
     "genre": "cabaret",
     "ookGenres": [
       "kleinkunst"
+    ],
+    "recensies": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "Met STROT zetten De Gestampte Meisjes een voorstelling neer waarin verschillende emoties ruimschoots aan bod komen.",
+        "bron": "https://www.theaterbellevue.nl/agenda/strot-tjqt"
+      }
     ]
   },
   {
@@ -3850,7 +3866,15 @@
     "titel": "Droom en fantaseer!",
     "artiesten": [],
     "genre": "kindervoorstellingen",
-    "theater": "schouwburg-de-lawei"
+    "theater": "schouwburg-de-lawei",
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Zowel het dwingende commentaar van de kinderen als de nukkige onhandigheid van de volwassenen is hilarisch én herkenbaar.",
+        "bron": "https://www.lawei.nl/agenda/droom-en-fantaseer-99cc"
+      }
+    ]
   },
   {
     "id": "dubbel-jochen-otten-x-alina-sharipova-kleine-walhalla",
@@ -4678,7 +4702,15 @@
     "artiesten": [
       "froefroe"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "De Standaard",
+        "sterren": 4,
+        "citaat": "Kinderboek ‘Lampje’ wordt groots spektakel op het kleine toneel, over alleenstaande ouders en kinderen met stukken af.",
+        "bron": "https://www.casinokoksijde.be/froefroe-lampje-9"
+      }
+    ]
   },
   {
     "id": "full-minties-de-grote-full-minties-sinterklaasshow",
@@ -5709,7 +5741,15 @@
     "artiesten": [
       "hokjesdenker"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Wie wil er nou drie uur lang naar Zomergasten kijken? Een half uur Hokjesdenker verzadigt meer.",
+        "bron": "https://www.schouwburgogterop.nl/programma/hokjesdenker"
+      }
+    ]
   },
   {
     "id": "holland-opera-new-european-ensemble-en-cat-smits-company-pinokkio",
@@ -7339,7 +7379,15 @@
     "artiesten": [
       "laus-steenbeke-ydwer-bosma"
     ],
-    "genre": "cabaret"
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Mist toont het verlies van identiteit bij dementie op tragikomische wijze, en ook de impact op naasten.",
+        "bron": "https://www.theaterbellevue.nl/agenda/mist-nsrz"
+      }
+    ]
   },
   {
     "id": "lebbis-climate-comedy-night",
