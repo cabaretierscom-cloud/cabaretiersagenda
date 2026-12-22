@@ -165,7 +165,7 @@ writeFileSync(join(out, "sitemap.xml"),
 // er is, anders naar de homepage (data/oude-adressen.json). Ook elke artiest met een pagina krijgt zo'n
 // kort adres, zolang dat geen bestaande pagina is. Elke nacht opnieuw, dus altijd naar een bestaande pagina.
 {
-  const bestaat = new Set(pages);
+  const bestaat = new Set([...pages, "/controle/", "/dashboard/"]); // die twee staan niet in pages (niet in de sitemap), maar bestaan wel
   const oud = JSON.parse(readFileSync(join(root, "data", "oude-adressen.json"), "utf8")).adressen;
   const doel = new Map();
   for (const p of pages) {
@@ -183,6 +183,17 @@ writeFileSync(join(out, "sitemap.xml"),
   for (const [vid, pad] of [...t.oudVoorstellingPad].sort((x, y) => x[1].localeCompare(y[1]))) {
     const artiest = `/artiesten/${db.voorstellingen.get(vid).artiesten[0]}/`;
     if (!bestaat.has(pad) && bestaat.has(artiest)) regels.push(`RedirectMatch 301 ^${pad.replace(/\/$/, "").replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}/?$ ${SITE.url}${artiest}`);
+  }
+  // Een voorstellingsadres met een volgnummer (/artiesten/theo-maassen/ratatatata-3/) bestond toen er meer
+  // voorstellingen met dezelfde titel waren; nu die weg zijn, gaat het naar het adres zonder nummer
+  // (december 2026, verzoek van de eigenaar: Google stuurde nog bezoekers naar ratatatata-3).
+  for (const pad of [...t.voorstellingPaden.values(), ...t.oudVoorstellingPad.values()].sort()) {
+    const basis = pad.replace(/\/$/, "");
+    if (/-\d+$/.test(basis)) continue;
+    const nummers = new RegExp(`^${basis.replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}-\\d+/$`);
+    if (pages.some((p) => nummers.test(p))) continue; // een echte pagina met nummer blijft
+    const naar = bestaat.has(pad) ? pad : `/artiesten/${pad.split("/")[2]}/`;
+    if (bestaat.has(naar)) regels.push(`RedirectMatch 301 ^${basis.replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}-[0-9]+/?$ ${SITE.url}${naar}`);
   }
   // Een theater met een nieuw id (comedytrain-nieuwe-toomler-amsterdam -> comedytrain): het oude adres gaat mee.
   for (const th of db.theaters.values()) for (const o of th.oudeIds || []) regels.push(`RedirectMatch 301 ^/theaters/${o.replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}/?$ ${SITE.url}/theaters/${th.id}/`);
