@@ -483,6 +483,24 @@ ${tabBalk(path, section)}${noindex ? "" : `
       address: { "@type": "PostalAddress", ...(adresVan(t) ? { streetAddress: adresVan(t).straat, ...(adresVan(t).postcode ? { postalCode: adresVan(t).postcode } : {}) } : {}), addressLocality: adresVan(t)?.plaats || t.plaats, addressCountry: t.land },
     };
   };
+  // Uitgebreide gegevens van de zaal alleen op de eigen theaterpagina (verzoek van de eigenaar, december 2026):
+  // omschrijving, kaart, capaciteit (alleen een vast getal of een maximum, nooit "ongeveer" of "van … tot"),
+  // de zalen met hun stoelen en rolstoeltoegankelijkheid volgens OpenStreetMap. Geen coördinaten: die kennen we
+  // alleen per plaats, niet per gebouw.
+  const capaciteitVan = (tekst) => { const m = /^(?:tot |maximaal )?(\d{1,3}(?:\.\d{3})?|\d+) (?:stoelen|plaatsen|zitplaatsen)$/i.exec(String(tekst || "").trim()); return m ? Number(m[1].replace(".", "")) : null; };
+  const zaalVolledigLd = (t, omschrijving) => {
+    const a = adresVan(t), b = THEATER_BUURT[t.id] || {};
+    const zalen = (THEATER_ZALEN[t.id]?.zalen || []).map((z) => ({ "@type": "Place", name: z.naam, ...(capaciteitVan(z.aantal) ? { maximumAttendeeCapacity: capaciteitVan(z.aantal) } : {}) }));
+    const totaal = zalen.length === 1 ? zalen[0].maximumAttendeeCapacity : Number(b.capaciteit) || null;
+    return {
+      ...zaalLd(t.id), containedInPlace: plaatsLd(t.plaats),
+      ...(omschrijving ? { description: omschrijving } : {}),
+      ...(a ? { hasMap: `https://www.google.com/maps?q=${encodeURIComponent(`${t.naam}, ${a.straat}, ${a.postcode ? a.postcode + " " : ""}${a.plaats}, ${LANDEN[t.land]}`)}` } : {}),
+      ...(totaal ? { maximumAttendeeCapacity: totaal } : {}),
+      ...(zalen.length > 1 ? { containsPlace: zalen } : {}),
+      ...(b.rolstoel === "yes" || b.rolstoel === "no" ? { amenityFeature: { "@type": "LocationFeatureSpecification", name: "Rolstoeltoegankelijk", value: b.rolstoel === "yes" } } : {}),
+    };
+  };
   const plaatsLd = (p) => ({ "@type": "City", name: p, containedInPlace: { "@type": "Country", name: LANDEN[landVanPlaats(p)] } });
   const eventId = (g) => URL(`${voorstellingPad.get(g.voorstelling) || `/theaters/${g.theater}/`}#${g.datum}${g.tijd ? "-" + g.tijd.replace(":", "") : ""}-${g.theater}`);
 
@@ -1904,7 +1922,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const desc = zinnen(
       `Theater in ${p}: de agenda van ${zaalDeel}${genreDeel ? `, met ${genreDeel}` : ""}.`,
       list.length > 1 ? `Bekijk alle ${list.length} voorstellingen en koop je kaarten bij het theater.` : "Bekijk de voorstelling en koop je kaarten bij het theater.");
-    return layout({ title: pTitel, description: desc, path: plaatsPad(p), section: "plaatsen", body, schema: { type: "CollectionPage", kruimels: [["Plaatsen", "/plaatsen/"], [p, plaatsPad(p)]], over: plaatsLd(p), extra: [...eventsLd(list), ...(list.length ? [faqLd(plaatsVragen(p, list), plaatsPad(p))] : [])] } });
+    return layout({ title: pTitel, description: desc, path: plaatsPad(p), section: "plaatsen", body, schema: { type: "CollectionPage", kruimels: [["Plaatsen", "/plaatsen/"], [p, plaatsPad(p)]], over: { ...plaatsLd(p), url: URL(plaatsPad(p)), containsPlace: zalenOp.map((t) => ({ "@id": zaalLd(t.id)["@id"] })) }, hoofd: lijstLd(zalenOp.map((t) => [t.naam, `/theaters/${t.id}/`])), extra: [...eventsLd(list), ...(list.length ? [faqLd(plaatsVragen(p, list), plaatsPad(p))] : [])] } });
   }
 
   // Zoekveld, letters en de lijst van A tot Z (public/agenda.js filtert op #f-artiest en #az).
@@ -3875,7 +3893,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const beschrijving = t.voorheen && list.length ? zinnen(`Wat speelt er in ${t.naam} (voorheen ${t.voorheen.naam}) in ${t.plaats}? ${plural(list.length, "voorstelling", "voorstellingen")} comedy en cabaret in seizoen ${SEIZOEN}.`, "Met links naar de kaartverkoop.") : desc;
     // Titel: "<zaal> <plaats> programma 2026-2027", met de genres als het past.
     const zaalTitel = `${t.naam}${t.naam.includes(t.plaats) ? "" : ` ${t.plaats}`} programma${list.length ? ` ${SEIZOEN}` : " en voorstellingen"}`;
-    return layout({ title: list.length && `${zaalTitel}: cabaret en comedy`.length <= 62 ? `${zaalTitel}: cabaret en comedy` : zaalTitel, description: beschrijving, path: `/theaters/${t.id}/`, section: "theaters", body, schema: { foto: t.foto ? t : null, kruimels: [["Theaters", "/theaters/"], [t.naam, `/theaters/${t.id}/`]], hoofd: { "@id": zaalLd(t.id)["@id"] }, extra: [{ ...zaalLd(t.id), containedInPlace: plaatsLd(t.plaats) }, ...eventsLd(list), ...(list.length ? [faqLd(theaterVragen(t, list), `/theaters/${t.id}/`)] : [])] } });
+    return layout({ title: list.length && `${zaalTitel}: cabaret en comedy`.length <= 62 ? `${zaalTitel}: cabaret en comedy` : zaalTitel, description: beschrijving, path: `/theaters/${t.id}/`, section: "theaters", body, schema: { foto: t.foto ? t : null, kruimels: [["Theaters", "/theaters/"], [t.naam, `/theaters/${t.id}/`]], hoofd: { "@id": zaalLd(t.id)["@id"] }, extra: [zaalVolledigLd(t, THEATER_BIOS[t.id]?.tekst || (list.length ? eigenBio(t, list).replace(/<[^>]+>/g, "").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&") : "")), ...eventsLd(list), ...(list.length ? [faqLd(theaterVragen(t, list), `/theaters/${t.id}/`)] : [])] } });
   }
 
   // Verwijderverzoek en disclaimer, op /over/ en /privacy/ (verzoek van de eigenaar 14 december 2026).
