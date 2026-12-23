@@ -74,7 +74,7 @@ const TAB_ICON = {
 function tabBalk(path, section) {
   const actief = path === "/" ? "home" : path.startsWith("/in-de-buurt/") ? "buurt" : section === "artiesten" ? "artiesten" : section === "theaters" || section === "comedyclubs" ? "theaters" : section === "agenda" ? "agenda" : "";
   return `<nav class="tabbalk" aria-label="Snelmenu">${[["buurt", "/in-de-buurt/", "In de buurt"], ["agenda", "/agenda/", "Agenda"], ["home", "/", "Home"], ["artiesten", "/artiesten/", "Artiesten"], ["theaters", "/theaters/", "Theaters"]]
-    .map(([k, href, label]) => `<a href="${href}"${k === actief ? ' aria-current="page"' : ""}><span class="tab-ic">${TAB_ICON[k]}</span><span class="tab-label">${label}</span></a>`).join("")}</nav>`;
+    .map(([k, href, label]) => `<a href="${href}"${k === actief ? ' aria-current="page"' : ""}><span class="tab-ic">${TAB_ICON[k]}</span><span class="tab-label" data-nosnippet>${label}</span></a>`).join("")}</nav>`;
 }
 
 function beeldmerk({ vlak, id }) {
@@ -267,9 +267,9 @@ export function createTemplates(db, { ga = null } = {}) {
 ${schema ? `<script type="application/ld+json">${JSON.stringify(paginaLd({ title, description, path, ...schema })).replace(/</g, "\\u003c")}</script>` : ""}
 </head>
 <body>
-<a class="skip" href="#main">Naar de inhoud</a>
+<div data-nosnippet><a class="skip" href="#main">Naar de inhoud</a></div>
 <header class="site-header">
-  <div class="wrap">
+  <div class="wrap" data-nosnippet>
     <a class="brand" href="/" aria-label="${SITE.name}, naar de agenda">
       <span class="brand-mark" aria-hidden="true">${LOGO_SVG}</span>
       <span class="logo-tekst"><span class="wordmark">${WOORDMERK_SVG}<span class="tld">.com</span></span><span class="ondertitel">De theateragenda</span></span>
@@ -290,8 +290,8 @@ ${schema ? `<script type="application/ld+json">${JSON.stringify(paginaLd({ title
 ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimelpadHtml(schema?.kruimels)) : kruimelpadHtml(schema?.kruimels) + body}
 </main>
 <footer class="site-footer">
-  <div class="wrap footer-boven">${footerLinks()}</div>
-  <div class="wrap">
+  <div class="wrap footer-boven" data-nosnippet>${footerLinks()}</div>
+  <div class="wrap" data-nosnippet>
     <a class="brand" href="/" aria-label="${SITE.name}, naar de voorpagina">
       <span class="brand-mark" aria-hidden="true">${LOGO_OMGEKEERD_SVG}</span>
       <span class="logo-tekst" aria-hidden="true"><span class="wordmark">${WOORDMERK_SVG}<span class="tld">.com</span></span><span class="ondertitel">De theateragenda</span></span>
@@ -306,7 +306,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
   </div>
 </footer>
 ${tabBalk(path, section)}${noindex ? "" : `
-<div class="cookies" id="cookies" role="region" aria-label="Cookiemelding" hidden>
+<div class="cookies" id="cookies" data-nosnippet role="region" aria-label="Cookiemelding" hidden>
   <p>Mogen we met cookies meten hoe de site wordt gebruikt? Dat helpt ons de agenda beter te maken. <a href="/privacy/">Privacyverklaring</a>.</p>
   <div class="cookies-knoppen"><button type="button" data-keuze="nee">Liever niet</button><button type="button" data-keuze="ja">Akkoord</button></div>
 </div>
@@ -759,7 +759,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <p class="meer-weken" id="laad-meer"><button type="button" class="btn" id="laad-week">Toon alle ${list.length.toLocaleString("nl-NL")} voorstellingen</button></p>` };
   }
 
-  const leegBlok = `<div class="empty" id="empty" hidden>
+  const leegBlok = `<div class="empty" id="empty" data-nosnippet hidden>
     <p>Geen voorstellingen die aan deze filters voldoen.</p>
     <button type="button" class="btn ghost" id="reset">Filters wissen</button>
   </div>`;
@@ -1726,7 +1726,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       if (!hier.length) return "";
       const groepen = new Map();
       for (const x of hier) { const l = letter(x.p); if (!groepen.has(l)) groepen.set(l, []); groepen.get(l).push(x); }
-      return `<div class="plaats-land" id="land-${land.toLowerCase()}"><h2>${LANDEN[land]} <small>${plural(hier.length, "plaats", "plaatsen")}</small></h2>${[...groepen].sort(([a], [b]) => a.localeCompare(b)).map(([l, xs]) => `<section class="stad plaats-letter"><h3>${l}</h3><ul>${xs.map((x) =>
+      return `<div class="plaats-land" id="land-${land.toLowerCase()}"><h2>${LANDEN[land]} <small>${plural(hier.length, "plaats", "plaatsen")}</small></h2>${[...groepen].sort(([a], [b]) => a.localeCompare(b)).map(([l, xs]) => `<section class="stad plaats-letter"><h3><span data-nosnippet>${l}</span></h3><ul>${xs.map((x) =>
         `<li data-zoek="${esc([x.p, ...x.zalen.map((t) => t.naam)].join(" ").toLowerCase())}"${x.n >= 50 ? ' class="groot"' : ""}><a href="${plaatsPad(x.p)}"><span class="pn">${esc(x.p)}</span><span class="pc">${x.n}</span></a></li>`).join("")}</ul></section>`).join("")}</div>`;
     }).join("");
     // De zoekbalk staat boven de lijst van alle plaatsen, de knop In de buurt in het kleurvlak (verzoek van de eigenaar,
@@ -1777,7 +1777,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       <h2 class="sub-head">Alle plaatsen</h2>
       ${gereedschap}
       <div class="plaatsen-lijst" id="plaatsenlijst">${lijsten}</div>
-      <p class="empty" id="plaatsen-leeg" hidden>Geen plaats of zaal gevonden met deze naam.</p>
+      <div class="empty" id="plaatsen-leeg" data-nosnippet hidden>Geen plaats of zaal gevonden met deze naam.</div>
     </section>`;
     return layout({ title: "Theater per plaats in Nederland en België", description: kort(`Cabaret, comedy en komisch theater in ${plaatsen.length} plaatsen in Nederland en België. Kies je plaats en zie wat er in de theaters bij jou in de buurt speelt.`), path: "/plaatsen/", section: "plaatsen", body, schema: { type: "CollectionPage", kruimels: [["Plaatsen", "/plaatsen/"]], hoofd: lijstLd(plaatsen.map((p) => [p, plaatsPad(p)])) } });
   }
@@ -1964,7 +1964,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     // laatste 28 dagen, dan het aantal speeldata; agenda.js zet de lijst in die volgorde. Zonder JavaScript A-Z.
     const rang = new Map([...items].sort((x, y) => (weergavenArtiest.get(y.a.id) || 0) - (weergavenArtiest.get(x.a.id) || 0)
       || y.list.length - x.list.length || x.a.naam.localeCompare(y.a.naam, "nl")).map((x, i) => [x.a.id, i]));
-    return `<div class="az-tools">
+    return `<div class="az-tools" data-nosnippet>
         <div class="field search">
           <label for="f-artiest">${esc(zoekLabel)}</label>
           <input id="f-artiest" type="search" autocomplete="off" placeholder="${esc(voorbeeld)}">
@@ -1973,10 +1973,10 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <nav class="letters" aria-label="Spring naar letter">${[...groepen.keys()].map((l) => `<a href="#letter-${l === "#" ? "0" : l}">${l}</a>`).join("")}</nav>
       </div>
       <div class="az" id="az">${[...groepen].map(([l, items]) => `<section class="az-group" id="letter-${l === "#" ? "0" : l}">
-        <h3>${l}</h3>
+        <h3><span data-nosnippet>${l}</span></h3>
         <ul>${items.map(({ a, list }, i) => `${plank && i === 12 && l === [...groepen].find(([, g]) => g.length > 12)?.[0] ? plank : ""}${eersteAdv && i === 10 && l === [...groepen].find(([, g]) => g.length > 10)?.[0] ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}<li data-naam="${esc(a.naam.toLowerCase())}" data-rang-populair="${rang.get(a.id)}"><a href="${artiestPad(a.id)}">${azFoto(a)}${list.length ? `<span class="ac">${plural(list.length, "datum", "data")}</span>` : ""}<span class="an">${esc(a.naam)}</span><span class="ad">${list.length ? `Volgende voorstelling ${fmt.dayMonth(list[0].datum)} in ${esc(T.get(list[0].theater).plaats)}` : "Nu geen voorstellingen gepland"}</span></a></li>`).join("")}${eersteAdv && l === [...groepen][0][0] && ![...groepen].some(([, g]) => g.length > 10) ? `<li class="az-bol-li">${eersteAdv}</li>` : ""}${l === [...groepen].at(-1)[0] ? extraAdv.map((x) => `<li class="az-bol-li">${x}</li>`).join("") : ""}</ul>
       </section>`).join("")}</div>
-      <p class="empty" id="az-leeg" hidden>Geen artiest gevonden met deze naam.</p>`;
+      <div class="empty" id="az-leeg" data-nosnippet hidden>Geen artiest gevonden met deze naam.</div>`;
   }
 
   // /theaters/ als affichewand zoals /artiesten/ (verzoek van de eigenaar, november 2026, optie A): liggende foto van de
@@ -2006,7 +2006,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ? `<img src="${esc(f.bestand)}" alt=""${uitsnede(f, 4 / 3)} loading="lazy" decoding="async" width="${f.breedte || 800}" height="${f.hoogte || 600}">`
         : `<span class="az-letter">${esc(t.naam)}</span>`}</span>`;
     };
-    const gereedschap = `<div class="az-tools">
+    const gereedschap = `<div class="az-tools" data-nosnippet>
         <div class="field search">
           <label for="f-artiest">Zoek een theater of plaats</label>
           <input id="f-artiest" type="search" autocomplete="off" placeholder="Bijvoorbeeld: Carré of Utrecht">
@@ -2015,10 +2015,10 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <nav class="letters" aria-label="Spring naar letter">${[...groepen.keys()].map((l) => `<a href="#letter-${l === "#" ? "0" : l}">${l}</a>`).join("")}</nav>
       </div>`;
     return { gereedschap, lijst: `<div class="az az-zalen" id="az">${[...groepen].map(([l, lijst]) => `<section class="az-group" id="letter-${l === "#" ? "0" : l}">
-        <h3>${l}</h3>
+        <h3><span data-nosnippet>${l}</span></h3>
         <ul>${lijst.map(({ t, n }) => `<li data-naam="${esc(`${t.naam} ${t.plaats}`.toLowerCase())}" data-rang-voorstellingen="${opAantal.get(t.id)}" data-rang-populair="${opBekeken.get(t.id)}"><a href="/theaters/${t.id}/">${foto(t)}<span class="ac">${plural(n, "voorstelling", "voorstellingen")}</span><span class="an">${esc(t.naam)}</span><span class="ad">${esc(t.plaats)}${t.soort !== "theater" ? ` · ${esc(t.soort)}` : ""}</span></a></li>`).join("")}</ul>
       </section>`).join("")}</div>
-      <p class="empty" id="az-leeg" hidden>Geen theater of plaats gevonden met deze naam.</p>` };
+      <div class="empty" id="az-leeg" data-nosnippet hidden>Geen theater of plaats gevonden met deze naam.</div>` };
   }
 
   function artistIndex() {
