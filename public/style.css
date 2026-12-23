@@ -2500,3 +2500,23 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .maand-lijst { padding-top: 20px; }
 /* Zonder datumveld staan genre en afstand op de telefoon elk op de helft, anders werd "Genre" afgekapt. */
 @media (max-width: 760px) { .maand-kop .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ---- Voorstel: ander hover-effect voor Tickets en Meer info (23 december 2026, ?voorstel=e|f|g) ---- */
+.v-e .btn.tickets:hover, .v-e .btn.tickets:active, .v-f .btn.tickets:hover, .v-f .btn.tickets:active, .v-g .btn.tickets:hover, .v-g .btn.tickets:active { filter: none; }
+.v-e .btn.tickets::before, .v-f .btn.tickets::before, .v-g .btn.tickets::before { transition: background .15s; }
+.v-e .btn.tickets svg, .v-f .btn.tickets svg { transition: transform .15s; }
+.v-e .btn.tickets, .v-f .btn.tickets, .v-g .btn.tickets { transition: transform .1s; }
+/* E. Donkerder: het kaartje wordt donkerder en het pijltje schuift schuin omhoog; bij een klik nog iets donkerder en kleiner. */
+.v-e .btn.tickets:hover { --kaart: color-mix(in srgb, var(--accent) 78%, #000); }
+.v-e .btn.tickets.ghost:hover { --kaart: color-mix(in srgb, var(--paper-2) 86%, var(--ink)); }
+.v-e .btn.tickets:hover svg { transform: translate(2px, -2px); }
+.v-e .btn.tickets:active { --kaart: color-mix(in srgb, var(--accent) 62%, #000); transform: scale(.97); }
+.v-e .btn.tickets.ghost:active { --kaart: color-mix(in srgb, var(--paper-2) 76%, var(--ink)); }
+/* F. Strook: alleen de afscheurstrook met het pijltje wordt donker en het pijltje wijst door; bij een klik het hele kaartje. */
+.v-f .btn.tickets:hover::before { background: linear-gradient(to left, color-mix(in srgb, var(--kaart) 70%, #000) 44px, var(--kaart) 44px); }
+.v-f .btn.tickets:hover svg { transform: translate(2px, -2px); }
+.v-f .btn.tickets:active { transform: scale(.97); }
+.v-f .btn.tickets:active::before { background: color-mix(in srgb, var(--kaart) 75%, #000); }
+/* G. Zwart: het kaartje wordt zwart met witte tekst (in donker licht met donkere tekst), zoals de gekozen knopjes. */
+.v-g .btn.tickets:hover { --kaart: var(--ink); --op-kaart: var(--paper); }
+.v-g .btn.tickets:active { --kaart: var(--ink); --op-kaart: var(--paper); transform: scale(.97); }

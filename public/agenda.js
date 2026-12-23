@@ -1,3 +1,5 @@
+// Voorstel tickets-hover (alleen op de tak voorstel-tickets-hover): ?voorstel=e|f|g
+(() => { const v = new URLSearchParams(location.search).get("voorstel"); if (/^[efg]$/.test(v || "")) document.documentElement.classList.add("v-" + v); })();
 // Filters op speellijsten, de zoekvelden op de artiesten- en plaatsenpagina en de knoppen van de affichewand.
 // Alle pagina's werken ook zonder dit script: dan staat de volledige lijst er.
 (() => {
