@@ -186,6 +186,9 @@ const ARTIESTEN = [
   // Verbroedering is een voorstelling van Roel én Jos Maalderink; solovoorstellingen blijven van Roel (eigenaar, november 2026).
   { naam: "Roel Maalderink", url: "https://www.roelmaalderink.nl/", volgorde: ZPT, artiestPerTitel: [[/verbroedering/i, "Roel & Jos Maalderink"]] },
   { naam: "Roué Verveer", url: "https://roueverveer.nl/speellijst/", volgorde: ZP },
+  // Line-ups in comedyclubs zonder titel (december 2026, verzoek van de eigenaar). "Grote zaal, 22 uur" staat op de plek
+  // van de zaal bij Comedytrain; de Vrouwejaars staat zelf in de agenda (zij speelt mee).
+  { naam: "Roos Vervelde", url: "https://www.roosvervelde.nl/speellijst", volgorde: ["-", "zaal", "plaats"], genre: "stand-up", overslaan: /vrouwejaars/i, herschrijf: [[/>Grote zaal,[^<]*</g, ">Comedytrain<"], [/>Comedy Café Amsterdam</g, ">Comedy Café, Amsterdam<"]] },
   { naam: "Ruud Smulders", url: "https://ruudsmulders.nl/speellijst/", volgorde: PZ },
   { naam: "Sara Kroos", url: "https://www.sarakroos.nl/", volgorde: TZP },
   { naam: "Spruijt & Opperman", url: "https://spruijtenopperman.nl/speellijst/", volgorde: PZ },
