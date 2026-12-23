@@ -1,7 +1,7 @@
 {
   "bron": "amai",
   "naam": "Amai Comedy Club",
-  "opgehaald": "2026-12-22",
+  "opgehaald": "2026-12-23",
   "theaters": [
     {
       "id": "amai-comedy-club-gent",
@@ -38,13 +38,13 @@
     {
       "theater": "amai-comedy-club-gent",
       "artiesten": [],
-      "titel": "Comedy Showcase",
+      "titel": "Comedy Showcase (NL) met special guest Michael Roskams",
       "genre": "stand-up",
       "datum": "2027-01-08",
       "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.amaicomedyclub.com/event-details/comedy-showcase-nl-2027-01-08-20-30"
+      "bron": "https://www.amaicomedyclub.com/event-details/comedy-showcase-nl-met-special-guest-michael-roskams-2027-01-08-20-30"
     },
     {
       "theater": "amai-comedy-club-gent",
@@ -67,6 +67,17 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.amaicomedyclub.com/event-details/act-voorronde-1"
+    },
+    {
+      "theater": "amai-comedy-club-gent",
+      "artiesten": [],
+      "titel": "Crazy Eurasian",
+      "genre": "stand-up",
+      "datum": "2027-01-13",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.amaicomedyclub.com/event-details/crazy-eurasian"
     },
     {
       "theater": "amai-comedy-club-gent",
@@ -159,13 +170,13 @@
     {
       "theater": "amai-comedy-club-gent",
       "artiesten": [],
-      "titel": "Comedy Showcase (ENG) (1)",
+      "titel": "Comedy Showcase",
       "genre": "stand-up",
       "datum": "2027-01-29",
       "tijd": "20:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.amaicomedyclub.com/event-details/comedy-showcase-eng-1-2027-01-29-20-00"
+      "bron": "https://www.amaicomedyclub.com/event-details/comedy-showcase-eng-2027-01-29-20-00"
     },
     {
       "theater": "amai-comedy-club-gent",
@@ -188,28 +199,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.amaicomedyclub.com/event-details/act-voorronde-4"
-    },
-    {
-      "theater": "amai-comedy-club-gent",
-      "artiesten": [],
-      "titel": "Cabaret Carrousel",
-      "genre": "cabaret",
-      "datum": "2027-02-05",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.amaicomedyclub.com/event-details/cabaret-carrousel-nl-2027-02-05-20-30"
-    },
-    {
-      "theater": "amai-comedy-club-gent",
-      "artiesten": [],
-      "titel": "Amai Improcomedy Legends (ENG) (2)",
-      "genre": "improvisatie",
-      "datum": "2027-02-06",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.amaicomedyclub.com/event-details/amai-improcomedy-legends-eng-2-2027-02-06-20-30"
     }
   ],
   "recensies": {}

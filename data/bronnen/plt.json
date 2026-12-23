@@ -1,7 +1,7 @@
 {
   "bron": "plt",
   "naam": "PLT (Parkstad Limburg Theaters)",
-  "opgehaald": "2026-12-22",
+  "opgehaald": "2026-12-23",
   "theaters": [
     {
       "id": "theater-heerlen",
@@ -613,32 +613,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/om-en-om-en-om-het-laagland/11-04-2027-11-00"
-    },
-    {
-      "theater": "toon-hermans-theater-sittard",
-      "artiesten": [
-        "Peppa Pig Live (2+)"
-      ],
-      "titel": "Samen op Stap!",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-22",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": "reprise",
-      "bron": "https://www.plt.nl/programma/peppa-pig-live-samen-op-stap-reprise/22-12-2026-13-30"
-    },
-    {
-      "theater": "toon-hermans-theater-sittard",
-      "artiesten": [
-        "Peppa Pig Live (2+)"
-      ],
-      "titel": "Samen op Stap!",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-22",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": "reprise",
-      "bron": "https://www.plt.nl/programma/peppa-pig-live-samen-op-stap-reprise/22-12-2026-16-00"
     },
     {
       "theater": "theater-heerlen",
@@ -2888,6 +2862,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/kor-hoebe-korrelatie/08-10-2027-20-00"
+    },
+    {
+      "theater": "theater-heerlen",
+      "artiesten": [
+        "Double Dutch 3 (16+)"
+      ],
+      "titel": "The Triple Dutch Tour",
+      "genre": "cabaret",
+      "datum": "2027-05-11",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.plt.nl/programma/the-triple-dutch-tour/11-05-2027-20-00"
     }
   ],
   "recensies": {
@@ -3670,6 +3657,28 @@
         "medium": "Trouw",
         "sterren": 4,
         "citaat": "Amini zoekt radicaal naar nuance en werpt zich op als inspirerende verbinder."
+      }
+    ],
+    "https://www.plt.nl/programma/the-triple-dutch-tour/11-05-2027-20-00": [
+      {
+        "medium": "Broadway Baby",
+        "sterren": 5,
+        "citaat": "Laughing at ourselves can bring us together"
+      },
+      {
+        "medium": "A Young(ish) Perspective",
+        "sterren": 5,
+        "citaat": "An absolutely brilliant, jam-packed hour of frenetic accents, absurdist character comedy, and crowd work"
+      },
+      {
+        "medium": "LondonTheatre1",
+        "sterren": 4,
+        "citaat": "Pant-wettingly hilarious"
+      },
+      {
+        "medium": "Pink Prince Theatre",
+        "sterren": 4,
+        "citaat": "You won’t see anything else quite like this"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "bron": "wilminktheater",
   "naam": "Wilminktheater en Muziekcentrum Enschede",
-  "opgehaald": "2026-12-22",
+  "opgehaald": "2026-12-23",
   "theaters": [
     {
       "id": "wilminktheater",
@@ -30,7 +30,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-27",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.wilminktheater.nl/nl/agenda/twentse-eindejaarsconference-2026-tjjy"
     },
@@ -43,7 +43,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-28",
       "tijd": "14:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.wilminktheater.nl/nl/agenda/twentse-eindejaarsconference-2026-tjjy"
     },
@@ -95,7 +95,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-30",
       "tijd": "14:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.wilminktheater.nl/nl/agenda/twentse-eindejaarsconference-2026-tjjy"
     },
@@ -108,7 +108,7 @@
       "genre": "oudejaarsconference",
       "datum": "2026-12-30",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.wilminktheater.nl/nl/agenda/twentse-eindejaarsconference-2026-tjjy"
     },
@@ -1637,8 +1637,8 @@
     "https://www.wilminktheater.nl/nl/agenda/als-ik-jou-was-46qb": [
       {
         "medium": "de Volkskrant",
-        "sterren": null,
-        "citaat": "David van Rosmalen speelde de Leidse Schouwburg plat met een intelligente mengeling van (woord)grappen, spoken word, pianoliedjes en nederhiphop."
+        "sterren": 5,
+        "citaat": "wo 16 dec 2026 “Van Rosmalen presenteerd een sprankelende, eigentijdse vorm van muzikaal cabaret"
       }
     ],
     "https://www.wilminktheater.nl/nl/agenda/niks-aan-het-handje-1lvy": [

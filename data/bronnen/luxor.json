@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-22",
+  "opgehaald": "2026-12-23",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -420,7 +420,7 @@
       "genre": "cabaret",
       "datum": "2027-01-15",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://luxortheater.nl/agenda/daan-van-der-hoeven-58104/"
     },
@@ -449,45 +449,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/titus-en-fien-48330/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "Guido Weijers"
-      ],
-      "titel": "Oudejaarsconference 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-28",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "Guido Weijers"
-      ],
-      "titel": "Oudejaarsconference 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-29",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "Guido Weijers"
-      ],
-      "titel": "Oudejaarsconference 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-30",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
     },
     {
       "theater": "oude-luxor",
@@ -693,7 +654,7 @@
       "genre": "cabaret",
       "datum": "2027-01-02",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/esther-van-der-voort-57396/"
     },
@@ -706,7 +667,7 @@
       "genre": "cabaret",
       "datum": "2027-01-03",
       "tijd": "15:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/esther-van-der-voort-57396/"
     },
@@ -719,7 +680,7 @@
       "genre": "cabaret",
       "datum": "2027-01-03",
       "tijd": "19:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/esther-van-der-voort-57396/"
     },
@@ -1426,84 +1387,6 @@
       "bron": "https://luxortheater.nl/agenda/valentina-toth-57516/"
     },
     {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "101 Dalmatiërs"
-      ],
-      "titel": "De Musical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-25",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "101 Dalmatiërs"
-      ],
-      "titel": "De Musical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-26",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "101 Dalmatiërs"
-      ],
-      "titel": "De Musical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-27",
-      "tijd": "14:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "101 Dalmatiërs"
-      ],
-      "titel": "De Musical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-27",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "101 Dalmatiërs"
-      ],
-      "titel": "De Musical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-28",
-      "tijd": "12:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "101 Dalmatiërs"
-      ],
-      "titel": "De Musical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-28",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
-    },
-    {
       "theater": "oude-luxor",
       "artiesten": [
         "Roel C. Verburg"
@@ -1894,19 +1777,6 @@
       "bron": "https://luxortheater.nl/agenda/merijn-scholten-61389/"
     },
     {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "De Proefkeuken Theatershow (8+)"
-      ],
-      "titel": "En de WC van tijd",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-22",
-      "tijd": "19:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/de-proefkeuken-2-57719/"
-    },
-    {
       "theater": "nieuwe-luxor",
       "artiesten": [
         "Efteling vertelt…Baron 1898"
@@ -1931,6 +1801,123 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/wim-helsen-55815/"
+    },
+    {
+      "theater": "oude-luxor",
+      "artiesten": [
+        "Guido Weijers"
+      ],
+      "titel": "Oudejaarsconference 2026",
+      "genre": "oudejaarsconference",
+      "datum": "2026-12-28",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
+    },
+    {
+      "theater": "oude-luxor",
+      "artiesten": [
+        "Guido Weijers"
+      ],
+      "titel": "Oudejaarsconference 2026",
+      "genre": "oudejaarsconference",
+      "datum": "2026-12-29",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
+    },
+    {
+      "theater": "oude-luxor",
+      "artiesten": [
+        "Guido Weijers"
+      ],
+      "titel": "Oudejaarsconference 2026",
+      "genre": "oudejaarsconference",
+      "datum": "2026-12-30",
+      "tijd": "20:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
+    },
+    {
+      "theater": "nieuwe-luxor",
+      "artiesten": [
+        "101 Dalmatiërs"
+      ],
+      "titel": "De Musical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-25",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
+    },
+    {
+      "theater": "nieuwe-luxor",
+      "artiesten": [
+        "101 Dalmatiërs"
+      ],
+      "titel": "De Musical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-26",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
+    },
+    {
+      "theater": "nieuwe-luxor",
+      "artiesten": [
+        "101 Dalmatiërs"
+      ],
+      "titel": "De Musical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-27",
+      "tijd": "14:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
+    },
+    {
+      "theater": "nieuwe-luxor",
+      "artiesten": [
+        "101 Dalmatiërs"
+      ],
+      "titel": "De Musical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-27",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
+    },
+    {
+      "theater": "nieuwe-luxor",
+      "artiesten": [
+        "101 Dalmatiërs"
+      ],
+      "titel": "De Musical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-28",
+      "tijd": "12:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
+    },
+    {
+      "theater": "nieuwe-luxor",
+      "artiesten": [
+        "101 Dalmatiërs"
+      ],
+      "titel": "De Musical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-28",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
     }
   ],
   "recensies": {}

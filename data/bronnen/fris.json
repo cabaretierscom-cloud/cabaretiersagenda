@@ -2,7 +2,7 @@
   "bron": "fris",
   "naam": "Agenda van Theaterbureau Fr!S",
   "soort": "speellijst",
-  "opgehaald": "2026-12-22",
+  "opgehaald": "2026-12-23",
   "theaters": [],
   "speeldata": [
     {
@@ -2003,25 +2003,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Theater aan de Parade",
-        "plaats": "Den Bosch",
-        "land": "NL",
-        "website": "https://www.theateraandeparade.nl"
-      },
-      "artiesten": [
-        "Andries Tunru & Stefan Hendrikx"
-      ],
-      "titel": "De nogal hyperbijzondere oudejaars-improvisatie-extravaganza",
-      "genre": "improvisatie",
-      "datum": "2026-12-22",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraandeparade.nl/nl/programma/andries-tunru-stefan-hendrik-de-nogal-hyperbijzondere-bossche-oudejaars-improvi"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Schouwburg Cuijk",
         "plaats": "Cuijk",
         "land": "NL",
@@ -2400,5 +2381,18 @@
       "bron": "https://www.theaterbellevue.nl/agenda/finalistentournee-jp2h"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx": [
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Het talent van Tunru en Hendrikx is onmiskenbaar."
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Voor Hendrikx en Tunru bestaat er geen alledaagsheid. Ze kijken naar de wereld door een bril van soapseries, misdaadthrillers en musicals."
+      }
+    ]
+  }
 }

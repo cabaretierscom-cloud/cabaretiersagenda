@@ -1,7 +1,7 @@
 {
   "bron": "kunstlinie",
   "naam": "Kunstlinie",
-  "opgehaald": "2026-12-22",
+  "opgehaald": "2026-12-23",
   "theaters": [
     {
       "id": "kunstlinie",
@@ -42,32 +42,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Cameretten"
-      ],
-      "titel": "Cameretten",
-      "genre": "cabaret",
-      "datum": "2027-05-21",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/cameretten/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Steven Brunswijk"
-      ],
-      "titel": "Steven Brunswijk",
-      "genre": "cabaret",
-      "datum": "2027-04-23",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/steven-brunswijk-2/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "Roué Verveer"
       ],
       "titel": "Roué Verveer",
@@ -94,6 +68,19 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
+        "Steven Brunswijk"
+      ],
+      "titel": "Steven Brunswijk",
+      "genre": "cabaret",
+      "datum": "2027-04-23",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/steven-brunswijk-2/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
         "De musical zonder billen (4+)"
       ],
       "titel": "De musical zonder billen (4+)",
@@ -107,15 +94,15 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Jörgen Raymann"
+        "Cameretten"
       ],
-      "titel": "Jörgen Raymann",
+      "titel": "Cameretten",
       "genre": "cabaret",
-      "datum": "2027-02-28",
-      "tijd": "15:00",
+      "datum": "2027-05-21",
+      "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://kunstlinie.nl/programma/jorgen-raymann/"
+      "bron": "https://kunstlinie.nl/programma/cameretten/"
     },
     {
       "theater": "kunstlinie",
@@ -129,6 +116,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/team-ricky-risolles/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Jörgen Raymann"
+      ],
+      "titel": "Jörgen Raymann",
+      "genre": "cabaret",
+      "datum": "2027-02-28",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/jorgen-raymann/"
     },
     {
       "theater": "kunstlinie",
@@ -233,19 +233,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/yeti-4/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Tim Kroezen"
-      ],
-      "titel": "Tim Kroezen",
-      "genre": "cabaret",
-      "datum": "2027-02-05",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/tim-kroezen/"
     },
     {
       "theater": "kunstlinie",
@@ -883,6 +870,19 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/comedy-club-almere-16/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Tim Kroezen"
+      ],
+      "titel": "Tim Kroezen",
+      "genre": "cabaret",
+      "datum": "2027-02-05",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/tim-kroezen/"
     }
   ],
   "recensies": {
@@ -896,18 +896,6 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Razend knap verpakt Boban een persoonlijk verhaal in fiscale adviezen. (…) Een Annie M.G. Schmidtprijs-waardig liefdeslied."
-      }
-    ],
-    "https://kunstlinie.nl/programma/tim-kroezen/": [
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "Met Tim Kroezen dient zich een nieuw natuurtalent aan"
-      },
-      {
-        "medium": "NRC",
-        "sterren": null,
-        "citaat": "Een van Kroezens leuke talenten: snel hardop situaties overanalyseren. … blijkt een prima verteller, lekker beweeglijk en energiek en prettig intelligent."
       }
     ],
     "https://kunstlinie.nl/programma/pinokkio-7/": [
@@ -1135,6 +1123,18 @@
         "medium": "de Volkskrant",
         "sterren": null,
         "citaat": "Theatermaker Elfie Tromp stelt het lot van vrouwen aan de kaak met humor in een intrigerende monoloog"
+      }
+    ],
+    "https://kunstlinie.nl/programma/tim-kroezen/": [
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Met Tim Kroezen dient zich een nieuw natuurtalent aan"
+      },
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Een van Kroezens leuke talenten: snel hardop situaties overanalyseren. … blijkt een prima verteller, lekker beweeglijk en energiek en prettig intelligent."
       }
     ]
   }

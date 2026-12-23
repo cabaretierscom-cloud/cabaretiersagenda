@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-12-22",
+  "opgehaald": "2026-12-23",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -18,52 +18,9 @@
       "artiesten": [],
       "titel": "Glühwein & Comedy",
       "genre": "stand-up",
-      "datum": "2026-12-22",
-      "tijd": "18:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/gluhwein-comedy-22-december-2026/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "De Kargadoor",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": "https://www.kargadoor.nl"
-      },
-      "artiesten": [
-        "Utrechts International Comedy Festival"
-      ],
-      "titel": "Comedy Talent Award – Try-out kwartfinalisten",
-      "genre": "stand-up",
-      "datum": "2026-12-22",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://comedyhuis.nl/shows/kwart-finale-tryout-22-december/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [
-        "Wilko Terwijn"
-      ],
-      "titel": "Oudejaars 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-22",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/wilko-terwijn-oudejaars-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Glühwein & Comedy",
-      "genre": "stand-up",
       "datum": "2026-12-23",
       "tijd": "18:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/gluhwein-comedy-23-december-2026/"
     },
@@ -93,7 +50,7 @@
       "genre": "stand-up",
       "datum": "2026-12-23",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/reguliere-line-upshow-feestdagenprogrammering/"
     },
@@ -291,6 +248,41 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/comedy-talent-award-kwartfinale-3-6-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [
+        "Utrechts International Comedy Festival"
+      ],
+      "titel": "Comedy Talent Award – Kwartfinale",
+      "genre": "stand-up",
+      "datum": "2027-01-07",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedy-talent-award-kwartfinale-4-7-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Vroege vrijdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-08",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/vroege-vrijdagavondshow-8-januari-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Vrijdagavondshow",
+      "genre": "stand-up",
+      "datum": "2027-01-08",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedyhuis-vrijdagavondshow-8-januari-2027/"
     }
   ],
   "recensies": {}

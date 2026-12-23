@@ -1,7 +1,7 @@
 {
   "bron": "beatvenues",
   "naam": "Stadsschouwburg Antwerpen en Capitole Gent",
-  "opgehaald": "2026-12-22",
+  "opgehaald": "2026-12-23",
   "theaters": [
     {
       "id": "stadsschouwburg-antwerpen",
@@ -21,6 +21,19 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "stadsschouwburg-antwerpen",
+      "artiesten": [
+        "Alex Agnew"
+      ],
+      "titel": "No more heroes",
+      "genre": "stand-up",
+      "datum": "2027-03-25",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/alex-agnew-14a92a88"
+    },
     {
       "theater": "stadsschouwburg-antwerpen",
       "artiesten": [
@@ -88,19 +101,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/cinderella-69ae61de"
-    },
-    {
-      "theater": "stadsschouwburg-antwerpen",
-      "artiesten": [
-        "Alex Agnew"
-      ],
-      "titel": "No more heroes",
-      "genre": "stand-up",
-      "datum": "2027-03-25",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/alex-agnew-14a92a88"
     },
     {
       "theater": "stadsschouwburg-antwerpen",
@@ -231,6 +231,45 @@
     {
       "theater": "capitole-gent",
       "artiesten": [
+        "Alex Agnew"
+      ],
+      "titel": "No more heroes",
+      "genre": "stand-up",
+      "datum": "2027-01-19",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/alex-agnew-14a92a88"
+    },
+    {
+      "theater": "capitole-gent",
+      "artiesten": [
+        "Alex Agnew"
+      ],
+      "titel": "No more heroes",
+      "genre": "stand-up",
+      "datum": "2027-03-17",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/alex-agnew-14a92a88"
+    },
+    {
+      "theater": "capitole-gent",
+      "artiesten": [
+        "Alex Agnew"
+      ],
+      "titel": "No more heroes",
+      "genre": "stand-up",
+      "datum": "2027-10-21",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/alex-agnew-14a92a88"
+    },
+    {
+      "theater": "capitole-gent",
+      "artiesten": [
         "Hans Cools"
       ],
       "titel": "Zolang de voorraad strekt",
@@ -325,32 +364,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.capitole-gent.be/evenement/cinderella-69ae61de"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [
-        "Alex Agnew"
-      ],
-      "titel": "No more heroes",
-      "genre": "stand-up",
-      "datum": "2027-01-19",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/alex-agnew-14a92a88"
-    },
-    {
-      "theater": "capitole-gent",
-      "artiesten": [
-        "Alex Agnew"
-      ],
-      "titel": "No more heroes",
-      "genre": "stand-up",
-      "datum": "2027-03-17",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/alex-agnew-14a92a88"
     },
     {
       "theater": "capitole-gent",

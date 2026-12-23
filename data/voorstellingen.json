@@ -2600,6 +2600,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "crazy-eurasian-amai-comedy-club-gent",
+    "titel": "Crazy Eurasian",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "amai-comedy-club-gent"
+  },
+  {
     "id": "creators-live-schouwburg-venray",
     "titel": "@ Schouwburg Venray",
     "artiesten": [
@@ -3778,6 +3785,40 @@
       "double-bill"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "double-dutch-3-16-the-triple-dutch-tour",
+    "titel": "The Triple Dutch Tour",
+    "artiesten": [
+      "double-dutch-3-16"
+    ],
+    "genre": "cabaret",
+    "recensies": [
+      {
+        "medium": "A Young(ish) Perspective",
+        "sterren": 5,
+        "citaat": "An absolutely brilliant, jam-packed hour of frenetic accents, absurdist character comedy, and crowd work",
+        "bron": "https://www.plt.nl/programma/the-triple-dutch-tour/11-05-2027-20-00"
+      },
+      {
+        "medium": "Broadway Baby",
+        "sterren": 5,
+        "citaat": "Laughing at ourselves can bring us together",
+        "bron": "https://www.plt.nl/programma/the-triple-dutch-tour/11-05-2027-20-00"
+      },
+      {
+        "medium": "LondonTheatre1",
+        "sterren": 4,
+        "citaat": "Pant-wettingly hilarious",
+        "bron": "https://www.plt.nl/programma/the-triple-dutch-tour/11-05-2027-20-00"
+      },
+      {
+        "medium": "Pink Prince Theatre",
+        "sterren": 4,
+        "citaat": "You won’t see anything else quite like this",
+        "bron": "https://www.plt.nl/programma/the-triple-dutch-tour/11-05-2027-20-00"
+      }
+    ]
   },
   {
     "id": "double-dutch-patron-stage",
@@ -5741,15 +5782,7 @@
     "artiesten": [
       "hokjesdenker"
     ],
-    "genre": "cabaret",
-    "recensies": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": 4,
-        "citaat": "Wie wil er nou drie uur lang naar Zomergasten kijken? Een half uur Hokjesdenker verzadigt meer.",
-        "bron": "https://www.schouwburgogterop.nl/programma/hokjesdenker"
-      }
-    ]
+    "genre": "cabaret"
   },
   {
     "id": "holland-opera-new-european-ensemble-en-cat-smits-company-pinokkio",
@@ -5932,14 +5965,6 @@
     "titel": "Het Beste Ooit",
     "artiesten": [
       "iwein-segers"
-    ],
-    "genre": "stand-up"
-  },
-  {
-    "id": "jacques-vermeire-comedyshows-presenteert",
-    "titel": "Comedyshows presenteert:",
-    "artiesten": [
-      "jacques-vermeire"
     ],
     "genre": "stand-up"
   },
@@ -7874,7 +7899,15 @@
     "artiesten": [
       "maas-theater-en-dans-acteursgroep-wunderbaum"
     ],
-    "genre": "kindervoorstellingen"
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Zowel het dwingende commentaar van de kinderen als de nukkige onhandigheid van de volwassenen is hilarisch én herkenbaar.",
+        "bron": "https://www.hnt.nl/nl/voorstellingen/en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow-6-j6gl"
+      }
+    ]
   },
   {
     "id": "maas-theater-en-dans-en-acteursgroep-wunderbaum-en-nou-gaan-we-even-helemaal-uit",
@@ -8658,14 +8691,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "moortelvet-premiere-dagmar-verfaillie",
-    "titel": "Dagmar Verfaillie",
-    "artiesten": [
-      "moortelvet-premiere"
-    ],
-    "genre": "stand-up"
-  },
-  {
     "id": "morgan-jay-stadsschouwburg-antwerpen",
     "titel": "Morgan Jay",
     "artiesten": [],
@@ -8878,14 +8903,6 @@
       "nat-theaterweekend"
     ],
     "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "natalia-s-han-solo-s-comedy-cafe",
-    "titel": "Han Solo's Comedy Café",
-    "artiesten": [
-      "natalia-s"
-    ],
-    "genre": "stand-up"
   },
   {
     "id": "nathalie-baartman-de-bossels-van-baartman-ii",
