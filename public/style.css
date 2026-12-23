@@ -607,8 +607,11 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   border-left: 2px dashed color-mix(in srgb, var(--op-kaart) 45%, transparent);
 }
 .btn.tickets svg { width: 16px; height: 16px; flex-shrink: 0; }
-/* Geen hover-effect op Tickets en Meer info (verzoek van de eigenaar, november 2026): niet scheef, niet lichter. */
-.btn.tickets:hover { filter: none; }
+/* Met de muis erop een zwarte lijn om het kaartje die de vorm volgt (ook de inkepingen), bij een klik dikker, zoals de
+   filterknoppen (optie D, verzoek van de eigenaar 23 december 2026; tot dan geen hover-effect). */
+.btn.tickets { transition: filter .12s; }
+.btn.tickets:hover { filter: drop-shadow(1.5px 0 0 var(--ink)) drop-shadow(-1.5px 0 0 var(--ink)) drop-shadow(0 1.5px 0 var(--ink)) drop-shadow(0 -1.5px 0 var(--ink)); }
+.btn.tickets:active { filter: drop-shadow(2.5px 0 0 var(--ink)) drop-shadow(-2.5px 0 0 var(--ink)) drop-shadow(0 2.5px 0 var(--ink)) drop-shadow(0 -2.5px 0 var(--ink)); }
 .btn.tickets:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .btn.tickets { transition: none; } }
 /* Uitverkocht als stempel op het kaartje. */
@@ -1190,6 +1193,10 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 .gig .knoppen { position: relative; display: flex; gap: 8px; align-items: center; }
 .btn.in-agenda { min-height: 44px; width: 44px; padding: 0; justify-content: center; }
 .btn.in-agenda svg { width: 20px; height: 20px; }
+/* Smalle lijn die dikker wordt, zoals de filterknoppen (optie D, verzoek van de eigenaar 23 december 2026). */
+.btn.in-agenda { box-shadow: inset 0 0 0 1.5px var(--ink); transition: box-shadow .12s; }
+.btn.in-agenda:hover { filter: none; box-shadow: inset 0 0 0 2.5px var(--ink); }
+.btn.in-agenda:active { box-shadow: inset 0 0 0 3.5px var(--ink); }
 .btn.in-agenda:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .agenda-menu { position: absolute; z-index: 20; top: calc(100% + 6px); right: 0; min-width: 190px; display: flex; flex-direction: column; background: var(--paper); border: 2px solid var(--ink); border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, .15); overflow: hidden; text-align: left; }
 .agenda-menu[hidden] { display: none; }
