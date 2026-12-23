@@ -1687,11 +1687,18 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const i = maanden.indexOf(m);
     const vorige = maanden[i - 1], volgende = maanden[i + 1];
     const weken = weekGroepen(list, m);
-    const body = `<section class="block wrap" aria-labelledby="t">
+    // Kop in het gele kleurvlak zoals /agenda/ (voorstel december 2026): kruimelpad, titel en aantal, de maanden,
+    // zoeken en filters als ronde knopjes; onder de stippellijn de weken en de lijst.
+    const body = `${KOP_KLEUR}
+    <div class="home-kop agenda-kop maand-kop"><!--kruimelpad-->
+    <section class="wrap" aria-labelledby="t">
       <div class="block-head"><h1 id="t">${maandNaam(m)}</h1><p>${plural(list.length, "voorstelling", "voorstellingen")}</p></div>
       ${maandNav(m)}
+      ${filters(list, { afstand: true, icoon: true })}
+    </section>
+    </div>
+    <section class="block wrap maand-lijst" aria-label="Voorstellingen in ${maandNaam(m)}">
       ${uitgelichtBlok("agenda")}
-      ${filters(list, { afstand: true })}
       ${weken.nav}
       <div id="gigs" data-per-week>${weken.groepen}</div>
       <p class="meer-weken" id="meer-weken" hidden><button type="button" class="btn" id="volgende-week"></button></p>

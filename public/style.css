@@ -2491,3 +2491,12 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .fk-scheur, .fk-regel:last-child { display: none; }
 }
 .fout-verder .block-head h2 { font-size: var(--step-2); }
+
+/* Maandpagina's: de kop in het gele kleurvlak zoals /agenda/ (voorstel december 2026). De maandtegels wit op het vlak,
+   de huidige zwart. */
+.maand-kop .month-nav { margin: 10px 0 14px; }
+.maand-kop .month-nav a { background: var(--paper); color: var(--ink); }
+.maand-kop .month-nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
+.maand-lijst { padding-top: 20px; }
+/* Zonder datumveld staan genre en afstand op de telefoon elk op de helft, anders werd "Genre" afgekapt. */
+@media (max-width: 760px) { .maand-kop .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
