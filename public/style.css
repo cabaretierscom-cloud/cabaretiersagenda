@@ -2492,7 +2492,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 }
 .fout-verder .block-head h2 { font-size: var(--step-2); }
 
-/* Maandpagina's: de kop in het gele kleurvlak zoals /agenda/ (voorstel december 2026). De maandtegels wit op het vlak,
+/* Maandpagina's: de kop in het gele kleurvlak zoals /agenda/ (verzoek van de eigenaar 23 december 2026). De maandtegels wit op het vlak,
    de huidige zwart. */
 .maand-kop .month-nav { margin: 10px 0 14px; }
 .maand-kop .month-nav a { background: var(--paper); color: var(--ink); }

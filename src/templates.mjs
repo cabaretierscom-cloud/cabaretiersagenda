@@ -1687,7 +1687,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const i = maanden.indexOf(m);
     const vorige = maanden[i - 1], volgende = maanden[i + 1];
     const weken = weekGroepen(list, m);
-    // Kop in het gele kleurvlak zoals /agenda/ (voorstel december 2026): kruimelpad, titel en aantal, de maanden,
+    // Kop in het gele kleurvlak zoals /agenda/ (verzoek van de eigenaar 23 december 2026): kruimelpad, titel en aantal, de maanden,
     // zoeken en filters als ronde knopjes; onder de stippellijn de weken en de lijst.
     const body = `${KOP_KLEUR}
     <div class="home-kop agenda-kop maand-kop"><!--kruimelpad-->
