@@ -607,11 +607,18 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   border-left: 2px dashed color-mix(in srgb, var(--op-kaart) 45%, transparent);
 }
 .btn.tickets svg { width: 16px; height: 16px; flex-shrink: 0; }
-/* Met de muis erop een zwarte lijn om het kaartje die de vorm volgt (ook de inkepingen), bij een klik dikker, zoals de
-   filterknoppen (optie D, verzoek van de eigenaar 23 december 2026; tot dan geen hover-effect). */
-.btn.tickets { transition: filter .12s; }
-.btn.tickets:hover { filter: drop-shadow(1.5px 0 0 var(--ink)) drop-shadow(-1.5px 0 0 var(--ink)) drop-shadow(0 1.5px 0 var(--ink)) drop-shadow(0 -1.5px 0 var(--ink)); }
-.btn.tickets:active { filter: drop-shadow(2.5px 0 0 var(--ink)) drop-shadow(-2.5px 0 0 var(--ink)) drop-shadow(0 2.5px 0 var(--ink)) drop-shadow(0 -2.5px 0 var(--ink)); }
+/* Met de muis erop wordt alleen de afscheurstrook met het pijltje donkerder en schuift het pijltje schuin omhoog; bij
+   een klik wordt het hele kaartje donkerder en iets kleiner (optie F, verzoek van de eigenaar 23 december 2026, ontwerpen
+   op de tak `voorstel-tickets-hover`; eerst dezelfde dag een zwarte lijn om het kaartje, tot dan geen hover-effect).
+   De strook is 44 px: 4 px rechts, 12 + 10 px rond het pijltje van 16 px en de stippellijn van 2 px. */
+.btn.tickets { transition: transform .1s; }
+.btn.tickets:hover { filter: none; }
+.btn.tickets::before { transition: background .15s; }
+.btn.tickets svg { transition: transform .15s; }
+.btn.tickets:hover::before { background: linear-gradient(to left, color-mix(in srgb, var(--kaart) 70%, #000) 44px, var(--kaart) 44px); }
+.btn.tickets:hover svg { transform: translate(2px, -2px); }
+.btn.tickets:active { transform: scale(.97); }
+.btn.tickets:active::before { background: color-mix(in srgb, var(--kaart) 75%, #000); }
 .btn.tickets:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .btn.tickets { transition: none; } }
 /* Uitverkocht als stempel op het kaartje. */
