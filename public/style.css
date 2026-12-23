@@ -2506,3 +2506,26 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .maand-lijst { padding-top: 20px; }
 /* Zonder datumveld staan genre en afstand op de telefoon elk op de helft, anders werd "Genre" afgekapt. */
 @media (max-width: 760px) { .maand-kop .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Partnerpagina's /partners/<id>-<token>/ (verzoek van de eigenaar 23 december 2026): kop zoals /over/, daaronder
+   vier witte blokken met een groot getal, staafjes per week, tabellen zoals op /dashboard/ en het kaartje Samenwerken. */
+.pt-voor { margin: 0 0 6px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .9rem; }
+.pt-kaarten { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 12px; }
+.pt-getal { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.2rem, 4vw, 3rem); line-height: .9; font-variant-numeric: tabular-nums; }
+.pt-kaarten b { font-size: 1.3rem; }
+.pt-blok { margin-top: 44px; max-width: 760px; }
+.pt-blok > p { max-width: 64ch; }
+.pt-blok h3 { font-family: var(--font-display); font-weight: 800; font-size: 1.4rem; margin: 28px 0 8px; }
+.pt-weken { display: flex; align-items: flex-end; gap: 6px; height: 180px; padding: 8px 0 0; border-bottom: 3px solid var(--ink); margin: 8px 0 28px; }
+.pt-weken > div { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; position: relative; }
+.pt-weken span { display: block; width: 100%; max-width: 56px; min-height: 3px; background: var(--riso-orange); border: 2px solid var(--ink); border-bottom: 0; border-radius: 6px 6px 0 0; position: relative; }
+.pt-weken b { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-size: .85rem; padding-bottom: 2px; font-variant-numeric: tabular-nums; }
+.pt-weken i { position: absolute; top: calc(100% + 6px); font-style: normal; font-size: .75rem; color: var(--ink-2); white-space: nowrap; }
+.pt-samen ul { margin: 10px 0 14px; padding-left: 1.1em; max-width: 64ch; display: grid; gap: 8px; }
+.pt-noot { margin-top: 32px; max-width: 72ch; }
+@media (max-width: 960px) { .pt-kaarten { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .pt-kaarten { grid-template-columns: 1fr; } .pt-weken i { font-size: .65rem; } .pt-weken b { font-size: .7rem; } }
+.pt-weken .pt-deel span { background: color-mix(in srgb, var(--riso-orange) 40%, var(--paper)); border-style: dashed; }
+.pt .ga-tabel table { width: 100%; }
+.pt .ga-tabel td:first-child { padding-right: 16px; }
+.pt-kop .home-cijfers > div { justify-content: flex-end; }

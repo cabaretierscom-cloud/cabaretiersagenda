@@ -1,0 +1,170 @@
+{
+ "uitleg": "Partnerpagina’s /partners/<id>-<token>/ voor theaters en producenten: niet in menu, sitemap of zoekmachines. Cijfers uit data/ga-dashboard.json (partners). Het token maakt het adres moeilijk te raden; de repository is openbaar, dus verborgen, niet geheim.",
+ "partners": [
+  {
+   "id": "agora-theater-lelystad",
+   "token": "26f4151b",
+   "naam": "Agora Theater",
+   "plaats": "Lelystad",
+   "theaters": [
+    "agora-theater-lelystad"
+   ],
+   "zoek": [
+    "agora"
+   ],
+   "regio": "Flevoland",
+   "steden": [
+    "Lelystad"
+   ]
+  },
+  {
+   "id": "chasse-breda",
+   "token": "bf13bad3",
+   "naam": "Chassé Theater",
+   "plaats": "Breda",
+   "theaters": [
+    "chasse"
+   ],
+   "zoek": [
+    "chass"
+   ],
+   "regio": "North Brabant",
+   "steden": [
+    "Breda"
+   ]
+  },
+  {
+   "id": "deventer-schouwburg",
+   "token": "117703d6",
+   "naam": "Deventer Schouwburg",
+   "plaats": "Deventer",
+   "theaters": [
+    "deventer-schouwburg"
+   ],
+   "zoek": [
+    "deventer schouwburg",
+    "schouwburg deventer"
+   ],
+   "regio": "Overijssel",
+   "steden": [
+    "Deventer"
+   ]
+  },
+  {
+   "id": "figi-zeist",
+   "token": "3cae78b6",
+   "naam": "Figi Theater",
+   "plaats": "Zeist",
+   "theaters": [
+    "figi-theater-zeist"
+   ],
+   "zoek": [
+    "figi"
+   ],
+   "regio": "Utrecht",
+   "steden": [
+    "Zeist"
+   ]
+  },
+  {
+   "id": "luxor-rotterdam",
+   "token": "461d6453",
+   "naam": "Luxor Theater (Oude en Nieuwe Luxor)",
+   "plaats": "Rotterdam",
+   "theaters": [
+    "oude-luxor",
+    "nieuwe-luxor"
+   ],
+   "zoek": [
+    "luxor"
+   ],
+   "regio": "South Holland",
+   "steden": [
+    "Rotterdam"
+   ]
+  },
+  {
+   "id": "rijswijkse-schouwburg",
+   "token": "c83a4b97",
+   "naam": "Rijswijkse Schouwburg",
+   "plaats": "Rijswijk",
+   "theaters": [
+    "rijswijkse-schouwburg"
+   ],
+   "zoek": [
+    "rijswijkse schouwburg",
+    "schouwburg rijswijk"
+   ],
+   "regio": "South Holland",
+   "steden": [
+    "Rijswijk"
+   ]
+  },
+  {
+   "id": "stadsschouwburg-velsen",
+   "token": "f7166385",
+   "naam": "Stadsschouwburg Velsen",
+   "plaats": "IJmuiden",
+   "theaters": [],
+   "zoek": [
+    "velsen"
+   ],
+   "regio": "North Holland",
+   "steden": [
+    "IJmuiden",
+    "Velsen-Noord",
+    "Velsen-Zuid",
+    "Velsen"
+   ]
+  },
+  {
+   "id": "theater-gooiland",
+   "token": "16cae302",
+   "naam": "Theater Gooiland",
+   "plaats": "Hilversum",
+   "theaters": [],
+   "zoek": [
+    "gooiland"
+   ],
+   "regio": "North Holland",
+   "steden": [
+    "Hilversum"
+   ]
+  },
+  {
+   "id": "soldaat-van-oranje",
+   "token": "fedc9382",
+   "naam": "Soldaat van Oranje – De Musical",
+   "plaats": "Katwijk",
+   "theaters": [],
+   "zoek": [
+    "soldaat van oranje"
+   ],
+   "regio": "South Holland",
+   "steden": [
+    "Katwijk",
+    "Katwijk aan Zee"
+   ]
+  },
+  {
+   "id": "zwolse-theaters",
+   "token": "fa568adb",
+   "naam": "De Zwolse Theaters (Odeon en De Spiegel)",
+   "plaats": "Zwolle",
+   "theaters": [
+    "odeon-zwolle",
+    "theater-de-spiegel",
+    "de-zwolse-theaters-zwolle"
+   ],
+   "zoek": [
+    "zwolse theaters",
+    "odeon zwolle",
+    "spiegel zwolle"
+   ],
+   "regio": "Overijssel",
+   "steden": [
+    "Zwolle"
+   ]
+  }
+ ]
+}

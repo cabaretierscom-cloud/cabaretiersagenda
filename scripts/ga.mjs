@@ -14,13 +14,14 @@
 //   node scripts/ga.mjs zoektermen [--dagen 28] [--pagina /pad/]  zoektermen in Google (Search Console API), met vertoningen,
 //                                                klikken, doorklikratio en positie; met --pagina alleen voor pagina's met dat
 //                                                pad erin, met --pagina /pad/ --exact precies die ene pagina
+//   node scripts/ga.mjs partners                 alleen de cijfers voor de partnerpagina's (/partners/…), in data/ga-dashboard.json
 //   ... --json                                   ruwe uitvoer als JSON
 // Voor zoektermen heeft het serviceaccount in Search Console de rol "Beperkt" en staat de Search Console API aan.
 // data/ga-dashboard.json staat in .gitignore: de repository is openbaar. GitHub Actions haalt het elke run
 // opnieuw op als het geheim GA_SERVICE_ACCOUNT_B64 daar is ingesteld.
 // In de cloudomgeving: NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt NODE_USE_ENV_PROXY=1 node scripts/ga.mjs ...
 import { createSign } from "node:crypto";
-import { writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
 const PROPERTY = process.env.GA_PROPERTY || "560720061"; // www.cabaretiers.com (niet geheim)
 
@@ -151,6 +152,65 @@ async function dashboardPeriode(token, bereik) {
   return uit;
 }
 
+// Cijfers voor de partnerpagina's (/partners/<id>-<token>/, data/partners.json): sinds het begin van de metingen
+// (EERSTE_MAAND) en de laatste dagen. Tickets-klikken per theater (de naam zoals die bij de klik op de knop stond), per
+// artiest en voorstelling, per week en per soort pagina; weergaven van de theaterpagina's; bezoekers per plaats; en uit
+// Search Console de zoektermen met de naam van de partner en de vertoningen van de theaterpagina's.
+async function partnerCijfers(token, van, tot) {
+  const uit = { van, tot };
+  const bereik = [{ startDate: van, endDate: tot }];
+  const kort = [{ startDate: `${dagen}daysAgo`, endDate: "yesterday" }];
+  const tk = async (dims, dateRanges = bereik, limit = 10000) => alsRijen(await rapport(token, {
+    dimensions: dims.map((name) => ({ name })), metrics: [{ name: "eventCount" }], dimensionFilter: tickets, dateRanges, limit,
+    orderBys: [{ metric: { metricName: "eventCount" }, desc: true }],
+  }));
+  uit.tickets = await tk(["customEvent:theater", "customEvent:artiest", "customEvent:voorstelling"]);
+  uit.ticketsKort = await tk(["customEvent:theater"], kort);
+  uit.ticketsWeek = await tk(["customEvent:theater", "isoYearIsoWeek"]);
+  try { uit.ticketsPagina = await tk(["customEvent:theater", "customEvent:pagina_type"]); } catch { uit.ticketsPagina = []; }
+  const pv = async (begin) => alsRijen(await rapport(token, {
+    dimensions: [{ name: "pagePath" }], metrics: [{ name: "screenPageViews" }, { name: "activeUsers" }], dateRanges: bereik,
+    dimensionFilter: { filter: { fieldName: "pagePath", stringFilter: { matchType: "BEGINS_WITH", value: begin } } }, limit: 5000,
+  }));
+  uit.theaterPaginas = await pv("/theaters/");
+  uit.plaatsPaginas = await pv("/theaters-in-");
+  uit.artiestPaginas = await pv("/artiesten/");
+  uit.steden = alsRijen(await rapport(token, {
+    dimensions: [{ name: "region" }, { name: "city" }], metrics: [{ name: "activeUsers" }], dateRanges: bereik,
+    dimensionFilter: { filter: { fieldName: "country", stringFilter: { value: "Netherlands" } } }, limit: 5000,
+  }));
+  uit.overzicht = alsRijen(await rapport(token, { metrics: [{ name: "activeUsers" }, { name: "sessions" }, { name: "screenPageViews" }], dateRanges: bereik }))[0] || {};
+  uit.bronnen = alsRijen(await rapport(token, { ...VERZOEKEN.bronnen, dateRanges: bereik }));
+  // Search Console loopt twee à drie dagen achter.
+  try {
+    const gsc = await toegangstoken(sleutel(), "https://www.googleapis.com/auth/webmasters.readonly");
+    const site = process.env.GSC_SITE || "https://www.cabaretiers.com/";
+    const dag = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+    const zoek = (body) => googleJson(`https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(site)}/searchAnalytics/query`, {
+      method: "POST", headers: { authorization: `Bearer ${gsc}`, "content-type": "application/json" },
+      body: JSON.stringify({ startDate: van, endDate: dag(2), rowLimit: 5000, ...body }),
+    }, "Search Console");
+    uit.gscTot = dag(2);
+    const pag = await zoek({ dimensions: ["page"], dimensionFilterGroups: [{ filters: [{ dimension: "page", operator: "contains", expression: "/theaters/" }] }] });
+    uit.gscPaginas = (pag.rows || []).map((x) => ({ pagina: new URL(x.keys[0]).pathname, vertoningen: x.impressions, klikken: x.clicks, positie: x.position }));
+    const totaal = await zoek({ dimensions: [] });
+    uit.gscTotaal = { vertoningen: totaal.rows?.[0]?.impressions || 0, klikken: totaal.rows?.[0]?.clicks || 0 };
+    const lijst = JSON.parse(readFileSync(new URL("../data/partners.json", import.meta.url), "utf8")).partners;
+    uit.gscTermen = {};
+    for (const p of lijst) {
+      const rijen = [];
+      for (const w of p.zoek || []) {
+        const j = await zoek({ dimensions: ["query"], dimensionFilterGroups: [{ filters: [{ dimension: "query", operator: "contains", expression: w }] }] });
+        for (const x of j.rows || []) if (!rijen.some((r) => r.term === x.keys[0])) rijen.push({ term: x.keys[0], vertoningen: x.impressions, klikken: x.clicks, positie: x.position });
+      }
+      uit.gscTermen[p.id] = rijen.sort((a, b) => b.vertoningen - a.vertoningen);
+    }
+  } catch (e) {
+    console.error(`Search Console voor partners mislukt: ${e.message}`);
+  }
+  return uit;
+}
+
 // Eerste maand in de keuzelijst van het dashboard.
 const EERSTE_MAAND = "2026-11";
 
@@ -185,9 +245,26 @@ if (soort === "dashboard") {
     } catch (e) {
       console.error(`Search Console per pagina mislukt: ${e.message}`);
     }
+    try { uit.partners = await partnerCijfers(token, `${EERSTE_MAAND}-01`, gisteren); } catch (e) { console.error(`Partnercijfers mislukt: ${e.message}`); }
     const doel = new URL("../data/ga-dashboard.json", import.meta.url);
     writeFileSync(doel, JSON.stringify(uit, null, 1) + "\n");
     console.log(`Dashboardcijfers geschreven: ${uit.perioden.map((p) => `${p.naam} (${p.overzicht.length} dagen)`).join(", ")}.`);
+  } catch (e) {
+    console.error(e.message);
+    process.exit(1);
+  }
+  process.exit(0);
+}
+
+if (soort === "partners") {
+  const vandaag = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Amsterdam" });
+  const gisteren = new Date(Date.parse(vandaag + "T12:00:00Z") - 864e5).toISOString().slice(0, 10);
+  const doel = new URL("../data/ga-dashboard.json", import.meta.url);
+  try {
+    const uit = existsSync(doel) ? JSON.parse(readFileSync(doel, "utf8")) : { opgehaald: new Date().toISOString(), dagen, property: PROPERTY, perioden: [] };
+    uit.partners = await partnerCijfers(await toegangstoken(sleutel()), `${EERSTE_MAAND}-01`, gisteren);
+    writeFileSync(doel, JSON.stringify(uit, null, 1) + "\n");
+    console.log(`Partnercijfers geschreven: ${uit.partners.tickets.length} rijen tickets.`);
   } catch (e) {
     console.error(e.message);
     process.exit(1);

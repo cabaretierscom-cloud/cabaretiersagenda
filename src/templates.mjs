@@ -4316,10 +4316,123 @@ ${lachendLezen("fout")}`;
     return layout({ title: `Bezoekerscijfers ${ga.naam.toLowerCase()}`, description: "Bezoekcijfers van de agenda.", path: pad, body, noindex: true });
   }
 
+  // Partnerpagina's (verzoek van de eigenaar 23 december 2026): per theater of producent uit data/partners.json een
+  // pagina met wat Cabaretiers.com voor hen doet, om te sturen bij een voorstel tot samenwerking. Zoals /dashboard/:
+  // noindex, niet in menu, sitemap of robots; het adres heeft een token (verborgen, niet geheim: de repository is openbaar).
+  // Cijfers uit ga.partners (scripts/ga.mjs partnerCijfers): Tickets-klikken (alleen van bezoekers die cookies accepteren,
+  // dus minimaal), weergaven, Search Console en bezoekers per provincie; de agenda zelf uit db.
+  const partnerPad = (p) => `/partners/${p.id}-${p.token}/`;
+  const PROVINCIE_NL = { "North Holland": "Noord-Holland", "South Holland": "Zuid-Holland", "North Brabant": "Noord-Brabant", Utrecht: "Utrecht", Gelderland: "Gelderland", Flevoland: "Flevoland", Overijssel: "Overijssel", Groningen: "Groningen", Limburg: "Limburg", Drenthe: "Drenthe", Friesland: "Friesland", Zeeland: "Zeeland" };
+  const PAGINA_SOORT = { artiesten: "artiest- en voorstellingspagina’s", agenda: "de agenda en genrepagina’s", theaters: "theaterpagina’s", plaatsen: "plaatspagina’s", home: "de homepage", vanavond: "Vanavond", "dit-weekend": "Dit weekend", "in-de-buurt": "In de buurt", festivals: "festivalpagina’s", "comedy-clubs": "comedyclubpagina’s", nieuws: "nieuws", "alle-cabaretiers": "Alle cabaretiers" };
+  function partnerPagina(p) {
+    const P = ga?.partners;
+    const n = (x) => Math.round(Number(x || 0)).toLocaleString("nl-NL");
+    const zalen = p.theaters.map((id) => T.get(id)).filter(Boolean);
+    const namen = new Set([...zalen.map((z) => z.naam), ...(p.gaNamen || [])]);
+    const paden = zalen.flatMap((z) => [z.id, ...(z.oudeIds || [])]).map((id) => `/theaters/${id}/`);
+    const periode = P ? `${fmt.full(P.van)} tot en met ${fmt.full(P.tot)}` : "";
+    const regio = PROVINCIE_NL[p.regio] || p.regio;
+    const som = (rijen, k = "eventCount") => (rijen || []).reduce((s, r) => s + Number(r[k] || 0), 0);
+    const tk = (P?.tickets || []).filter((r) => namen.has(r.theater));
+    const kliks = som(tk), kliksKort = som((P?.ticketsKort || []).filter((r) => namen.has(r.theater)));
+    const perTheater = new Map();
+    for (const r of P?.tickets || []) perTheater.set(r.theater, (perTheater.get(r.theater) || 0) + r.eventCount);
+    const rang = [...perTheater].sort((a, b) => b[1] - a[1]).map(([k]) => k);
+    const kliksTotaal = som(P?.tickets);
+    const weergaven = som((P?.theaterPaginas || []).filter((r) => paden.some((x) => r.pagePath.startsWith(x))), "screenPageViews");
+    const gscPag = (P?.gscPaginas || []).filter((r) => paden.some((x) => r.pagina.startsWith(x)));
+    const vertoningen = som(gscPag, "vertoningen");
+    const termen = (P?.gscTermen?.[p.id] || []).filter((t) => t.vertoningen >= 2);
+    const termVert = som(termen, "vertoningen");
+    const inRegio = som((P?.steden || []).filter((r) => r.region === p.regio), "activeUsers");
+    const inStad = som((P?.steden || []).filter((r) => (p.steden || [p.plaats]).includes(r.city)), "activeUsers");
+    const gigs = zalen.flatMap((z) => db.gigsForTheater(z.id)).sort((a, b) => a.datum.localeCompare(b.datum));
+    const vIds = [...new Set(gigs.map((g) => g.voorstelling))];
+    const artiestIds = [...new Set(vIds.flatMap((v) => V.get(v).artiesten))].filter((a) => !isFestival(a));
+    const artiestViews = (id) => som((P?.artiestPaginas || []).filter((r) => r.pagePath.startsWith(`/artiesten/${id}/`)), "screenPageViews");
+    const artiesten = artiestIds.map((id) => ({ id, w: artiestViews(id), eerst: gigs.find((g) => V.get(g.voorstelling).artiesten.includes(id)) })).sort((a, b) => b.w - a.w);
+    const artiestTotaal = som(artiesten, "w");
+    const plaatsGigs = db.upcoming.filter((g) => [p.plaats, ...(p.steden || [])].includes(T.get(g.theater)?.plaats));
+    const plaatsZalen = [...new Set(plaatsGigs.map((g) => g.theater))].map((id) => T.get(id).naam);
+    const eigenBron = gigs.filter((g) => zalen.some((z) => z.website && (() => { try { return new globalThis.URL(g.bron).hostname.replace(/^www\./, "") === new globalThis.URL(z.website).hostname.replace(/^www\./, ""); } catch { return false; } })())).length;
+
+    // Tegels in het kopvlak: de drie sterkste getallen.
+    const tegels = zalen.length
+      ? [["Tickets-klikken naar jullie kaartverkoop", n(kliks)], ["weergaven van de artiesten die bij jullie spelen", n(artiestTotaal)], [`bezoekers uit ${regio}`, n(inRegio)]]
+      : [[`bezoekers uit ${regio}`, n(inRegio)], ["bezoekers in totaal", n(P?.overzicht?.activeUsers)], ["keer in Google getoond", n(P?.gscTotaal?.vertoningen)]];
+    const kaartjes = [];
+    if (zalen.length) {
+      kaartjes.push([n(kliks), "Tickets-klikken", `Zo vaak klikten bezoekers op Tickets bij een voorstelling in ${esc(p.naam)} en gingen ze naar jullie kaartverkoop${kliksKort ? `, waarvan ${n(kliksKort)} in de laatste 28 dagen` : ""}.${rang.length ? ` Daarmee ${zalen.length > 1 ? "staan jullie zalen op plek " + zalen.map((z) => rang.indexOf(z.naam) + 1).filter((x) => x > 0).join(" en ") : "staan jullie op plek " + (rang.indexOf(zalen[0].naam) + 1)} van de ${n(rang.length)} theaters.` : ""}`]);
+      kaartjes.push([n(weergaven), "Weergaven theaterpagina", `De pagina van ${esc(p.naam)} met het hele cabaret- en comedyprogramma, adres, bereikbaarheid en zalen.`]);
+      kaartjes.push([n(vertoningen || termVert), "Keer getoond in Google", vertoningen ? `Zo vaak stond jullie theaterpagina op Cabaretiers.com in de zoekresultaten van Google.` : `Zo vaak stond Cabaretiers.com in Google bij een zoekopdracht met jullie naam erin.`]);
+      kaartjes.push([n(gigs.length), "Voorstellingen in de agenda", `${n(vIds.length)} verschillende voorstellingen van ${n(artiestIds.length)} artiesten, elk met een link naar jullie kaartverkoop.`]);
+    } else {
+      kaartjes.push([n(inStad), `Bezoekers uit ${esc(p.plaats)}`, `Mensen uit ${esc(p.plaats)} en omgeving die Cabaretiers.com bezochten (volgens Google Analytics, op basis van het internetadres).`]);
+      kaartjes.push([n(P?.overzicht?.screenPageViews), "Paginaweergaven", `Bezoekers bekeken gemiddeld ${(P?.overzicht?.sessions ? P.overzicht.screenPageViews / P.overzicht.sessions : 0).toLocaleString("nl-NL", { maximumFractionDigits: 1 })} pagina’s per bezoek: artiesten, voorstellingen en theaters.`]);
+      kaartjes.push([n(kliksTotaal), "Tickets-klikken", `Keer dat bezoekers doorklikten naar de kaartverkoop van een theater.`]);
+      kaartjes.push([n(plaatsGigs.length), `Voorstellingen in ${esc(p.plaats)}`, plaatsGigs.length ? `Nu in de agenda bij ${esc(opsomming(plaatsZalen.slice(0, 3)))}.` : "Nu nog geen cabaret of comedy in de agenda."]);
+    }
+
+    // Klikken per week (staafjes).
+    const weken = new Map();
+    for (const r of (P?.ticketsWeek || []).filter((r) => namen.has(r.theater))) weken.set(r.isoYearIsoWeek, (weken.get(r.isoYearIsoWeek) || 0) + r.eventCount);
+    const weekLijst = [...weken].sort((a, b) => a[0].localeCompare(b[0]));
+    const maxW = Math.max(1, ...weekLijst.map((w) => w[1]));
+    // De eerste en laatste week zijn meestal niet compleet (de periode begint op de 1e en eindigt gisteren): lichter.
+    const deel = (w, i) => (i === 0 && fmt.weekdayShort(P.van) !== "ma") || (i === weekLijst.length - 1 && fmt.weekdayShort(P.tot) !== "zo");
+    const weekGrafiek = weekLijst.length > 1 ? `<div class="pt-weken" role="img" aria-label="Tickets-klikken per week">${weekLijst.map(([w, x], i) => `<div${deel(w, i) ? ' class="pt-deel"' : ""}><span style="height:${((80 * x) / maxW).toFixed(1)}%"><b>${n(x)}</b></span><i>wk ${Number(w.slice(4))}</i></div>`).join("")}</div>` : "";
+    // Per voorstelling.
+    const perShow = new Map();
+    for (const r of tk) { const k = `${r.artiest}|${r.voorstelling}`; perShow.set(k, (perShow.get(k) || 0) + r.eventCount); }
+    const shows = [...perShow].sort((a, b) => b[1] - a[1]).slice(0, 10);
+    const tabel = (koppen, rijen) => `<div class="tabel ga-tabel"><table><thead><tr>${koppen.map((k, i) => `<th${i ? ' class="ga-num"' : ""}>${k}</th>`).join("")}</tr></thead><tbody>${rijen.join("")}</tbody></table></div>`;
+    const showTabel = shows.length ? tabel(["Voorstelling", "Klikken"], shows.map(([k, x]) => { const [a, t] = k.split("|"); return `<tr><td>${esc(a)}${t && t !== "(not set)" && t !== a ? ` <span class="mis">${esc(t)}</span>` : ""}</td><td class="ga-num">${n(x)}</td></tr>`; })) : "";
+    // Waar klikten ze?
+    const perSoort = new Map();
+    for (const r of (P?.ticketsPagina || []).filter((r) => namen.has(r.theater))) { const k = PAGINA_SOORT[r.pagina_type] || "andere pagina’s"; perSoort.set(k, (perSoort.get(k) || 0) + r.eventCount); }
+    const soorten = [...perSoort].sort((a, b) => b[1] - a[1]);
+    const soortTot = som(soorten.map(([, x]) => ({ eventCount: x })));
+    const soortZin = soorten.length > 1 ? `<p>Bezoekers vinden jullie voorstellingen op veel plekken: ${opsomming(soorten.slice(0, 4).map(([k, x]) => `${Math.round((100 * x) / soortTot)}% via ${k}`))}. Ze komen dus niet alleen via jullie eigen pagina, maar vooral via de artiesten en de agenda.</p>` : "";
+    const termTabel = termen.length ? tabel(["Zoekopdracht in Google", "Vertoningen", "Positie"], termen.slice(0, 12).map((t) => `<tr><td>${esc(t.term)}</td><td class="ga-num">${n(t.vertoningen)}</td><td class="ga-num">${t.positie.toLocaleString("nl-NL", { maximumFractionDigits: 1 })}</td></tr>`)) : "";
+    const artiestRijen = artiesten.filter((a) => a.w > 0).slice(0, 8);
+    const artiestTabel = artiestRijen.length ? tabel(["Artiest bij jullie", "Weergaven"], artiestRijen.map((a) => `<tr><td><a href="${artiestPad(a.id)}">${esc(A.get(a.id).naam)}</a>${a.eerst ? ` <span class="mis">${esc(fmt.dayMonth(a.eerst.datum))}</span>` : ""}</td><td class="ga-num">${n(a.w)}</td></tr>`)) : "";
+    const bronZin = zalen.length && gigs.length && eigenBron < gigs.length / 2 ? `<li><b>Jullie hele programma in de agenda.</b> De voorstellingen bij jullie komen nu vooral uit de speellijsten van artiesten, dus er ontbreken er waarschijnlijk. Met een overzicht of feed van jullie programma staat al het cabaret en comedy erin, elke nacht bijgewerkt en met een link naar jullie kaartverkoop.</li>` : "";
+
+    const blokken = [];
+    if (zalen.length && (weekGrafiek || showTabel)) blokken.push(`<section class="pt-blok"><h2 class="sub-head">Klikken naar jullie kaartverkoop</h2>${weekGrafiek ? `<p class="ga-noot">Tickets-klikken per week. Lichte staafjes zijn weken die nog niet compleet zijn.</p>${weekGrafiek}` : ""}${soortZin}${showTabel ? `<h3>Meest aangeklikte voorstellingen</h3>${showTabel}` : ""}</section>`);
+    if (termTabel) blokken.push(`<section class="pt-blok"><h2 class="sub-head">Zo vinden mensen jullie in Google</h2><p>Mensen die naar ${esc(p.naam)} zoeken, komen Cabaretiers.com tegen. ${termen.length > 12 ? `${n(termen.length)} verschillende zoekopdrachten met jullie naam, ` : ""}samen ${n(termVert)} keer getoond${vertoningen ? `, en jullie theaterpagina ${n(vertoningen)} keer in totaal` : ""}. Een lage positie is goed: 1 is bovenaan.</p>${termTabel}</section>`);
+    if (artiestTabel) blokken.push(`<section class="pt-blok"><h2 class="sub-head">Het publiek van jullie artiesten</h2><p>De pagina’s van de artiesten die bij jullie spelen, werden samen ${n(artiestTotaal)} keer bekeken. Op elke artiestpagina staat jullie voorstelling met een link naar de kaartverkoop.</p>${artiestTabel}</section>`);
+    blokken.push(`<section class="pt-blok"><h2 class="sub-head">Publiek in ${esc(regio)}</h2><p>${n(inRegio)} bezoekers kwamen uit ${esc(regio)}${inStad ? `, waarvan ${n(inStad)} uit ${esc(p.plaats)} en omgeving` : ""}. In heel Nederland en Vlaanderen zochten ${n(P?.overzicht?.activeUsers)} mensen hun avond uit op Cabaretiers.com, ${n(P?.overzicht?.screenPageViews)} paginaweergaven samen.</p></section>`);
+
+    const intro = zalen.length
+      ? `Cabaretiers.com is de agenda van alle cabaret en comedy in Nederland en België. Elke voorstelling linkt rechtstreeks naar de kaartverkoop van het theater. Dit is wat dat ${esc(p.naam)} opleverde van ${periode}.`
+      : `Cabaretiers.com is de agenda van alle cabaret en comedy in Nederland en België, met elke voorstelling een link naar de kaartverkoop van het theater. ${esc(p.naam)} staat nog niet in de agenda, maar jullie publiek is er al. De cijfers van ${periode}.`;
+    const kop = `<div class="home-kop agenda-kop ov-kop pt-kop"><section class="wrap" aria-labelledby="t">
+      <div class="ov-kop-grid"><div class="block-head"><p class="pt-voor">Voor ${esc(p.naam)}</p><h1 id="t">Wat Cabaretiers.com voor jullie doet</h1>
+        <p class="intro">${intro}</p></div>
+      <dl class="home-cijfers" aria-label="De belangrijkste cijfers">${tegels.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join("")}</dl></div>
+    </section></div>`;
+    const body = !P ? `<section class="block wrap"><h1 id="t">${esc(p.naam)}</h1><p class="let-op">Nog geen cijfers. Draai <code>npm run ga -- partners</code>.</p></section>` : `${KOP_KLEUR}${kop}
+    <section class="block wrap ov-a pt">
+      <ol class="ov-kaarten pt-kaarten">${kaartjes.map(([g, k, t]) => `<li><span class="pt-getal">${g}</span><b>${k}</b><span>${t}</span></li>`).join("")}</ol>
+      ${blokken.join("\n      ")}
+      <div class="ov-ticket pt-samen"><div><h2>Samen meer kaartjes verkopen</h2>
+        <ul>
+          <li><b>Uitgelichte voorstelling.</b> Jullie voorstelling bovenaan de agenda, op de homepage of op de pagina’s van het genre en de plaats.</li>
+          ${bronZin}
+          <li><b>Beeld en tekst.</b> Stuur persfoto’s, voorstellingsteksten en recensies; dan staat elke voorstelling er op zijn best bij, ook in de affichewand “Nu in het theater”.</li>
+          <li><b>Een gezamenlijke actie of advertentie</b> die past bij liefhebbers van cabaret en comedy.</li>
+        </ul>
+        <p>Mail naar <a href="mailto:${SITE.email}?subject=${encodeURIComponent(`Samenwerken met ${p.naam}`)}">${SITE.email}</a>, dan denken we graag mee.</p></div></div>
+      <p class="ga-noot pt-noot">Cijfers van ${periode}. Bezoekers, weergaven en klikken uit Google Analytics, alleen van bezoekers die cookies accepteren: de echte aantallen liggen hoger. Google-vertoningen en posities uit Google Search Console (tot en met ${esc(fmt.full(P.gscTot || P.tot))}). Bezoekers per provincie volgens Google Analytics, op basis van het internetadres.</p>
+    </section>`;
+    return layout({ title: `Cabaretiers.com voor ${p.naam}`, description: "Wat Cabaretiers.com voor jullie doet.", path: partnerPad(p), body, noindex: true });
+  }
+
   return {
     geoPlaats,
     adresVan,
-    genrePad, controlePagina, dashboardPagina, dashboardPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
+    genrePad, controlePagina, dashboardPagina, dashboardPad, partnerPagina, partnerPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
     home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, ketenPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, zaalHeeftPagina, about, privacy, notFound,
     voorstellingPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
   };

@@ -158,6 +158,14 @@ write("/404.html", t.notFound());
   }
 }
 
+// Partnerpagina's voor theaters en producenten (data/partners.json), zoals /dashboard/: niet in sitemap of zoekmachines.
+if (ga?.partners) {
+  for (const p of JSON.parse(readFileSync(join(root, "data", "partners.json"), "utf8")).partners) {
+    write(t.partnerPad(p), t.partnerPagina(p));
+    pages.pop();
+  }
+}
+
 writeFileSync(join(out, "logo.svg"), LOGO_SVG);
 if (VOORBEELD) {
   const css = join(out, "style.css");
@@ -215,7 +223,7 @@ writeFileSync(join(out, "sitemap.xml"),
 }
 // De namen van alle pagina's voor de 404-pagina (agenda.js laadt dit pas op een 404); .js zoals alles.js.
 writeFileSync(join(out, "paginas.js"), JSON.stringify(paginaNamen));
-writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /controle/\nDisallow: /dashboard/\nSitemap: ${SITE.url}/sitemap.xml\n`);
+writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /controle/\nDisallow: /dashboard/\nDisallow: /partners/\nSitemap: ${SITE.url}/sitemap.xml\n`);
 
 // Alleen pagina's die nu bestaan; met de voorbeeldversie (VOORBEELD=1) niets wegschrijven.
 if (!VOORBEELD) writeFileSync(DATUMS, JSON.stringify(Object.fromEntries(Object.entries(nieuweDatums).sort()), null, 0).replace(/\],"/g, '],\n"') + "\n");
