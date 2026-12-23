@@ -2514,3 +2514,12 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .v-c .gig .btn.in-agenda { transition: background .15s, transform .12s; }
 .v-c .gig .btn.in-agenda:hover { filter: none; background: var(--riso-yellow); color: #121212; }
 .v-c .gig .btn.in-agenda:active { transform: scale(.94); }
+/* D. Lijn: zoals de filterknoppen. De agendaknop heeft een smalle zwarte rand (1,5 px) die met de muis erop dikker
+   wordt (2,5 px) en bij een klik nog dikker (3,5 px). Tickets en Meer info krijgen met de muis erop een zwarte rand
+   die de vorm van het kaartje volgt, ook de inkepingen, en bij een klik dikker wordt. */
+.v-d .gig .btn.in-agenda { box-shadow: inset 0 0 0 1.5px var(--ink); transition: box-shadow .12s; }
+.v-d .gig .btn.in-agenda:hover { filter: none; box-shadow: inset 0 0 0 2.5px var(--ink); }
+.v-d .gig .btn.in-agenda:active { box-shadow: inset 0 0 0 3.5px var(--ink); }
+.v-d .gig .btn.tickets { transition: filter .12s; }
+.v-d .gig .btn.tickets:hover { filter: drop-shadow(1.5px 0 0 var(--ink)) drop-shadow(-1.5px 0 0 var(--ink)) drop-shadow(0 1.5px 0 var(--ink)) drop-shadow(0 -1.5px 0 var(--ink)); }
+.v-d .gig .btn.tickets:active { filter: drop-shadow(2.5px 0 0 var(--ink)) drop-shadow(-2.5px 0 0 var(--ink)) drop-shadow(0 2.5px 0 var(--ink)) drop-shadow(0 -2.5px 0 var(--ink)); }
