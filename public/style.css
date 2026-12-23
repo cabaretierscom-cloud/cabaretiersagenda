@@ -2484,3 +2484,33 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .fk-scheur, .fk-regel:last-child { display: none; }
 }
 .fout-verder .block-head h2 { font-size: var(--step-2); }
+
+/* ---- Voorstel: hover- en klikeffect van Tickets en Zet in je agenda (23 december 2026, ?voorstel=a|b|c) ---- */
+/* A. Indrukken: harde schaduw zoals de affiches en podcasttegels; met de muis erop half, bij een klik helemaal ingedrukt. */
+.v-a .gig .btn.tickets { filter: drop-shadow(3px 3px 0 var(--ink)); transition: transform .12s, filter .12s; }
+.v-a .gig .btn.tickets:hover { transform: translate(2px, 2px); filter: drop-shadow(1px 1px 0 var(--ink)); }
+.v-a .gig .btn.tickets:active { transform: translate(3px, 3px); filter: drop-shadow(0 0 0 var(--ink)); transition-duration: .06s; }
+.v-a .gig .btn.in-agenda { box-shadow: inset 0 0 0 2px var(--ink), 3px 3px 0 var(--ink); transition: transform .12s, box-shadow .12s; }
+.v-a .gig .btn.in-agenda:hover { filter: none; transform: translate(2px, 2px); box-shadow: inset 0 0 0 2px var(--ink), 1px 1px 0 var(--ink); }
+.v-a .gig .btn.in-agenda:active { transform: translate(3px, 3px); box-shadow: inset 0 0 0 2px var(--ink), 0 0 0 var(--ink); transition-duration: .06s; }
+/* B. Afscheuren: de strook met het pijltje schuift iets los van het kaartje en het pijltje wijst door; bij een klik
+   drukt het kaartje in. De agendaknop wordt zwart met een wit icoon. */
+.v-b .gig .btn.tickets .ticket-strook { transition: transform .18s cubic-bezier(.2,.8,.2,1); }
+.v-b .gig .btn.tickets svg { transition: transform .18s cubic-bezier(.2,.8,.2,1); }
+.v-b .gig .btn.tickets:hover .ticket-strook { transform: translateX(3px) rotate(4deg); }
+.v-b .gig .btn.tickets:hover svg { transform: translate(2px, -2px); }
+.v-b .gig .btn.tickets:active { transform: scale(.96); transition-duration: .06s; }
+.v-b .gig .btn.in-agenda { transition: background .15s, color .15s, transform .12s; }
+.v-b .gig .btn.in-agenda:hover { filter: none; background: var(--ink); color: var(--paper); }
+.v-b .gig .btn.in-agenda:active { transform: scale(.92); }
+/* C. Kleur: het kaartje wordt donkerder blauw en het pijltje schuift schuin omhoog; de agendaknop krijgt geel.
+   Bij een klik nog iets donkerder en een fractie kleiner. */
+.v-c .gig .btn.tickets::before { transition: background .15s; }
+.v-c .gig .btn.tickets svg { transition: transform .15s; }
+.v-c .gig .btn.tickets:not(.ghost):hover { --kaart: color-mix(in srgb, var(--accent) 78%, #000); }
+.v-c .gig .btn.tickets.ghost:hover { --kaart: color-mix(in srgb, var(--paper-2) 85%, var(--ink)); }
+.v-c .gig .btn.tickets:hover svg { transform: translate(2px, -2px); }
+.v-c .gig .btn.tickets:not(.ghost):active { --kaart: color-mix(in srgb, var(--accent) 62%, #000); transform: scale(.97); }
+.v-c .gig .btn.in-agenda { transition: background .15s, transform .12s; }
+.v-c .gig .btn.in-agenda:hover { filter: none; background: var(--riso-yellow); color: #121212; }
+.v-c .gig .btn.in-agenda:active { transform: scale(.94); }

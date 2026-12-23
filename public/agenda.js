@@ -1,3 +1,5 @@
+// Voorstel tickets-knoppen (alleen op de tak voorstel-tickets-knoppen): ?voorstel=a|b|c
+(() => { const v = new URLSearchParams(location.search).get("voorstel"); if (/^[abc]$/.test(v || "")) document.documentElement.classList.add("v-" + v); })();
 // Filters op speellijsten, de zoekvelden op de artiesten- en plaatsenpagina en de knoppen van de affichewand.
 // Alle pagina's werken ook zonder dit script: dan staat de volledige lijst er.
 (() => {
