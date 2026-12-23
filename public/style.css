@@ -2356,7 +2356,9 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 @media (prefers-reduced-motion: no-preference) { html:has(.pod-knop) { scroll-behavior: smooth; } }
 #podcast { scroll-margin-top: 90px; }
 .pod-knop { display: flex; align-items: center; gap: 12px; width: fit-content; max-width: min(420px, 100%); margin: 14px 0 0; padding: 8px 14px 8px 8px; border: 2px solid #121212; border-radius: 14px; background: #fff; color: #121212; text-decoration: none; box-shadow: 4px 4px 0 #121212; transition: transform .12s, box-shadow .12s; }
-.pod-knop:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 #121212; }
+/* Ingedrukt als een knop, zoals de podcasttegels (verzoek van de eigenaar 23 december 2026; tot dan iets omhoog) */
+.pod-knop:hover, .pod-knop:focus-visible { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #121212; }
+.pod-knop:active { transform: translate(4px, 4px); box-shadow: 0 0 0 #121212; transition-duration: .08s; }
 .pod-knop:focus-visible { outline: 3px solid #121212; outline-offset: 3px; }
 .pod-knop-rond { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; background: #121212; color: #fff; }
 .pod-knop-rond svg { width: 20px; height: 20px; }
