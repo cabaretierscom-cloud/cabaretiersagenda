@@ -607,18 +607,17 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
   border-left: 2px dashed color-mix(in srgb, var(--op-kaart) 45%, transparent);
 }
 .btn.tickets svg { width: 16px; height: 16px; flex-shrink: 0; }
-/* Met de muis erop wordt alleen de afscheurstrook met het pijltje donkerder en schuift het pijltje schuin omhoog; bij
-   een klik wordt het hele kaartje donkerder en iets kleiner (optie F, verzoek van de eigenaar 23 december 2026, ontwerpen
-   op de tak `voorstel-tickets-hover`; eerst dezelfde dag een zwarte lijn om het kaartje, tot dan geen hover-effect).
-   De strook is 44 px: 4 px rechts, 12 + 10 px rond het pijltje van 16 px en de stippellijn van 2 px. */
+/* Met de muis erop wordt het hele kaartje donkerder en schuift het pijltje schuin omhoog; bij een klik nog donkerder en
+   iets kleiner (verzoek van de eigenaar 23 december 2026; dezelfde dag eerst een zwarte lijn om het kaartje en daarna
+   alleen een donkere afscheurstrook (optie F, ontwerpen op de tak `voorstel-tickets-hover`), allebei niet mooi). */
 .btn.tickets { transition: transform .1s; }
 .btn.tickets:hover { filter: none; }
 .btn.tickets::before { transition: background .15s; }
 .btn.tickets svg { transition: transform .15s; }
-.btn.tickets:hover::before { background: linear-gradient(to left, color-mix(in srgb, var(--kaart) 70%, #000) 44px, var(--kaart) 44px); }
+.btn.tickets:hover::before { background: color-mix(in srgb, var(--kaart) 82%, #000); }
 .btn.tickets:hover svg { transform: translate(2px, -2px); }
 .btn.tickets:active { transform: scale(.97); }
-.btn.tickets:active::before { background: color-mix(in srgb, var(--kaart) 75%, #000); }
+.btn.tickets:active::before { background: color-mix(in srgb, var(--kaart) 70%, #000); }
 .btn.tickets:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .btn.tickets { transition: none; } }
 /* Uitverkocht als stempel op het kaartje. */
