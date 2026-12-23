@@ -719,6 +719,8 @@ ${tabBalk(path, section)}${noindex ? "" : `
     // Kindervoorstellingen (hoofdgenre) die standaard uit staan; 0 als de lijst alleen kindervoorstellingen heeft.
     const kinder = list.some((x) => !heeftGenre(x, "kindervoorstellingen")) ? list.filter((x) => V.get(x.voorstelling).genre === "kindervoorstellingen").length : 0;
     const months = [...new Set(list.map((g) => g.datum.slice(0, 7)))].sort();
+    // Geen genrevak als elk genre bij alle voorstellingen hoort (bijv. alleen Cabaret + Kleinkunst): dan filtert het niets
+    // (verzoek van de eigenaar 23 december 2026).
     const genres = genresVan(list);
     const uitverkocht = list.some((g) => g.status === "uitverkocht");
     return `<form class="filters" id="filters" role="search" aria-label="Voorstellingen filteren" hidden>
@@ -731,7 +733,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <label for="f-maand">Maand</label>
       <select id="f-maand" name="maand"><option value="">Alle maanden</option>${months.map((m) => `<option value="${m}">${maandNaam(m)}</option>`).join("")}</select>
     </div>` : ""}
-    ${genre && genres.length > 1 ? genreVeld(list) : ""}
+    ${genre && genres.length > 1 && genres.some((g) => list.some((x) => !heeftGenre(x, g))) ? genreVeld(list) : ""}
     ${afstand ? `<div class="field afstand-veld">
       <label for="f-km">Afstand</label>
       <span class="afstand-kies">${ICON.locatie}<select id="f-km" name="km" data-geo="/agenda/alles.js?v=${allesVersie()}"><option value="">Overal</option>${[10, 25, 50].map((km) => `<option value="${km}">Binnen ${km} km van mij</option>`).join("")}</select></span>
