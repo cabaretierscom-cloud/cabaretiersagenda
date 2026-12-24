@@ -2536,3 +2536,6 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .pt .ga-kaart .pt-weken { margin-bottom: 30px; }
 .pt .ga-kaart > p { max-width: 64ch; }
 .pt .ga-landkaart { max-width: 100%; height: auto; }
+.pt .ga-twee > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+.pt .ga-twee > :last-child:nth-child(odd) .ga-landkaart { max-width: 640px; display: block; margin: 0 auto; }
+@media (min-width: 900px) { .pt .ga-twee { grid-template-columns: 1fr 1fr; } }

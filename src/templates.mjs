@@ -4421,7 +4421,6 @@ ${lachendLezen("fout")}`;
     const showRijen = shows.map(([k, x]) => { const [a, t] = k.split("|"); return { naam: esc(a), sub: t && t !== "(not set)" && t !== a ? t : "", w: x }; });
     const rijen1 = [];
     if (zalen.length) rijen1.push(kaart("Meest aangeklikte voorstellingen", balkTabel("Voorstelling", "Klikken", showRijen, "Nog geen klikken."), "Tickets-klikken per voorstelling bij jullie."));
-    if (termen.length) rijen1.push(kaart("Zo vinden mensen jullie in Google", balkTabel("Zoekopdracht", "Vertoningen", termen.slice(0, 12).map((t) => ({ naam: esc(t.term), sub: `positie ${t.positie.toLocaleString("nl-NL", { maximumFractionDigits: 1 })}`, w: t.vertoningen })), ""), `Zoekopdrachten met jullie naam waarbij Cabaretiers.com in Google stond${termen.length > 12 ? `, ${n(termen.length)} verschillende` : ""}, samen ${n(termVert)} keer. Positie 1 is bovenaan.`));
     const rijen2 = [];
     if (artiestRijen.length) rijen2.push(kaart("Het publiek van jullie artiesten", balkTabel("Artiest bij jullie", "Weergaven", artiestRijen.map((a) => ({ naam: `<a href="${artiestPad(a.id)}">${esc(A.get(a.id).naam)}</a>`, sub: a.eerst ? fmt.dayMonth(a.eerst.datum) : "", w: a.w })), ""), `De pagina’s van de artiesten die bij jullie spelen, samen ${n(artiestTotaal)} keer bekeken. Op elke pagina staat jullie voorstelling met een link naar de kaartverkoop.`));
     const steden = (P?.steden || []).map((r) => ({ ...r, country: "Netherlands" }));
@@ -4434,8 +4433,7 @@ ${lachendLezen("fout")}`;
       <div class="block-head"><h1 id="t">Cabaretiers.com voor ${esc(p.naam)}</h1><span class="pt-periode">${esc(periode)}</span></div>
       <p class="pt-intro">${intro}</p>
       ${boven}
-      ${twee(rijen1)}
-      ${twee(rijen2)}
+      ${twee([...rijen1, ...rijen2])}
       <div class="ov-ticket pt-samen"><div><h2>Samen meer kaartjes verkopen</h2>
         <ul>
           <li><b>Uitgelichte voorstelling.</b> Jullie voorstelling bovenaan de agenda, op de homepage of op de pagina’s van het genre en de plaats.</li>
