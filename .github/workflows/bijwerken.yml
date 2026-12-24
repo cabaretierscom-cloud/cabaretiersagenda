@@ -73,6 +73,16 @@ jobs:
             echo "::warning::Google Analytics-cijfers ophalen mislukt; /dashboard/ toont geen cijfers."
           fi
 
+      - name: Partnercijfers aanvullen
+        # Bij een push komen de cijfers uit de cache; staan de partnercijfers (/partners/) daar nog niet in, dan alleen die ophalen.
+        if: github.event_name == 'push'
+        env:
+          GA_SERVICE_ACCOUNT_B64: ${{ secrets.GA_SERVICE_ACCOUNT_B64 }}
+        run: |
+          if [ -n "$GA_SERVICE_ACCOUNT_B64" ] && [ -f data/ga-dashboard.json ] && ! grep -q '"partners"' data/ga-dashboard.json; then
+            npm run ga -- partners || echo "::warning::Partnercijfers ophalen mislukt; geen /partners/-pagina's."
+          fi
+
       - name: Dashboardcijfers bewaren voor de volgende run
         if: steps.cijfers.outputs.gelukt == 'ja'
         uses: actions/cache/save@v4
