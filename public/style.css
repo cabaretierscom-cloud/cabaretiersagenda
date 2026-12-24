@@ -2579,3 +2579,13 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .gig.zonder-beeld { grid-template-columns: 96px minmax(0, 1fr); }
 }
 @media (max-width: 359px) { .gig .date small { font-size: 1rem; } }
+
+/* Theaterpagina's op de telefoon (24 december 2026, verzoek van de eigenaar, optie A van drie op de tak `voorstel-theater-rij-mobiel`):
+   de zaal staat niet in de rij (class `zonder-zaal`), dus een kleiner affiche en de knoppen direct onder de tekst, zonder witruimte. */
+@media (max-width: 760px) {
+  .gig.zonder-zaal { grid-template-columns: 96px minmax(0, 1fr); }
+  .gig.zonder-zaal .gig-foto { width: 84px; height: 105px; }
+  .gig.zonder-zaal .venue { display: none; }
+  .gig.zonder-zaal .date { grid-row: span 2; }
+  .gig.zonder-zaal .side { align-self: start; margin-top: 6px; }
+}
