@@ -2560,3 +2560,22 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .gig .date small { grid-column: 1 / -1; max-width: none; white-space: nowrap; }
 }
 @media (max-width: 760px) { .gig.zonder-beeld { grid-template-columns: 88px minmax(0, 1fr); } }
+
+/* Maand, dag en tijd groter (24 december 2026, verzoek van de eigenaar): ongeveer half zo hoog als de cijfers van de datum. */
+.gig .date .mnd { font-size: .6em; }
+.gig .date small { font-size: 1.15rem; color: var(--ink-2); }
+@media (min-width: 1024px) {
+  .gig { grid-template-columns: 270px minmax(0, 1fr) minmax(0, 18rem) auto; }
+  .gig .date { grid-template-columns: 116px auto; }
+  .gig .date small { font-size: 1.4rem; }
+  .gig.zonder-beeld { grid-template-columns: 124px minmax(0, 1fr) minmax(0, 18rem) auto; }
+}
+@media (min-width: 761px) and (max-width: 1023px) {
+  .gig { grid-template-columns: 124px minmax(0, 1fr) minmax(0, 14rem) auto; }
+  .gig.zonder-beeld { grid-template-columns: 108px minmax(0, 1fr) minmax(0, 14rem) auto; }
+}
+@media (max-width: 760px) {
+  .gig .date small { font-size: 1.1rem; }
+  .gig.zonder-beeld { grid-template-columns: 96px minmax(0, 1fr); }
+}
+@media (max-width: 359px) { .gig .date small { font-size: 1rem; } }
