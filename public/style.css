@@ -2539,3 +2539,10 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .pt .ga-twee > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 .pt .ga-twee > :last-child:nth-child(odd) .ga-landkaart { max-width: 640px; display: block; margin: 0 auto; }
 @media (min-width: 900px) { .pt .ga-twee { grid-template-columns: 1fr 1fr; } }
+
+/* Voorstel (24 december 2026): de weekkop blijft onder de kop van de site staan tot de volgende week hem overneemt. */
+.month-group h3 {
+  position: sticky; top: 68px; z-index: 5;
+  background: var(--paper); padding-block: 10px 6px; margin-top: 18px;
+}
+.month-group:first-child h3 { margin-top: 0; }
