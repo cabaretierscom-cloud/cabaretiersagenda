@@ -1,7 +1,7 @@
 {
   "bron": "parade",
   "naam": "Theater aan de Parade",
-  "opgehaald": "2026-12-23",
+  "opgehaald": "2026-12-24",
   "theaters": [
     {
       "id": "theater-aan-de-parade",
@@ -289,19 +289,6 @@
     {
       "theater": "theater-aan-de-parade",
       "artiesten": [
-        "SlodDe & VoS"
-      ],
-      "titel": "SlodDe & VoS in Winter Wonderland (3 – 8 jaar)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-23",
-      "tijd": "11:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraandeparade.nl/nl/programma/slodde-en-vos-in-winterwonderl-slodde-en-vos"
-    },
-    {
-      "theater": "theater-aan-de-parade",
-      "artiesten": [
         "Prentenboekjesfestival"
       ],
       "titel": "Anansi de spin en de gulzige tijger (3 - 7 jaar)",
@@ -506,6 +493,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theateraandeparade.nl/nl/programma/theaterlab-de-waanzinnige-boomhut"
+    },
+    {
+      "theater": "theater-aan-de-parade",
+      "artiesten": [
+        "Finn Visser"
+      ],
+      "titel": "Zaaltje Kraken: Een uurtje Finn",
+      "genre": "cabaret",
+      "datum": "2027-05-13",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraandeparade.nl/nl/programma/zaaltje-kraken-een-uurtje-fin-finn-visser"
     }
   ],
   "recensies": {}

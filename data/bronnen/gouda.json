@@ -1,7 +1,7 @@
 {
   "bron": "gouda",
   "naam": "Goudse Schouwburg",
-  "opgehaald": "2026-12-23",
+  "opgehaald": "2026-12-24",
   "theaters": [
     {
       "id": "goudse-schouwburg",
@@ -15,28 +15,6 @@
   "speeldata": [
     {
       "theater": "goudse-schouwburg",
-      "artiesten": [],
-      "titel": "Juf Roos gaat op vakantie (2+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-23",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://goudseschouwburg.nl/agenda/juf-roos-gaat-op-vakantie-2-10025223/"
-    },
-    {
-      "theater": "goudse-schouwburg",
-      "artiesten": [],
-      "titel": "Juf Roos gaat op vakantie (2+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-23",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://goudseschouwburg.nl/agenda/juf-roos-gaat-op-vakantie-2-10025224/"
-    },
-    {
-      "theater": "goudse-schouwburg",
       "artiesten": [
         "De musical zonder billen (4+)"
       ],
@@ -44,7 +22,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2026-12-28",
       "tijd": "13:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://goudseschouwburg.nl/agenda/de-musical-zonder-billen-4-10025648/"
     },

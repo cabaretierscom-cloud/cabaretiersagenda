@@ -1,7 +1,7 @@
 {
   "bron": "spot-groningen",
   "naam": "SPOT Groningen",
-  "opgehaald": "2026-12-23",
+  "opgehaald": "2026-12-24",
   "theaters": [
     {
       "id": "de-oosterpoort",
@@ -53,19 +53,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "stadsschouwburg-groningen",
-      "artiesten": [
-        "Dolf Jansen"
-      ],
-      "titel": "Schaamteloos – Oudejaars 2026",
-      "genre": "stand-up",
-      "datum": "2026-12-23",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.spotgroningen.nl/programma/dolf-jansen-16/"
-    },
     {
       "theater": "stadsschouwburg-groningen",
       "artiesten": [
@@ -166,22 +153,9 @@
       "genre": "cabaret",
       "datum": "2027-02-02",
       "tijd": "20:15",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.spotgroningen.nl/programma/richard-groenendijk-5/"
-    },
-    {
-      "theater": "usva-groningen",
-      "artiesten": [
-        "Alex Ploeg"
-      ],
-      "titel": "Niks Persoonlijks",
-      "genre": "stand-up",
-      "datum": "2027-02-02",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://www.spotgroningen.nl/programma/alex-ploeg-8/"
     },
     {
       "theater": "de-oosterpoort",
@@ -197,19 +171,6 @@
       "bron": "https://www.spotgroningen.nl/programma/cabarestafette-presenteert/"
     },
     {
-      "theater": "usva-groningen",
-      "artiesten": [
-        "Alex Ploeg"
-      ],
-      "titel": "Niks Persoonlijks",
-      "genre": "stand-up",
-      "datum": "2027-02-03",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://www.spotgroningen.nl/programma/alex-ploeg-9/"
-    },
-    {
       "theater": "stadsschouwburg-groningen",
       "artiesten": [
         "Remko Vrijdag"
@@ -221,19 +182,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.spotgroningen.nl/programma/remko-vrijdag-2/"
-    },
-    {
-      "theater": "usva-groningen",
-      "artiesten": [
-        "Alex Ploeg"
-      ],
-      "titel": "Niks Persoonlijks",
-      "genre": "stand-up",
-      "datum": "2027-02-04",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://www.spotgroningen.nl/programma/alex-ploeg-10/"
     },
     {
       "theater": "stadsschouwburg-groningen",
@@ -327,32 +275,6 @@
       "bron": "https://www.spotgroningen.nl/programma/gavin-reijnders-2/"
     },
     {
-      "theater": "usva-groningen",
-      "artiesten": [
-        "Teun van den Elzen"
-      ],
-      "titel": "Ze moesten eens weten",
-      "genre": "stand-up",
-      "datum": "2027-02-17",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://www.spotgroningen.nl/programma/teun-van-den-elzen-6/"
-    },
-    {
-      "theater": "usva-groningen",
-      "artiesten": [
-        "Teun van den Elzen"
-      ],
-      "titel": "Ze moesten eens weten",
-      "genre": "stand-up",
-      "datum": "2027-02-18",
-      "tijd": "20:30",
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://www.spotgroningen.nl/programma/teun-van-den-elzen-7/"
-    },
-    {
       "theater": "de-oosterpoort",
       "artiesten": [
         "Jeroens Clan"
@@ -442,19 +364,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.spotgroningen.nl/programma/kim-karssen-2/"
-    },
-    {
-      "theater": "usva-groningen",
-      "artiesten": [
-        "Oscar Smit"
-      ],
-      "titel": "€472.000",
-      "genre": "cabaret",
-      "datum": "2027-03-17",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.spotgroningen.nl/programma/oscar-smit/"
     },
     {
       "theater": "de-oosterpoort",
@@ -676,19 +585,6 @@
       "status": "gepland",
       "soort": "reprise",
       "bron": "https://www.spotgroningen.nl/programma/andries-tunru-4/"
-    },
-    {
-      "theater": "usva-groningen",
-      "artiesten": [
-        "Martijn Crins"
-      ],
-      "titel": "Kooiapen",
-      "genre": "cabaret",
-      "datum": "2027-05-12",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://www.spotgroningen.nl/programma/martijn-crins-2/"
     },
     {
       "theater": "stadsschouwburg-groningen",

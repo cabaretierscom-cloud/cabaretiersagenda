@@ -1,7 +1,7 @@
 {
   "bron": "comedytrain",
   "naam": "Comedytrain",
-  "opgehaald": "2026-12-23",
+  "opgehaald": "2026-12-24",
   "theaters": [
     {
       "id": "comedytrain",
@@ -13,6 +13,45 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Djoni de Vos",
+        "Jorn van Dam"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2027-02-18",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-djoni-de-vos-en-jorn-van-dam-2027-02-18/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Alina Sharipova",
+        "Buğra Gedik"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2027-03-18",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-alina-sharipova-bugra-gedik-2027-03-18/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [],
+      "titel": "Comedytrain Line-up",
+      "genre": "stand-up",
+      "datum": "2027-02-05",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-02-05/"
+    },
     {
       "theater": "comedytrain",
       "artiesten": [],
@@ -542,17 +581,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2027-03-20/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Line-up (DRAFT)",
-      "genre": "stand-up",
-      "datum": "2027-02-05",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-draft-2027-02-05/"
     },
     {
       "theater": "comedytrain",
@@ -1404,17 +1432,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-presents-sophie-duker-2027-03-12/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Comedytrain Try-Out",
-      "genre": "stand-up",
-      "datum": "2026-12-23",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": "try-out",
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-try-out-2026-12-23/"
     },
     {
       "theater": "comedytrain",

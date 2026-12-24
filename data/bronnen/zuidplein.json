@@ -1,7 +1,7 @@
 {
   "bron": "zuidplein",
   "naam": "Theater Zuidplein",
-  "opgehaald": "2026-12-23",
+  "opgehaald": "2026-12-24",
   "theaters": [
     {
       "id": "theater-zuidplein",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Marja van Katendrecht X Theater Zuidplein"
-      ],
-      "titel": "Marja's Very Merry Christmas",
-      "genre": "comedy",
-      "datum": "2026-12-23",
-      "tijd": "20:00",
-      "status": "geannuleerd",
-      "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/marja-s-very-merry-christmas-1jt6"
-    },
     {
       "theater": "theater-zuidplein",
       "artiesten": [
@@ -129,6 +116,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterzuidplein.nl/agenda/niks-aan-het-handje-9cbw"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Van Hoorne Studios"
+      ],
+      "titel": "Fien & Teun Het Wonderlijke Winterfeest (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-09",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/fien-teun-het-wonderlijke-winterfeest-2-rytw"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
+        "Van Hoorne Studios"
+      ],
+      "titel": "Fien & Teun Het Wonderlijke Winterfeest (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-09",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/fien-teun-het-wonderlijke-winterfeest-2-rytw"
     }
   ],
   "recensies": {

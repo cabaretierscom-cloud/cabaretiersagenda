@@ -329,6 +329,15 @@
     "genre": "stand-up"
   },
   {
+    "id": "alina-sharipova-bugra-gedik-dubbel",
+    "titel": "Dubbel",
+    "artiesten": [
+      "alina-sharipova",
+      "bugra-gedik"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "alina-sharipova-diederik-zuurmond-stephen-bell-finn-visser-vincent-geers-de-come",
     "titel": "De Comedy Club",
     "artiesten": [
@@ -431,6 +440,20 @@
     "artiesten": [],
     "genre": "stand-up",
     "theater": "comedy-club-haug-rotterdam"
+  },
+  {
+    "id": "amai-comedy-gold-nl-met-special-guest-michael-roskams-amai-comedy-club-gent",
+    "titel": "Amai Comedy Gold (NL) met special guest Michael Roskams",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "amai-comedy-club-gent"
+  },
+  {
+    "id": "amai-comedy-gold-nl-met-special-guest-pieter-verelst-amai-comedy-club-gent",
+    "titel": "Amai Comedy Gold (NL) met Special Guest Pieter Verelst",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "amai-comedy-club-gent"
   },
   {
     "id": "amai-improcomedy-legends-amai-comedy-club-gent",
@@ -3662,6 +3685,15 @@
     "genre": "stand-up"
   },
   {
+    "id": "djoni-de-vos-jorn-van-dam-dubbel",
+    "titel": "Dubbel",
+    "artiesten": [
+      "djoni-de-vos",
+      "jorn-van-dam"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "djoni-de-vos-kim-schuddeboom-dubbel",
     "titel": "Dubbel",
     "artiesten": [
@@ -4616,6 +4648,14 @@
     "artiesten": [],
     "genre": "cabaret",
     "theater": "schouwburg-het-park"
+  },
+  {
+    "id": "finn-visser-zaaltje-kraken-een-uurtje-finn",
+    "titel": "Zaaltje Kraken: Een uurtje Finn",
+    "artiesten": [
+      "finn-visser"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "firma-frictie-i-ll-be-your-daddy",
@@ -14022,9 +14062,9 @@
     "artiesten": [
       "yentl-en-de-boer"
     ],
-    "genre": "kleinkunst",
+    "genre": "cabaret",
     "ookGenres": [
-      "cabaret",
+      "kleinkunst",
       "muzikaal"
     ]
   },

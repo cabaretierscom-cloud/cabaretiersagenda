@@ -1,7 +1,7 @@
 {
   "bron": "leiden",
   "naam": "Leidse Schouwburg en Stadsgehoorzaal",
-  "opgehaald": "2026-12-23",
+  "opgehaald": "2026-12-24",
   "theaters": [
     {
       "id": "leidse-schouwburg",
@@ -283,6 +283,19 @@
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/caat-comedy-lachstof-3-2/"
     },
     {
+      "theater": "stadsgehoorzaal-leiden",
+      "artiesten": [
+        "Yentl en de Boer"
+      ],
+      "titel": "De Dagen",
+      "genre": "cabaret",
+      "datum": "2027-03-18",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/yentl-en-de-boer-de-dagen/"
+    },
+    {
       "theater": "cafe-caat-leiden",
       "artiesten": [
         "Jeroen Leenders"
@@ -551,7 +564,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2027-01-03",
       "tijd": "14:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/alice-in-wonderland-8-toneelmakerij-dox/"
     },

@@ -1,7 +1,7 @@
 {
   "bron": "vrijthof",
   "naam": "Theater aan het Vrijthof",
-  "opgehaald": "2026-12-23",
+  "opgehaald": "2026-12-24",
   "theaters": [
     {
       "id": "theater-aan-het-vrijthof",
@@ -21,6 +21,19 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "Marie Koet"
+      ],
+      "titel": "Eindspel",
+      "genre": "cabaret",
+      "datum": "2027-04-22",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/eindspel-marie-koet"
+    },
     {
       "theater": "ainsi-maastricht",
       "artiesten": [
@@ -375,19 +388,6 @@
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
-        "Marie Koet"
-      ],
-      "titel": "Eindspel",
-      "genre": "cabaret",
-      "datum": "2027-04-22",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/eindspel-marie-koet"
-    },
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
         "Luuk Weggemans"
       ],
       "titel": "Lach maar om mij",
@@ -450,16 +450,14 @@
     },
     {
       "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
-        "Veldeke Theater"
-      ],
-      "titel": "Aajdjaorscabberèt: Eve oonder us",
+      "artiesten": [],
+      "titel": "- Knock Out Comedy Crew",
       "genre": "cabaret",
-      "datum": "2026-12-27",
+      "datum": "2027-04-06",
       "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/aajdjaorscabberet-eve-oonder-us-veldeke-theater"
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/knock-out-comedy-crew"
     },
     {
       "theater": "theater-aan-het-vrijthof",
