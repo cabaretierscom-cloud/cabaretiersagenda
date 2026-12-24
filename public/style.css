@@ -1805,7 +1805,7 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 /* Theaterpagina: geen zichtbare regel "50 van 147 voorstellingen" (verzoek van de eigenaar, november 2026); voor
    schermlezers blijft hij bestaan (aria-live), alleen niet te zien. */
 .zaal-lijst .result-line { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-/* De ruimte boven de eerste weekkop is marge, geen opvulling: anders staat de vaste kop met een grote witte strook bovenaan (24 december 2026). */
+/* De ruimte boven de eerste weekkop is marge, geen opvulling (24 december 2026). */
 .zaal-lijst #gigs > .month-group:first-child h3 { padding-top: 10px; margin-top: 24px; }
 /* Naamsvermelding van de zaalfoto onderaan de theaterpagina (alleen als de licentie erom vraagt). */
 .foto-credit { margin: 40px 0 0; font-size: .78rem; color: var(--ink-2); }
@@ -2525,14 +2525,6 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .pt .ga-twee > :last-child:nth-child(odd) .ga-landkaart { max-width: 640px; display: block; margin: 0 auto; }
 @media (min-width: 900px) { .pt .ga-twee { grid-template-columns: 1fr 1fr; } }
 
-/* Weekkop live (24 december 2026, verzoek van de eigenaar): de weekkop blijft onder de kop van de site staan tot de volgende week hem overneemt. */
-.month-group h3 {
-  position: sticky; top: 68px; z-index: 1;
-  background: var(--paper); padding-block: 10px 6px; margin-top: 18px;
-}
-.month-group:first-child h3 { margin-top: 0; }
-/* Een open uitklapvak (genre, afstand, maand, datum) ligt altijd boven de vaste weekkop (24 december 2026). */
-.keuze[open] { z-index: 10; }
 /* Compactere weekkop op /agenda/ (24 december 2026, verzoek van de eigenaar): kleiner en met minder ruimte, zodat er meer van de lijst te zien is. */
 .agenda-lijst .week-groep h3 { font-size: 1.4rem; line-height: 1.2; padding-block: 6px 4px; margin-top: 12px; }
 .agenda-lijst .week-groep h3 small { font-size: .9rem; }
