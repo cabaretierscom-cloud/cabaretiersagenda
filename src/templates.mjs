@@ -404,7 +404,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     // Op artiest- en voorstellingspagina's (verzoek van de eigenaar, november 2026): geen beeld (de artiest is in elke
     // rij dezelfde) en de titel van de voorstelling vet.
     return `<article class="gig${g.status === "geannuleerd" ? " cancelled" : ""}${geenBeeld ? " zonder-beeld" : ""}${showArtist ? "" : " zonder-artiest"}" data-datum="${g.datum}" data-land="${t.land}" data-plaats="${esc(t.plaats)}" data-genre="${genresVanV(v).join(" ")}" data-status="${g.status}" data-zoek="${esc(zoek)}" data-waar="${esc(`${t.naam} ${t.plaats}`.toLowerCase())}"${inAgenda}>
-      <div class="date"><b>${fmt.day(g.datum)}</b><small>${fmt.weekdayShort(g.datum)}${g.tijd ? " " + g.tijd : ""}</small>${geenBeeld ? "" : `
+      <div class="date"><b>${fmt.day(g.datum)}<span class="mnd"> ${fmt.monthShort(g.datum)}</span></b><small>${fmt.weekdayShort(g.datum)}${g.tijd ? " " + g.tijd : ""}</small>${geenBeeld ? "" : `
         ${beeldLink(voorstellingPad.get(g.voorstelling) || (v.artiesten.length ? artiestPad(v.artiesten[0]) : ""), `${gigFoto(g.voorstelling)}${g.status === "uitverkocht" ? '<span class="status sold stempel op-foto" aria-hidden="true">Uitverkocht</span>' : ""}`)}`}</div>
       <div class="main">
         <div class="main-text">
