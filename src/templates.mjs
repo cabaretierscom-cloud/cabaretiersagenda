@@ -4363,7 +4363,7 @@ ${lachendLezen("fout")}`;
     const kaartjes = [];
     if (zalen.length) {
       kaartjes.push([n(kliks), "Tickets-klikken", `Zo vaak klikten bezoekers op Tickets bij een voorstelling in ${esc(p.naam)} en gingen ze naar jullie kaartverkoop${kliksKort ? `, waarvan ${n(kliksKort)} in de laatste 28 dagen` : ""}.${rang.length ? ` Daarmee ${zalen.length > 1 ? "staan jullie zalen op plek " + zalen.map((z) => rang.indexOf(z.naam) + 1).filter((x) => x > 0).join(" en ") : "staan jullie op plek " + (rang.indexOf(zalen[0].naam) + 1)} van de ${n(rang.length)} theaters.` : ""}`]);
-      kaartjes.push([n(weergaven), "Weergaven theaterpagina", `De pagina van ${esc(p.naam)} met het hele cabaret- en comedyprogramma, adres, bereikbaarheid en zalen.`]);
+      kaartjes.push([n(artiestTotaal), "Weergaven artiesten", `Zo vaak werden de pagina’s bekeken van de artiesten die bij jullie spelen, elk met jullie voorstelling en een link naar de kaartverkoop.`]);
       kaartjes.push([n(vertoningen || termVert), "Keer getoond in Google", vertoningen ? `Zo vaak stond jullie theaterpagina op Cabaretiers.com in de zoekresultaten van Google.` : `Zo vaak stond Cabaretiers.com in Google bij een zoekopdracht met jullie naam erin.`]);
       kaartjes.push([n(gigs.length), "Voorstellingen in de agenda", `${n(vIds.length)} verschillende voorstellingen van ${n(artiestIds.length)} artiesten, elk met een link naar jullie kaartverkoop.`]);
     } else {
@@ -4398,24 +4398,44 @@ ${lachendLezen("fout")}`;
     const artiestTabel = artiestRijen.length ? tabel(["Artiest bij jullie", "Weergaven"], artiestRijen.map((a) => `<tr><td><a href="${artiestPad(a.id)}">${esc(A.get(a.id).naam)}</a>${a.eerst ? ` <span class="mis">${esc(fmt.dayMonth(a.eerst.datum))}</span>` : ""}</td><td class="ga-num">${n(a.w)}</td></tr>`)) : "";
     const bronZin = zalen.length && gigs.length && eigenBron < gigs.length / 2 ? `<li><b>Jullie hele programma in de agenda.</b> De voorstellingen bij jullie komen nu vooral uit de speellijsten van artiesten, dus er ontbreken er waarschijnlijk. Met een overzicht of feed van jullie programma staat al het cabaret en comedy erin, elke nacht bijgewerkt en met een link naar jullie kaartverkoop.</li>` : "";
 
-    const blokken = [];
-    if (zalen.length && (weekGrafiek || showTabel)) blokken.push(`<section class="pt-blok"><h2 class="sub-head">Klikken naar jullie kaartverkoop</h2>${weekGrafiek ? `<p class="ga-noot">Tickets-klikken per week. Lichte staafjes zijn weken die nog niet compleet zijn.</p>${weekGrafiek}` : ""}${soortZin}${showTabel ? `<h3>Meest aangeklikte voorstellingen</h3>${showTabel}` : ""}</section>`);
-    if (termTabel) blokken.push(`<section class="pt-blok"><h2 class="sub-head">Zo vinden mensen jullie in Google</h2><p>Mensen die naar ${esc(p.naam)} zoeken, komen Cabaretiers.com tegen. ${termen.length > 12 ? `${n(termen.length)} verschillende zoekopdrachten met jullie naam, ` : ""}samen ${n(termVert)} keer getoond${vertoningen ? `, en jullie theaterpagina ${n(vertoningen)} keer in totaal` : ""}. Een lage positie is goed: 1 is bovenaan.</p>${termTabel}</section>`);
-    if (artiestTabel) blokken.push(`<section class="pt-blok"><h2 class="sub-head">Het publiek van jullie artiesten</h2><p>De pagina’s van de artiesten die bij jullie spelen, werden samen ${n(artiestTotaal)} keer bekeken. Op elke artiestpagina staat jullie voorstelling met een link naar de kaartverkoop.</p>${artiestTabel}</section>`);
-    blokken.push(`<section class="pt-blok"><h2 class="sub-head">Publiek in ${esc(regio)}</h2><p>${n(inRegio)} bezoekers kwamen uit ${esc(regio)}${inStad ? `, waarvan ${n(inStad)} uit ${esc(p.plaats)} en omgeving` : ""}. In heel Nederland en Vlaanderen zochten ${n(P?.overzicht?.activeUsers)} mensen hun avond uit op Cabaretiers.com, ${n(P?.overzicht?.screenPageViews)} paginaweergaven samen.</p></section>`);
-
+    // Opmaak zoals /dashboard/ (verzoek van de eigenaar 24 december 2026): gekleurde tegels, kaarten met een rand, tabellen met balkjes.
+    const balkTabel = (kop, getalKop, rijen, leeg) => {
+      const max = Math.max(1, ...rijen.map((r) => r.w));
+      return `<div class="tabel ga-tabel"><table><thead><tr><th>${kop}</th><th class="ga-num">${getalKop}</th></tr></thead><tbody>${rijen.map((r) => `<tr><td class="ga-pad">${r.naam}${r.sub ? ` <span class="mis">${esc(r.sub)}</span>` : ""}</td><td class="ga-num"><span class="ga-celbalk" style="width:${((3.5 * r.w) / max).toFixed(2)}rem"></span>${n(r.w)}</td></tr>`).join("") || `<tr><td colspan="2" class="mis">${leeg}</td></tr>`}</tbody></table></div>`;
+    };
+    const kaart = (titel, inhoud, noot = "") => `<section class="ga-kaart"><h2 class="sub-head">${titel}</h2>${noot ? `<p class="ga-noot">${noot}</p>` : ""}${inhoud}</section>`;
+    const TEGEL_KLEUR = ["var(--riso-orange)", "var(--riso-yellow)", "var(--riso-lime)"];
+    const tegelHtml = (lijst) => `<div class="ga-tegels">${lijst.map(([g, k, t], i) => `<div class="ga-tegel" style="--bg:${TEGEL_KLEUR[i % 3]}"><h2>${k}</h2><strong>${g}</strong><p>${t}</p></div>`).join("")}</div>`;
+    // Klikken per week, ook zonder zalen (dan alle theaters samen).
+    const weekBron = zalen.length ? weekGrafiek : (() => {
+      const m = new Map();
+      for (const r of P?.ticketsWeek || []) m.set(r.isoYearIsoWeek, (m.get(r.isoYearIsoWeek) || 0) + r.eventCount);
+      const l = [...m].sort((a, b) => a[0].localeCompare(b[0]));
+      const mx = Math.max(1, ...l.map((w) => w[1]));
+      const deel2 = (i) => (i === 0 && fmt.weekdayShort(P.van) !== "ma") || (i === l.length - 1 && fmt.weekdayShort(P.tot) !== "zo");
+      return l.length > 1 ? `<div class="pt-weken" role="img" aria-label="Tickets-klikken per week">${l.map(([w, x], i) => `<div${deel2(i) ? ' class="pt-deel"' : ""}><span style="height:${((80 * x) / mx).toFixed(1)}%"><b>${n(x)}</b></span><i>wk ${Number(w.slice(4))}</i></div>`).join("")}</div>` : "";
+    })();
+    const weekKaart = weekBron ? kaart(zalen.length ? "Tickets-klikken per week" : "Tickets-klikken per week, alle theaters", `${weekBron}${zalen.length ? soortZin : ""}`, "Lichte staafjes zijn weken die nog niet compleet zijn.") : "";
+    const kaartTegels = zalen.length ? kaartjes : kaartjes;
+    const boven = `<div class="ga-boven">${tegelHtml(kaartTegels.slice(0, 3))}${weekKaart || kaart("Voorstellingen", `<p>${kaartjes[3]?.[2] || ""}</p>`)}</div>`;
+    const showRijen = shows.map(([k, x]) => { const [a, t] = k.split("|"); return { naam: esc(a), sub: t && t !== "(not set)" && t !== a ? t : "", w: x }; });
+    const rijen1 = [];
+    if (zalen.length) rijen1.push(kaart("Meest aangeklikte voorstellingen", balkTabel("Voorstelling", "Klikken", showRijen, "Nog geen klikken."), "Tickets-klikken per voorstelling bij jullie."));
+    if (termen.length) rijen1.push(kaart("Zo vinden mensen jullie in Google", balkTabel("Zoekopdracht", "Vertoningen", termen.slice(0, 12).map((t) => ({ naam: esc(t.term), sub: `positie ${t.positie.toLocaleString("nl-NL", { maximumFractionDigits: 1 })}`, w: t.vertoningen })), ""), `Zoekopdrachten met jullie naam waarbij Cabaretiers.com in Google stond${termen.length > 12 ? `, ${n(termen.length)} verschillende` : ""}, samen ${n(termVert)} keer. Positie 1 is bovenaan.`));
+    const rijen2 = [];
+    if (artiestRijen.length) rijen2.push(kaart("Het publiek van jullie artiesten", balkTabel("Artiest bij jullie", "Weergaven", artiestRijen.map((a) => ({ naam: `<a href="${artiestPad(a.id)}">${esc(A.get(a.id).naam)}</a>`, sub: a.eerst ? fmt.dayMonth(a.eerst.datum) : "", w: a.w })), ""), `De pagina’s van de artiesten die bij jullie spelen, samen ${n(artiestTotaal)} keer bekeken. Op elke pagina staat jullie voorstelling met een link naar de kaartverkoop.`));
+    const steden = (P?.steden || []).map((r) => ({ ...r, country: "Netherlands" }));
+    rijen2.push(kaart(`Publiek in ${esc(regio)}`, `<p>${n(inRegio)} bezoekers kwamen uit ${esc(regio)}${inStad ? `, waarvan ${n(inStad)} uit ${esc(p.plaats)} en omgeving` : ""}.</p>${bezoekersKaart(steden, n)}`));
+    const twee = (l) => l.length ? `<div class="ga-twee">${l.join("")}</div>` : "";
     const intro = zalen.length
-      ? `Cabaretiers.com is de agenda van alle cabaret en comedy in Nederland en België. Elke voorstelling linkt rechtstreeks naar de kaartverkoop van het theater. Dit is wat dat ${esc(p.naam)} opleverde van ${periode}.`
-      : `Cabaretiers.com is de agenda van alle cabaret en comedy in Nederland en België, met elke voorstelling een link naar de kaartverkoop van het theater. ${esc(p.naam)} staat nog niet in de agenda, maar jullie publiek is er al. De cijfers van ${periode}.`;
-    const kop = `<div class="home-kop agenda-kop ov-kop pt-kop"><section class="wrap" aria-labelledby="t">
-      <div class="ov-kop-grid"><div class="block-head"><p class="pt-voor">Voor ${esc(p.naam)}</p><h1 id="t">Wat Cabaretiers.com voor jullie doet</h1>
-        <p class="intro">${intro}</p></div>
-      <dl class="home-cijfers" aria-label="De belangrijkste cijfers">${tegels.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join("")}</dl></div>
-    </section></div>`;
-    const body = !P ? `<section class="block wrap"><h1 id="t">${esc(p.naam)}</h1><p class="let-op">Nog geen cijfers. Draai <code>npm run ga -- partners</code>.</p></section>` : `${KOP_KLEUR}${kop}
-    <section class="block wrap ov-a pt">
-      <ol class="ov-kaarten pt-kaarten">${kaartjes.map(([g, k, t]) => `<li><span class="pt-getal">${g}</span><b>${k}</b><span>${t}</span></li>`).join("")}</ol>
-      ${blokken.join("\n      ")}
+      ? `Cabaretiers.com is de agenda van alle cabaret en comedy in Nederland en België. Elke voorstelling linkt rechtstreeks naar de kaartverkoop van het theater. Dit is wat dat ${esc(p.naam)} opleverde. Nu staan er ${n(gigs.length)} voorstellingen bij jullie in de agenda, ${n(vIds.length)} verschillende van ${n(artiestIds.length)} artiesten${weergaven ? `, en jullie theaterpagina werd ${n(weergaven)} keer bekeken` : ""}.`
+      : `Cabaretiers.com is de agenda van alle cabaret en comedy in Nederland en België, met elke voorstelling een link naar de kaartverkoop van het theater. ${esc(p.naam)} staat nog niet in de agenda, maar jullie publiek is er al.${plaatsGigs.length ? ` In ${esc(p.plaats)} staan nu ${n(plaatsGigs.length)} voorstellingen in de agenda, bij ${esc(opsomming(plaatsZalen.slice(0, 3)))}.` : ""}`;
+    const body = !P ? `<section class="block wrap"><h1 id="t">${esc(p.naam)}</h1><p class="let-op">Nog geen cijfers. Draai <code>npm run ga -- partners</code>.</p></section>` : `<section class="block wrap dashboard pt" aria-labelledby="t">
+      <div class="block-head"><h1 id="t">Cabaretiers.com voor ${esc(p.naam)}</h1><span class="pt-periode">${esc(periode)}</span></div>
+      <p class="pt-intro">${intro}</p>
+      ${boven}
+      ${twee(rijen1)}
+      ${twee(rijen2)}
       <div class="ov-ticket pt-samen"><div><h2>Samen meer kaartjes verkopen</h2>
         <ul>
           <li><b>Uitgelichte voorstelling.</b> Jullie voorstelling bovenaan de agenda, op de homepage of op de pagina’s van het genre en de plaats.</li>
@@ -4424,7 +4444,7 @@ ${lachendLezen("fout")}`;
           <li><b>Een gezamenlijke actie of advertentie</b> die past bij liefhebbers van cabaret en comedy.</li>
         </ul>
         <p>Mail naar <a href="mailto:${SITE.email}?subject=${encodeURIComponent(`Samenwerken met ${p.naam}`)}">${SITE.email}</a>, dan denken we graag mee.</p></div></div>
-      <p class="ga-noot pt-noot">Cijfers van ${periode}. Bezoekers, weergaven en klikken uit Google Analytics, alleen van bezoekers die cookies accepteren: de echte aantallen liggen hoger. Google-vertoningen en posities uit Google Search Console (tot en met ${esc(fmt.full(P.gscTot || P.tot))}). Bezoekers per provincie volgens Google Analytics, op basis van het internetadres.</p>
+      <p class="ga-noot pt-noot">Cijfers van ${periode}. Bezoekers, weergaven en klikken uit Google Analytics, alleen van bezoekers die cookies accepteren: de echte aantallen liggen hoger. In heel Nederland en Vlaanderen zochten in deze periode ${n(P.overzicht?.activeUsers)} mensen hun avond uit op Cabaretiers.com. Google-vertoningen en posities uit Google Search Console (tot en met ${esc(fmt.full(P.gscTot || P.tot))}).</p>
     </section>`;
     return layout({ title: `Cabaretiers.com voor ${p.naam}`, description: "Wat Cabaretiers.com voor jullie doet.", path: partnerPad(p), body, noindex: true });
   }

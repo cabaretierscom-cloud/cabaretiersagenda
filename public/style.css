@@ -2529,3 +2529,10 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .pt .ga-tabel table { width: 100%; }
 .pt .ga-tabel td:first-child { padding-right: 16px; }
 .pt-kop .home-cijfers > div { justify-content: flex-end; }
+/* Partnerpagina's in de opmaak van /dashboard/ (24 december 2026). */
+.pt .block-head { align-items: baseline; }
+.pt-periode { color: var(--ink-2); font-weight: 600; }
+.pt-intro { max-width: 70ch; font-size: 1.1rem; margin: 4px 0 0; }
+.pt .ga-kaart .pt-weken { margin-bottom: 30px; }
+.pt .ga-kaart > p { max-width: 64ch; }
+.pt .ga-landkaart { max-width: 100%; height: auto; }
