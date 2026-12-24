@@ -2533,3 +2533,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .month-group:first-child h3 { margin-top: 0; }
 /* Een open uitklapvak (genre, afstand, maand, datum) ligt altijd boven de vaste weekkop (24 december 2026). */
 .keuze[open] { z-index: 10; }
+/* Compactere weekkop op /agenda/ (24 december 2026, verzoek van de eigenaar): kleiner en met minder ruimte, zodat er meer van de lijst te zien is. */
+.agenda-lijst .week-groep h3 { font-size: 1.4rem; line-height: 1.2; padding-block: 6px 4px; margin-top: 12px; }
+.agenda-lijst .week-groep h3 small { font-size: .9rem; }
+.agenda-lijst .month-group.week-groep:first-child h3 { margin-top: 14px; padding-top: 6px; }
