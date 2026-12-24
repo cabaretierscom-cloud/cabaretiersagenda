@@ -2526,7 +2526,9 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 
 /* Weekkop live (24 december 2026, verzoek van de eigenaar): de weekkop blijft onder de kop van de site staan tot de volgende week hem overneemt. */
 .month-group h3 {
-  position: sticky; top: 68px; z-index: 5;
+  position: sticky; top: 68px; z-index: 1;
   background: var(--paper); padding-block: 10px 6px; margin-top: 18px;
 }
 .month-group:first-child h3 { margin-top: 0; }
+/* Een open uitklapvak (genre, afstand, maand, datum) ligt altijd boven de vaste weekkop (24 december 2026). */
+.keuze[open] { z-index: 10; }
