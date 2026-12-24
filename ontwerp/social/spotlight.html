@@ -67,13 +67,18 @@
     </div>
   </div>
 <script>
-  // Vrije ruimte per platform, dezelfde maten als video.html (boven, rechts, onder, links in CSS-pixels).
+  // Vrije ruimte per platform (boven, rechts, onder, links in CSS-pixels; x1,5 voor 1080x1920), gemeten op
+  // schermafbeeldingen van een echte telefoon (december 2026):
+  // - Instagram toont de video op een lange telefoon schermvullend en snijdt links en rechts zo'n 40 px (van 1080) weg,
+  //   dus links meer ruimte, en rechts blijven de kaartjes links van de knoppen (hart, reactie, delen).
+  // - TikTok: de kaartjes eindigen links van de knoppenkolom.
+  // - YouTube: naam van het kanaal en de titel staan over de onderste ~400 px, dus de kaartjes staan hoger.
   // De kaartjes onderin zakken 60 px in de onderste marge (verzoek van de eigenaar, december 2026: anders vielen
-  // ze over de gezichten); daar staat bij een kort bijschrift nog niets.
+  // ze over de gezichten); de maten hieronder houden daar rekening mee.
   const VAK = {
-    tiktok: [87, 93, 323, 40],
-    instagram: [100, 93, 282, 40],
-    youtube: [80, 128, 253, 40],
+    tiktok: [87, 118, 323, 48],
+    instagram: [100, 128, 282, 72],
+    youtube: [80, 128, 350, 48],
     vol: [60, 40, 60, 40],
   };
   const $ = (s) => document.querySelector(s);
