@@ -2537,3 +2537,18 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .agenda-lijst .week-groep h3 { font-size: 1.4rem; line-height: 1.2; padding-block: 6px 4px; margin-top: 12px; }
 .agenda-lijst .week-groep h3 small { font-size: .9rem; }
 .agenda-lijst .month-group.week-groep:first-child h3 { margin-top: 14px; padding-top: 6px; }
+
+/* Voorstel (december 2026): de maand in drie letters achter het datumcijfer ("24 dec"), kleiner in de kopletter
+   op dezelfde basislijn. De datumkolom is daarvoor iets breder; smaller staan dag en tijd onder het cijfer. */
+.gig .date b { white-space: nowrap; }
+.gig .date .mnd { font-size: .42em; font-weight: 800; letter-spacing: .02em; }
+@media (min-width: 1024px) {
+  .gig { grid-template-columns: 250px minmax(0, 1fr) minmax(0, 18rem) auto; }
+  .gig .date { grid-template-columns: 96px auto; }
+  .gig.zonder-beeld { grid-template-columns: 112px minmax(0, 1fr) minmax(0, 18rem) auto; }
+}
+@media (min-width: 761px) and (max-width: 1023px) { .gig.zonder-beeld { grid-template-columns: 100px minmax(0, 1fr) minmax(0, 14rem) auto; } }
+@media (max-width: 1023px) {
+  .gig .date small { grid-column: 1 / -1; max-width: none; white-space: nowrap; }
+}
+@media (max-width: 760px) { .gig.zonder-beeld { grid-template-columns: 88px minmax(0, 1fr); } }
