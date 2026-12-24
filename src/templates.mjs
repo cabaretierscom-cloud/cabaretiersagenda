@@ -4423,8 +4423,6 @@ ${lachendLezen("fout")}`;
     if (zalen.length) rijen1.push(kaart("Meest aangeklikte voorstellingen", balkTabel("Voorstelling", "Klikken", showRijen, "Nog geen klikken."), "Tickets-klikken per voorstelling bij jullie."));
     const rijen2 = [];
     if (artiestRijen.length) rijen2.push(kaart("Het publiek van jullie artiesten", balkTabel("Artiest bij jullie", "Weergaven", artiestRijen.map((a) => ({ naam: `<a href="${artiestPad(a.id)}">${esc(A.get(a.id).naam)}</a>`, sub: a.eerst ? fmt.dayMonth(a.eerst.datum) : "", w: a.w })), ""), `De pagina’s van de artiesten die bij jullie spelen, samen ${n(artiestTotaal)} keer bekeken. Op elke pagina staat jullie voorstelling met een link naar de kaartverkoop.`));
-    const steden = (P?.steden || []).map((r) => ({ ...r, country: "Netherlands" }));
-    rijen2.push(kaart(`Publiek in ${esc(regio)}`, `<p>${n(inRegio)} bezoekers kwamen uit ${esc(regio)}${inStad ? `, waarvan ${n(inStad)} uit ${esc(p.plaats)} en omgeving` : ""}.</p>${bezoekersKaart(steden, n)}`));
     const twee = (l) => l.length ? `<div class="ga-twee">${l.join("")}</div>` : "";
     const intro = zalen.length
       ? `Cabaretiers.com is de agenda van alle cabaret en comedy in Nederland en België. Elke voorstelling linkt rechtstreeks naar de kaartverkoop van het theater. Dit is wat dat ${esc(p.naam)} opleverde. Nu staan er ${n(gigs.length)} voorstellingen bij jullie in de agenda, ${n(vIds.length)} verschillende van ${n(artiestIds.length)} artiesten${weergaven ? `, en jullie theaterpagina werd ${n(weergaven)} keer bekeken` : ""}.`
