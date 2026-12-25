@@ -574,6 +574,11 @@ main > .block:first-child:has(+ .wall-sub) { padding-bottom: 0; }
 /* Contrast: --ink-2 op --paper-2 is ruim 7:1 (licht en donker). */
 .label-genre { background: var(--paper-2); color: var(--ink-2); }
 .label-soort { border: 1.5px solid var(--ink); color: var(--ink); padding: 1px 7px; }
+/* Labels als link naar de genre- en soortpagina (verzoek van de eigenaar 25 december 2026). */
+.gig .show a.label-genre, .gig .show a.label-soort, a.label-genre, a.label-soort { text-decoration: none !important; transition: background-color .12s, box-shadow .12s; }
+a.label-genre:hover { background: var(--ink); color: var(--paper); }
+a.label-soort:hover { box-shadow: inset 0 0 0 1px var(--ink); }
+a.label-genre:active, a.label-soort:active { transform: scale(.96); }
 /* Theater met een speldje ervoor; de plaats eronder lijnt uit met de naam. */
 .gig .venue > a { display: inline-flex; align-items: center; gap: 7px; }
 .gig .venue .ic-pin { width: 16px; height: 16px; flex: none; color: var(--ink-2); }

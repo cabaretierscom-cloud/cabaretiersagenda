@@ -695,14 +695,17 @@
       // data.a[i][0] is het adres van de artiest (of het festival); een oud bestand heeft nog de id.
       const adres = (x) => (x.startsWith("/") ? x : `/artiesten/${x}/`);
       const artiesten = ais.map((i) => `<a href="${adres(data.a[i][0])}">${esc(data.a[i][1])}</a>`).join(" &amp; ") || esc(titel);
+      // Labels linken naar de genre- en soortpagina (zoals rijLabels() in src/templates.mjs).
+      const GENRE_SLUG = { "stand-up": "stand-up-comedy", engelstalig: "engelstalige-comedy" };
+      const SOORT_PAD = { "try-out": "/agenda/try-outs/", "première": "/agenda/premieres/" };
       // Zelfde opmaak als gigRow()/rijLabels() in src/templates.mjs: titel tussen aanhalingstekens, dan de labels.
       const titelHtml = ais.length && echte ? `<span class="titel">${pad ? `<a href="${pad}">${esc(echte)}</a>` : esc(echte)}</span>` : "";
       const comedyavond = !ais.length && g.genres.some((x) => x === "stand-up" || x === "open-mic");
       const labels = [
-        g.soort && !["reprise", "dernière"].includes(g.soort) && g.soort !== vastSoort ? `<span class="label-soort">${esc(g.soort)}</span>` : "",
+        g.soort && !["reprise", "dernière"].includes(g.soort) && g.soort !== vastSoort ? (SOORT_PAD[g.soort] ? `<a class="label-soort" href="${SOORT_PAD[g.soort]}">${esc(g.soort)}</a>` : `<span class="label-soort">${esc(g.soort)}</span>`) : "",
         comedyavond ? `<span class="label-genre">Comedyavond</span>` : "",
         // Geen label Oudejaarsconference als de titel of naam het al zegt (zoals rijLabels() in src/templates.mjs).
-        ...g.genres.filter((x) => x !== vastGenre && !(x === "oudejaarsconference" && /oudejaars|eindejaars/i.test(`${titel} ${echte || ""} ${namen}`))).map((x) => `<span class="label-genre">${esc(data.genres?.[x] || x)}</span>`),
+        ...g.genres.filter((x) => x !== vastGenre && !(x === "oudejaarsconference" && /oudejaars|eindejaars/i.test(`${titel} ${echte || ""} ${namen}`))).map((x) => `<a class="label-genre" href="/agenda/${GENRE_SLUG[x] || x}/">${esc(data.genres?.[x] || x)}</a>`),
       ].join("");
       const wat = ais.length ? [namen, echte].filter(Boolean).join(": ") : titel;
       const inAgenda = ["geannuleerd", "verplaatst"].includes(g.status) ? "" : ` data-wat="${esc(wat)}" data-locatie="${esc(`${znaam}, ${plaats}`)}"${g.tijd ? ` data-tijd="${g.tijd}"` : ""}`;

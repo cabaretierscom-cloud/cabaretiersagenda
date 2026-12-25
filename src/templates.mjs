@@ -345,14 +345,16 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // Labels onder de naam: try-out/première/reprise (omlijnd), "Comedyavond" bij stand-up of een open mic zonder
   // vaste artiest, en de genres (grijs vlak). Op een genrepagina valt dat genre weg, op /agenda/try-outs/ de try-out.
   // Dezelfde opmaak maakt public/agenda.js voor de rijen die later laden (rijHtml): pas ze samen aan.
+  // De labels in een agendarij linken naar de pagina van dat genre of die soort (verzoek van de eigenaar 25 december 2026).
+  const SOORT_PAD = { "try-out": "/agenda/try-outs/", "première": "/agenda/premieres/" };
   function rijLabels(g, { verbergGenre = null, verbergSoort = null } = {}) {
     const v = V.get(g.voorstelling), genres = genresVanV(v);
     const comedyavond = !v.artiesten.length && genres.some((x) => x === "stand-up" || x === "open-mic");
     return [
       // Geen label voor een reprise of dernière (op verzoek van de eigenaar, november 2026); try-out, première en extra voorstelling wel.
-      g.soort && !["reprise", "dernière"].includes(g.soort) && g.soort !== verbergSoort ? `<span class="label-soort">${esc(g.soort)}</span>` : "",
+      g.soort && !["reprise", "dernière"].includes(g.soort) && g.soort !== verbergSoort ? (SOORT_PAD[g.soort] ? `<a class="label-soort" href="${SOORT_PAD[g.soort]}">${esc(g.soort)}</a>` : `<span class="label-soort">${esc(g.soort)}</span>`) : "",
       comedyavond ? `<span class="label-genre">Comedyavond</span>` : "",
-      ...genres.filter((x) => x !== verbergGenre && !(x === "oudejaarsconference" && OUDEJAARS_IN_NAAM.test(`${v.titel} ${artistNames(g.voorstelling)}`))).map((x) => `<span class="label-genre">${esc(genreLabel(x))}</span>`),
+      ...genres.filter((x) => x !== verbergGenre && !(x === "oudejaarsconference" && OUDEJAARS_IN_NAAM.test(`${v.titel} ${artistNames(g.voorstelling)}`))).map((x) => `<a class="label-genre" href="/agenda/${GENRE_SLUG[x] || x}/">${esc(genreLabel(x))}</a>`),
     ].join("");
   }
   // Staat "oudejaars" of "eindejaars" al in de titel of naam, dan is het label Oudejaarsconference dubbel (ook in agenda.js).
