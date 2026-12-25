@@ -1532,7 +1532,7 @@ ${premieres ? `
 <section class="wall wall-premiere" aria-labelledby="premiere-title">
   <div class="wrap wall-head">
     <h2 id="premiere-title">Binnenkort in première</h2>
-    <p><a href="/agenda/premieres/">Alle premières</a></p>
+    <p><a href="/agenda/premieres/" aria-label="Alle premières">Premières</a></p>
   </div>
   ${strip("strip-premiere", "Binnenkort in première", premieres)}
 </section>` : ""}
