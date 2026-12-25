@@ -2612,3 +2612,9 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .gig .venue { padding-left: 36px; }
   .gig .venue .ic-pin { width: 28px; height: 28px; }
 }
+
+/* Hamburger- en zoekknop in de kop ook van matglas (24 december 2026, verzoek van de eigenaar): doorzichtig, zodat het matglas van de kop
+   erdoor schemert; alleen de zwarte rand blijft. Zonder backdrop-filter (dichte kop) blijft de knop wit. */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .js .site-header .menu-knop, .js .site-header .zoek-knop { background: transparent; }
+}
