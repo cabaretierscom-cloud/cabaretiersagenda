@@ -1,0 +1,4 @@
+/* Optie B: de titel in de kopletter (Big Shoulders), zoals de artiest maar kleiner, met grote aanhalingstekens in de accentkleur. */
+.gig .show .titel { flex-basis: 100%; font-style: normal; font-family: var(--font-display); font-weight: 800; font-size: 1.45rem; line-height: 1.12; color: var(--ink); letter-spacing: .01em; }
+.gig .show .titel::before, .gig .show .titel::after { color: var(--accent); font-weight: 900; }
+@media (max-width: 760px) { .gig .show .titel { font-size: 1.3rem; } }

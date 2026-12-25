@@ -1,0 +1,4 @@
+/* Optie A: de titel op een eigen regel, rechtop en vet, iets groter; labels eronder. */
+.gig .show .titel { flex-basis: 100%; font-style: normal; font-weight: 700; font-size: 1.22rem; line-height: 1.25; color: var(--ink); }
+.gig .show .titel::before, .gig .show .titel::after { color: var(--ink-2); font-weight: 400; }
+@media (max-width: 760px) { .gig .show .titel { font-size: 1.12rem; } }

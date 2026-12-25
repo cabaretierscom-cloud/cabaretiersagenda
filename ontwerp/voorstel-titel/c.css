@@ -1,0 +1,7 @@
+/* Optie C: de titel als markering: vet op een geel vlak (risografie-geel), zoals een stift over de titel. */
+.gig .show { display: block; }
+.gig .show .titel { display: table; max-width: 100%; margin: 2px 0 6px; padding: 1px 8px; border-radius: 4px; background: var(--riso-yellow); color: #111; font-style: normal; font-weight: 700; font-size: 1.15rem; line-height: 1.35; }
+.gig .show .titel a { color: #111; }
+.gig .show .titel::before, .gig .show .titel::after { content: none; }
+.gig .show :is(.label-genre, .label-soort) { margin: 0 6px 4px 0; }
+@media (max-width: 760px) { .gig .show .titel { font-size: 1.05rem; } }
