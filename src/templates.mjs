@@ -1556,15 +1556,6 @@ ${zalen ? `
 </section>` : ""}
 ${/* De boekenplank onder de rij Theaters, op de computer en de telefoon (verzoek van de eigenaar 25 december 2026). */ ""}
 ${lachendLezen("onder")}
-<section class="block wrap kies-blok kleine-kop" aria-labelledby="plaats-title">
-  <div class="wall-head"><h2 id="plaats-title">Zoek in de buurt</h2><p><a href="/plaatsen/">Alle plaatsen</a></p></div>
-  ${plaatsNav({ buurt: true })}
-</section>
-${GENRE_PAGINAS.length ? `
-<section class="block wrap kies-blok kleine-kop" aria-labelledby="genres-title">
-  <div class="wall-head"><h2 id="genres-title">Genres</h2></div>
-  ${genreNav()}
-</section>` : ""}
 ${clubs.length ? `
 <section class="wall wall-zalen kleine-kop" aria-labelledby="clubs-title">
   <div class="wrap wall-head">
@@ -1580,6 +1571,16 @@ ${festivalsMetData.length ? `
     <p><a href="/festivals/">Alle festivals</a></p>
   </div>
   ${strip("strip-festivals", "Cabaretfestivals, de eerstvolgende voorop", kaartenRij(festivalsMetData, ({ f }) => festivalKleur(f), festivalKaart))}
+</section>` : ""}
+${/* Zoek in de buurt en Genres onder Festivals (verzoek van de eigenaar 25 december 2026). */ ""}
+<section class="block wrap kies-blok kleine-kop" aria-labelledby="plaats-title">
+  <div class="wall-head"><h2 id="plaats-title">Zoek in de buurt</h2><p><a href="/plaatsen/">Alle plaatsen</a></p></div>
+  ${plaatsNav({ buurt: true })}
+</section>
+${GENRE_PAGINAS.length ? `
+<section class="block wrap kies-blok kleine-kop" aria-labelledby="genres-title">
+  <div class="wall-head"><h2 id="genres-title">Genres</h2></div>
+  ${genreNav()}
 </section>` : ""}
 ${podcastRij()}
 ${kinder ? `
