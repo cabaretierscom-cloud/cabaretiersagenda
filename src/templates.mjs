@@ -836,7 +836,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // met de foto van de artiest en een link naar de artiestpagina.
   // Alleen voorstellingen met minstens NU_MINIMUM komende speeldata (verzoek van de eigenaar, november 2026).
   const NU_MINIMUM = 5;
-  function nuInTheater(artiest = () => true, voorstelling = () => true, { zonderTitel = false, minimum = NU_MINIMUM } = {}) {
+  function nuInTheater(artiest = () => true, voorstelling = () => true, { zonderTitel = false, minimum = NU_MINIMUM, premiere = false } = {}) {
     const gezien = new Set();
     const fotoVan = (v) => v.foto || (zonderTitel && !voorstellingPad.has(v.id) && !v.titel ? A.get(v.artiesten[0])?.foto : null);
     const lijst = [...V.values()].filter((v) => v.artiesten.length && fotoVan(v)?.bestand && (voorstellingPad.has(v.id) || zonderTitel) && artiest(v.artiesten[0]) && voorstelling(v))
@@ -851,8 +851,12 @@ ${tabBalk(path, section)}${noindex ? "" : `
         const aantal = plural(list.length, "speeldatum", "speeldata");
         const eigen = voorstellingPad.has(v.id), foto = fotoVan(v);
         const titel = eigen ? echteTitel(v.id) || v.titel : artistNames(v.id);
+        // Bij de premièrerijen: datum en zaal van de (eerste) première op het affiche (verzoek van de eigenaar, 25 december 2026).
+        const pr = premiere ? list.find((g) => g.soort === "première") : null;
+        const prZaal = pr ? T.get(pr.theater) : null;
+        const prTekst = pr ? `Première ${fmt.dayMonth(pr.datum)}` : "";
         return `<a class="poster poster-foto" href="${eigen ? voorstellingPad.get(v.id) : artiestPad(v.artiesten[0])}" style="${ink(kleur)}">
-        <span class="visually-hidden">${esc(titel)}${eigen ? ` van ${esc(artistNames(v.id))}` : ""}, ${aantal}${beste ? `. ${esc(beste.medium)}: ${plural(beste.sterren, "ster", "sterren")}` : ""}</span>
+        <span class="visually-hidden">${esc(titel)}${eigen ? ` van ${esc(artistNames(v.id))}` : ""}, ${aantal}${pr ? `. ${esc(prTekst)} in ${esc(prZaal.naam)}, ${esc(prZaal.plaats)}` : ""}${beste ? `. ${esc(beste.medium)}: ${plural(beste.sterren, "ster", "sterren")}` : ""}</span>
         <span class="poster-beeld" aria-hidden="true">
           <img src="${esc(foto.bestand)}" alt="${esc(foto.alt || "")}"${uitsnede(foto, 1.2)} width="${foto.breedte || 800}" height="${foto.hoogte || 1000}" loading="${i < 4 ? "eager" : "lazy"}" decoding="async">
           ${beste ? `<span class="poster-sterren onder">${"★".repeat(beste.sterren)}<small>${esc(beste.medium)}</small></span>` : ""}
@@ -861,7 +865,8 @@ ${tabBalk(path, section)}${noindex ? "" : `
           <span class="poster-info">
           <strong class="ftitel${titleClass(titel)}">${afbreken(titel)}</strong>
           ${eigen ? `<span class="fartiest">${esc(artistNames(v.id))}</span>` : ""}
-          <span class="tag">${aantal}</span>
+          ${pr ? `<span class="fpremiere"><b>${esc(prTekst)}</b>${esc(prZaal.naam)}${prZaal.naam.includes(prZaal.plaats) ? "" : `, ${esc(prZaal.plaats)}`}</span>` : ""}
+          ${pr ? "" : `<span class="tag">${aantal}</span>`}
           </span>
           <span class="poster-stub"></span>
         </span>
@@ -1485,7 +1490,7 @@ ${podcastRij()}
     // Verdwijnt vanzelf als er geen komende oudejaarsconferences met een foto meer zijn.
     // Voorstellingen die binnenkort in première gaan, als rij boven het jaar goed afsluiten (verzoek van de eigenaar, 25 december 2026).
     const premiereIds = new Set(up.filter((g) => g.soort === "première" && g.status !== "geannuleerd").map((g) => g.voorstelling));
-    const premieres = premiereIds.size ? nuInTheater(() => true, (v) => premiereIds.has(v.id)) : "";
+    const premieres = premiereIds.size ? nuInTheater(() => true, (v) => premiereIds.has(v.id), { premiere: true }) : "";
     const oudejaars = GENRES.oudejaarsconference ? nuInTheater(() => true, (v) => genresVanV(v).includes("oudejaarsconference"), { zonderTitel: true }) : "";
     // Kindervoorstellingen met een affiche, als rij onder de podcasts (verzoek van de eigenaar, 25 december 2026).
     const kinder = GENRES.kindervoorstellingen ? nuInTheater(() => true, (v) => genresVanV(v).includes("kindervoorstellingen"), { zonderTitel: true }) : "";
@@ -3429,7 +3434,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     if (drukste && perMaand.length > 1) vragen.push(["Wanneer zijn de meeste premières?", `In ${maandNaam(drukste[0])}, met ${plural(drukste[1], "première", "premières")}.`]);
     vragen.push(["Wat is het verschil tussen een try-out en een première?", `Bij een try-out is het programma nog in ontwikkeling: de artiest test wat werkt en past de voorstelling daarna nog aan. De première is de eerste voorstelling van de vaste versie.${tryoutLijst.length ? ` In de agenda staan nu ook ${plural(tryoutLijst.length, "try-out", "try-outs")}, zie <a href="/agenda/try-outs/">try-outs</a>.` : ""}`]);
     vragen.push(["Hoe koop ik kaarten voor een première?", "Klik bij een voorstelling op <em>Tickets</em>: die knop opent de pagina van het theater, waar je kaarten kunt bestellen. Cabaretiers.com verkoopt zelf geen kaarten."]);
-    const affiches = nuInTheater(() => true, (v) => voorstellingen.has(v.id));
+    const affiches = nuInTheater(() => true, (v) => voorstellingen.has(v.id), { premiere: true });
     const filterHtml = list.length > 12 ? filters(list, { maand: true, afstand: true, icoon: true }) : "";
     const kop = tpKop({ pad, kop: "Premières", sub: `${plural(voorstellingen.size, "nieuw programma", "nieuwe programma's")} in première, op ${plural(list.length, "avond", "avonden")} in ${plural(steden.length, "plaats", "plaatsen")}`, affiches, wandTitel: "Binnenkort in première" });
     const body = `${kop}
