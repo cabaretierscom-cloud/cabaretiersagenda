@@ -1483,6 +1483,9 @@ ${podcastRij()}
     const clubs = comedyclubs();
     // Oudejaarsconferences met een affiche, als eigen rij onder de cijfers (verzoek van de eigenaar, november 2026).
     // Verdwijnt vanzelf als er geen komende oudejaarsconferences met een foto meer zijn.
+    // Voorstellingen die binnenkort in première gaan, als rij boven het jaar goed afsluiten (verzoek van de eigenaar, 25 december 2026).
+    const premiereIds = new Set(up.filter((g) => g.soort === "première" && g.status !== "geannuleerd").map((g) => g.voorstelling));
+    const premieres = premiereIds.size ? nuInTheater(() => true, (v) => premiereIds.has(v.id)) : "";
     const oudejaars = GENRES.oudejaarsconference ? nuInTheater(() => true, (v) => genresVanV(v).includes("oudejaarsconference"), { zonderTitel: true }) : "";
     // Kindervoorstellingen met een affiche, als rij onder de podcasts (verzoek van de eigenaar, 25 december 2026).
     const kinder = GENRES.kindervoorstellingen ? nuInTheater(() => true, (v) => genresVanV(v).includes("kindervoorstellingen"), { zonderTitel: true }) : "";
@@ -1520,6 +1523,14 @@ ${nu ? `<section class="wall" aria-labelledby="nu-title">
   ${snelkoppelingen()}
 </section>
 ${lachendLezen("boven")}
+${premieres ? `
+<section class="wall wall-premiere" aria-labelledby="premiere-title">
+  <div class="wrap wall-head">
+    <h2 id="premiere-title">Binnenkort in première</h2>
+    <p><a href="/agenda/premieres/">Alle premières</a></p>
+  </div>
+  ${strip("strip-premiere", "Binnenkort in première", premieres)}
+</section>` : ""}
 ${oudejaars ? `
 <section class="wall wall-oudejaars" aria-labelledby="oudejaars-title">
   <div class="wrap wall-head">
