@@ -93,6 +93,12 @@
     "kleur": "limoen"
   },
   {
+    "id": "alba-theaterhuis",
+    "naam": "Alba theaterhuis",
+    "land": null,
+    "kleur": "limoen"
+  },
+  {
     "id": "albert-meijer",
     "naam": "Albert Meijer",
     "land": null,
@@ -192,13 +198,6 @@
     "kleur": "lila"
   },
   {
-    "id": "als-ik-de-baas-was",
-    "naam": "Als ik de baas was…",
-    "land": null,
-    "kleur": "roze",
-    "geenArtiest": true
-  },
-  {
     "id": "amelie-albrecht",
     "naam": "Amelie Albrecht",
     "land": null,
@@ -230,27 +229,6 @@
     "naam": "An Nelissen",
     "land": null,
     "kleur": "oranje"
-  },
-  {
-    "id": "anansi-de-spin-en-de-gulzige-tijger",
-    "naam": "Anansi de Spin en de Gulzige Tijger",
-    "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
-  },
-  {
-    "id": "anders-dromen-we-met-de-dromedarissen",
-    "naam": "Anders dromen we met de dromedarissen",
-    "land": null,
-    "kleur": "groen",
-    "geenArtiest": true
-  },
-  {
-    "id": "andre-het-astronautje",
-    "naam": "André het Astronautje",
-    "land": null,
-    "kleur": "roze",
-    "geenArtiest": true
   },
   {
     "id": "andre-kuipers-space-academy",
@@ -327,12 +305,6 @@
     "naam": "Angela Bra",
     "land": null,
     "kleur": "groen"
-  },
-  {
-    "id": "angelina",
-    "naam": "Angelina",
-    "land": null,
-    "kleur": "oranje"
   },
   {
     "id": "anne-en-bas",
@@ -591,13 +563,6 @@
     "kleur": "aqua"
   },
   {
-    "id": "behoorlijk-boos",
-    "naam": "Behoorlijk Boos",
-    "land": null,
-    "kleur": "limoen",
-    "geenArtiest": true
-  },
-  {
     "id": "belachelijk",
     "naam": "Belachelijk!",
     "land": null,
@@ -688,13 +653,6 @@
     "kleur": "geel"
   },
   {
-    "id": "between-us",
-    "naam": "Between Us",
-    "land": null,
-    "kleur": "roze",
-    "geenArtiest": true
-  },
-  {
     "id": "beuk",
     "naam": "Beuk",
     "land": null,
@@ -780,19 +738,6 @@
     "geslachtBron": "https://www.wikidata.org/wiki/Q130532625"
   },
   {
-    "id": "bodemvriend",
-    "naam": "Bodemvriend",
-    "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
-  },
-  {
-    "id": "boef",
-    "naam": "Boef",
-    "land": null,
-    "kleur": "lila"
-  },
-  {
     "id": "bolder-en-van-santen",
     "naam": "Bolder & Van Santen",
     "land": null,
@@ -829,10 +774,22 @@
     "kleur": "oranje"
   },
   {
+    "id": "boven-water-muziektheater",
+    "naam": "Boven Water Muziektheater",
+    "land": null,
+    "kleur": "limoen"
+  },
+  {
     "id": "boys-won-t-be-boys",
     "naam": "Boys Won't Be Boys",
     "land": null,
     "kleur": "blauw"
+  },
+  {
+    "id": "bram-van-beusekom",
+    "naam": "Bram van Beusekom",
+    "land": null,
+    "kleur": "geel"
   },
   {
     "id": "bregje-iding",
@@ -873,12 +830,6 @@
     "kleur": "blauw"
   },
   {
-    "id": "brrrothers",
-    "naam": "BRRRothers",
-    "land": null,
-    "kleur": "roze"
-  },
-  {
     "id": "buddy-vedder",
     "naam": "Buddy Vedder",
     "land": null,
@@ -909,24 +860,11 @@
     "kleur": "rood"
   },
   {
-    "id": "caat-peutercafe",
-    "naam": "Caat Peutercafé",
-    "land": null,
-    "kleur": "lila",
-    "geenArtiest": true
-  },
-  {
     "id": "cabarestafette",
     "naam": "Cabarestafette",
     "land": null,
     "kleur": "lila",
     "geenArtiest": true
-  },
-  {
-    "id": "cadeautje",
-    "naam": "Cadeautje!",
-    "land": null,
-    "kleur": "groen"
   },
   {
     "id": "cafe-komedie",
@@ -935,23 +873,16 @@
     "kleur": "paars"
   },
   {
-    "id": "cafe-peuter",
-    "naam": "Café Peuter",
-    "land": null,
-    "kleur": "roze"
-  },
-  {
     "id": "cameretten",
     "naam": "Cameretten",
     "land": null,
     "kleur": "groen"
   },
   {
-    "id": "carnival-of-life",
-    "naam": "Carnival of Life",
+    "id": "canti-vaganti",
+    "naam": "Canti Vaganti",
     "land": null,
-    "kleur": "limoen",
-    "geenArtiest": true
+    "kleur": "groen"
   },
   {
     "id": "casey-filips",
@@ -1071,12 +1002,6 @@
     "naam": "Christophe Deborsu en Annick De Wit",
     "land": null,
     "kleur": "geel"
-  },
-  {
-    "id": "chromatique",
-    "naam": "Chromatique",
-    "land": null,
-    "kleur": "lila"
   },
   {
     "id": "cie-selderie",
@@ -1403,13 +1328,6 @@
     "geenArtiest": true
   },
   {
-    "id": "de-betoverde-klas",
-    "naam": "De betoverde klas",
-    "land": null,
-    "kleur": "lila",
-    "geenArtiest": true
-  },
-  {
     "id": "de-bevers",
     "naam": "De Bevers",
     "land": null,
@@ -1433,13 +1351,6 @@
     "naam": "De Comedy Habibi's",
     "land": null,
     "kleur": "roze"
-  },
-  {
-    "id": "de-dinoshow-a-vontura-silent-disco-theater",
-    "naam": "De dinoshow | A.vontura Silent Disco Theater",
-    "land": null,
-    "kleur": "paars",
-    "geenArtiest": true
   },
   {
     "id": "de-dubieuze-avond",
@@ -1499,6 +1410,12 @@
     "kleur": "roze"
   },
   {
+    "id": "de-gruffalo-en-over-een-kleine-mol",
+    "naam": "De Gruffalo en Over een kleine mol…",
+    "land": null,
+    "kleur": "lila"
+  },
+  {
     "id": "de-horde",
     "naam": "De Horde",
     "land": null,
@@ -1518,24 +1435,10 @@
     "geenArtiest": true
   },
   {
-    "id": "de-koka-kola-rivier",
-    "naam": "De Koka Kola Rivier",
-    "land": null,
-    "kleur": "geel",
-    "geenArtiest": true
-  },
-  {
     "id": "de-kombak",
     "naam": "De Kombak",
     "land": null,
     "kleur": "rood"
-  },
-  {
-    "id": "de-laatste-boom",
-    "naam": "De laatste boom",
-    "land": null,
-    "kleur": "groen",
-    "geenArtiest": true
   },
   {
     "id": "de-limburgse-buuttecup",
@@ -1582,24 +1485,10 @@
     "geenArtiest": true
   },
   {
-    "id": "de-notenkraker",
-    "naam": "De Notenkraker",
-    "land": null,
-    "kleur": "lila",
-    "geenArtiest": true
-  },
-  {
     "id": "de-poes-van-usi-loes",
     "naam": "De poes van usi loes",
     "land": null,
     "kleur": "limoen",
-    "geenArtiest": true
-  },
-  {
-    "id": "de-proefkeuken-en-de-wc-van-tijd",
-    "naam": "De Proefkeuken en de WC van tijd",
-    "land": null,
-    "kleur": "groen",
     "geenArtiest": true
   },
   {
@@ -1628,11 +1517,10 @@
     "geenArtiest": true
   },
   {
-    "id": "de-tijdreiziger",
-    "naam": "De Tijdreiziger",
+    "id": "de-tafel-van-vijf-muziektheater",
+    "naam": "De Tafel van Vijf Muziektheater",
     "land": null,
-    "kleur": "aqua",
-    "geenArtiest": true
+    "kleur": "rood"
   },
   {
     "id": "de-toneelmakerij",
@@ -1679,12 +1567,6 @@
     "kleur": "roze"
   },
   {
-    "id": "de-waanzinnige-boomhut-van-78-verdiepingen",
-    "naam": "De Waanzinnige Boomhut van 78 Verdiepingen",
-    "land": null,
-    "kleur": "oranje"
-  },
-  {
     "id": "de-willekeur",
     "naam": "De Willekeur",
     "land": null,
@@ -1719,6 +1601,12 @@
     "naam": "Derek Otte",
     "land": null,
     "kleur": "lila"
+  },
+  {
+    "id": "deschonecompanie-en-il-gardellino",
+    "naam": "DESCHONECOMPANIE & Il Gardellino",
+    "land": null,
+    "kleur": "oranje"
   },
   {
     "id": "desiree-van-haaren-en-achref-adhadi",
@@ -1757,12 +1645,6 @@
     "kleur": "lila"
   },
   {
-    "id": "dikkie-dik-en-dirk-scheele",
-    "naam": "Dikkie Dik & Dirk Scheele",
-    "land": null,
-    "kleur": "blauw"
-  },
-  {
     "id": "dikran-kassabian",
     "naam": "Dikran Kassabian",
     "land": null,
@@ -1799,12 +1681,6 @@
     "naam": "Djoni de Vos",
     "land": null,
     "kleur": "limoen"
-  },
-  {
-    "id": "djumbala",
-    "naam": "Djumbala!",
-    "land": null,
-    "kleur": "geel"
   },
   {
     "id": "dmitry-romanov",
@@ -1857,11 +1733,10 @@
     "geslachtBron": "https://www.wikidata.org/wiki/Q2416851"
   },
   {
-    "id": "donnie-wil-de-hoofdrol",
-    "naam": "Donnie wil de hoofdrol",
+    "id": "donnie-stories",
+    "naam": "Donnie Stories",
     "land": null,
-    "kleur": "geel",
-    "geenArtiest": true
+    "kleur": "roze"
   },
   {
     "id": "donny-ronny",
@@ -1928,6 +1803,12 @@
     "naam": "drummer Cyril Directie (NL)",
     "land": null,
     "kleur": "limoen"
+  },
+  {
+    "id": "dt-daalruit",
+    "naam": "Dt DaalRuit",
+    "land": null,
+    "kleur": "blauw"
   },
   {
     "id": "dubbel-troef",
@@ -2010,6 +1891,12 @@
     "land": null,
     "kleur": "oranje",
     "geenArtiest": true
+  },
+  {
+    "id": "efrem-stein",
+    "naam": "Efrem Stein",
+    "land": null,
+    "kleur": "oranje"
   },
   {
     "id": "efteling",
@@ -2224,12 +2111,6 @@
     "kleur": "roze"
   },
   {
-    "id": "familieconcert-rhythmix",
-    "naam": "Familieconcert Rhythmix",
-    "land": null,
-    "kleur": "blauw"
-  },
-  {
     "id": "fay-lovsky",
     "naam": "Fay Lovsky",
     "land": null,
@@ -2320,13 +2201,6 @@
     "kleur": "geel",
     "geslacht": "man",
     "geslachtBron": "https://www.wikidata.org/wiki/Q55768655"
-  },
-  {
-    "id": "floortje-in-d-r-deretuin",
-    "naam": "Floortje in d'r deretuin",
-    "land": null,
-    "kleur": "aqua",
-    "geenArtiest": true
   },
   {
     "id": "floris-molenaar",
@@ -2493,19 +2367,6 @@
     "kleur": "limoen"
   },
   {
-    "id": "gewoon-zoals-je-bent-klein-amsterdam-producties",
-    "naam": "Gewoon zoals je bent | Klein Amsterdam Producties",
-    "land": null,
-    "kleur": "oranje"
-  },
-  {
-    "id": "gewoontedieren",
-    "naam": "Gewoontedieren",
-    "land": null,
-    "kleur": "limoen",
-    "geenArtiest": true
-  },
-  {
     "id": "gili",
     "naam": "Gili",
     "land": null,
@@ -2532,19 +2393,24 @@
     "geslachtBron": "https://www.wikidata.org/wiki/Q5569190"
   },
   {
-    "id": "glijbaan",
-    "naam": "Glijbaan",
-    "land": null,
-    "kleur": "lila",
-    "geenArtiest": true
-  },
-  {
     "id": "glodi-lugungu",
     "naam": "Glodi Lugungu",
     "land": null,
     "kleur": "rood",
     "geslacht": "man",
     "geslachtBron": "https://www.wikidata.org/wiki/Q81261408"
+  },
+  {
+    "id": "goele-denil",
+    "naam": "Goele Denil",
+    "land": null,
+    "kleur": "oranje"
+  },
+  {
+    "id": "goud-verteltheater",
+    "naam": "Goud Verteltheater",
+    "land": null,
+    "kleur": "blauw"
   },
   {
     "id": "gover-meit",
@@ -2608,12 +2474,6 @@
     "geenArtiest": true
   },
   {
-    "id": "grrr-ik-ben-een-boze-dino",
-    "naam": "GRRR… ik ben een boze dino!",
-    "land": null,
-    "kleur": "blauw"
-  },
-  {
     "id": "guido-spek",
     "naam": "Guido Spek",
     "land": null,
@@ -2661,12 +2521,6 @@
     "kleur": "roze"
   },
   {
-    "id": "harimau",
-    "naam": "Harimau",
-    "land": null,
-    "kleur": "limoen"
-  },
-  {
     "id": "hassan-el-fad",
     "naam": "Hassan El Fad",
     "land": null,
@@ -2686,13 +2540,6 @@
     },
     "geslacht": "man",
     "geslachtBron": "https://www.wikidata.org/wiki/Q3128133"
-  },
-  {
-    "id": "heb-je-mijn-zusje-gezien",
-    "naam": "Heb Je Mijn Zusje Gezien",
-    "land": null,
-    "kleur": "limoen",
-    "geenArtiest": true
   },
   {
     "id": "helios-theater-de",
@@ -2866,17 +2713,16 @@
     "kleur": "rood"
   },
   {
+    "id": "het-ministerie-van-onverrichter-zake-en-garage-tdi",
+    "naam": "Het Ministerie van Onverrichter zake & Garage TDI",
+    "land": null,
+    "kleur": "blauw"
+  },
+  {
     "id": "het-nut",
     "naam": "Het NUT",
     "land": null,
     "kleur": "oranje"
-  },
-  {
-    "id": "het-zonnetje-in-huis",
-    "naam": "Het zonnetje in huis",
-    "land": null,
-    "kleur": "rood",
-    "geenArtiest": true
   },
   {
     "id": "het-zuidelijk-toneel",
@@ -2988,18 +2834,6 @@
     "naam": "Holland Opera, New European Ensemble & Cat Smits Company",
     "land": null,
     "kleur": "blauw"
-  },
-  {
-    "id": "houtje",
-    "naam": "Houtje",
-    "land": null,
-    "kleur": "roze"
-  },
-  {
-    "id": "houtje-3-t-m-7",
-    "naam": "Houtje (3 t/m 7)",
-    "land": null,
-    "kleur": "lila"
   },
   {
     "id": "howard-komproe",
@@ -3164,6 +2998,12 @@
     "naam": "Jan Riesewijk",
     "land": null,
     "kleur": "roze"
+  },
+  {
+    "id": "jan-sobrie",
+    "naam": "Jan Sobrie",
+    "land": null,
+    "kleur": "lila"
   },
   {
     "id": "jan-van-looveren",
@@ -3428,12 +3268,6 @@
     "kleur": "oranje"
   },
   {
-    "id": "joeptube",
-    "naam": "JoepTube",
-    "land": null,
-    "kleur": "aqua"
-  },
-  {
     "id": "joey-en-dave",
     "naam": "Joey & Dave",
     "land": null,
@@ -3563,13 +3397,6 @@
     "kleur": "limoen"
   },
   {
-    "id": "juf-braaksel-de-musical",
-    "naam": "Juf Braaksel – De Musical",
-    "land": null,
-    "kleur": "groen",
-    "geenArtiest": true
-  },
-  {
     "id": "juf-roos",
     "naam": "Juf Roos",
     "land": null,
@@ -3643,12 +3470,6 @@
     },
     "geslacht": "vrouw",
     "geslachtBron": "https://www.wikidata.org/wiki/Q2667965"
-  },
-  {
-    "id": "jupi",
-    "naam": "Jupi",
-    "land": null,
-    "kleur": "aqua"
   },
   {
     "id": "k3",
@@ -3732,6 +3553,12 @@
     "land": null,
     "kleur": "aqua",
     "geenArtiest": true
+  },
+  {
+    "id": "kapitein-winokio",
+    "naam": "Kapitein Winokio",
+    "land": null,
+    "kleur": "paars"
   },
   {
     "id": "karin-bloemen",
@@ -3837,12 +3664,6 @@
     "naam": "Kendra Borgen",
     "land": null,
     "kleur": "roze"
-  },
-  {
-    "id": "kerst-met-perpoc-reuzenpoppen",
-    "naam": "Kerst met PerPoc Reuzenpoppen",
-    "land": null,
-    "kleur": "aqua"
   },
   {
     "id": "kevin-bridges",
@@ -3976,18 +3797,10 @@
     "kleur": "rood"
   },
   {
-    "id": "klein-klein-vogeltje",
-    "naam": "Klein, klein vogeltje",
+    "id": "kleutersinfonietta",
+    "naam": "Kleutersinfonietta",
     "land": null,
-    "kleur": "aqua",
-    "geenArtiest": true
-  },
-  {
-    "id": "kleutersinfonietta-peuter-kleuter-pret",
-    "naam": "Kleutersinfonietta | Peuter Kleuter Pret",
-    "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
+    "kleur": "lila"
   },
   {
     "id": "klub-karmijn",
@@ -3996,10 +3809,10 @@
     "kleur": "roze"
   },
   {
-    "id": "kluizelaar-simone-de-jong-company",
-    "naam": "Kluizelaar | Simone de Jong Company",
+    "id": "knars",
+    "naam": "Knars",
     "land": null,
-    "kleur": "rood"
+    "kleur": "roze"
   },
   {
     "id": "knock-out-comedy-crew",
@@ -4043,6 +3856,12 @@
     }
   },
   {
+    "id": "kopergietery-en-grensgeval",
+    "naam": "Kopergietery & Grensgeval",
+    "land": null,
+    "kleur": "roze"
+  },
+  {
     "id": "kor-hoebe",
     "naam": "Kor Hoebe",
     "land": null,
@@ -4055,13 +3874,6 @@
     "kleur": "roze"
   },
   {
-    "id": "kukeleku-de-grote-boerderijshow",
-    "naam": "Kukeleku! De Grote Boerderijshow",
-    "land": null,
-    "kleur": "roze",
-    "geenArtiest": true
-  },
-  {
     "id": "kunstendag-voor-kinderen",
     "naam": "Kunstendag voor Kinderen",
     "land": null,
@@ -4072,6 +3884,18 @@
     "naam": "LA RISA",
     "land": null,
     "kleur": "rood"
+  },
+  {
+    "id": "lab-lento",
+    "naam": "Lab Lento",
+    "land": null,
+    "kleur": "geel"
+  },
+  {
+    "id": "laika-michai-geyzen",
+    "naam": "Laika / Michai Geyzen",
+    "land": null,
+    "kleur": "blauw"
   },
   {
     "id": "laurien-vereecken",
@@ -4140,17 +3964,16 @@
     "kleur": "aqua"
   },
   {
-    "id": "lejo-kerstshow",
-    "naam": "Lejo Kerstshow",
-    "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
-  },
-  {
     "id": "leo-en-marius-blokhuis",
     "naam": "Leo en Marius Blokhuis",
     "land": null,
     "kleur": "groen"
+  },
+  {
+    "id": "leo-petersen",
+    "naam": "Leo Petersen",
+    "land": null,
+    "kleur": "oranje"
   },
   {
     "id": "leon-van-der-zanden",
@@ -4188,12 +4011,6 @@
     "naam": "Leslie Gold",
     "land": null,
     "kleur": "rood"
-  },
-  {
-    "id": "let-s-flow",
-    "naam": "Let’s Flow",
-    "land": null,
-    "kleur": "groen"
   },
   {
     "id": "lex-van-wieren",
@@ -4267,6 +4084,12 @@
     "naam": "Lonne Gosling",
     "land": null,
     "kleur": "lila"
+  },
+  {
+    "id": "louise-baduel",
+    "naam": "Louise Baduel",
+    "land": null,
+    "kleur": "limoen"
   },
   {
     "id": "louise-korthals",
@@ -4582,20 +4405,6 @@
     "geslachtBron": "https://www.wikidata.org/wiki/Q13817163"
   },
   {
-    "id": "mata-hari-returns",
-    "naam": "Mata Hari Returns",
-    "land": null,
-    "kleur": "lila",
-    "geenArtiest": true
-  },
-  {
-    "id": "mata-hari-returns-de-dansende-spion",
-    "naam": "Mata Hari Returns - De dansende spion",
-    "land": null,
-    "kleur": "oranje",
-    "geenArtiest": true
-  },
-  {
     "id": "math-with-menno",
     "naam": "Math with Menno",
     "land": null,
@@ -4819,13 +4628,6 @@
     "geenArtiest": true
   },
   {
-    "id": "missie-maan-astronauten-gezocht",
-    "naam": "Missie Maan: Astronauten Gezocht!",
-    "land": null,
-    "kleur": "paars",
-    "geenArtiest": true
-  },
-  {
     "id": "mohammed-hussain",
     "naam": "Mohammed Hussain",
     "land": null,
@@ -4846,18 +4648,16 @@
     "kleur": "blauw"
   },
   {
-    "id": "mus-en-kapitein-kwaadbaard-en-de-5-slangen",
-    "naam": "Mus & kapitein Kwaadbaard en De 5 Slangen",
+    "id": "movedbymatter-kasper-vandenberghe",
+    "naam": "MOVEDBYMATTER / Kasper Vandenberghe",
     "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
+    "kleur": "paars"
   },
   {
-    "id": "musical-de-kleine-prins",
-    "naam": "Musical De Kleine Prins",
+    "id": "muziekdocenten",
+    "naam": "Muziekdocenten",
     "land": null,
-    "kleur": "geel",
-    "geenArtiest": true
+    "kleur": "oranje"
   },
   {
     "id": "mylou-frencken",
@@ -4981,13 +4781,6 @@
     "kleur": "groen"
   },
   {
-    "id": "nationaal-theaterweekend-lab-lento",
-    "naam": "Nationaal Theaterweekend | Lab Lento",
-    "land": null,
-    "kleur": "oranje",
-    "geenArtiest": true
-  },
-  {
     "id": "nazanin-taheri",
     "naam": "Nazanin Taheri",
     "land": null,
@@ -5108,12 +4901,6 @@
     "kleur": "oranje"
   },
   {
-    "id": "nijntje-op-de-fiets",
-    "naam": "Nijntje op de fiets",
-    "land": null,
-    "kleur": "groen"
-  },
-  {
     "id": "niki-jacobs",
     "naam": "Niki Jacobs",
     "land": null,
@@ -5156,13 +4943,6 @@
     "kleur": "aqua"
   },
   {
-    "id": "nog-langer-gelukkig",
-    "naam": "Nog langer gelukkig",
-    "land": null,
-    "kleur": "groen",
-    "geenArtiest": true
-  },
-  {
     "id": "noord-nederlands-orkest",
     "naam": "Noord Nederlands Orkest",
     "land": null,
@@ -5180,13 +4960,6 @@
     "naam": "November Music: Mispoes - Holland Opera",
     "land": null,
     "kleur": "geel"
-  },
-  {
-    "id": "ntw-meneer-monster",
-    "naam": "NTW: Meneer Monster",
-    "land": null,
-    "kleur": "oranje",
-    "geenArtiest": true
   },
   {
     "id": "oh-oh",
@@ -5220,17 +4993,22 @@
     "kleur": "rood"
   },
   {
+    "id": "oorkaan-en-podium-mozaiek",
+    "naam": "Oorkaan & Podium Mozaïek",
+    "land": null,
+    "kleur": "blauw"
+  },
+  {
+    "id": "oortwolk",
+    "naam": "Oortwolk",
+    "land": null,
+    "kleur": "roze"
+  },
+  {
     "id": "op-naar-pakjesavond",
     "naam": "Op Naar Pakjesavond",
     "land": null,
     "kleur": "oranje"
-  },
-  {
-    "id": "op-zoek-naar-bezoek",
-    "naam": "Op zoek naar bezoek",
-    "land": null,
-    "kleur": "rood",
-    "geenArtiest": true
   },
   {
     "id": "open-mic",
@@ -5520,20 +5298,6 @@
     "geenArtiest": true
   },
   {
-    "id": "peuterfestival-beestenboel",
-    "naam": "PEUTERFESTIVAL - Beestenboel!",
-    "land": null,
-    "kleur": "groen",
-    "geenArtiest": true
-  },
-  {
-    "id": "peuterfestival-katton-der-water",
-    "naam": "PEUTERFESTIVAL | Katton der water",
-    "land": null,
-    "kleur": "rood",
-    "geenArtiest": true
-  },
-  {
     "id": "phil-nichol",
     "naam": "Phil Nichol",
     "land": null,
@@ -5657,13 +5421,6 @@
     "kleur": "limoen"
   },
   {
-    "id": "pinokkio",
-    "naam": "Pinokkio",
-    "land": null,
-    "kleur": "geel",
-    "geenArtiest": true
-  },
-  {
     "id": "pip-en-pelle",
     "naam": "Pip & Pelle",
     "land": null,
@@ -5723,26 +5480,6 @@
     "naam": "Portie Gemengd",
     "land": null,
     "kleur": "limoen"
-  },
-  {
-    "id": "premiere-wie-is-hier-nou-gek",
-    "naam": "Première: Wie is hier nou gek",
-    "land": null,
-    "kleur": "aqua"
-  },
-  {
-    "id": "prentenboekjesfestival",
-    "naam": "Prentenboekjesfestival",
-    "land": null,
-    "kleur": "rood",
-    "geenArtiest": true
-  },
-  {
-    "id": "prentenboekjesfestival-met-meneer-monster",
-    "naam": "Prentenboekjesfestival met Meneer Monster",
-    "land": null,
-    "kleur": "lila",
-    "geenArtiest": true
   },
   {
     "id": "preuteleute",
@@ -5879,12 +5616,6 @@
     "naam": "Renate Reijnders",
     "land": null,
     "kleur": "geel"
-  },
-  {
-    "id": "rendier-raak-mij",
-    "naam": "Rendier, raak mij!",
-    "land": null,
-    "kleur": "lila"
   },
   {
     "id": "rene-oskam",
@@ -6142,13 +5873,6 @@
     "kleur": "blauw"
   },
   {
-    "id": "room",
-    "naam": "Room",
-    "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
-  },
-  {
     "id": "roos-vervelde",
     "naam": "Roos Vervelde",
     "land": null,
@@ -6262,13 +5986,6 @@
     "naam": "Saman Amini's Integratieplan #2",
     "land": null,
     "kleur": "aqua",
-    "geenArtiest": true
-  },
-  {
-    "id": "samar-en-de-bange-koning",
-    "naam": "Samar en de bange koning",
-    "land": null,
-    "kleur": "blauw",
     "geenArtiest": true
   },
   {
@@ -6467,6 +6184,12 @@
     "kleur": "limoen"
   },
   {
+    "id": "sibran-sampers",
+    "naam": "Sibran Sampers",
+    "land": null,
+    "kleur": "oranje"
+  },
+  {
     "id": "sieber-marly",
     "naam": "Sieber Marly",
     "land": null,
@@ -6560,12 +6283,6 @@
     "kleur": "lila"
   },
   {
-    "id": "skram",
-    "naam": "Skram",
-    "land": null,
-    "kleur": "lila"
-  },
-  {
     "id": "slodde-en-vos",
     "naam": "SlodDe & VoS",
     "land": null,
@@ -6576,13 +6293,6 @@
     "naam": "Sofie Hagen",
     "land": null,
     "kleur": "geel"
-  },
-  {
-    "id": "solo",
-    "naam": "Solo!",
-    "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
   },
   {
     "id": "sonnevanck",
@@ -6650,11 +6360,10 @@
     "geenArtiest": true
   },
   {
-    "id": "stampvoeten-op-tafel",
-    "naam": "Stampvoeten op tafel",
+    "id": "staatsopera-van-stara-zagora-bg",
+    "naam": "Staatsopera van Stara Zagora (BG)",
     "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
+    "kleur": "geel"
   },
   {
     "id": "stef-bos",
@@ -6907,13 +6616,6 @@
     "kleur": "rood"
   },
   {
-    "id": "swan-lake",
-    "naam": "Swan Lake",
-    "land": null,
-    "kleur": "roze",
-    "geenArtiest": true
-  },
-  {
     "id": "swatkins-en-moorea-masa-vs",
     "naam": "Swatkins & Moorea Masa (VS)",
     "land": null,
@@ -6951,11 +6653,10 @@
     "geenArtiest": true
   },
   {
-    "id": "tante-tulp-4-7",
-    "naam": "Tante Tulp (4-7)",
+    "id": "tante-tulp",
+    "naam": "Tante Tulp",
     "land": null,
-    "kleur": "oranje",
-    "geenArtiest": true
+    "kleur": "geel"
   },
   {
     "id": "team-ricky-risolles",
@@ -6965,10 +6666,10 @@
     "geenArtiest": true
   },
   {
-    "id": "terrible-tiran-8-108-geannuleerd",
-    "naam": "Terrible Tiran (8-108) GEANNULEERD",
+    "id": "terrible-tiran-geannuleerd",
+    "naam": "Terrible Tiran GEANNULEERD",
     "land": null,
-    "kleur": "lila"
+    "kleur": "oranje"
   },
   {
     "id": "teun-de-vries",
@@ -7007,6 +6708,18 @@
     "naam": "The Lunatics",
     "land": null,
     "kleur": "oranje"
+  },
+  {
+    "id": "the-ruggeds-nl",
+    "naam": "The Ruggeds (Nl)",
+    "land": null,
+    "kleur": "paars"
+  },
+  {
+    "id": "the100hands",
+    "naam": "The100Hands",
+    "land": null,
+    "kleur": "lila"
   },
   {
     "id": "theater-als-het-ware",
@@ -7093,19 +6806,6 @@
     "kleur": "paars"
   },
   {
-    "id": "theater-terra-pippi-en-de-piraten",
-    "naam": "Theater Terra – Pippi en de Piraten",
-    "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
-  },
-  {
-    "id": "theater-terra-peuter-kleuter-pret",
-    "naam": "Theater Terra | Peuter Kleuter Pret",
-    "land": null,
-    "kleur": "limoen"
-  },
-  {
     "id": "theater-tieret-en-walrus",
     "naam": "Theater Tieret & Walrus",
     "land": null,
@@ -7134,18 +6834,6 @@
     "naam": "Theatergroep Knars",
     "land": null,
     "kleur": "paars"
-  },
-  {
-    "id": "theaterlab-de-proefkeuken-en-de-wc-van-tijd",
-    "naam": "Theaterlab: De Proefkeuken en de WC van tijd",
-    "land": null,
-    "kleur": "roze"
-  },
-  {
-    "id": "theaterlab-grondtonen",
-    "naam": "Theaterlab: Grondtonen",
-    "land": null,
-    "kleur": "limoen"
   },
   {
     "id": "theatertroep",
@@ -7214,6 +6902,12 @@
   {
     "id": "thomas-smith",
     "naam": "Thomas Smith",
+    "land": null,
+    "kleur": "paars"
+  },
+  {
+    "id": "thomas-van-caeneghem-zonder-lander",
+    "naam": "Thomas Van Caeneghem zonder Lander",
     "land": null,
     "kleur": "paars"
   },
@@ -7361,13 +7055,6 @@
     "kleur": "geel"
   },
   {
-    "id": "toetie",
-    "naam": "Toetie",
-    "land": null,
-    "kleur": "paars",
-    "geenArtiest": true
-  },
-  {
     "id": "tolga-cevik",
     "naam": "Tolga Çevik",
     "land": null,
@@ -7421,24 +7108,10 @@
     "geslachtBron": "https://www.wikidata.org/wiki/Q65122563"
   },
   {
-    "id": "try-out-wie-is-hier-nou-gek",
-    "naam": "Try-out: Wie is hier nou gek",
-    "land": null,
-    "kleur": "blauw",
-    "geenArtiest": true
-  },
-  {
     "id": "tuimelaar",
     "naam": "Tuimelaar",
     "land": null,
     "kleur": "groen"
-  },
-  {
-    "id": "tuimelaar-6-18-mnd",
-    "naam": "Tuimelaar (6-18 mnd)",
-    "land": null,
-    "kleur": "oranje",
-    "geenArtiest": true
   },
   {
     "id": "twente-plat",
@@ -7522,12 +7195,6 @@
     "naam": "Van Hoorne Studios",
     "land": null,
     "kleur": "roze"
-  },
-  {
-    "id": "van-mij",
-    "naam": "Van mij!",
-    "land": null,
-    "kleur": "groen"
   },
   {
     "id": "van-vleuten-en-van-muiswinkel",
@@ -7631,13 +7298,6 @@
     "geenArtiest": true
   },
   {
-    "id": "waar-je-uitkomt-als-je-weggaat",
-    "naam": "Waar je uitkomt als je weggaat",
-    "land": null,
-    "kleur": "rood",
-    "geenArtiest": true
-  },
-  {
     "id": "wabi-sabi-theater-i-s-m-het-houten-huis-en-hiiit",
     "naam": "Wabi Sabi Theater i.s.m. Het Houten Huis & HIIIT",
     "land": null,
@@ -7688,13 +7348,6 @@
     "naam": "Wildebras",
     "land": null,
     "kleur": "rood"
-  },
-  {
-    "id": "wildebras-overleven-in-de-jungle",
-    "naam": "Wildebras | Overleven In De Jungle",
-    "land": null,
-    "kleur": "lila",
-    "geenArtiest": true
   },
   {
     "id": "wilko-terwijn",
@@ -7749,12 +7402,6 @@
     "geslachtBron": "https://www.wikidata.org/wiki/Q137398387"
   },
   {
-    "id": "wirrewar",
-    "naam": "Wirrewar",
-    "land": null,
-    "kleur": "rood"
-  },
-  {
     "id": "wirwar-producties",
     "naam": "WIRWAR Producties",
     "land": null,
@@ -7765,13 +7412,6 @@
     "naam": "Woest",
     "land": null,
     "kleur": "lila"
-  },
-  {
-    "id": "woest-10-110",
-    "naam": "Woest (10-110)",
-    "land": null,
-    "kleur": "rood",
-    "geenArtiest": true
   },
   {
     "id": "woezel-en-pip-de-musical",
@@ -7866,13 +7506,6 @@
     }
   },
   {
-    "id": "yeti",
-    "naam": "Yeti",
-    "land": null,
-    "kleur": "roze",
-    "geenArtiest": true
-  },
-  {
     "id": "yunus-aktas",
     "naam": "Yunus Aktaş",
     "land": null,
@@ -7883,13 +7516,6 @@
     "naam": "Zaal X Uitgemolken",
     "land": null,
     "kleur": "paars"
-  },
-  {
-    "id": "zeg-maar-dag",
-    "naam": "Zeg maar dag",
-    "land": null,
-    "kleur": "rood",
-    "geenArtiest": true
   },
   {
     "id": "zet-je-schoentje-in-de-bieb",

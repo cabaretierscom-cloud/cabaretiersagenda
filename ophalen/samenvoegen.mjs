@@ -293,6 +293,8 @@ const isStuk = (genre) => genre === "komedie" || genre === "kindervoorstellingen
 const kinderSleutel = (t) => slug(String(t || "").replace(/\s+naar (het|de|een)\b.*$/i, "").replace(/[\s:,–-]*\b(de|the)?\s*musical\s*$/i, "")).replace(/-/g, "");
 const zonderLeeftijd = (t) => String(t || "")
   .replace(/\s*[(\[][^()\[\]]*\d[^()\[\]]*(\+|jaar|jr\b|maand)[^()\[\]]*[)\]]/gi, "")
+  .replace(/\s*\(\s*\d{1,2}\s*(t\/m|-|–)\s*\d{1,3}\s*(mnd|maanden)?\s*\)/gi, "")
+  .replace(/\s+\d{1,2}\s*[-–]\s*\d{1,3}\s*(jaar|jr)\.?\s*$/i, "")
   .replace(/\s*[|–-]?\s*\b\d{1,2}([,.]\d)?\s*\+(\s*(en|&)\s*\d{1,2}\s*\+)*\s*$/i, "")
   .replace(/\s*\|\s*(bijgeboekt|extra voorstelling|wegens succes[^|]*)!?\s*$/i, "")
   .replace(/^\s*(van |voor kinderen (van|tot) )?\d+([,.]\d+)?\s*((t\/m|tot|-|–)\s*\d+([,.]\d+)?\s*)?(jaar|maanden)(\s*en ouder)?\s*$/i, "").replace(/\s*[|–-]\s*$/, "").trim();
@@ -300,15 +302,52 @@ const zonderLeeftijd = (t) => String(t || "")
 // gezelschap, de cast of een omschrijving wisselend in het artiest- en het titelveld. kinderOpOrde()
 // maakt daar één lijn van: titel = de voorstelling, artiest = het gezelschap of het merk (Woezel & Pip),
 // of geen artiest. Hetzelfde stuk bij verschillende zalen wordt daarna één voorstelling (stap 2c-2).
-const GEZELSCHAP = /\b(theater|theatre|producties|productions|company|compagnie|collectief|gezelschap|studios?|toneel\w*|dans|media|ensemble|tg\.|orkest|philharmonie|opera|hetpaleis|horde|laagland|sonnevanck|artemis|wunderbaum|filiaal|houten huis|meneer monster|van hoorne|klein amsterdam|lil ones|plan-d|kik productions|entertainment|events|stichting|mediadome|jaski & groenteman)\b/i;
+// Gezelschappen en makers van kindervoorstellingen die zalen op de plek van de titel zetten (zoals
+// "Gewoontedieren" / "Percossa"); december 2026 nagelopen, verzoek van de eigenaar.
+const GEZELSCHAP = /\b(theater|theatre|producties|productions|company|compagnie|collectief|gezelschap|studios?|toneel\w*|dans|media|ensemble|tg(?=\.)|orkest|philharmonie|opera|hetpaleis|horde|laagland|sonnevanck|artemis|wunderbaum|filiaal|houten huis|meneer monster|van hoorne|klein amsterdam|lil ones|plan-d|kik productions|entertainment|events|stichting|mediadome|jaski & groenteman|theaterhuis|\w+theater$|danstheater aya|staatsopera|introdans|percossa|oortwolk|hoge fronten|sterke verhalen|grote mensen$|knars|de zaak a|lab lento|jan sobrie|sibran sampers|the ruggeds|canti vaganti|louise baduel|laika|nigel otermans|oorkaan|donnie stories|daalruit|ministerie van onverrichter zake|deschonecompanie|lloydscompany|kapitein winokio|leo petersen|tafel van vijf|movedbymatter|kopergietery|thomas van caeneghem|the100hands|efrem stein|goele denil|huub cooijmans|mark van vliet|garage tdi|bram van beusekom|muziekdocenten)\b/i;
+// Reeksen en festivals van zalen zijn geen maker: "Anansi de Spin" / "Prentenboekjesfestival",
+// "PEUTERFESTIVAL | nijntje op de fiets", "NTW: Meneer Monster". Ze vallen weg uit naam en titel.
+const REEKS = "prentenboekjesfestival!?|peuter ?kleuter ?festival|peuterfestival(\\s*-\\s*[^|]+)?|peuter ?kleuter ?pret|peuterpret|nationaal theaterweekend( \\d{4})?|nat\\. theaterweekend|ntw|caat peutercaf[eé]|caf[eé] peuter|theaterlab|muziektheater blind date|theatercollege blind date|alleen voor kinderen\\.? ouders zijn verboden!?";
+const IS_REEKS = new RegExp(`^(${REEKS})$`, "i");
+const zonderReeks = (t) => String(t || "").replace(new RegExp(`^\\s*(${REEKS})(\\s*[|:–-]\\s*|\\s+met\\s+)`, "i"), "").replace(new RegExp(`\\s*[|–-]\\s*(${REEKS})\\s*$`, "i"), "").trim();
+// Opgeslagen kindervoorstellingen met een reeks of de titel zelf als artiest ("Prentenboekjesfestival" /
+// "Anansi de Spin") trekken anders de nieuwe avonden weer naar zich toe: daar gaat die artiest af.
+{
+  const naamVan = new Map(artiesten.map((a) => [a.id, a.naam]));
+  for (const v of voorstellingen) {
+    if (v.genre !== "kindervoorstellingen") continue;
+    // Een gezelschap als titel en het stuk als artiest ("Waar je uitkomt als je weggaat" / "The100Hands").
+    const enige = v.artiesten.length === 1 ? naamVan.get(v.artiesten[0]) || "" : "";
+    if (enige && GEZELSCHAP.test(v.titel || "") && !GEZELSCHAP.test(enige) && !/^([Mm]et|[Dd]oor|[Vv]oor) /.test(v.titel)) {
+      if (process.env.KINDER_LOG) console.log("omgedraaid:", enige, "|", v.titel);
+      const gezelschap = slug(v.titel);
+      v.titel = netteHoofdletters(zonderLeeftijd(enige)); v.artiesten = naamVan.has(gezelschap) ? [gezelschap] : []; continue;
+    }
+    if (IS_REEKS.test(v.titel || "") && v.artiesten.length === 1) { v.titel = netteHoofdletters(zonderLeeftijd(naamVan.get(v.artiesten[0]) || v.titel)); v.artiesten = []; }
+    v.artiesten = v.artiesten.filter((id) => { const n = naamVan.get(id) || ""; return !IS_REEKS.test(n) && slug(zonderLeeftijd(n)) !== slug(v.titel); });
+  }
+}
 const OMSCHRIJVING = { test: (t) => /^(de |een )?(musical|theatershow|voorstelling|familievoorstelling|kindervoorstelling|familiemusical|show|theaterconcert)$|^(gebaseerd|naar het|naar de|met |door |voor |over |een )|\bjaar\b/i.test(t) || /^\p{Ll}/u.test(t) };
 const isCast = (t) => !GEZELSCHAP.test(t) && (/,|\be\.?\s?v?\.?a\.?$/i.test(t) || /^\p{Lu}\S* \p{Lu}\S*( [\p{L}']+)*( en | & )\p{Lu}/u.test(t));
 function kinderOpOrde(r, ruw) {
-  const a = zonderLeeftijd(ruw || ""), t = zonderLeeftijd(r.titel);
+  let a = zonderLeeftijd(zonderReeks(ruw || "")), t = zonderLeeftijd(zonderReeks(r.titel));
+  if (IS_REEKS.test(a)) a = "";
+  if (IS_REEKS.test(t)) t = "";
+  // "De dinoshow | A.vontura Silent Disco Theater" in één veld, zonder (bruikbare) andere kant.
+  for (const veld of ["a", "t"]) {
+    const delen = (veld === "a" ? a : t).split(/\s+\|\s+/);
+    const anders = veld === "a" ? t : a;
+    if (delen.length === 2 && !anders && GEZELSCHAP.test(delen[1]) !== GEZELSCHAP.test(delen[0])) {
+      const [g, st] = GEZELSCHAP.test(delen[1]) ? [delen[1], delen[0]] : [delen[0], delen[1]];
+      a = g; t = st;
+    }
+  }
   let titel = t, maker = a;
-  if (!t || OMSCHRIJVING.test(t) && t.length < 25 && /musical|show|voorstelling/i.test(t)) [titel, maker] = [a, ""]; // "Aladdin" / "De Musical"
+  if (!t && !a) [titel, maker] = [zonderLeeftijd(r.titel), ""];
+  else if (slug(a) === slug(t)) [titel, maker] = [t, ""];
+  else if (!t || OMSCHRIJVING.test(t) && t.length < 25 && /musical|show|voorstelling/i.test(t)) [titel, maker] = [a, ""]; // "Aladdin" / "De Musical"
   else if (!a) [titel, maker] = [t, ""];
-  else if (GEZELSCHAP.test(t) && !GEZELSCHAP.test(a)) [titel, maker] = [a, t];
+  else if (GEZELSCHAP.test(t) && !GEZELSCHAP.test(a) && !/^([Mm]et|[Dd]oor|[Vv]oor) /.test(t)) [titel, maker] = [a, t];
   else if (GEZELSCHAP.test(a) && !GEZELSCHAP.test(t)) [titel, maker] = [t, a];
   else if (OMSCHRIJVING.test(a) || a.length > 45) [titel, maker] = [t, ""];
   else if (slug(a).startsWith(slug(t))) [titel, maker] = [a, t]; // "Juf Roos gaat op vakantie" / "Juf Roos"
