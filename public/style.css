@@ -2624,3 +2624,11 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
   .js .site-header .menu-knop, .js .site-header .zoek-knop { background: transparent; }
 }
+
+/* Titel van de voorstelling met meer nadruk (25 december 2026, verzoek van de eigenaar, optie A van drie op de tak
+   voorstel-titel-nadruk): op een eigen regel, rechtop, vet en iets groter in de tekstletter; de aanhalingstekens grijs,
+   de labels eronder. Ook in de rijen die agenda.js maakt (zelfde classes). */
+.gig .show .titel { flex-basis: 100%; font-style: normal; font-weight: 700; font-size: 1.22rem; line-height: 1.25; color: var(--ink); overflow-wrap: break-word; }
+.gig .show .titel::before, .gig .show .titel::after { color: var(--ink-2); font-weight: 400; }
+@media (max-width: 760px) { .gig .show .titel { font-size: 1.12rem; } }
+@media (max-width: 359px) { .gig .show .titel { font-size: 1.05rem; } }
