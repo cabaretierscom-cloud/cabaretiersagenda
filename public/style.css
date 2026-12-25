@@ -2601,3 +2601,14 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .gig.zonder-beeld .side .status.stempel { grid-column: 1; grid-row: 3; align-self: center; justify-self: start; font-size: .78rem; padding: 3px 5px 2px; letter-spacing: .03em; white-space: nowrap; z-index: 1; }
   .gig.zonder-beeld .knoppen { grid-column: 2; grid-row: 3; }
 }
+
+/* Groter speldje bij het theater (24 december 2026, verzoek van de eigenaar, optie B van twee op de tak `voorstel-groter-speldje`):
+   zwart, links naast naam en plaats samen, verticaal in het midden, zoals een icoon bij een adres. */
+.gig .venue { position: relative; padding-left: 40px; }
+.gig .venue > a { display: inline; }
+.gig .venue .ic-pin { position: absolute; left: 0; top: 50%; translate: 0 -50%; width: 30px; height: 30px; color: var(--ink); }
+.gig .venue > span { display: block; padding-left: 0; }
+@media (max-width: 760px) {
+  .gig .venue { padding-left: 36px; }
+  .gig .venue .ic-pin { width: 28px; height: 28px; }
+}
