@@ -19,6 +19,9 @@ AddType application/manifest+json .webmanifest
   RewriteRule ^artiesten/(60e-editie-cameretten-festival|60ste-editie-cameretten-festival|finalistentournee-cameretten-60-jaar|cameretten-comedy-masterclass)(/.*)?$ https://www.cabaretiers.com/festivals/cameretten/ [L,R=301]
   # Wirwar: één kindervoorstelling onder vier namen, samengevoegd tot Weg ermee van WIRWAR Producties (december 2026).
   RewriteRule ^artiesten/(weg-ermee|weg-ermee-5-12|wirwar)(/.*)?$ https://www.cabaretiers.com/artiesten/wirwar-producties/weg-ermee/ [L,R=301]
+  # Jaski & Groenteman: De musical zonder billen stond met titel en makers omgedraaid (verzoek van de eigenaar 25 december 2026).
+  RewriteRule ^artiesten/(de-musical-zonder-billen-4|musical-zonder-billen)(/.*)?$ https://www.cabaretiers.com/artiesten/jaski-en-groenteman/de-musical-zonder-billen/ [L,R=301]
+  RewriteRule ^artiesten/jaski-en-groenteman/(jaski-en-groenteman|peuter-kleuter-pret)/?$ https://www.cabaretiers.com/artiesten/jaski-en-groenteman/de-musical-zonder-billen/ [L,R=301]
   RewriteRule ^artiesten/beperkt-houdbaar(/.*)?$ https://www.cabaretiers.com/artiesten/andries-tunru-en-stefan-hendrikx/ [L,R=301]
   RewriteRule ^artiesten/bert-visscher-en-het-noordpool-strijkkwartet(/.*)?$ https://www.cabaretiers.com/artiesten/bert-visscher/ [L,R=301]
   RewriteRule ^artiesten/comedy-comedians(/.*)?$ https://www.cabaretiers.com/artiesten/martijn-koning/ [L,R=301]

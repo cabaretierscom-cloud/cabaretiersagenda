@@ -300,7 +300,7 @@ const zonderLeeftijd = (t) => String(t || "")
 // gezelschap, de cast of een omschrijving wisselend in het artiest- en het titelveld. kinderOpOrde()
 // maakt daar één lijn van: titel = de voorstelling, artiest = het gezelschap of het merk (Woezel & Pip),
 // of geen artiest. Hetzelfde stuk bij verschillende zalen wordt daarna één voorstelling (stap 2c-2).
-const GEZELSCHAP = /\b(theater|theatre|producties|productions|company|compagnie|collectief|gezelschap|studios?|toneel\w*|dans|media|ensemble|tg\.|orkest|philharmonie|opera|hetpaleis|horde|laagland|sonnevanck|artemis|wunderbaum|filiaal|houten huis|meneer monster|van hoorne|klein amsterdam|lil ones|plan-d|kik productions|entertainment|events|stichting|mediadome)\b/i;
+const GEZELSCHAP = /\b(theater|theatre|producties|productions|company|compagnie|collectief|gezelschap|studios?|toneel\w*|dans|media|ensemble|tg\.|orkest|philharmonie|opera|hetpaleis|horde|laagland|sonnevanck|artemis|wunderbaum|filiaal|houten huis|meneer monster|van hoorne|klein amsterdam|lil ones|plan-d|kik productions|entertainment|events|stichting|mediadome|jaski & groenteman)\b/i;
 const OMSCHRIJVING = { test: (t) => /^(de |een )?(musical|theatershow|voorstelling|familievoorstelling|kindervoorstelling|familiemusical|show|theaterconcert)$|^(gebaseerd|naar het|naar de|met |door |voor |over |een )|\bjaar\b/i.test(t) || /^\p{Ll}/u.test(t) };
 const isCast = (t) => !GEZELSCHAP.test(t) && (/,|\be\.?\s?v?\.?a\.?$/i.test(t) || /^\p{Lu}\S* \p{Lu}\S*( [\p{L}']+)*( en | & )\p{Lu}/u.test(t));
 function kinderOpOrde(r, ruw) {
