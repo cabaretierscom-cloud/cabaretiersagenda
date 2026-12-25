@@ -1484,6 +1484,8 @@ ${podcastRij()}
     // Oudejaarsconferences met een affiche, als eigen rij onder de cijfers (verzoek van de eigenaar, november 2026).
     // Verdwijnt vanzelf als er geen komende oudejaarsconferences met een foto meer zijn.
     const oudejaars = GENRES.oudejaarsconference ? nuInTheater(() => true, (v) => genresVanV(v).includes("oudejaarsconference"), { zonderTitel: true }) : "";
+    // Kindervoorstellingen met een affiche, als rij onder de podcasts (verzoek van de eigenaar, 25 december 2026).
+    const kinder = GENRES.kindervoorstellingen ? nuInTheater(() => true, (v) => genresVanV(v).includes("kindervoorstellingen"), { zonderTitel: true }) : "";
     // Elk bezoek een andere kleur voor het kopvlak, nooit twee keer achter elkaar dezelfde (verzoek van de eigenaar,
     // november 2026). Het script staat vóór het vlak, zodat de kleur er meteen is; de vorige keuze staat in de browser.
     const kopKleur = KOP_KLEUR;
@@ -1562,6 +1564,14 @@ ${festivalsMetData.length ? `
   ${strip("strip-festivals", "Cabaretfestivals, de eerstvolgende voorop", kaartenRij(festivalsMetData, ({ f }) => festivalKleur(f), festivalKaart))}
 </section>` : ""}
 ${podcastRij()}
+${kinder ? `
+<section class="wall wall-kinder kleine-kop" aria-labelledby="kinder-title">
+  <div class="wrap wall-head">
+    <h2 id="kinder-title">Kindervoorstellingen</h2>
+    <p><a href="${genrePad("kindervoorstellingen")}" aria-label="Alle kindervoorstellingen">Alle</a></p>
+  </div>
+  ${strip("strip-kinder", "Kindervoorstellingen in het theater", kinder)}
+</section>` : ""}
 ${netBinnenBlok()}
 
 ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` : ""}
