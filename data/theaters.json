@@ -7227,7 +7227,16 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://luxortheater.nl",
-    "foto": false
+    "foto": {
+      "bestand": "/fotos/theaters/nieuwe-luxor.jpg",
+      "alt": "Nieuwe Luxor Theater in Rotterdam",
+      "promo": true,
+      "van": "Eigenaar van Cabaretiers.com",
+      "toestemming": "Door de eigenaar van Cabaretiers.com aangeleverd (25 december 2026): het gebouw van het Nieuwe Luxor Theater.",
+      "bron": "https://luxortheater.nl",
+      "breedte": 502,
+      "hoogte": 398
+    }
   },
   {
     "id": "oude-luxor",
