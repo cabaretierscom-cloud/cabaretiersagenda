@@ -3749,7 +3749,16 @@
     "land": "NL",
     "soort": "comedyclub",
     "website": "https://www.comedycafe.nl",
-    "foto": null
+    "foto": {
+      "bestand": "/fotos/theaters/southend-comedy-club.jpg",
+      "alt": "Southend Comedy Club in Amsterdam",
+      "promo": true,
+      "van": "Eigenaar van Cabaretiers.com",
+      "toestemming": "Door de eigenaar van Cabaretiers.com aangeleverd (25 december 2026): het gebouw van Southend Comedy Club.",
+      "bron": "https://www.comedycafe.nl",
+      "breedte": 800,
+      "hoogte": 600
+    }
   },
   {
     "id": "theater-bellevue",
