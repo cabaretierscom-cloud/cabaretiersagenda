@@ -1567,8 +1567,8 @@ ${podcastRij()}
 ${kinder ? `
 <section class="wall wall-kinder kleine-kop" aria-labelledby="kinder-title">
   <div class="wrap wall-head">
-    <h2 id="kinder-title">Kindervoorstellingen</h2>
-    <p><a href="${genrePad("kindervoorstellingen")}" aria-label="Alle kindervoorstellingen">Alle</a></p>
+    <h2 id="kinder-title">Voor de kleintjes</h2>
+    <p><a href="${genrePad("kindervoorstellingen")}">Alle kindervoorstellingen</a></p>
   </div>
   ${strip("strip-kinder", "Kindervoorstellingen in het theater", kinder)}
 </section>` : ""}
