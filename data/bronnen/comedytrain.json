@@ -1,7 +1,7 @@
 {
   "bron": "comedytrain",
   "naam": "Comedytrain",
-  "opgehaald": "2026-12-24",
+  "opgehaald": "2026-12-25",
   "theaters": [
     {
       "id": "comedytrain",
@@ -15,17 +15,14 @@
   "speeldata": [
     {
       "theater": "comedytrain",
-      "artiesten": [
-        "Djoni de Vos",
-        "Jorn van Dam"
-      ],
-      "titel": "Dubbel",
+      "artiesten": [],
+      "titel": "Siegfried & Ralph (oftewel Howard Komproe & Murth Mossel)",
       "genre": "stand-up",
-      "datum": "2027-02-18",
-      "tijd": "20:00",
+      "datum": "2027-02-07",
+      "tijd": "15:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/dubbel-djoni-de-vos-en-jorn-van-dam-2027-02-18/"
+      "bron": "https://www.comedytrain.nl/shows/siegfried-ralph-oftewel-howard-komproe-murth-mossel-2027-02-07/"
     },
     {
       "theater": "comedytrain",
@@ -40,6 +37,34 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/dubbel-alina-sharipova-bugra-gedik-2027-03-18/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Djoni de Vos",
+        "Jorn van Dam"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2027-02-18",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-djoni-de-vos-jorn-van-dam-2027-02-18/"
+    },
+    {
+      "theater": "comedytrain",
+      "artiesten": [
+        "Tijmen van Barneveld",
+        "Stephen Bell"
+      ],
+      "titel": "Dubbel",
+      "genre": "stand-up",
+      "datum": "2027-02-11",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.comedytrain.nl/shows/dubbel-tijmen-van-barneveld-stephen-bell-2027-02-11/"
     },
     {
       "theater": "comedytrain",
@@ -1366,17 +1391,6 @@
     {
       "theater": "comedytrain",
       "artiesten": [],
-      "titel": "Comedytrain Line-up",
-      "genre": "stand-up",
-      "datum": "2026-12-24",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/comedytrain-line-up-2026-12-24/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
       "titel": "Greipur Hjaltason",
       "genre": "stand-up",
       "datum": "2027-01-23",
@@ -1432,31 +1446,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.comedytrain.nl/shows/comedytrain-presents-sophie-duker-2027-03-12/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [],
-      "titel": "Siegfried & Ralph (oftewel Howard Komproe & Murth Mossel)",
-      "genre": "stand-up",
-      "datum": "2027-02-07",
-      "tijd": "15:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/siegfried-ralph-oftewel-howard-komproe-murth-mossel-2027-02-07/"
-    },
-    {
-      "theater": "comedytrain",
-      "artiesten": [
-        "Tijmen van Barneveld",
-        "Stephen Bell"
-      ],
-      "titel": "Dubbel",
-      "genre": "stand-up",
-      "datum": "2027-02-11",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.comedytrain.nl/shows/dubbel-tijmen-van-barneveld-en-stephen-bell-2027-02-11/"
     },
     {
       "theater": "comedytrain",

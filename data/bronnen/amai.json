@@ -1,7 +1,7 @@
 {
   "bron": "amai",
   "naam": "Amai Comedy Club",
-  "opgehaald": "2026-12-24",
+  "opgehaald": "2026-12-25",
   "theaters": [
     {
       "id": "amai-comedy-club-gent",
@@ -148,6 +148,17 @@
     {
       "theater": "amai-comedy-club-gent",
       "artiesten": [],
+      "titel": "Red Mic Comedy Night",
+      "genre": "stand-up",
+      "datum": "2027-01-21",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.amaicomedyclub.com/event-details/red-mic-comedy-night-eng-2"
+    },
+    {
+      "theater": "amai-comedy-club-gent",
+      "artiesten": [],
       "titel": "Amai Improcomedy Legends",
       "genre": "improvisatie",
       "datum": "2027-01-22",
@@ -199,17 +210,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.amaicomedyclub.com/event-details/comedy-showcase-eng-2027-01-29-20-00"
-    },
-    {
-      "theater": "amai-comedy-club-gent",
-      "artiesten": [],
-      "titel": "Amai Improcomedy Legends",
-      "genre": "improvisatie",
-      "datum": "2027-01-29",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.amaicomedyclub.com/event-details/amai-improcomedy-legends-nl-2027-01-29-20-30"
     }
   ],
   "recensies": {}

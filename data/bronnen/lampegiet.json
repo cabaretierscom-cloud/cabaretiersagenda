@@ -1,7 +1,7 @@
 {
   "bron": "lampegiet",
   "naam": "Theater Lampegiet",
-  "opgehaald": "2026-12-24",
+  "opgehaald": "2026-12-25",
   "theaters": [
     {
       "id": "theater-lampegiet",
@@ -25,6 +25,110 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.lampegiet.nl/agenda/de-kersthaas-4-6qtn"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Klein Amsterdam Producties"
+      ],
+      "titel": "Gonnie en Gijsje samen op stap (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-03",
+      "tijd": "11:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/gonnie-en-gijsje-samen-op-stap-2-rlgy"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Klein Amsterdam Producties"
+      ],
+      "titel": "Gonnie en Gijsje samen op stap (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-03",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/gonnie-en-gijsje-samen-op-stap-2-rlgy"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Mees Kees de husselrace (7+)"
+      ],
+      "titel": "Hanneke Engels, Max Hameeteman e.a",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-10",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/mees-kees-de-husselrace-7-cjyh"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Jandino"
+      ],
+      "titel": "De grote jubileumshow – jandino 20 jaar",
+      "genre": "cabaret",
+      "datum": "2027-01-13",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/jandino-j3p6"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Rundfunk"
+      ],
+      "titel": "Wagyu",
+      "genre": "cabaret",
+      "datum": "2027-01-22",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://www.lampegiet.nl/agenda/rundfunk-sz4d"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Rayen Panday"
+      ],
+      "titel": "Grip",
+      "genre": "cabaret",
+      "datum": "2027-02-13",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/rayen-panday-1ylc"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Saïd el Hassnaoui"
+      ],
+      "titel": "Saïd lacht met liefde",
+      "genre": "cabaret",
+      "datum": "2027-03-31",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/said-lacht-met-liefde-n72v"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "WIRWAR Producties"
+      ],
+      "titel": "WEG ERMEE (5 t/m 12 jaar )",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-10",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/weg-ermee-5-t-m-12-jaar-7gzx"
     }
   ],
   "recensies": {}

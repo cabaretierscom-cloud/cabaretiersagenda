@@ -1,7 +1,7 @@
 {
   "bron": "hnt",
   "naam": "Het Nationale Theater",
-  "opgehaald": "2026-12-24",
+  "opgehaald": "2026-12-25",
   "theaters": [
     {
       "id": "koninklijke-schouwburg",
@@ -13,19 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "koninklijke-schouwburg",
-      "artiesten": [
-        "Claudia de Breij"
-      ],
-      "titel": "Oudejaarsconference",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-24",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/claudia-de-breij-13fz"
-    },
     {
       "theater": {
         "id": "theater-aan-het-spui-den-haag",
@@ -204,6 +191,72 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.hnt.nl/nl/voorstellingen/houtje-3-dj5k"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Sterke Verhalen"
+      ],
+      "titel": "Mus & Kapitein Kwaadbaard (8+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-30",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/mus-kapitein-kwaadbaard-8-dj1d"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Sterke Verhalen"
+      ],
+      "titel": "Mus & Kapitein Kwaadbaard (8+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2026-12-30",
+      "tijd": "16:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/mus-kapitein-kwaadbaard-8-dj1d"
+    },
+    {
+      "theater": {
+        "id": "theater-aan-het-spui-den-haag",
+        "naam": "Theater aan het Spui",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Om de hoek woont een struik (8+)"
+      ],
+      "titel": "Feikeshuis | Plankton",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-02",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/om-de-hoek-woont-een-struik-8-ngrj"
+    },
+    {
+      "theater": {
+        "id": "theater-aan-het-spui-den-haag",
+        "naam": "Theater aan het Spui",
+        "plaats": "Den Haag",
+        "land": "NL",
+        "soort": "theater",
+        "website": null
+      },
+      "artiesten": [
+        "Om de hoek woont een struik (8+)"
+      ],
+      "titel": "Feikeshuis | Plankton",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-02",
+      "tijd": "15:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/om-de-hoek-woont-een-struik-8-ngrj"
     }
   ],
   "recensies": {
@@ -219,6 +272,20 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Vintage jeugdtheater met een heerlijke knutselvibe"
+      }
+    ],
+    "https://www.hnt.nl/nl/voorstellingen/mus-kapitein-kwaadbaard-8-dj1d": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "wat er met alle doeken en lijnen op het toneel wordt gedaan grenst aan het ongelofelijke"
+      }
+    ],
+    "https://www.hnt.nl/nl/voorstellingen/om-de-hoek-woont-een-struik-8-ngrj": [
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Een wonderlijk feest van winkelwagentjes in polonaise, discoënde flatgebouwen en een schuchter flirtende treurwilg. De wereld, zo blijkt heeft de mens niet nodig om een feestje te vieren"
       }
     ]
   }

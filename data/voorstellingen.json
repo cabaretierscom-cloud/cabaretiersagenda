@@ -663,6 +663,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "angelina-sibran-sampers",
+    "titel": "Sibran Sampers",
+    "artiesten": [
+      "angelina"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "anne-en-bas-de-natte-dromen-revue",
     "titel": "De Natte Dromen Revue",
     "artiesten": [
@@ -1028,6 +1036,14 @@
       "behoorlijk-boos"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "belachelijk-henk-rijckaert",
+    "titel": "Henk Rijckaert",
+    "artiesten": [
+      "belachelijk"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "berit-companjen-en-het-comedy-talent-van-het-moment-lachen-met-volle-mond-2",
@@ -1409,6 +1425,16 @@
       "bolder-en-van-santen"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "bonte-avonden-de-spil",
+    "titel": "Bonte Avonden",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "de-spil",
+    "ookGenres": [
+      "muzikaal"
+    ]
   },
   {
     "id": "bonte-hond-wauw",
@@ -3350,6 +3376,13 @@
       "de-notenkraker"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "de-plaats-die-ik-inneem-de-warande-turnhout",
+    "titel": "De plaats die ik inneem",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "de-warande-turnhout"
   },
   {
     "id": "de-poes-van-usi-loes-joshua-timisela",
@@ -5863,6 +5896,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "houtje-het-ministerie-van-onverrichter-zake",
+    "titel": "Het Ministerie van Onverrichter Zake",
+    "artiesten": [
+      "houtje"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "huisgenoten-theater-de-kampanje",
     "titel": "Huisgenoten",
     "artiesten": [],
@@ -6005,6 +6046,14 @@
     "titel": "Het Beste Ooit",
     "artiesten": [
       "iwein-segers"
+    ],
+    "genre": "stand-up"
+  },
+  {
+    "id": "jacques-vermeire-comedyshows-presenteert",
+    "titel": "Comedyshows presenteert:",
+    "artiesten": [
+      "jacques-vermeire"
     ],
     "genre": "stand-up"
   },
@@ -6721,6 +6770,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "jupi-deschonecompanie-en-il-gardellino",
+    "titel": "DESCHONECOMPANIE & Il Gardellino",
+    "artiesten": [
+      "jupi"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "k3-show-superhelden",
     "titel": "Superhelden",
     "artiesten": [
@@ -6839,6 +6896,14 @@
     "ookGenres": [
       "improvisatie"
     ]
+  },
+  {
+    "id": "karolien-verlinden-de-formatie-en-zonzo-compagnie-re-beat",
+    "titel": "Re:Beat",
+    "artiesten": [
+      "karolien-verlinden-de-formatie-en-zonzo-compagnie"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "kasper-van-der-laan-ruim",
@@ -7184,6 +7249,14 @@
   {
     "id": "klein-amsterdam-producties-de-ridder-zonder-billen",
     "titel": "De ridder zonder billen",
+    "artiesten": [
+      "klein-amsterdam-producties"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "klein-amsterdam-producties-gonnie-en-gijsje-samen-op-stap",
+    "titel": "Gonnie en Gijsje samen op stap",
     "artiesten": [
       "klein-amsterdam-producties"
     ],
@@ -8441,6 +8514,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "mees-kees-de-husselrace-theater-lampegiet",
+    "titel": "Mees Kees de husselrace",
+    "artiesten": [
+      "trend-media"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "meester-mark-later-word-ik-7",
     "titel": "Later word ik 7",
     "artiesten": [
@@ -8731,6 +8812,14 @@
     "genre": "cabaret"
   },
   {
+    "id": "moortelvet-premiere-dagmar-verfaillie",
+    "titel": "Dagmar Verfaillie",
+    "artiesten": [
+      "moortelvet-premiere"
+    ],
+    "genre": "stand-up"
+  },
+  {
     "id": "morgan-jay-stadsschouwburg-antwerpen",
     "titel": "Morgan Jay",
     "artiesten": [],
@@ -8943,6 +9032,14 @@
       "nat-theaterweekend"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "natalia-s-han-solo-s-comedy-cafe",
+    "titel": "Han Solo's Comedy Café",
+    "artiesten": [
+      "natalia-s"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "nathalie-baartman-de-bossels-van-baartman-ii",
@@ -9285,6 +9382,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "nuff-said-de-warande-turnhout",
+    "titel": "'Nuff Said",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "de-warande-turnhout"
+  },
+  {
     "id": "nuff-said-schouwburg-kortrijk",
     "titel": "'Nuff Said",
     "artiesten": [],
@@ -9320,6 +9424,22 @@
       "olga-koch"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "om-de-hoek-woont-een-struik-feikeshuis-plankton",
+    "titel": "Feikeshuis | Plankton",
+    "artiesten": [
+      "om-de-hoek-woont-een-struik"
+    ],
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Een wonderlijk feest van winkelwagentjes in polonaise, discoënde flatgebouwen en een schuchter flirtende treurwilg. De wereld, zo blijkt heeft de mens niet nodig om een feestje te vieren",
+        "bron": "https://www.hnt.nl/nl/voorstellingen/om-de-hoek-woont-een-struik-8-ngrj"
+      }
+    ]
   },
   {
     "id": "oneliner-extravaganza-oudejaars-editie-2026-in-oneliners-comedyhuis-utrecht",
@@ -10472,6 +10592,13 @@
     "ookGenres": [
       "muzikaal"
     ]
+  },
+  {
+    "id": "red-mic-comedy-night-amai-comedy-club-gent",
+    "titel": "Red Mic Comedy Night",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "amai-comedy-club-gent"
   },
   {
     "id": "reece-kidd-1-irishman-in-amsterdam",
@@ -12528,6 +12655,14 @@
     ]
   },
   {
+    "id": "theater-stof-de-wondertuin",
+    "titel": "De Wondertuin",
+    "artiesten": [
+      "theater-stof"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "theater-stof-kiekeboe",
     "titel": "Kiekeboe!",
     "artiesten": [
@@ -13944,6 +14079,13 @@
         "bron": "https://castellum.nl/theater/woezel-en-pip-feest-in-de-tovertuin"
       }
     ]
+  },
+  {
+    "id": "wolf-collective-theater-zuidplein",
+    "titel": "Wolf Collective",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "theater-zuidplein"
   },
   {
     "id": "wonderland-collectief-en-makiko-ito-umi",
