@@ -2205,7 +2205,6 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .lees-boven { display: none; }
 @media (max-width: 900px) {
   .lees-boven { display: block; margin-top: 18px; }
-  .lees-onder { display: none; }
 }
 
 /* ===== Over-pagina (optie D, verzoek van de eigenaar, december 2026) ===== */

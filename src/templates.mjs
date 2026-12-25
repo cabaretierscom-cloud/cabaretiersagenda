@@ -1529,7 +1529,6 @@ ${nu ? `<section class="wall" aria-labelledby="nu-title">
   <div class="wall-head"><h2 id="snel-title">Voorstellingen</h2></div>
   ${snelkoppelingen()}
 </section>
-${lachendLezen("boven")}
 ${premieres ? `
 <section class="wall wall-premiere" aria-labelledby="premiere-title">
   <div class="wrap wall-head">
@@ -1546,7 +1545,6 @@ ${oudejaars ? `
   </div>
   ${strip("strip-oudejaars", "Oudejaarsconferences in het theater", oudejaars)}
 </section>` : ""}
-${lachendLezen("onder")}
 
 ${zalen ? `
 <section class="wall wall-zalen" aria-labelledby="zalen-title">
@@ -1556,6 +1554,8 @@ ${zalen ? `
   </div>
   ${strip("strip-zalen", "Theaters met de meeste voorstellingen", zalen)}
 </section>` : ""}
+${/* De boekenplank onder de rij Theaters, op de computer en de telefoon (verzoek van de eigenaar 25 december 2026). */ ""}
+${lachendLezen("onder")}
 <section class="block wrap kies-blok kleine-kop" aria-labelledby="plaats-title">
   <div class="wall-head"><h2 id="plaats-title">Zoek in de buurt</h2><p><a href="/plaatsen/">Alle plaatsen</a></p></div>
   ${plaatsNav({ buurt: true })}
