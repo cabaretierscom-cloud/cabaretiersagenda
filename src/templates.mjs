@@ -299,7 +299,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     <p>Cabaret en comedy in Nederland en België, verzameld uit openbare speellijsten${db.lastFetched ? `, laatst bijgewerkt op ${fmt.full(db.lastFetched)}` : ""}. Wijzigingen voorbehouden; controleer altijd bij het theater.</p>
     <div class="footer-contact">
     <p class="contact">Contact: <a href="mailto:${SITE.email}">${SITE.email}</a></p>
-    <p class="contact footer-paginas"><a href="/podcasts/">Podcasts</a> · <a href="/over/">Over</a> · <a href="/over/#samenwerken">Samenwerken</a> · <a href="/privacy/">Privacy</a></p>
+    <p class="contact footer-paginas"><a href="/podcasts/">Podcasts</a> · <a href="/streamen/">Streamen</a> · <a href="/over/">Over</a> · <a href="/over/#samenwerken">Samenwerken</a> · <a href="/privacy/">Privacy</a></p>
     <ul class="social" aria-label="Volg ons">${SITE.social.map((s) => `<li><a href="${esc(s.url)}" rel="me noopener" target="_blank" aria-label="${esc(s.naam)} (opent in nieuw venster)" title="${esc(s.naam)}">${s.icoon}</a></li>`).join("")}</ul>
     <button type="button" class="weergave" hidden><span class="weergave-nacht">${ICON_MAAN}Nachtmodus</span><span class="weergave-dag">${ICON_ZON}Dagmodus</span></button>
     </div>
@@ -1123,6 +1123,54 @@ ${tabBalk(path, section)}${noindex ? "" : `
     </section>`;
     return layout({ title: "Podcasts van cabaretiers en comedians", description: zinnen(`${n} podcasts van cabaretiers en comedians, zoals ${opsomming(nl.slice(0, 3).map((p) => p.naam))}.`, "Met de nieuwste aflevering, meteen te beluisteren."), path: "/podcasts/", section: "podcasts", body,
       schema: { type: "CollectionPage", kruimels: [["Podcasts", "/podcasts/"]], hoofd: lijstLd(PODCASTS.map((p) => [p.naam, `${podPad(p)}#podcast`])), extra: [...PODCASTS.map(podcastLd), faqLd(vragen, "/podcasts/")] } });
+  }
+  // Cabaret om te streamen (/streamen/, 26 december 2026, verzoek van de eigenaar): data/streamen.json, met de hand
+  // gekozen voorstellingen op streamingdiensten (eerste ronde: Videoland). scripts/streamen.mjs kijkt elke nacht of de
+  // pagina nog bestaat en zet anders `weg`.
+  const STREAMEN = (() => {
+    try { return JSON.parse(readFileSync(new globalThis.URL("../data/streamen.json", import.meta.url), "utf8")).filter((s) => !s.weg && !s.fout); } catch { return []; }
+  })();
+  function streamenPagina() {
+    const kleuren = Object.keys(KLEUREN).filter((k) => k !== "zwart");
+    const items = STREAMEN.map((s) => {
+      const a = s.artiest && A.get(s.artiest);
+      return { ...s, a: a || { naam: s.naam, kleur: kleuren[createHash("sha1").update(s.naam).digest()[0] % kleuren.length] }, metPagina: Boolean(a) };
+    }).sort((x, y) => x.naam.localeCompare(y.naam, "nl") || x.titel.localeCompare(y.titel, "nl"));
+    const n = items.length;
+    const diensten = [...new Set(items.map((s) => s.platform))];
+    const tegel = (s) => `<li class="stream-li"><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener">
+      ${azFoto(s.a)}
+      <span class="stream-naam">${esc(s.naam)}</span>
+      <span class="stream-titel">${esc(s.titel)}</span>
+      <span class="stream-knop"><span class="stream-kijk">Kijk op </span>${esc(s.platform)} <span aria-hidden="true">↗</span><span class="visually-hidden"> (opent in een nieuw tabblad)</span></span>
+    </a>${s.metPagina ? `<a class="stream-speel" href="${artiestPad(s.artiest)}">Speellijst<span class="visually-hidden"> van ${esc(s.a.naam)}</span> ›</a>` : ""}</li>`;
+    const opPagina = items.filter((s) => s.metPagina);
+    const voorbeeld = opsomming(items.slice(0, 3).map((s) => `${s.naam} (${s.titel})`));
+    const tekst = [
+      `<p>Niet elke avond kun je naar het theater. Gelukkig staan er ook cabaretvoorstellingen online. Op deze pagina staan ${n} voorstellingen die je kunt streamen op ${opsomming(diensten)}, zoals ${esc(voorbeeld)}. Klik op een voorstelling om haar meteen te bekijken bij de streamingdienst; daarvoor heb je een abonnement nodig.</p>`,
+      opPagina.length ? `<p>Wil je een cabaretier ook live zien? ${opPagina.length} van deze artiesten staan nu of binnenkort in het theater, onder meer ${opsomming([...new Set(opPagina.map((s) => s.artiest))].slice(0, 6).map((id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`))}. Onder elke voorstelling staat een link naar de speellijst.</p>` : "",
+      `<p>Het aanbod van streamingdiensten verandert vaak. We kijken elke nacht of de voorstellingen nog te zien zijn en halen weg wat verdwenen is.</p>`,
+    ].filter(Boolean);
+    const vragen = [
+      ["Waar kan ik cabaret streamen?", `Op ${opsomming(diensten)} staan ${n} cabaretvoorstellingen, van ${esc(opsomming([...new Set(items.map((s) => s.naam))].slice(0, 8)))}${new Set(items.map((s) => s.naam)).size > 8 ? " en meer" : ""}.`],
+      ["Kan ik cabaret gratis online kijken?", "Voor de voorstellingen op deze pagina heb je een abonnement op de streamingdienst nodig. Cabaret dat op tv is uitgezonden, kun je soms nog een tijd terugkijken bij de omroep."],
+      ["Welke cabaretiers kan ik binnenkort live zien?", `Van ${opsomming([...new Set(opPagina.map((s) => s.artiest))].map((id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`))} staan voorstellingen in de agenda. In de <a href="/agenda/">agenda</a> vind je alle cabaret en comedy in het theater.`],
+      ["Mist er een voorstelling?", `Staat een cabaretvoorstelling online die hier niet staat? Mail de titel en de streamingdienst naar <a href="mailto:${SITE.email}">${SITE.email}</a>.`],
+    ];
+    const body = `${KOP_KLEUR}<div class="home-kop agenda-kop stream-kop"><!--kruimelpad--><section class="wrap" aria-labelledby="t">
+      <div class="block-head"><h1 id="t">Cabaret streamen</h1>
+        <p class="intro">${n} cabaretvoorstellingen die je thuis kunt kijken op ${esc(opsomming(diensten))}.</p></div>
+    </section></div>
+    <section class="block wrap stream-overzicht" aria-label="Alle voorstellingen om te streamen">
+      <ul class="stream-raster">${items.map(tegel).join("")}</ul>
+      <section class="seo-tekst prose" aria-labelledby="over-titel">
+        <h2 id="over-titel">Cabaret online kijken</h2>
+        ${tekst.join("\n        ")}
+      </section>
+      ${faqHtml(vragen, "Veelgestelde vragen over cabaret streamen")}
+    </section>`;
+    return layout({ title: "Cabaret streamen: voorstellingen online kijken", description: zinnen(`${n} cabaretvoorstellingen om thuis te streamen op ${opsomming(diensten)}.`, `Van ${opsomming([...new Set(items.map((s) => s.naam))].slice(0, 3))} en meer.`), path: "/streamen/", section: "streamen", body,
+      schema: { type: "CollectionPage", kruimels: [["Streamen", "/streamen/"]], hoofd: { "@type": "ItemList", numberOfItems: n, itemListElement: items.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: `${s.naam} – ${s.titel}`, url: s.url })) }, extra: [faqLd(vragen, "/streamen/")] } });
   }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
   // december 2026), boven de lijst.
@@ -4525,6 +4573,6 @@ ${lachendLezen("fout")}`;
     adresVan,
     genrePad, controlePagina, dashboardPagina, dashboardPad, partnerPagina, partnerPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
     home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, ketenPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, zaalHeeftPagina, about, privacy, notFound,
-    voorstellingPagina, podcastsPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
+    voorstellingPagina, podcastsPagina, streamenPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
   };
 }

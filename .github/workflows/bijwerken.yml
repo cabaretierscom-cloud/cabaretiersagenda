@@ -43,6 +43,11 @@ jobs:
         # Lukt een feed niet, dan blijft de vorige aflevering staan.
         run: node scripts/podcasts.mjs || echo "::warning::Podcasts ophalen niet gelukt."
 
+      - name: Streamingaanbod controleren
+        if: github.event_name != 'push'
+        # Een voorstelling die niet meer op de streamingdienst staat, krijgt `weg` en verdwijnt van /streamen/.
+        run: node scripts/streamen.mjs || echo "::warning::Streamen controleren niet gelukt."
+
       # De cijfers van de vorige run (in de cache van GitHub Actions, niet in de openbare repository). Lukt ophalen
       # niet (Google gaf in november 2026 een middag lang 502-fouten), dan toont /dashboard/ de vorige cijfers.
       - name: Vorige dashboardcijfers terugzetten
