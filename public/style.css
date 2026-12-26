@@ -2685,6 +2685,9 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-rij-kop { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; margin-bottom: 16px; }
 .stream-rij-kop h2 { margin: 0; font-size: 2.1rem; line-height: 1.12; }
 .stream-rij-kop p { margin: 0; color: var(--zacht); }
+/* Binnen een dienst: eigen rijen, zoals Oudejaarsconferences bij NPO Start. */
+.stream-deel + .stream-deel { margin-top: 40px; }
+.stream-deel h3 { margin: 0 0 14px; font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; line-height: 1.12; }
 .stream-raster { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 20px; }
 .stream-tegel { display: block; text-decoration: none; }
 .stream-play { position: absolute; z-index: 1; left: 10px; bottom: 10px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #121212; transition: transform .2s, background .2s; }
@@ -2714,6 +2717,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .stream-titel { font-size: .98rem; }
   .stream-naam { font-size: .92rem; }
 }
+@media (max-width: 359px) { .stream-titel { font-size: .82rem; overflow-wrap: anywhere; } }
 @media (prefers-reduced-motion: reduce) { .stream-beeld img, .stream-play { transition: none; } }
 
 /* Homepage: de rij Shows streamen onder Podcasts (26 december 2026, verzoek van de eigenaar): liggende beelden zoals op

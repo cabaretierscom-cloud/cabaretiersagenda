@@ -1173,10 +1173,15 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const STREAMEN = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/streamen.json", import.meta.url), "utf8")).filter((s) => !s.weg && !s.fout); } catch { return []; }
   })();
+  // Diensten waar kijken gratis is (NPO Start met uitzondering van `plus`); die staan vooraan op de pagina.
+  const GRATIS = ["NPO Start", "YouTube"];
   function streamenPagina() {
     const items = streamItems();
     const n = items.length;
-    const diensten = [...new Set(items.map((s) => s.platform))];
+    const diensten = [...new Set(items.map((s) => s.platform))].sort((x, y) => GRATIS.includes(y) - GRATIS.includes(x) || x.localeCompare(y, "nl"));
+    const isGratis = (s) => GRATIS.includes(s.platform) && !s.plus;
+    // `oudejaars` (het jaar) zet een voorstelling in de eigen rij Oudejaarsconferences, `plus` is alleen met NPO Plus.
+    const metJaar = (s) => (s.oudejaars && !s.titel.includes(s.oudejaars) ? `${s.titel} (${s.oudejaars})` : s.titel);
     // Ontwerp als een videodienst (26 december 2026, verzoek van de eigenaar): een donker doek met bovenaan één
     // uitgelichte voorstelling en daaronder per dienst een raster met liggende beelden (16:9) en een afspeelknop. Zonder
     // beeld van de voorstelling een titelkaart in de kleur van de artiest. Afspelen gebeurt bij de dienst.
@@ -1184,42 +1189,55 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const nieuwTab = '<span class="visually-hidden"> (opent in een nieuw tabblad)</span>';
     const speellijst = (s) => (s.metPagina ? `<a class="stream-speel" href="${artiestPad(s.artiest)}">Speellijst<span class="visually-hidden"> van ${esc(s.a.naam)}</span> ›</a>` : "");
     const tegel = (s) => `<li class="stream-li"><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener">
-      ${beeld(s, `<span class="stream-play">${PLAY}</span><span class="stream-dienst">${esc(s.platform)} ↗</span>`)}
-      <span class="stream-titel">${esc(s.titel)}</span>
-      <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}</span>${nieuwTab}
+      ${beeld(s, `<span class="stream-play">${PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
+      <span class="stream-titel">${esc(metJaar(s))}</span>
+      <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}${s.plus ? " (met NPO Plus)" : ""}</span>${nieuwTab}
     </a>${speellijst(s)}</li>`;
     // De uitgelichte voorstelling: `uitgelicht: true` in data/streamen.json, anders de eerste gratis met een foto.
-    const top = items.find((s) => s.uitgelicht) || items.find((s) => s.platform === "NPO Start" && s.foto?.bestand) || items.find((s) => s.foto?.bestand);
+    const top = items.find((s) => s.uitgelicht) || items.find((s) => s.platform === "NPO Start" && !s.plus && s.foto?.bestand) || items.find((s) => s.foto?.bestand);
     const uitgelicht = top ? `<article class="stream-top" aria-labelledby="stream-top-titel">
         ${beeld(top, "", false)}
         <div class="stream-top-tekst">
           <h2 id="stream-top-titel">${esc(top.titel)}</h2>
           <p>${esc(top.naam)}</p>
-          <div class="stream-top-knoppen"><a class="stream-kijk" href="${esc(top.url)}" target="_blank" rel="noopener">${PLAY}<span>Kijk ${top.platform === "NPO Start" ? "gratis " : ""}op ${esc(top.platform)}</span>${nieuwTab}</a>${speellijst(top)}</div>
+          <div class="stream-top-knoppen"><a class="stream-kijk" href="${esc(top.url)}" target="_blank" rel="noopener">${PLAY}<span>Kijk ${isGratis(top) ? "gratis " : ""}op ${esc(top.platform)}</span>${nieuwTab}</a>${speellijst(top)}</div>
         </div>
       </article>` : "";
-    const rijen = [...diensten].sort((x, y) => (y === "NPO Start") - (x === "NPO Start")).map((d) => {
+    const raster = (lijst) => `<ul class="stream-raster">${lijst.map(tegel).join("")}</ul>`;
+    const voorstellingen = (x) => `${x} ${x === 1 ? "voorstelling" : "voorstellingen"}`;
+    const rijen = diensten.map((d) => {
       const lijst = items.filter((s) => s.platform === d);
+      const plus = lijst.filter((s) => s.plus).length;
+      const oudejaars = lijst.filter((s) => s.oudejaars).sort((x, y) => y.oudejaars - x.oudejaars);
+      const rest = lijst.filter((s) => !s.oudejaars);
+      const oudId = d === "NPO Start" ? "oudejaarsconferences" : `oudejaarsconferences-${slugVan(d)}`;
       return `<section class="stream-rij" aria-labelledby="stream-${slugVan(d)}">
-        <div class="stream-rij-kop"><h2 id="stream-${slugVan(d)}">${esc(d)}</h2><p>${d === "NPO Start" ? "Gratis" : "Met abonnement"} · ${lijst.length} ${lijst.length === 1 ? "voorstelling" : "voorstellingen"}</p></div>
-        <ul class="stream-raster">${lijst.map(tegel).join("")}</ul>
+        <div class="stream-rij-kop"><h2 id="stream-${slugVan(d)}">${esc(d)}</h2><p>${GRATIS.includes(d) ? "Gratis" : "Met abonnement"} · ${voorstellingen(lijst.length)}${plus ? `, waarvan ${plus} alleen met NPO Plus` : ""}</p></div>
+        ${oudejaars.length ? `<section class="stream-deel" aria-labelledby="${oudId}"><h3 id="${oudId}">Oudejaarsconferences</h3>${raster(oudejaars)}</section>
+        ${rest.length ? `<section class="stream-deel" aria-labelledby="stream-rest-${slugVan(d)}"><h3 id="stream-rest-${slugVan(d)}">Meer cabaret en comedy</h3>${raster(rest)}</section>` : ""}` : raster(rest)}
       </section>`;
     }).join("\n      ");
     const opPagina = items.filter((s) => s.metPagina && db.gigsForArtist(s.artiest).length);
-    // NPO Start is gratis, voor de andere diensten is een abonnement nodig.
-    const gratis = items.filter((s) => s.platform === "NPO Start");
-    const betaald = diensten.filter((d) => d !== "NPO Start");
+    // NPO Start en YouTube zijn gratis, voor de andere diensten is een abonnement nodig.
+    const gratis = items.filter(isGratis);
+    const gratisOp = diensten.filter((d) => gratis.some((s) => s.platform === d));
+    const plus = items.filter((s) => s.plus);
+    const oudejaars = items.filter((s) => s.oudejaars).sort((x, y) => y.oudejaars - x.oudejaars);
+    const oudejaarsOp = opsomming(diensten.filter((d) => oudejaars.some((s) => s.platform === d)));
+    const betaald = diensten.filter((d) => !GRATIS.includes(d));
     const voorbeeld = opsomming(items.slice(0, 3).map((s) => `${s.naam} (${s.titel})`));
     const tekst = [
-      `<p>Niet elke avond kun je naar het theater. Gelukkig staan er ook cabaretvoorstellingen online. Op deze pagina staan ${n} voorstellingen die je kunt streamen op ${opsomming(diensten)}, zoals ${esc(voorbeeld)}. Klik op een voorstelling om haar meteen te bekijken bij de streamingdienst.${gratis.length ? " NPO Start is gratis." : ""}${betaald.length ? ` Voor ${opsomming(betaald)} heb je een abonnement nodig.` : ""}</p>`,
-      opPagina.length ? `<p>Wil je een cabaretier ook live zien? ${opPagina.length} van deze artiesten staan nu of binnenkort in het theater, onder meer ${opsomming([...new Set(opPagina.map((s) => s.artiest))].slice(0, 6).map((id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`))}. Onder elke voorstelling staat een link naar de speellijst.</p>` : "",
-      `<p>Het aanbod van streamingdiensten verandert vaak. We kijken elke nacht of de voorstellingen nog te zien zijn en halen weg wat verdwenen is.</p>`,
+      `<p>Niet elke avond kun je naar het theater. Gelukkig staan er ook cabaretvoorstellingen online. Op deze pagina staan ${n} voorstellingen die je kunt streamen op ${opsomming(diensten)}, zoals ${esc(voorbeeld)}. Klik op een voorstelling om haar meteen te bekijken bij de streamingdienst.${gratis.length ? ` ${opsomming(gratisOp)} ${gratisOp.length === 1 ? "is" : "zijn"} gratis${plus.length ? `, behalve de voorstellingen met het label NPO Plus: daarvoor heb je een abonnement op NPO Plus nodig` : ""}.` : ""}${betaald.length ? ` Voor ${opsomming(betaald)} heb je een abonnement nodig.` : ""}</p>`,
+      opPagina.length ? `<p>Wil je een cabaretier ook live zien? ${new Set(opPagina.map((s) => s.artiest)).size} van deze artiesten staan nu of binnenkort in het theater, onder meer ${opsomming([...new Set(opPagina.map((s) => s.artiest))].slice(0, 6).map((id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`))}. Onder elke voorstelling staat een link naar de speellijst.</p>` : "",
+      oudejaars.length ? `<p>Op ${oudejaarsOp} staan ook ${oudejaars.length} oudejaarsconferences, van ${oudejaars.at(-1).oudejaars} tot en met ${oudejaars[0].oudejaars}, met ${esc(opsomming([...new Set(oudejaars.map((s) => s.naam))].slice(0, 6)))} en meer. Wie er dit jaar een oudejaarsconference speelt, lees je bij <a href="/agenda/oudejaarsconference/">oudejaarsconferences in het theater</a>.</p>` : "",
+      `<p>Het aanbod van streamingdiensten verandert vaak. ${betaald.length || diensten.includes("NPO Start") ? `We kijken elke nacht of de voorstellingen op ${opsomming(diensten.filter((d) => d !== "YouTube"))} nog te zien zijn en halen weg wat verdwenen is.` : ""}${diensten.includes("YouTube") ? " Van YouTube nemen we alleen hele voorstellingen op die op het kanaal van de artiest zelf staan." : ""}</p>`,
     ].filter(Boolean);
     const vragen = [
       ["Waar kan ik cabaret streamen?", `Op ${opsomming(diensten)} staan ${n} cabaretvoorstellingen, van ${esc(opsomming([...new Set(items.map((s) => s.naam))].slice(0, 8)))}${new Set(items.map((s) => s.naam)).size > 8 ? " en meer" : ""}.`],
       ["Kan ik cabaret gratis online kijken?", gratis.length
-        ? `Ja, op NPO Start. Daar staan nu ${gratis.length === 1 ? "één voorstelling" : `${gratis.length} voorstellingen`}, van ${esc(opsomming([...new Set(gratis.map((s) => s.naam))]))}. Na een tijd is een programma soms alleen nog te zien met een betaald abonnement op NPO Plus.${betaald.length ? ` Voor ${opsomming(betaald)} heb je altijd een abonnement nodig.` : ""}`
+        ? `Ja, op ${opsomming(gratisOp)}. Daar staan nu ${gratis.length === 1 ? "één voorstelling" : `${gratis.length} voorstellingen`}, met onder anderen ${esc(opsomming([...new Set(gratis.map((s) => s.naam))].slice(0, 10)))}. Op NPO Start is een programma na een tijd soms alleen nog te zien met een betaald abonnement op NPO Plus${plus.length ? `, zoals nu ${plus.length === 1 ? "één voorstelling" : `${plus.length} voorstellingen`} op deze pagina` : ""}.${betaald.length ? ` Voor ${opsomming(betaald)} heb je altijd een abonnement nodig.` : ""}`
         : "Voor de voorstellingen op deze pagina heb je een abonnement op de streamingdienst nodig. Cabaret dat op tv is uitgezonden, kun je soms nog een tijd terugkijken bij de omroep."],
+      ...(oudejaars.length ? [["Waar kan ik oude oudejaarsconferences terugkijken?", `Op ${oudejaarsOp}. Daar staan ${oudejaars.length} oudejaarsconferences: ${esc(opsomming(oudejaars.map((s) => `${s.naam} (${s.oudejaars})`)))}. ${oudejaars.some((s) => s.plus) ? `${oudejaars.filter((s) => !s.plus).length} daarvan zijn gratis, voor de andere heb je NPO Plus nodig.` : "Ze zijn allemaal gratis."}`]] : []),
       ["Welke cabaretiers kan ik binnenkort live zien?", `Van ${opsomming([...new Set(opPagina.map((s) => s.artiest))].map((id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`))} staan voorstellingen in de agenda. In de <a href="/agenda/">agenda</a> vind je alle cabaret en comedy in het theater.`],
       ["Mist er een voorstelling?", `Staat een cabaretvoorstelling online die hier niet staat? Mail de titel en de streamingdienst naar <a href="mailto:${SITE.email}">${SITE.email}</a>.`],
     ];
@@ -1238,7 +1256,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ${faqHtml(vragen, "Veelgestelde vragen over cabaret streamen")}
     </section>`;
     return layout({ title: "Cabaret streamen: voorstellingen online kijken", description: zinnen(`${n} cabaretvoorstellingen om thuis te streamen op ${opsomming(diensten)}.`, `Van ${opsomming([...new Set(items.map((s) => s.naam))].slice(0, 3))} en meer.`), path: "/streamen/", section: "streamen", body,
-      schema: { type: "CollectionPage", kruimels: [["Streamen", "/streamen/"]], hoofd: { "@type": "ItemList", numberOfItems: n, itemListElement: items.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: `${s.naam} – ${s.titel}`, url: s.url })) }, extra: [faqLd(vragen, "/streamen/")] } });
+      schema: { type: "CollectionPage", kruimels: [["Streamen", "/streamen/"]], hoofd: { "@type": "ItemList", numberOfItems: n, itemListElement: items.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: `${s.naam} – ${metJaar(s)}`, url: s.url })) }, extra: [faqLd(vragen, "/streamen/")] } });
   }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
   // december 2026), boven de lijst.
