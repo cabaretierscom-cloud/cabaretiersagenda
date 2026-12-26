@@ -299,7 +299,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     <p>Cabaret en comedy in Nederland en België, verzameld uit openbare speellijsten${db.lastFetched ? `, laatst bijgewerkt op ${fmt.full(db.lastFetched)}` : ""}. Wijzigingen voorbehouden; controleer altijd bij het theater.</p>
     <div class="footer-contact">
     <p class="contact">Contact: <a href="mailto:${SITE.email}">${SITE.email}</a></p>
-    <p class="contact footer-paginas"><a href="/over/">Over</a> · <a href="/over/#samenwerken">Samenwerken</a> · <a href="/privacy/">Privacy</a></p>
+    <p class="contact footer-paginas"><a href="/podcasts/">Podcasts</a> · <a href="/over/">Over</a> · <a href="/over/#samenwerken">Samenwerken</a> · <a href="/privacy/">Privacy</a></p>
     <ul class="social" aria-label="Volg ons">${SITE.social.map((s) => `<li><a href="${esc(s.url)}" rel="me noopener" target="_blank" aria-label="${esc(s.naam)} (opent in nieuw venster)" title="${esc(s.naam)}">${s.icoon}</a></li>`).join("")}</ul>
     <button type="button" class="weergave" hidden><span class="weergave-nacht">${ICON_MAAN}Nachtmodus</span><span class="weergave-dag">${ICON_ZON}Dagmodus</span></button>
     </div>
@@ -1075,9 +1075,54 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <span class="pod-tegel-afl">${esc(p.laatste.titel)}</span>
     </a>`;
     return `<section class="wall pod-rij kleine-kop" aria-labelledby="pod-rij-titel">
-  <div class="wrap wall-head"><h2 id="pod-rij-titel">Podcasts</h2></div>
+  <div class="wrap wall-head"><h2 id="pod-rij-titel">Podcasts</h2><p><a href="/podcasts/" aria-label="Alle podcasts">Alle podcasts</a></p></div>
   ${strip("strip-podcasts", "Podcasts van cabaretiers", afwisselend(lijst, podKleur, { schuiven: false }).map(tegel).join(""))}
 </section>`;
+  }
+  // /podcasts/ (verzoek van de eigenaar 26 december 2026): alle podcasts als raster van tegels, Nederlandstalig en
+  // Engelstalig apart, nieuwste aflevering eerst; elke tegel gaat naar de podcast op de artiest- of festivalpagina.
+  function podcastsPagina() {
+    const podNamen = (p) => { const n = [...p.artiesten.map((x) => A.get(x).naam), ...p.festivals.map((x) => F.get(x).naam)]; return n.filter((x) => !n.some((m) => m !== x && m.includes(x))); };
+    const volgorde = (x, y) => (y.laatste?.datum || "").localeCompare(x.laatste?.datum || "") || x.naam.localeCompare(y.naam, "nl");
+    const nl = PODCASTS.filter((p) => p.taal !== "en").sort(volgorde), en = PODCASTS.filter((p) => p.taal === "en").sort(volgorde);
+    const tegel = ({ x: p, kleur }) => `<li><a class="pod-tegel" href="${podPad(p)}#podcast">
+      ${podVlak(p, true, kleur)}
+      <span class="pod-tegel-naam">${esc(p.naam)}</span>
+      ${podNamen(p).join() === p.naam ? "" : `<span class="pod-tegel-wie">${p.festivals.length && !p.artiesten.length ? "Van het " : "Van "}${esc(opsomming(podNamen(p)))}</span>`}
+      <span class="pod-tegel-zin">${esc(p.omschrijving)}</span>
+      ${p.laatste ? `<span class="pod-tegel-nieuw">Nieuw · ${esc(fmt.dayMonth(p.laatste.datum))}</span>
+      <span class="pod-tegel-afl">${esc(p.laatste.titel)}</span>` : `<span class="pod-tegel-nieuw">${p.spotify ? "Op Spotify" : "Podcast"}</span>`}
+    </a></li>`;
+    const raster = (lijst) => `<ul class="pod-raster">${afwisselend(lijst, podKleur, { schuiven: false }).map(tegel).join("")}</ul>`;
+    const makers = [...new Set(PODCASTS.flatMap((p) => p.artiesten))];
+    const makerLink = (id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`;
+    const n = PODCASTS.length;
+    const tekst = [
+      `<p>Veel cabaretiers en comedians maken naast hun voorstellingen ook een podcast. Op deze pagina staan ${n} podcasts die de artiesten zelf maken of vast presenteren, van ${opsomming(makers.slice(0, 8).map(makerLink))}${makers.length > 8 ? " en meer" : ""}. Elke podcast staat ook op de pagina van de maker, naast de speellijst met alle voorstellingen.</p>`,
+      `<p>Bij elke podcast zie je de nieuwste aflevering. Klik op een podcast om de afleveringen meteen te beluisteren, of luister via Apple Podcasts, Spotify of de website van de podcast. De afleveringen worden elke nacht bijgewerkt.</p>`,
+      en.length ? `<p>Ook Engelstalige comedians die in Nederland en België optreden hebben een podcast, zoals ${opsomming(en.map((p) => `<em>${esc(p.naam)}</em>`))}.</p>` : "",
+    ].filter(Boolean);
+    const vragen = [
+      ["Welke cabaretiers hebben een podcast?", `Op Cabaretiers.com staan podcasts van ${opsomming(makers.map(makerLink))}. Het gaat om podcasts die de artiesten zelf maken of vast presenteren.`],
+      ["Waar kan ik podcasts van cabaretiers luisteren?", "Op de pagina van de artiest kun je de nieuwste en eerdere afleveringen meteen afspelen. Je vindt de podcasts ook in Apple Podcasts, Spotify en andere podcastapps."],
+      ...(en.length ? [["Zijn er ook Engelstalige comedypodcasts?", `Ja, van comedians die ook in Nederland en België spelen: ${opsomming(en.map((p) => `<em>${esc(p.naam)}</em> (${esc(opsomming(podNamen(p)))})`))}.`]] : []),
+      ["Mist er een podcast?", `Maakt een cabaretier of comedian uit de agenda een podcast die hier niet staat? Mail de naam naar <a href="mailto:${SITE.email}">${SITE.email}</a>.`],
+    ];
+    const body = `${KOP_KLEUR}<div class="home-kop agenda-kop pod-kop"><!--kruimelpad--><section class="wrap" aria-labelledby="t">
+      <div class="block-head"><h1 id="t">Podcasts van cabaretiers</h1>
+        <p class="intro">${n} podcasts van cabaretiers en comedians, met de nieuwste aflevering. Luister meteen op de pagina van de maker.</p></div>
+    </section></div>
+    <section class="block wrap pod-overzicht" aria-label="Alle podcasts">
+      ${nl.length ? `<h2 class="sub-head">Nederlandstalige podcasts</h2>${raster(nl)}` : ""}
+      ${en.length ? `<h2 class="sub-head">Engelstalige podcasts</h2>${raster(en)}` : ""}
+      <section class="seo-tekst prose" aria-labelledby="over-titel">
+        <h2 id="over-titel">Podcasts van cabaretiers en comedians</h2>
+        ${tekst.join("\n        ")}
+      </section>
+      ${faqHtml(vragen, "Veelgestelde vragen over podcasts")}
+    </section>`;
+    return layout({ title: "Podcasts van cabaretiers en comedians", description: zinnen(`${n} podcasts van cabaretiers en comedians, zoals ${opsomming(nl.slice(0, 3).map((p) => p.naam))}.`, "Met de nieuwste aflevering, meteen te beluisteren."), path: "/podcasts/", section: "podcasts", body,
+      schema: { type: "CollectionPage", kruimels: [["Podcasts", "/podcasts/"]], hoofd: lijstLd(PODCASTS.map((p) => [p.naam, `${podPad(p)}#podcast`])), extra: [...PODCASTS.map(podcastLd), faqLd(vragen, "/podcasts/")] } });
   }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
   // december 2026), boven de lijst.
@@ -4480,6 +4525,6 @@ ${lachendLezen("fout")}`;
     adresVan,
     genrePad, controlePagina, dashboardPagina, dashboardPad, partnerPagina, partnerPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
     home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, ketenPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, zaalHeeftPagina, about, privacy, notFound,
-    voorstellingPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
+    voorstellingPagina, podcastsPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
   };
 }

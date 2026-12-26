@@ -130,6 +130,7 @@ if (t.tryoutLijst.length) write("/agenda/try-outs/", t.tryoutPagina());
 if (t.premiereLijst.length) write("/agenda/premieres/", t.premierePagina());
 for (const [g, p] of t.genrePlaatsPaginas) write(t.genrePlaatsPad(g, p), t.genrePlaatsPagina(g, p));
 write("/festivals/", t.festivalIndex());
+write("/podcasts/", t.podcastsPagina());
 for (const f of db.festivals.values()) write(`/festivals/${f.id}/`, t.festivalPagina(f));
 // Nieuws: "Net binnen" (automatisch uit de agenda) en de tijdlijn, plus een pagina per bericht (data/nieuws.json).
 write("/nieuws/", t.nieuwsPagina());

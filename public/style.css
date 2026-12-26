@@ -2633,3 +2633,18 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .gig .show .titel::before, .gig .show .titel::after { color: var(--ink-2); font-weight: 400; }
 @media (max-width: 760px) { .gig .show .titel { font-size: 1.12rem; } }
 @media (max-width: 359px) { .gig .show .titel { font-size: 1.05rem; } }
+
+/* /podcasts/ (verzoek van de eigenaar 26 december 2026): alle podcasts als raster van tegels zoals de rij op de homepage. */
+.pod-raster { list-style: none; margin: 0 0 44px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 36px 26px; }
+.pod-raster .pod-tegel { width: auto; }
+.pod-tegel-naam { margin-top: 14px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.45rem; line-height: 1.05; text-transform: uppercase; overflow-wrap: anywhere; }
+.pod-tegel-naam + .pod-tegel-wie { margin-top: 4px; font-weight: 600; color: var(--ink-2); }
+.pod-tegel-zin { margin-top: 8px; font-size: .95rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.pod-raster .pod-tegel-nieuw { margin-top: 10px; }
+.pod-overzicht > .sub-head:first-child { margin-top: 8px; }
+@media (max-width: 760px) {
+  .pod-raster { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 16px; }
+  .pod-raster .pod-tegel-naam { font-size: 1.25rem; }
+  .pod-raster .pod-tegel-zin { font-size: .9rem; }
+}
+.block.pod-overzicht { padding-top: 12px; }
