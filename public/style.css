@@ -2715,3 +2715,15 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .stream-naam { font-size: .92rem; }
 }
 @media (prefers-reduced-motion: reduce) { .stream-beeld img, .stream-play { transition: none; } }
+
+/* Homepage: de rij Shows streamen onder Podcasts (26 december 2026, verzoek van de eigenaar): liggende beelden zoals op
+   /streamen/, met de rand, schaduw en het indrukken van de podcasttegels. */
+.stream-thuis { --zacht: var(--ink-2); }
+/* position: relative houdt de tekst voor schermlezers binnen de rij, anders wordt de pagina breder dan het scherm. */
+.stream-thuis .stream-tegel { position: relative; width: 300px; }
+.stream-thuis .stream-beeld { border: 3px solid var(--ink); border-radius: 12px; box-shadow: 5px 5px 0 var(--ink); transition: transform .2s ease, box-shadow .2s ease; }
+.stream-thuis .stream-tegel:is(:hover, :focus-visible) .stream-beeld { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
+.stream-thuis .stream-tegel:active .stream-beeld { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
+.stream-thuis .stream-tegel:focus-visible .stream-beeld { outline: 3px solid var(--ink); outline-offset: 4px; }
+.stream-thuis .stream-titel { margin-top: 14px; }
+@media (max-width: 760px) { .stream-thuis .stream-tegel { width: 240px; } }
