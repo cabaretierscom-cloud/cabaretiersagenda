@@ -1,6 +1,8 @@
 // Kijkt of de voorstellingen in data/streamen.json nog op de streamingdienst staan (/streamen/, december 2026).
 // Een pagina van Videoland die niet meer bestaat, stuurt door naar de voorpagina. NPO Start geeft ook voor een pagina
 // die niet bestaat gewoon antwoord, maar dan met de kale titel "NPO Start" in plaats van "<voorstelling> | NPO Start".
+// YouTube slaan we over: dat vroeg bij videopagina's om te bevestigen dat we geen robot zijn (26 december 2026). Een
+// verdwenen video halen we dus met de hand weg (`weg`).
 // Is een voorstelling verdwenen, dan krijgt de regel `weg` (datum), anders wordt `gecontroleerd` vandaag. Lukt een
 // verzoek niet, dan blijft de regel zoals hij was. Lijkt van een dienst ineens alles weg, dan is eerder de site
 // veranderd dan het aanbod: dan blijft alles staan en komt er een waarschuwing.
@@ -22,7 +24,7 @@ async function staatErNog(s) {
 
 const uitkomst = new Map();
 for (const s of lijst) {
-  if (s.weg || s.fout) continue;
+  if (s.weg || s.fout || s.platform === "YouTube") continue;
   try { uitkomst.set(s, await staatErNog(s)); } catch (e) { console.warn(`Niet gelukt: ${s.url} (${e.message})`); }
   await new Promise((r) => setTimeout(r, 1500));
 }
