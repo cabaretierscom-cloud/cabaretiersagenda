@@ -5775,35 +5775,8 @@
     "opgehaald": "2026-11-29"
   },
   "schouwburg-kortrijk": {
-    "lat": 50.82493,
-    "lon": 3.26172,
-    "osm": "https://www.openstreetmap.org/node/13206500970",
-    "trein": {
-      "naam": "Kortrijk",
-      "m": 200
-    },
-    "bus": {
-      "naam": "Kortrijk Station",
-      "m": 50
-    },
-    "parkeren": [
-      {
-        "naam": "Parking Station Kortrijk NMBS",
-        "m": 50,
-        "garage": true
-      },
-      {
-        "naam": "Parking station",
-        "m": 150,
-        "garage": true
-      },
-      {
-        "naam": "Parking Schouwburg",
-        "m": 300,
-        "garage": true
-      }
-    ],
-    "opgehaald": "2026-11-29"
+    "fout": true,
+    "opmerking": "De afstanden waren gemeten vanaf Conservatoriumplein 1 (Muziekcentrum Track), niet vanaf de schouwburg (26 december 2026)."
   },
   "schouwburg-lochem": {
     "lat": 52.16012,
