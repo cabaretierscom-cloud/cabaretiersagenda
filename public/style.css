@@ -2661,7 +2661,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-doek a:focus-visible { outline: 3px solid var(--licht); outline-offset: 4px; border-radius: 8px; }
 .stream-kop { padding: 20px 0 24px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 32px; }
 .stream-doek :is(h1, h2) { font-family: var(--font-display); font-weight: 800; }
-.stream-kop h1 { margin: 0; font-size: clamp(2.6rem, 7vw, 4.2rem); line-height: 1.12; }
+.stream-kop h1 { margin: 0; font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.12; }
 .stream-kop p { margin: 0; color: var(--zacht); }
 .stream-beeld { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--bg); color: var(--fg); }
 .stream-beeld img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; transition: transform .35s; }
@@ -2683,7 +2683,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-top .stream-beeld { aspect-ratio: 21 / 9; border-radius: 16px; }
 .stream-top .stream-beeld::after { inset: 0; background: linear-gradient(90deg, rgba(0, 0, 0, .82), rgba(0, 0, 0, .35) 50%, transparent 75%); }
 .stream-top-tekst { position: absolute; left: 40px; bottom: 36px; max-width: min(48%, 520px); color: #fff; }
-.stream-top-tekst h2 { margin: 0; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.05; overflow-wrap: break-word; }
+.stream-top-tekst h2 { margin: 0; font-size: clamp(1.6rem, 3.4vw, 2.7rem); line-height: 1.05; overflow-wrap: break-word; }
 .stream-top-tekst p { margin: 6px 0 20px; font-size: 1.2rem; font-weight: 600; }
 .stream-top-knoppen { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
 .stream-doek .stream-kijk { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px 0 18px; border-radius: 12px; background: var(--riso-yellow); color: #121212; font-weight: 700; font-size: 1.08rem; text-decoration: none; transition: background .15s; }
@@ -2693,11 +2693,11 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-overzicht .seo-tekst { margin-top: 0; padding-top: 0; border-top: 0; }
 .stream-rij + .stream-rij { margin-top: 48px; }
 .stream-rij-kop { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; margin-bottom: 16px; }
-.stream-rij-kop h2 { margin: 0; font-size: 2.1rem; line-height: 1.12; }
+.stream-rij-kop h2 { margin: 0; font-size: 1.55rem; line-height: 1.12; }
 .stream-rij-kop p { margin: 0; color: var(--zacht); }
 /* Binnen een dienst: eigen rijen, zoals Oudejaarsconferences bij NPO Start. */
 .stream-deel + .stream-deel { margin-top: 40px; }
-.stream-deel h3 { margin: 0 0 14px; font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; line-height: 1.12; }
+.stream-deel h3 { margin: 0 0 14px; font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; line-height: 1.12; }
 .stream-raster { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 20px; }
 .stream-tegel { display: block; text-decoration: none; }
 .stream-play { position: absolute; z-index: 1; left: 10px; bottom: 10px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #121212; transition: transform .2s, background .2s; }
