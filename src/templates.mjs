@@ -1136,17 +1136,20 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const kleuren = Object.keys(KLEUREN).filter((k) => k !== "zwart");
     const items = STREAMEN.map((s) => {
       const a = s.artiest && A.get(s.artiest);
-      return { ...s, a: a || { naam: s.naam, kleur: kleuren[createHash("sha1").update(s.naam).digest()[0] % kleuren.length] }, metPagina: Boolean(a) };
+      // Alleen een beeld van de voorstelling zelf (verzoek van de eigenaar, 26 december 2026): `foto` in
+      // data/streamen.json, anders het beeld van dezelfde voorstelling in de agenda, nooit een los portret van de artiest.
+      const zelfde = a && [...db.voorstellingen.values()].find((v) => v.foto?.bestand && v.artiesten?.includes(s.artiest) && slugVan(v.titel || "") === slugVan(s.titel));
+      return { ...s, foto: s.foto || zelfde?.foto, a: a || { naam: s.naam, kleur: kleuren[createHash("sha1").update(s.naam).digest()[0] % kleuren.length] }, metPagina: Boolean(a) };
     }).sort((x, y) => x.naam.localeCompare(y.naam, "nl") || x.titel.localeCompare(y.titel, "nl"));
     const n = items.length;
     const diensten = [...new Set(items.map((s) => s.platform))];
     // Ontwerp als een videodienst (26 december 2026, verzoek van de eigenaar): een donker doek met bovenaan één
-    // uitgelichte voorstelling en daaronder per dienst een raster met liggende beelden (16:9) en een afspeelknop. Het
-    // beeld is de foto van de artiest; zonder foto een titelkaart in de kleur van de artiest. Afspelen gebeurt bij de dienst.
+    // uitgelichte voorstelling en daaronder per dienst een raster met liggende beelden (16:9) en een afspeelknop. Zonder
+    // beeld van de voorstelling een titelkaart in de kleur van de artiest. Afspelen gebeurt bij de dienst.
     const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
     const beeld = (s, extra = "", lui = true) => {
       // `focus` in data/streamen.json gaat voor: de uitsnede van een affiche (4:5) past niet altijd liggend.
-      const f = s.a.foto && (s.focus ? { ...s.a.foto, focus: s.focus } : s.a.foto);
+      const f = s.foto && (s.focus ? { ...s.foto, focus: s.focus } : s.foto);
       return `<span class="stream-beeld${f?.bestand ? "" : " leeg"}" style="${ink(s.a.kleur)}" aria-hidden="true">${f?.bestand
         ? `<img src="${esc(f.bestand)}" alt=""${uitsnede(f, 16 / 9)}${lui ? ' loading="lazy"' : ""} decoding="async" width="${f.breedte || 800}" height="${f.hoogte || 1000}">`
         : `<span class="stream-kaart">${esc(s.titel)}</span>`}${extra}</span>`;
@@ -1159,7 +1162,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}</span>${nieuwTab}
     </a>${speellijst(s)}</li>`;
     // De uitgelichte voorstelling: `uitgelicht: true` in data/streamen.json, anders de eerste gratis met een foto.
-    const top = items.find((s) => s.uitgelicht) || items.find((s) => s.platform === "NPO Start" && s.a.foto?.bestand) || items.find((s) => s.a.foto?.bestand);
+    const top = items.find((s) => s.uitgelicht) || items.find((s) => s.platform === "NPO Start" && s.foto?.bestand) || items.find((s) => s.foto?.bestand);
     const uitgelicht = top ? `<article class="stream-top" aria-labelledby="stream-top-titel">
         ${beeld(top, "", false)}
         <div class="stream-top-tekst">
@@ -4093,7 +4096,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       <p>Staat er een foto, tekst of ander materiaal van jou op Cabaretiers.com zonder dat je daar toestemming voor gaf, of wil je om een andere reden dat iets weggaat? Mail naar <a href="mailto:${SITE.email}?subject=Verwijderverzoek">${SITE.email}</a> met de link naar de pagina en om welk beeld of welke tekst het gaat. We halen het zo snel mogelijk weg, meestal binnen twee werkdagen, en reageren altijd op je mail. Dat geldt ook voor theaters en artiesten die niet (meer) in de agenda willen staan.</p>`;
   const DISCLAIMER = `<h2 class="sub-head" id="disclaimer">Disclaimer</h2>
       <p>De agenda komt van de websites van theaters, comedyclubs, artiesten en impresariaten, en van wat zij ons mailen. We doen ons best om alles juist en volledig te houden, maar speeldata, tijden en beschikbaarheid kunnen veranderen of fout zijn overgenomen. Kijk voor je kaarten koopt altijd bij het theater of de kaartverkoop: hun informatie gaat voor. Cabaretiers.com verkoopt zelf geen kaarten en is niet aansprakelijk voor fouten in de agenda of voor schade die daardoor ontstaat. Op de websites waar we naar linken, hebben wij geen invloed.</p>
-      <p>Foto's, teksten en persquotes gebruiken we met toestemming van de maker of de afzender, of onder een vrije licentie met naamsvermelding. Namen van artiesten en theaters staan hier om hun voorstellingen te vinden; dat betekent niet dat zij met Cabaretiers.com samenwerken of de site steunen. Zie je een fout? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>`;
+      <p>Foto's, teksten en persquotes gebruiken we met toestemming van de maker of de afzender, of onder een vrije licentie met naamsvermelding. De beelden op <a href="/streamen/">Cabaret streamen</a> komen van de pagina van de voorstelling bij de streamingdienst; de rechten blijven bij de makers en op verzoek halen we een beeld weg. Namen van artiesten en theaters staan hier om hun voorstellingen te vinden; dat betekent niet dat zij met Cabaretiers.com samenwerken of de site steunen. Zie je een fout? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>`;
 
   function privacy() {
     const body = `<section class="block wrap" aria-labelledby="t">
