@@ -1286,7 +1286,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       return `<a class="poster poster-foto poster-zaal" href="/theaters/${t.id}/" style="${ink(kleur)}">
         <span class="visually-hidden">${esc(t.naam)} in ${esc(t.plaats)}, ${aantal}, volgende: ${esc(wat)}</span>
         <span class="poster-beeld" aria-hidden="true"${t.foto.maker ? ` title="Foto: ${esc(t.foto.maker)}, ${esc(t.foto.licentie)}"` : ""}>
-          <img src="${esc(t.foto.bestand)}" alt="${esc(t.foto.alt)}" width="${t.foto.breedte || 960}" height="${t.foto.hoogte || 720}" loading="lazy" decoding="async">
+          <img src="${esc(t.foto.bestand)}" alt="${esc(t.foto.alt)}"${uitsnede(t.foto, 4 / 3)} width="${t.foto.breedte || 960}" height="${t.foto.hoogte || 720}" loading="lazy" decoding="async">
         </span>
         <span class="poster-vlak" aria-hidden="true">
           <span class="poster-info">
@@ -2780,7 +2780,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   // Foto in de kop zonder bijschrift (artiest-, voorstellings- en theaterpagina's, verzoek van de eigenaar, november
   // 2026); de maker staat als tooltip, en waar de licentie of afspraak om naamsvermelding vraagt onderaan (fotoCredit).
   const kopFoto = (a, klasse = "artiest-foto") => `<figure class="${klasse}">
-          <img src="${esc(a.foto.bestand)}" alt="${esc(a.foto.alt)}"${a.foto.heel ? ' class="heel"' : klasse === "artiest-foto" ? uitsnede(a.foto, 4 / 5) : ""}${a.foto.maker ? ` title="Foto: ${esc(a.foto.maker)}"` : ""}${a.foto.breedte ? ` width="${a.foto.breedte}" height="${a.foto.hoogte}"` : ""} loading="eager" decoding="async" fetchpriority="high">
+          <img src="${esc(a.foto.bestand)}" alt="${esc(a.foto.alt)}"${a.foto.heel ? ' class="heel"' : uitsnede(a.foto, klasse === "artiest-foto" ? 4 / 5 : 4 / 3)}${a.foto.maker ? ` title="Foto: ${esc(a.foto.maker)}"` : ""}${a.foto.breedte ? ` width="${a.foto.breedte}" height="${a.foto.hoogte}"` : ""} loading="eager" decoding="async" fetchpriority="high">
         </figure>`;
   // Naamsvermelding onderaan: promofoto's met een bekende fotograaf, en Wikimedia-foto's met CC BY of CC BY-SA.
   const fotoCredit = (f) => {
