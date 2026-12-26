@@ -577,7 +577,7 @@ for (const f of bronFiles) {
     const s = {
       voorstelling: vId, theater: theater.id, datum: r.datum, tijd: r.tijd ?? null,
       status: r.status || "gepland", soort: r.soort ?? null, bron: r.bron,
-      opgehaald: bestand.opgehaald, herkomst: bestand.bron,
+      opgehaald: r.opgehaald || bestand.opgehaald, herkomst: bestand.bron,
     };
     if (r.opmerking) s.opmerking = r.opmerking;
     speeldata.push(s);

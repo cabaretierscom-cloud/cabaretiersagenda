@@ -97,9 +97,19 @@ export function peppered(o) {
 
       // 2. Voorstellingspagina's openen.
       const out = [];
+      const gezien = new Set();
       for (const k of kandidaten) {
         let html;
-        try { html = await getText(k.url); } catch (e) { log(`overgeslagen: ${k.url} (${e.message})`); continue; }
+        try { html = await getText(k.url); } catch (e) {
+          // Weigert de site ons halverwege (403), dan stoppen we er voor vandaag mee. run.mjs bewaart wat we al hadden
+          // en houdt voor de voorstellingen die we niet meer zagen de vorige gegevens (december 2026: die vielen weg).
+          if (e.status === 403) {
+            throw Object.assign(new Error(`halverwege geweigerd, ${gezien.size} van ${kandidaten.length} voorstellingen bijgewerkt: ${e.message}`), { deel: { records: out, gezien } });
+          }
+          log(`overgeslagen: ${k.url} (${e.message})`);
+          continue;
+        }
+        gezien.add(k.url);
         const statussen = statusPerDag(html);
         const titelRuw = k.ondertitel || "";
         const soortUitTitel = herkenSoort(titelRuw);
