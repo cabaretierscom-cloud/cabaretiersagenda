@@ -2310,13 +2310,14 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
     margin: 0 0 0 8px; padding: 0; border: 0; box-shadow: none; background: none; transform: none; visibility: visible;
     transition: none; -webkit-backdrop-filter: none; backdrop-filter: none; order: 1;
   }
-  .js .nav a { padding: 9px 6px; border-radius: 999px; font-size: calc(var(--step-0) * .95); font-weight: 600; }
+  .js .nav a { padding: 9px 8.5px; border-radius: 999px; font-size: calc(var(--step-0) * .95); font-weight: 600; }
   .js .nav a:hover { background: var(--paper-2); }
   /* Geen rond knopje voor de pagina waar je bent (verzoek van de eigenaar 14 december 2026). */
   .js .nav a[aria-current="page"] { background: none; color: var(--ink); }
   .js .nav a[aria-current="page"]:hover { background: var(--paper-2); }
-  /* Breed genoeg voor het hele voorbeeld "Zoek artiest, plaats of theater" (de r viel eraf, december 2026; 350 px). */
-  .js .kop-zoek { order: 2; flex: 0 0 350px; max-width: 350px; }
+  /* Breed genoeg voor het hele voorbeeld "Zoek artiest, plaats of theater" (de r viel eraf, december 2026); 315 px sinds 26 december 2026 (tot dan 350 px, verzoek van de eigenaar: meer ruimte tussen de menulinks). */
+  .js .kop-zoek { order: 2; flex: 0 0 315px; max-width: 315px; }
+  .js .kop-zoek input { padding-right: 58px; }
 }
 
 /* Podcasts van artiesten (voorstel december 2026, tak voorstel-podcasts). Geen hoezen: een vlak in de kleur van de
