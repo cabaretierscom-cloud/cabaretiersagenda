@@ -1081,6 +1081,47 @@ ${tabBalk(path, section)}${noindex ? "" : `
   ${strip("strip-podcasts", "Podcasts van cabaretiers", afwisselend(lijst, podKleur, { schuiven: false }).map(tegel).join(""))}
 </section>`;
   }
+  // Voorstellingen om te streamen, voor /streamen/ en de rij op de homepage.
+  function streamItems() {
+    const kleuren = Object.keys(KLEUREN).filter((k) => k !== "zwart");
+    return STREAMEN.map((s) => {
+      const a = s.artiest && A.get(s.artiest);
+      // Alleen een beeld van de voorstelling zelf (verzoek van de eigenaar, 26 december 2026): `foto` in
+      // data/streamen.json, anders het beeld van dezelfde voorstelling in de agenda, nooit een los portret van de artiest.
+      const zelfde = a && [...db.voorstellingen.values()].find((v) => v.foto?.bestand && v.artiesten?.includes(s.artiest) && slugVan(v.titel || "") === slugVan(s.titel));
+      return { ...s, foto: s.foto || zelfde?.foto, a: a || { naam: s.naam, kleur: kleuren[createHash("sha1").update(s.naam).digest()[0] % kleuren.length] }, metPagina: Boolean(a) };
+    }).sort((x, y) => x.naam.localeCompare(y.naam, "nl") || x.titel.localeCompare(y.titel, "nl"));
+  }
+  const STREAM_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
+  const streamBeeld = (s, extra = "", lui = true) => {
+    // `focus` in data/streamen.json gaat voor: de uitsnede van een affiche (4:5) past niet altijd liggend.
+    const f = s.foto && (s.focus ? { ...s.foto, focus: s.focus } : s.foto);
+    return `<span class="stream-beeld${f?.bestand ? "" : " leeg"}" style="${ink(s.a.kleur)}" aria-hidden="true">${f?.bestand
+      ? `<img src="${esc(f.bestand)}" alt=""${uitsnede(f, 16 / 9)}${lui ? ' loading="lazy"' : ""} decoding="async" width="${f.breedte || 800}" height="${f.hoogte || 1000}">`
+      : `<span class="stream-kaart">${esc(s.titel)}</span>`}${extra}</span>`;
+  };
+  // Op de homepage onder Podcasts: de rij "Shows streamen" (verzoek van de eigenaar 26 december 2026), één voorstelling per
+  // artiest, de meest bekeken artiesten van de laatste 28 dagen eerst, bij gelijke stand gratis voorstellingen eerst; elke
+  // tegel gaat naar de streamingdienst, "Alle shows" naar /streamen/.
+  function streamRij() {
+    const gezien = new Set();
+    const bekeken = (s) => (s.metPagina ? weergaven({ artiesten: [s.artiest] }) : 0);
+    const gratis = (s) => ["NPO Start", "YouTube"].includes(s.platform) && !s.plus;
+    const lijst = streamItems().filter((s) => s.foto?.bestand)
+      .sort((x, y) => bekeken(y) - bekeken(x) || gratis(y) - gratis(x) || Boolean(x.oudejaars) - Boolean(y.oudejaars) || (y.oudejaars || 0) - (x.oudejaars || 0))
+      .filter((s) => !gezien.has(s.naam) && gezien.add(s.naam))
+      .slice(0, 16);
+    if (lijst.length < 3) return "";
+    const tegel = (s) => `<a class="pod-tegel stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener">
+      ${streamBeeld(s, `<span class="stream-play">${STREAM_PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
+      <span class="stream-titel">${esc(s.oudejaars && !s.titel.includes(s.oudejaars) ? `${s.titel} (${s.oudejaars})` : s.titel)}</span>
+      <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${s.plus ? "NPO Plus" : esc(s.platform)} (opent in een nieuw tabblad)</span>
+    </a>`;
+    return `<section class="wall stream-thuis kleine-kop" aria-labelledby="stream-rij-titel">
+  <div class="wrap wall-head"><h2 id="stream-rij-titel">Shows streamen</h2><p><a href="/streamen/">Alle shows</a></p></div>
+  ${strip("strip-streamen", "Cabaretvoorstellingen om thuis te streamen", lijst.map(tegel).join(""))}
+</section>`;
+  }
   // /podcasts/ (verzoek van de eigenaar 26 december 2026): alle podcasts als raster van tegels, Nederlandstalig en
   // Engelstalig apart, nieuwste aflevering eerst; elke tegel gaat naar de podcast op de artiest- of festivalpagina.
   function podcastsPagina() {
@@ -1132,46 +1173,6 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const STREAMEN = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/streamen.json", import.meta.url), "utf8")).filter((s) => !s.weg && !s.fout); } catch { return []; }
   })();
-  function streamItems() {
-    const kleuren = Object.keys(KLEUREN).filter((k) => k !== "zwart");
-    return STREAMEN.map((s) => {
-      const a = s.artiest && A.get(s.artiest);
-      // Alleen een beeld van de voorstelling zelf (verzoek van de eigenaar, 26 december 2026): `foto` in
-      // data/streamen.json, anders het beeld van dezelfde voorstelling in de agenda, nooit een los portret van de artiest.
-      const zelfde = a && [...db.voorstellingen.values()].find((v) => v.foto?.bestand && v.artiesten?.includes(s.artiest) && slugVan(v.titel || "") === slugVan(s.titel));
-      return { ...s, foto: s.foto || zelfde?.foto, a: a || { naam: s.naam, kleur: kleuren[createHash("sha1").update(s.naam).digest()[0] % kleuren.length] }, metPagina: Boolean(a) };
-    }).sort((x, y) => x.naam.localeCompare(y.naam, "nl") || x.titel.localeCompare(y.titel, "nl"));
-  }
-  const STREAM_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
-  const streamBeeld = (s, extra = "", lui = true) => {
-    // `focus` in data/streamen.json gaat voor: de uitsnede van een affiche (4:5) past niet altijd liggend.
-    const f = s.foto && (s.focus ? { ...s.foto, focus: s.focus } : s.foto);
-    return `<span class="stream-beeld${f?.bestand ? "" : " leeg"}" style="${ink(s.a.kleur)}" aria-hidden="true">${f?.bestand
-      ? `<img src="${esc(f.bestand)}" alt=""${uitsnede(f, 16 / 9)}${lui ? ' loading="lazy"' : ""} decoding="async" width="${f.breedte || 800}" height="${f.hoogte || 1000}">`
-      : `<span class="stream-kaart">${esc(s.titel)}</span>`}${extra}</span>`;
-  };
-  // Op de homepage onder Podcasts: de rij "Shows streamen" (verzoek van de eigenaar 26 december 2026), één voorstelling per
-  // artiest, de meest bekeken artiesten van de laatste 28 dagen eerst, bij gelijke stand gratis voorstellingen eerst; elke
-  // tegel gaat naar de streamingdienst, "Alle shows" naar /streamen/.
-  function streamRij() {
-    const gezien = new Set();
-    const bekeken = (s) => (s.metPagina ? weergaven({ artiesten: [s.artiest] }) : 0);
-    const gratis = (s) => s.platform === "NPO Start" && !s.plus;
-    const lijst = streamItems().filter((s) => s.foto?.bestand)
-      .sort((x, y) => bekeken(y) - bekeken(x) || gratis(y) - gratis(x) || Boolean(x.oudejaars) - Boolean(y.oudejaars) || (y.oudejaars || 0) - (x.oudejaars || 0))
-      .filter((s) => !gezien.has(s.naam) && gezien.add(s.naam))
-      .slice(0, 16);
-    if (lijst.length < 3) return "";
-    const tegel = (s) => `<a class="pod-tegel stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener">
-      ${streamBeeld(s, `<span class="stream-play">${STREAM_PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
-      <span class="stream-titel">${esc(s.oudejaars && !s.titel.includes(s.oudejaars) ? `${s.titel} (${s.oudejaars})` : s.titel)}</span>
-      <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${s.plus ? "NPO Plus" : esc(s.platform)} (opent in een nieuw tabblad)</span>
-    </a>`;
-    return `<section class="wall stream-thuis kleine-kop" aria-labelledby="stream-rij-titel">
-  <div class="wrap wall-head"><h2 id="stream-rij-titel">Shows streamen</h2><p><a href="/streamen/">Alle shows</a></p></div>
-  ${strip("strip-streamen", "Cabaretvoorstellingen om thuis te streamen", lijst.map(tegel).join(""))}
-</section>`;
-  }
   function streamenPagina() {
     const items = streamItems();
     const n = items.length;
