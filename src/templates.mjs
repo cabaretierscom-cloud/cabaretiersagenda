@@ -301,7 +301,7 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
     <p>Cabaret en comedy in Nederland en België, verzameld uit openbare speellijsten${db.lastFetched ? `, laatst bijgewerkt op ${fmt.full(db.lastFetched)}` : ""}. Wijzigingen voorbehouden; controleer altijd bij het theater.</p>
     <div class="footer-contact">
     <p class="contact">Contact: <a href="mailto:${SITE.email}">${SITE.email}</a></p>
-    <p class="contact footer-paginas"><a href="/podcasts/">Podcasts</a> · <a href="/streamen/">Streamen</a> · <a href="/over/">Over</a> · <a href="/over/#samenwerken">Samenwerken</a> · <a href="/privacy/">Privacy</a></p>
+    <p class="contact footer-paginas"><a href="/over/">Over</a> · <a href="/over/#samenwerken">Samenwerken</a> · <a href="/privacy/">Privacy</a></p>
     <ul class="social" aria-label="Volg ons">${SITE.social.map((s) => `<li><a href="${esc(s.url)}" rel="me noopener" target="_blank" aria-label="${esc(s.naam)} (opent in nieuw venster)" title="${esc(s.naam)}">${s.icoon}</a></li>`).join("")}</ul>
     <button type="button" class="weergave" hidden><span class="weergave-nacht">${ICON_MAAN}Nachtmodus</span><span class="weergave-dag">${ICON_ZON}Dagmodus</span></button>
     </div>
