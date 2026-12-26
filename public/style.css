@@ -239,7 +239,7 @@ h1, h2, h3 { text-wrap: balance; margin: 0; }
 }
 @media (min-width: 961px) {
   html:not(.js) .kop-zoek { flex-basis: 200px; max-width: 280px; }
-  html:not(.js) .nav { margin-left: 0; }
+  html:not(.js) .nav { margin-left: 0; min-width: 0; overflow-x: auto; scrollbar-width: none; }
 }
 @media (max-width: 960px) {
   .site-header .wrap { flex-wrap: wrap; gap: 4px 16px; padding-block: 10px; }
@@ -2298,23 +2298,26 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* /in-de-buurt/: op de telefoon geen intro onder de titel (verzoek van de eigenaar 14 december 2026). */
 @media (max-width: 760px) { .buurt-intro { display: none; } }
 
-/* Computer (vanaf 1200 px): geen hamburgermenu, alle menulinks naast elkaar in de kop, tussen het logo en het
+/* Computer (vanaf 1240 px; tot 26 december 2026 vanaf 1200 px): geen hamburgermenu, alle menulinks naast elkaar in de kop, tussen het logo en het
    zoekveld (verzoek van de eigenaar 14 december 2026, ontwerp op de tak voorstel-menu-desktop). "Over
-   Cabaretiers.com" staat dan alleen in de voet. Smaller blijft het uitklapmenu. */
-@media (min-width: 1200px) {
+   Cabaretiers.com" staat dan alleen in de voet. Smaller blijft het uitklapmenu. Sinds Podcasts en Streamen erbij staan
+   (negen links, verzoek van de eigenaar 26 december 2026) staan de links dichter op elkaar en zijn ze iets kleiner,
+   anders valt de zoekbalk buiten beeld. */
+@media (min-width: 1240px) {
   .js .menu-knop, .js .menu-achtergrond, .js .menu-sluit, .js .nav .menu-over { display: none; }
   .js .nav, .js .nav.zichtbaar, .js .nav.open {
-    display: flex; position: static; z-index: auto; width: auto; overflow: visible; flex-direction: row; gap: 2px;
+    display: flex; position: static; z-index: auto; width: auto; overflow: visible; flex-direction: row; gap: 0;
     margin: 0 0 0 8px; padding: 0; border: 0; box-shadow: none; background: none; transform: none; visibility: visible;
     transition: none; -webkit-backdrop-filter: none; backdrop-filter: none; order: 1;
   }
-  .js .nav a { padding: 9px 13px; border-radius: 999px; font-size: var(--step-0); font-weight: 600; }
+  .js .nav a { padding: 9px 8.5px; border-radius: 999px; font-size: calc(var(--step-0) * .95); font-weight: 600; }
   .js .nav a:hover { background: var(--paper-2); }
   /* Geen rond knopje voor de pagina waar je bent (verzoek van de eigenaar 14 december 2026). */
   .js .nav a[aria-current="page"] { background: none; color: var(--ink); }
   .js .nav a[aria-current="page"]:hover { background: var(--paper-2); }
-  /* Breed genoeg voor het hele voorbeeld "Zoek artiest, plaats of theater" (de r viel eraf, december 2026; 350 px). */
-  .js .kop-zoek { order: 2; flex: 0 0 350px; max-width: 350px; }
+  /* Breed genoeg voor het hele voorbeeld "Zoek artiest, plaats of theater" (de r viel eraf, december 2026); 315 px sinds 26 december 2026 (tot dan 350 px, verzoek van de eigenaar: meer ruimte tussen de menulinks). */
+  .js .kop-zoek { order: 2; flex: 0 0 315px; max-width: 315px; }
+  .js .kop-zoek input { padding-right: 58px; }
 }
 
 /* Podcasts van artiesten (voorstel december 2026, tak voorstel-podcasts). Geen hoezen: een vlak in de kleur van de
