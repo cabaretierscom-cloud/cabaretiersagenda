@@ -377,6 +377,42 @@
     });
   });
 
+  // Voorstellingen op YouTube op /streamen/: de thumbnail komt van YouTube zelf. Bestaat die niet (meer), dan geeft YouTube
+  // een grijs plaatje van 120 px: weg ermee, dan is de titelkaart eronder te zien.
+  document.querySelectorAll(".stream-beeld.yt img").forEach((img) => {
+    const weg = () => { img.parentElement.classList.replace("yt", "leeg"); img.remove(); };
+    const kijk = () => { if (img.naturalWidth <= 120) weg(); };
+    if (img.complete && img.currentSrc) kijk();
+    else { img.addEventListener("load", kijk); img.addEventListener("error", weg); }
+  });
+  // Een klik opent de speler (youtube-nocookie.com) in een venster op de pagina; met ctrl of cmd gewoon YouTube in een nieuw tabblad.
+  document.querySelectorAll("a.stream-tegel[data-youtube]").forEach((link) => {
+    link.addEventListener("click", (ev) => {
+      if (ev.ctrlKey || ev.metaKey || ev.shiftKey || !window.HTMLDialogElement) return;
+      ev.preventDefault();
+      const venster = document.createElement("dialog");
+      venster.className = "stream-speler";
+      venster.setAttribute("aria-label", link.dataset.titel);
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(link.dataset.youtube)}?autoplay=1&rel=0`;
+      iframe.title = link.dataset.titel;
+      iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      iframe.allowFullscreen = true;
+      const balk = document.createElement("div"), titel = document.createElement("p"), bron = document.createElement("a"), dicht = document.createElement("button");
+      balk.className = "stream-speler-balk";
+      titel.textContent = link.dataset.titel;
+      bron.href = link.href; bron.target = "_blank"; bron.rel = "noopener"; bron.textContent = "Bekijk op YouTube";
+      dicht.type = "button"; dicht.textContent = "Sluiten";
+      dicht.addEventListener("click", () => venster.close());
+      venster.addEventListener("click", (e) => { if (e.target === venster) venster.close(); });
+      venster.addEventListener("close", () => { venster.remove(); link.focus(); });
+      balk.append(titel, bron, dicht);
+      venster.append(iframe, balk);
+      document.body.append(venster);
+      venster.showModal();
+    });
+  });
+
   // ---------- Zet in je agenda ----------
   // Knop naast Tickets bij elke voorstelling met data-wat (niet bij geannuleerd of verplaatst):
   // Google Agenda als link, Apple en Outlook als .ics-bestand. Zonder tijd wordt het een hele dag;
