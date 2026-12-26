@@ -2663,6 +2663,32 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-doek :is(h1, h2) { font-family: var(--font-display); font-weight: 800; }
 .stream-kop h1 { margin: 0; font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.12; }
 .stream-kop p { margin: 0; color: var(--zacht); }
+/* Zoekbalk en filters op /streamen/ (26 december 2026): de gewone velden in kleuren voor het donkere doek. De
+   oudejaarsconferences zijn met JavaScript verborgen tot het vinkje aan staat (class met-oud, agenda.js). */
+.stream-filter, .stream-stand { --ink: #F4F4F7; --ink-2: #B4B4C2; --paper: #1E1E24; --wash: rgba(255, 255, 255, .1); color-scheme: dark; }
+.stream-filter { display: flex; flex-wrap: wrap; gap: 10px; }
+.stream-filter[hidden], .stream-doek :is(.stream-li, .stream-deel, .stream-rij, .stream-top)[hidden] { display: none; }
+.stream-zoek { position: relative; flex: 1 1 320px; }
+.stream-zoek input { padding-left: 46px; }
+.stream-zoek input::placeholder { color: var(--ink-2); opacity: 1; }
+.stream-zoek .zoek-icoon { position: absolute; left: 16px; top: 50%; translate: 0 -50%; width: 20px; height: 20px; color: var(--ink); pointer-events: none; }
+.stream-jaar { flex: 0 0 170px; }
+.stream-stand { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; min-height: 44px; margin: 8px 0 18px; color: var(--ink-2); }
+.stream-stand[hidden] { display: none; }
+.stream-stand button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.stream-stand button[hidden] { display: none; }
+.stream-stand button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 6px; }
+.js .stream-doek:not(.met-oud) :is(.stream-deel.oud, .stream-deel.oud + .stream-deel h3) { display: none; }
+.js .stream-doek:not(.met-oud) .stream-deel.oud + .stream-deel { margin-top: 0; }
+@media (max-width: 760px) {
+  .stream-zoek { flex-basis: 100%; }
+  .stream-jaar { flex: 1 1 120px; }
+  .stream-jaar .keuze summary { padding: 0 28px 0 11px; }
+  .stream-jaar .keuze summary::after { right: 12px; }
+  .stream-jaar .keuze-maand .keuze-lijst { width: max-content; min-width: 100%; }
+  .stream-oud { flex: 1 1 auto; }
+  .stream-oud .toggle { width: 100%; padding: 0 12px; gap: 8px; }
+}
 .stream-beeld { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--bg); color: var(--fg); }
 .stream-beeld img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; transition: transform .35s; }
 /* YouTube: de thumbnail is 4:3 met zwarte balken, het midden is precies 16:9; hij ligt over de titelkaart. */

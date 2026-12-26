@@ -1193,7 +1193,11 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const PLAY = STREAM_PLAY, beeld = streamBeeld;
     const nieuwTab = '<span class="visually-hidden"> (opent in een nieuw tabblad)</span>';
     const speellijst = (s) => (s.metPagina ? `<a class="stream-speel" href="${artiestPad(s.artiest)}">Speellijst<span class="visually-hidden"> van ${esc(s.a.naam)}</span> ›</a>` : "");
-    const tegel = (s) => `<li class="stream-li"><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metJaar(s)} – ${s.naam}`)}"` : ""}>
+    // Voor de zoekbalk en filters (agenda.js): `jaar` in data/streamen.json (een getal of een lijst, met bron in `jaarBron`),
+    // bij een oudejaarsconference het jaar in `oudejaars`; zonder jaar valt een voorstelling weg als je op jaar filtert.
+    const jarenVan = (s) => [s.oudejaars || s.jaar || []].flat();
+    const gegevens = (s) => ` data-zoek="${esc([metJaar(s), s.naam, s.plus ? "NPO Plus" : s.platform, ...jarenVan(s), s.oudejaars ? "oudejaarsconference" : ""].join(" "))}" data-jaar="${jarenVan(s).join(" ")}"${s.oudejaars ? " data-oud" : ""}${s.plus ? " data-plus" : ""}`;
+    const tegel = (s) => `<li class="stream-li"${gegevens(s)}><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metJaar(s)} – ${s.naam}`)}"` : ""}>
       ${beeld(s, `<span class="stream-play">${PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
       <span class="stream-titel">${esc(metJaar(s))}</span>
       <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}${s.plus ? " (met NPO Plus)" : ""}</span>${youtubeId(s) ? "" : nieuwTab}
@@ -1210,6 +1214,18 @@ ${tabBalk(path, section)}${noindex ? "" : `
       </article>` : "";
     const raster = (lijst) => `<ul class="stream-raster">${lijst.map(tegel).join("")}</ul>`;
     const voorstellingen = (x) => `${x} ${x === 1 ? "voorstelling" : "voorstellingen"}`;
+    // Zoekbalk en filters (verzoek van de eigenaar 26 december 2026): zoeken op artiest of voorstelling, één jaar kiezen, en
+    // het vinkje Oudejaarsconferences, dat standaard uit staat: met JavaScript zijn die voorstellingen dan verborgen (de CSS
+    // doet dat meteen, `.js .stream-doek:not(.met-oud)`). Zonder JavaScript geen filters en staat alles er.
+    const jaren = [...new Set(items.flatMap(jarenVan))].sort((x, y) => y - x);
+    const filter = `<form class="stream-filter" id="stream-filter" role="search" aria-label="Voorstellingen zoeken en filteren" hidden>
+        <div class="field stream-zoek"><label class="visually-hidden" for="stream-q">Zoek op artiest of voorstelling</label>
+          <input id="stream-q" name="q" type="search" autocomplete="off" placeholder="Zoek artiest of voorstelling"><span class="zoek-icoon">${ICON_ZOEK}</span></div>
+        <div class="field stream-jaar"><label class="visually-hidden" for="stream-jaar">Jaar</label>
+          <select id="stream-jaar" name="jaar"><option value="">Alle jaren</option>${jaren.map((j) => `<option value="${j}">${j}</option>`).join("")}</select></div>
+        ${items.some((s) => s.oudejaars) ? `<div class="field stream-oud"><label class="toggle"><input type="checkbox" id="stream-oud" name="oudejaars" value="1"> Oudejaarsconferences</label></div>` : ""}
+      </form>
+      <p class="stream-stand" id="stream-stand" role="status" hidden><span></span> <button type="button" hidden></button></p>`;
     const rijen = diensten.map((d) => {
       const lijst = items.filter((s) => s.platform === d);
       const plus = lijst.filter((s) => s.plus).length;
@@ -1217,8 +1233,8 @@ ${tabBalk(path, section)}${noindex ? "" : `
       const rest = lijst.filter((s) => !s.oudejaars);
       const oudId = d === "NPO Start" ? "oudejaarsconferences" : `oudejaarsconferences-${slugVan(d)}`;
       return `<section class="stream-rij" aria-labelledby="stream-${slugVan(d)}">
-        <div class="stream-rij-kop"><h2 id="stream-${slugVan(d)}">${esc(d)}</h2><p>${GRATIS.includes(d) ? "Gratis" : "Met abonnement"} · ${voorstellingen(lijst.length)}${plus ? `, waarvan ${plus} alleen met NPO Plus` : ""}</p></div>
-        ${oudejaars.length ? `<section class="stream-deel" aria-labelledby="${oudId}"><h3 id="${oudId}">Oudejaarsconferences</h3>${raster(oudejaars)}</section>
+        <div class="stream-rij-kop"><h2 id="stream-${slugVan(d)}">${esc(d)}</h2><p data-soort="${GRATIS.includes(d) ? "Gratis" : "Met abonnement"}">${GRATIS.includes(d) ? "Gratis" : "Met abonnement"} · ${voorstellingen(lijst.length)}${plus ? `, waarvan ${plus} alleen met NPO Plus` : ""}</p></div>
+        ${oudejaars.length ? `<section class="stream-deel oud" aria-labelledby="${oudId}"><h3 id="${oudId}">Oudejaarsconferences</h3>${raster(oudejaars)}</section>
         ${rest.length ? `<section class="stream-deel" aria-labelledby="stream-rest-${slugVan(d)}"><h3 id="stream-rest-${slugVan(d)}">Meer cabaret en comedy</h3>${raster(rest)}</section>` : ""}` : raster(rest)}
       </section>`;
     }).join("\n      ");
@@ -1235,6 +1251,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       `<p>Niet elke avond kun je naar het theater. Gelukkig staan er ook cabaretvoorstellingen online. Op deze pagina staan ${n} voorstellingen die je kunt streamen op ${opsomming(diensten)}, zoals ${esc(voorbeeld)}. Klik op een voorstelling om haar meteen te bekijken${diensten.includes("YouTube") ? ": de video's van YouTube spelen op deze pagina, de andere bij de streamingdienst" : " bij de streamingdienst"}.${gratis.length ? ` ${opsomming(gratisOp)} ${gratisOp.length === 1 ? "is" : "zijn"} gratis${plus.length ? `, behalve de voorstellingen met het label NPO Plus: daarvoor heb je een abonnement op NPO Plus nodig` : ""}.` : ""}${betaald.length ? ` Voor ${opsomming(betaald)} heb je een abonnement nodig.` : ""}</p>`,
       opPagina.length ? `<p>Wil je een cabaretier ook live zien? ${new Set(opPagina.map((s) => s.artiest)).size} van deze artiesten staan nu of binnenkort in het theater, onder meer ${opsomming([...new Set(opPagina.map((s) => s.artiest))].slice(0, 6).map((id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`))}. Onder elke voorstelling staat een link naar de speellijst.</p>` : "",
       oudejaars.length ? `<p>Op ${oudejaarsOp} staan ook ${oudejaars.length} oudejaarsconferences, van ${oudejaars.at(-1).oudejaars} tot en met ${oudejaars[0].oudejaars}, met ${esc(opsomming([...new Set(oudejaars.map((s) => s.naam))].slice(0, 6)))} en meer. Wie er dit jaar een oudejaarsconference speelt, lees je bij <a href="/agenda/oudejaarsconference/">oudejaarsconferences in het theater</a>.</p>` : "",
+      `<p>Zoek bovenaan op een artiest of voorstelling, of kies een jaar: het jaar waarin de voorstelling is opgenomen, voor het eerst op tv of online te zien was, of in première ging. Weten we dat niet zeker, dan zie je de voorstelling alleen bij alle jaren.${oudejaars.length ? " De oudejaarsconferences verschijnen als je <em>Oudejaarsconferences</em> aanvinkt." : ""}</p>`,
       `<p>Het aanbod van streamingdiensten verandert vaak. ${betaald.length || diensten.includes("NPO Start") ? `We kijken elke nacht of de voorstellingen op ${opsomming(diensten.filter((d) => d !== "YouTube"))} nog te zien zijn en halen weg wat verdwenen is.` : ""}${diensten.includes("YouTube") ? " Van YouTube nemen we alleen hele voorstellingen op die op het kanaal van de artiest zelf staan." : ""}</p>`,
     ].filter(Boolean);
     const vragen = [
@@ -1250,6 +1267,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <section class="wrap" aria-labelledby="t">
         <div class="stream-kop"><h1 id="t">Cabaret streamen</h1>
           <p>${n} cabaretvoorstellingen die je thuis kunt kijken op ${esc(opsomming(diensten))}.</p></div>
+      ${filter}
       ${uitgelicht}
       ${rijen}
       </section></div>
