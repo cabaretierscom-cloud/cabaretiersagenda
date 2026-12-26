@@ -449,13 +449,6 @@
     "theater": "amai-comedy-club-gent"
   },
   {
-    "id": "amai-comedy-gold-nl-met-special-guest-pieter-verelst-amai-comedy-club-gent",
-    "titel": "Amai Comedy Gold (NL) met Special Guest Pieter Verelst",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "amai-comedy-club-gent"
-  },
-  {
     "id": "amai-improcomedy-legends-amai-comedy-club-gent",
     "titel": "Amai Improcomedy Legends",
     "artiesten": [],
@@ -4327,9 +4320,30 @@
   {
     "id": "en-nou-gaan-we-even-helemaal-uit-onze-plaat-theater-aan-de-parade",
     "titel": "En nou gaan we even helemaal uit onze plaat",
-    "artiesten": [],
+    "artiesten": [
+      "maas-theater-en-dans-en-acteursgroep-wunderbaum"
+    ],
     "genre": "kindervoorstellingen",
-    "theater": "theater-aan-de-parade"
+    "recensies": [
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "Hilarisch én herkenbaar.",
+        "bron": "https://www.theaterdeveste.nl/programma/en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow-6-nld1"
+      },
+      {
+        "medium": "Het Parool",
+        "sterren": null,
+        "citaat": "In deze heerlijke jeugddansvoorstelling zijn de volwassenen kinderachtig en de kinderen wijs",
+        "bron": "https://www.theaterdeveste.nl/programma/en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow-6-nld1"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Heerlijk ontregelende dansmiddag vol vervoering en ongemak",
+        "bron": "https://www.theaterdeveste.nl/programma/en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow-6-nld1"
+      }
+    ]
   },
   {
     "id": "english-comedy-course-final-show-comedyhuis-utrecht",
@@ -7895,34 +7909,6 @@
         "sterren": 4,
         "citaat": "Zowel het dwingende commentaar van de kinderen als de nukkige onhandigheid van de volwassenen is hilarisch én herkenbaar.",
         "bron": "https://www.hnt.nl/nl/voorstellingen/en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow-6-j6gl"
-      }
-    ]
-  },
-  {
-    "id": "maas-theater-en-dans-en-acteursgroep-wunderbaum-en-nou-gaan-we-even-helemaal-uit",
-    "titel": "EN NOU GAAN WE EVEN HELEMAAL UIT ONZE PLAAT (een topshow)",
-    "artiesten": [
-      "maas-theater-en-dans-en-acteursgroep-wunderbaum"
-    ],
-    "genre": "kindervoorstellingen",
-    "recensies": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": 4,
-        "citaat": "Hilarisch én herkenbaar.",
-        "bron": "https://www.theaterdeveste.nl/programma/en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow-6-nld1"
-      },
-      {
-        "medium": "Het Parool",
-        "sterren": null,
-        "citaat": "In deze heerlijke jeugddansvoorstelling zijn de volwassenen kinderachtig en de kinderen wijs",
-        "bron": "https://www.theaterdeveste.nl/programma/en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow-6-nld1"
-      },
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "Heerlijk ontregelende dansmiddag vol vervoering en ongemak",
-        "bron": "https://www.theaterdeveste.nl/programma/en-nou-gaan-we-even-helemaal-uit-onze-plaat-een-topshow-6-nld1"
       }
     ]
   },
@@ -11844,6 +11830,14 @@
     "titel": "Lost&Found",
     "artiesten": [
       "studio-vavoom-panama-pictures-verkadefabriek"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "stuiterstokken-kleutersinfonietta",
+    "titel": "Kleutersinfonietta",
+    "artiesten": [
+      "stuiterstokken"
     ],
     "genre": "kindervoorstellingen"
   },

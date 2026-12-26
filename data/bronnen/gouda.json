@@ -1,7 +1,7 @@
 {
   "bron": "gouda",
   "naam": "Goudse Schouwburg",
-  "opgehaald": "2026-12-25",
+  "opgehaald": "2026-12-26",
   "theaters": [
     {
       "id": "goudse-schouwburg",
@@ -157,9 +157,9 @@
     {
       "theater": "goudse-schouwburg",
       "artiesten": [
-        "Als ik de baas was… (6+)"
+        "Lab Lento"
       ],
-      "titel": "Lab Lento",
+      "titel": "Als ik de baas was… (6+)",
       "genre": "kindervoorstellingen",
       "datum": "2027-01-17",
       "tijd": "14:30",
@@ -233,9 +233,9 @@
     {
       "theater": "goudse-schouwburg",
       "artiesten": [
-        "Wirrewar"
+        "Efrem Stein"
       ],
-      "titel": "Efrem Stein",
+      "titel": "Wirrewar",
       "genre": "kindervoorstellingen",
       "datum": "2027-01-31",
       "tijd": "10:30",
@@ -669,6 +669,17 @@
     },
     {
       "theater": "goudse-schouwburg",
+      "artiesten": [],
+      "titel": "Comedy Night in Cinema Gouda",
+      "genre": "cabaret",
+      "datum": "2027-04-15",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://goudseschouwburg.nl/agenda/comedy-night-in-cinema-gouda-7/"
+    },
+    {
+      "theater": "goudse-schouwburg",
       "artiesten": [
         "Zij & Aron Elstak"
       ],
@@ -679,17 +690,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://goudseschouwburg.nl/agenda/zij-aron-elstak-match-10025268/"
-    },
-    {
-      "theater": "goudse-schouwburg",
-      "artiesten": [],
-      "titel": "Comedy Night in Cinema Gouda",
-      "genre": "cabaret",
-      "datum": "2027-04-15",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://goudseschouwburg.nl/agenda/comedy-night-in-cinema-gouda-7/"
     },
     {
       "theater": "goudse-schouwburg",

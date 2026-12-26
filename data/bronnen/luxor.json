@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-25",
+  "opgehaald": "2026-12-26",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -355,7 +355,7 @@
       "genre": "cabaret",
       "datum": "2027-01-12",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/rene-van-meurs-56912/"
     },
@@ -368,7 +368,7 @@
       "genre": "cabaret",
       "datum": "2027-01-13",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/rene-van-meurs-56912/"
     },
@@ -1233,19 +1233,6 @@
     {
       "theater": "oude-luxor",
       "artiesten": [
-        "Mus & Kapitein Kwaadbaard (8+)"
-      ],
-      "titel": "Gebaseerd op het boek van Kevin Hassing",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-28",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/mus-kapitein-kwaadbaard-8-58025/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
         "Huisgenoten"
       ],
       "titel": "De nieuwe romantische comedy",
@@ -1944,6 +1931,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/david-van-rosmalen-62343/"
+    },
+    {
+      "theater": "oude-luxor",
+      "artiesten": [
+        "Mus & Kapitein Kwaadbaard (8+)"
+      ],
+      "titel": "Gebaseerd op het boek van Kevin Hassing",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-28",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/mus-kapitein-kwaadbaard-8-58025/"
     }
   ],
   "recensies": {}
