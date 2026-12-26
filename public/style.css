@@ -2665,6 +2665,16 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-kop p { margin: 0; color: var(--zacht); }
 .stream-beeld { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--bg); color: var(--fg); }
 .stream-beeld img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; transition: transform .35s; }
+/* YouTube: de thumbnail is 4:3 met zwarte balken, het midden is precies 16:9; hij ligt over de titelkaart. */
+.stream-beeld.yt img { position: absolute; inset: 0; object-position: 50% 50%; }
+.stream-speler { width: min(1100px, calc(100vw - 32px)); max-width: none; padding: 0; border: 0; border-radius: 14px; background: #121212; color: #F4F4F7; overflow: hidden; }
+.stream-speler::backdrop { background: rgba(0, 0, 0, .8); }
+.stream-speler iframe { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 76vh; border: 0; background: #000; }
+.stream-speler-balk { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; padding: 10px 16px; }
+.stream-speler-balk p { margin: 0; flex: 1 1 200px; font-weight: 700; }
+.stream-speler-balk a { color: inherit; }
+.stream-speler-balk button { min-height: 44px; padding: 0 18px; border: 0; border-radius: 10px; background: var(--riso-yellow); color: #121212; font: inherit; font-weight: 700; cursor: pointer; }
+.stream-speler :is(a, button):focus-visible { outline: 3px solid #F4F4F7; outline-offset: 3px; }
 /* Onderin iets donkerder, zodat de knop en de naam van de dienst op elke foto leesbaar zijn. */
 .stream-beeld:not(.leeg)::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(0, 0, 0, .6)); }
 .stream-kaart { position: absolute; inset: 14px 14px auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-family: var(--font-display); font-weight: 900; font-size: 1.7rem; line-height: 1; text-transform: uppercase; overflow-wrap: anywhere; }

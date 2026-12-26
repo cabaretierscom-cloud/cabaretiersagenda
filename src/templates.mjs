@@ -1093,9 +1093,14 @@ ${tabBalk(path, section)}${noindex ? "" : `
     }).sort((x, y) => x.naam.localeCompare(y.naam, "nl") || x.titel.localeCompare(y.titel, "nl"));
   }
   const STREAM_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
+  const youtubeId = (s) => (s.platform === "YouTube" && new globalThis.URL(s.url).searchParams.get("v")) || "";
   const streamBeeld = (s, extra = "", lui = true) => {
     // `focus` in data/streamen.json gaat voor: de uitsnede van een affiche (4:5) past niet altijd liggend.
     const f = s.foto && (s.focus ? { ...s.foto, focus: s.focus } : s.foto);
+    // YouTube: de thumbnail van de video zelf, door de browser van de bezoeker bij YouTube geladen; eronder ligt de
+    // titelkaart, voor als het beeld er niet (meer) is.
+    const yt = !f?.bestand && youtubeId(s);
+    if (yt) return `<span class="stream-beeld yt" style="${ink(s.a.kleur)}" aria-hidden="true"><span class="stream-kaart">${esc(s.titel)}</span><img src="https://i.ytimg.com/vi/${esc(yt)}/hqdefault.jpg" alt=""${lui ? ' loading="lazy"' : ""} decoding="async" referrerpolicy="no-referrer" width="480" height="360">${extra}</span>`;
     return `<span class="stream-beeld${f?.bestand ? "" : " leeg"}" style="${ink(s.a.kleur)}" aria-hidden="true">${f?.bestand
       ? `<img src="${esc(f.bestand)}" alt=""${uitsnede(f, 16 / 9)}${lui ? ' loading="lazy"' : ""} decoding="async" width="${f.breedte || 800}" height="${f.hoogte || 1000}">`
       : `<span class="stream-kaart">${esc(s.titel)}</span>`}${extra}</span>`;
@@ -1188,10 +1193,10 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const PLAY = STREAM_PLAY, beeld = streamBeeld;
     const nieuwTab = '<span class="visually-hidden"> (opent in een nieuw tabblad)</span>';
     const speellijst = (s) => (s.metPagina ? `<a class="stream-speel" href="${artiestPad(s.artiest)}">Speellijst<span class="visually-hidden"> van ${esc(s.a.naam)}</span> ›</a>` : "");
-    const tegel = (s) => `<li class="stream-li"><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener">
+    const tegel = (s) => `<li class="stream-li"><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metJaar(s)} – ${s.naam}`)}"` : ""}>
       ${beeld(s, `<span class="stream-play">${PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
       <span class="stream-titel">${esc(metJaar(s))}</span>
-      <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}${s.plus ? " (met NPO Plus)" : ""}</span>${nieuwTab}
+      <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}${s.plus ? " (met NPO Plus)" : ""}</span>${youtubeId(s) ? "" : nieuwTab}
     </a>${speellijst(s)}</li>`;
     // De uitgelichte voorstelling: `uitgelicht: true` in data/streamen.json, anders de eerste gratis met een foto.
     const top = items.find((s) => s.uitgelicht) || items.find((s) => s.platform === "NPO Start" && !s.plus && s.foto?.bestand) || items.find((s) => s.foto?.bestand);
@@ -1227,7 +1232,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const betaald = diensten.filter((d) => !GRATIS.includes(d));
     const voorbeeld = opsomming(items.slice(0, 3).map((s) => `${s.naam} (${s.titel})`));
     const tekst = [
-      `<p>Niet elke avond kun je naar het theater. Gelukkig staan er ook cabaretvoorstellingen online. Op deze pagina staan ${n} voorstellingen die je kunt streamen op ${opsomming(diensten)}, zoals ${esc(voorbeeld)}. Klik op een voorstelling om haar meteen te bekijken bij de streamingdienst.${gratis.length ? ` ${opsomming(gratisOp)} ${gratisOp.length === 1 ? "is" : "zijn"} gratis${plus.length ? `, behalve de voorstellingen met het label NPO Plus: daarvoor heb je een abonnement op NPO Plus nodig` : ""}.` : ""}${betaald.length ? ` Voor ${opsomming(betaald)} heb je een abonnement nodig.` : ""}</p>`,
+      `<p>Niet elke avond kun je naar het theater. Gelukkig staan er ook cabaretvoorstellingen online. Op deze pagina staan ${n} voorstellingen die je kunt streamen op ${opsomming(diensten)}, zoals ${esc(voorbeeld)}. Klik op een voorstelling om haar meteen te bekijken${diensten.includes("YouTube") ? ": de video's van YouTube spelen op deze pagina, de andere bij de streamingdienst" : " bij de streamingdienst"}.${gratis.length ? ` ${opsomming(gratisOp)} ${gratisOp.length === 1 ? "is" : "zijn"} gratis${plus.length ? `, behalve de voorstellingen met het label NPO Plus: daarvoor heb je een abonnement op NPO Plus nodig` : ""}.` : ""}${betaald.length ? ` Voor ${opsomming(betaald)} heb je een abonnement nodig.` : ""}</p>`,
       opPagina.length ? `<p>Wil je een cabaretier ook live zien? ${new Set(opPagina.map((s) => s.artiest)).size} van deze artiesten staan nu of binnenkort in het theater, onder meer ${opsomming([...new Set(opPagina.map((s) => s.artiest))].slice(0, 6).map((id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`))}. Onder elke voorstelling staat een link naar de speellijst.</p>` : "",
       oudejaars.length ? `<p>Op ${oudejaarsOp} staan ook ${oudejaars.length} oudejaarsconferences, van ${oudejaars.at(-1).oudejaars} tot en met ${oudejaars[0].oudejaars}, met ${esc(opsomming([...new Set(oudejaars.map((s) => s.naam))].slice(0, 6)))} en meer. Wie er dit jaar een oudejaarsconference speelt, lees je bij <a href="/agenda/oudejaarsconference/">oudejaarsconferences in het theater</a>.</p>` : "",
       `<p>Het aanbod van streamingdiensten verandert vaak. ${betaald.length || diensten.includes("NPO Start") ? `We kijken elke nacht of de voorstellingen op ${opsomming(diensten.filter((d) => d !== "YouTube"))} nog te zien zijn en halen weg wat verdwenen is.` : ""}${diensten.includes("YouTube") ? " Van YouTube nemen we alleen hele voorstellingen op die op het kanaal van de artiest zelf staan." : ""}</p>`,
@@ -4150,6 +4155,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <p>Gebruik je <a href="/in-de-buurt/">Voorstellingen in de buurt</a> en geef je toestemming voor je locatie, dan rekent je eigen browser de afstand tot de theaters uit. Je locatie gaat niet naar ons of naar anderen en wordt niet bewaard. Wel onthoudt je eigen browser de plaats of postcode en de afstand van je laatste zoekopdracht (<code>cabaretiers-buurt</code>), of dat je vanaf je locatie zocht, zodat je de volgende keer meteen de voorstellingen in de buurt ziet. Heb je je browser al eerder toestemming gegeven voor je locatie, dan zoekt de pagina meteen vanaf je locatie, zonder het opnieuw te vragen; die toestemming trek je in via de instellingen van je browser.</p>
         <h2 id="video">Video's</h2>
         <p>Op sommige artiestpagina's staan video's van YouTube. Die laden pas als je erop klikt; dan maakt je browser verbinding met YouTube (in de privacyvriendelijke modus zonder cookies vooraf) en gelden de privacyregels van Google.</p>
+        <p>Op <a href="/streamen/">Cabaret streamen</a> laadt je browser de beelden bij de voorstellingen op YouTube rechtstreeks van YouTube, zodra ze in beeld komen. YouTube ziet dan je IP-adres, maar niet welke pagina je bekijkt. De video zelf laadt pas als je erop klikt, ook in de privacyvriendelijke modus.</p>
         <h2 id="podcasts">Podcasts</h2>
         <p>Op sommige artiestpagina's staat een podcast van de artiest. De knop <em>Luister</em> laadt de nieuwste aflevering pas als je erop klikt; dan haalt je browser het geluidsbestand op bij de dienst waar de podcast staat, en gelden de privacyregels van die dienst. Via de knoppen Apple Podcasts, Spotify of Website ga je naar die sites zelf. De namen van de podcasts en de nieuwste afleveringen halen we op uit de openbare podcastfeeds; wij geven daarbij geen gegevens over jou door.</p>
         <h2 id="kaarten">Kaarten van Google Maps</h2>
