@@ -853,7 +853,8 @@ ${tabBalk(path, section)}${noindex ? "" : `
         const aantal = plural(list.length, "speeldatum", "speeldata");
         const eigen = voorstellingPad.has(v.id), foto = fotoVan(v);
         const titel = eigen ? echteTitel(v.id) || v.titel : artistNames(v.id);
-        // Bij de premièrerijen: datum en zaal van de (eerste) première op het affiche (verzoek van de eigenaar, 25 december 2026).
+        // Bij de premièrerijen: datum en zaal van de (eerste) première op het affiche (verzoek van de eigenaar, 25 december 2026),
+        // met daaronder het aantal speeldata zoals in de andere rijen (verzoek van de eigenaar 26 december 2026).
         const pr = premiere ? list.find((g) => g.soort === "première") : null;
         const prZaal = pr ? T.get(pr.theater) : null;
         const prTekst = pr ? `Première ${fmt.dayMonth(pr.datum)}` : "";
@@ -868,7 +869,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
           <strong class="ftitel${titleClass(titel)}">${afbreken(titel)}</strong>
           ${eigen ? `<span class="fartiest">${esc(artistNames(v.id))}</span>` : ""}
           ${pr ? `<span class="fpremiere"><b>${esc(prTekst)}</b>${esc(prZaal.naam)}${prZaal.naam.includes(prZaal.plaats) ? "" : `, ${esc(prZaal.plaats)}`}</span>` : ""}
-          ${pr ? "" : `<span class="tag">${aantal}</span>`}
+          <span class="tag">${aantal}</span>
           </span>
           <span class="poster-stub"></span>
         </span>
