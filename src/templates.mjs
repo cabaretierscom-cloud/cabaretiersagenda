@@ -1127,7 +1127,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       schema: { type: "CollectionPage", kruimels: [["Podcasts", "/podcasts/"]], hoofd: lijstLd(PODCASTS.map((p) => [p.naam, `${podPad(p)}#podcast`])), extra: [...PODCASTS.map(podcastLd), faqLd(vragen, "/podcasts/")] } });
   }
   // Cabaret om te streamen (/streamen/, 26 december 2026, verzoek van de eigenaar): data/streamen.json, met de hand
-  // gekozen voorstellingen op streamingdiensten (Videoland en NPO Start). scripts/streamen.mjs kijkt elke nacht of de
+  // gekozen voorstellingen op streamingdiensten (Videoland, NPO Start en Netflix). scripts/streamen.mjs kijkt elke nacht of de
   // pagina nog bestaat en zet anders `weg`.
   const STREAMEN = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/streamen.json", import.meta.url), "utf8")).filter((s) => !s.weg && !s.fout); } catch { return []; }
@@ -1159,7 +1159,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const tegel = (s) => `<li class="stream-li"><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener">
       ${beeld(s, `<span class="stream-play">${PLAY}</span><span class="stream-dienst">${esc(s.platform)} ↗</span>`)}
       <span class="stream-titel">${esc(s.titel)}</span>
-      <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}</span>${nieuwTab}
+      <span class="stream-naam">${esc(s.naam)}${s.taal === "en" ? " · Engelstalig" : ""}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}</span>${nieuwTab}
     </a>${speellijst(s)}</li>`;
     // De uitgelichte voorstelling: `uitgelicht: true` in data/streamen.json, anders de eerste gratis met een foto.
     const top = items.find((s) => s.uitgelicht) || items.find((s) => s.platform === "NPO Start" && s.foto?.bestand) || items.find((s) => s.foto?.bestand);

@@ -1,6 +1,8 @@
 // Kijkt of de voorstellingen in data/streamen.json nog op de streamingdienst staan (/streamen/, december 2026).
 // Een pagina van Videoland die niet meer bestaat, stuurt door naar de voorpagina. NPO Start geeft ook voor een pagina
 // die niet bestaat gewoon antwoord, maar dan met de kale titel "NPO Start" in plaats van "<voorstelling> | NPO Start".
+// Netflix verbiedt robots in robots.txt, dus daar halen we niets op: of een voorstelling er nog staat, lezen we op de
+// pagina "online kijken" van FilmVandaag (`bron`): een link naar de titel op Netflix, of "niet te streamen".
 // Is een voorstelling verdwenen, dan krijgt de regel `weg` (datum), anders wordt `gecontroleerd` vandaag. Lukt een
 // verzoek niet, dan blijft de regel zoals hij was. Lijkt van een dienst ineens alles weg, dan is eerder de site
 // veranderd dan het aanbod: dan blijft alles staan en komt er een waarschuwing.
@@ -12,7 +14,14 @@ const vandaag = new Date().toLocaleDateString("sv", { timeZone: "Europe/Amsterda
 // true: staat er nog, false: verdwenen, null: niet te zeggen (storing, geweigerd).
 async function staatErNog(s) {
   const npo = s.platform === "NPO Start";
-  const r = await fetch(s.url, { redirect: npo ? "follow" : "manual", signal: AbortSignal.timeout(30000), headers: { "user-agent": "Mozilla/5.0 (compatible; CabaretiersBot; +https://www.cabaretiers.com/over/)" } });
+  const netflix = s.platform === "Netflix";
+  const r = await fetch(netflix ? s.bron : s.url, { redirect: npo || netflix ? "follow" : "manual", signal: AbortSignal.timeout(30000), headers: { "user-agent": "Mozilla/5.0 (compatible; CabaretiersBot; +https://www.cabaretiers.com/over/)" } });
+  if (netflix) {
+    if (r.status !== 200) return null;
+    const html = await r.text();
+    if (html.includes(`netflix.com/title/${s.url.match(/\d+$/)[0]}`)) return true;
+    return /niet te streamen/i.test(html) ? false : null;
+  }
   if (r.status === 404 || r.status === 410 || (r.status >= 300 && r.status < 400)) return false;
   if (r.status !== 200) return null;
   if (!npo) return true;
