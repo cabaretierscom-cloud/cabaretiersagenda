@@ -946,7 +946,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // plank, titel, schrijver en "bol.com ›" eronder. Elke omslag is een partnerlink (data-bol voor de klikmeting).
   // De rij staat twee keer in de HTML (verzoek van de eigenaar, 9 december 2026): `plek` "boven" alleen op de telefoon
   // (tot 900 px) onder "Nu in het theater", in plaats van de losse advertentie van het kleurvlak; "onder" alleen op de
-  // computer, onder "Het jaar goed afsluiten". CSS toont er één.
+  // computer, onder de rij Theaters. CSS toont er één.
   // Volgorde (verzoek van de eigenaar, 9 december 2026): de meeste klikken in de laatste 28 dagen eerst (uitgaande
   // klikken uit data/ga-dashboard.json, product via subid in de link); bij gelijke stand de volgorde van data/bol.json.
   function lachendLezen(plek) {
@@ -1623,12 +1623,9 @@ ${podcastRij()}
     const nu = nuInTheater();
     const zalen = theaterKaartjes();
     const clubs = comedyclubs();
-    // Oudejaarsconferences met een affiche, als eigen rij onder de cijfers (verzoek van de eigenaar, november 2026).
-    // Verdwijnt vanzelf als er geen komende oudejaarsconferences met een foto meer zijn.
-    // Voorstellingen die binnenkort in première gaan, als rij boven het jaar goed afsluiten (verzoek van de eigenaar, 25 december 2026).
+    // Voorstellingen die binnenkort in première gaan, als rij onder de snelkoppelingen (verzoek van de eigenaar, 25 december 2026).
     const premiereIds = new Set(up.filter((g) => g.soort === "première" && g.status !== "geannuleerd").map((g) => g.voorstelling));
     const premieres = premiereIds.size ? nuInTheater(() => true, (v) => premiereIds.has(v.id), { premiere: true }) : "";
-    const oudejaars = GENRES.oudejaarsconference ? nuInTheater(() => true, (v) => genresVanV(v).includes("oudejaarsconference"), { zonderTitel: true }) : "";
     // Kindervoorstellingen met een affiche, als rij onder de podcasts (verzoek van de eigenaar, 25 december 2026).
     const kinder = GENRES.kindervoorstellingen ? nuInTheater(() => true, (v) => genresVanV(v).includes("kindervoorstellingen"), { zonderTitel: true }) : "";
     // Elk bezoek een andere kleur voor het kopvlak, nooit twee keer achter elkaar dezelfde (verzoek van de eigenaar,
@@ -1671,14 +1668,6 @@ ${premieres ? `
     <p><a href="/agenda/premieres/" aria-label="Alle premières">Premières</a></p>
   </div>
   ${strip("strip-premiere", "Binnenkort in première", premieres)}
-</section>` : ""}
-${oudejaars ? `
-<section class="wall wall-oudejaars" aria-labelledby="oudejaars-title">
-  <div class="wrap wall-head">
-    <h2 id="oudejaars-title">Het jaar goed afsluiten</h2>
-    <p><a href="${genrePad("oudejaarsconference")}" aria-label="Alle oudejaarsconferences">Oudejaars</a></p>
-  </div>
-  ${strip("strip-oudejaars", "Oudejaarsconferences in het theater", oudejaars)}
 </section>` : ""}
 
 ${zalen ? `

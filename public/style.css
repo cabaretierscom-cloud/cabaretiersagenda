@@ -378,7 +378,7 @@ details.keuze:not([open]) .keuze-lijst { display: none; }
 .poster-zaal .poster-beeld img { object-position: 50% 50%; }
 .poster-zaal .where { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .wall-zalen { padding-top: 20px; }
-.wall.wall-oudejaars, .wall.wall-premiere { padding-top: 40px; } /* ruimte onder het cijferblok, ook op de telefoon */
+.wall.wall-premiere { padding-top: 40px; } /* ruimte onder het cijferblok, ook op de telefoon */
 /* Zit het gezicht bovenin, dan komen de sterren onderaan het beeld. */
 /* De recensiesterren staan altijd onder in de foto (ook als het gezicht laag staat), bij alle affiches gelijk. */
 .poster-sterren.onder { top: auto; bottom: 18px; }
@@ -849,7 +849,7 @@ a.label-genre:active, a.label-soort:active { transform: scale(.96); }
 .home-zoek input:focus, .home-zoek input:focus-visible { outline: none; }
 .home-zoek button { position: absolute; top: 3px; right: 3px; bottom: 3px; display: inline-flex; align-items: center; justify-content: center; padding: 0 24px; border: 0; border-left: 3px dotted var(--kop-veldrand, #121212); border-radius: 0 9px 9px 0; background: #fff; color: #121212; font: 800 1.4rem var(--font-display); text-transform: lowercase; cursor: pointer; }
 .home-zoek button:focus-visible { outline: 3px solid var(--kop-inkt, #121212); outline-offset: -6px; }
-/* De tegels Vanavond, Dit weekend … onder Nu in het theater, boven Het jaar goed afsluiten (verzoek van de eigenaar, november 2026). */
+/* De tegels Vanavond, Dit weekend … onder Nu in het theater, boven Binnenkort in première (verzoek van de eigenaar, november 2026). */
 .home-snel-blok { padding-top: 32px; }
 .home-snel-blok .wall-head { margin-bottom: 12px; }
 .home-snel-blok .home-snel { margin: 0; }
