@@ -224,6 +224,8 @@ export function createTemplates(db, { ga = null } = {}) {
       ["comedyclubs", "/comedy-clubs/", "Comedy Clubs"],
       ["plaatsen", "/plaatsen/", "Plaatsen"],
       ["festivals", "/festivals/", "Festivals"],
+      ["podcasts", "/podcasts/", "Podcasts"],
+      ["streamen", "/streamen/", "Streamen"],
       ["nieuws", "/nieuws/", "Nieuws"],
     ].map(([key, href, label]) =>
       `<a href="${href}"${key === section ? ' aria-current="page"' : ""}>${label}</a>`).join("")
