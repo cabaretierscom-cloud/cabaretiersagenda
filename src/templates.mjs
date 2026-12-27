@@ -1108,9 +1108,9 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // Op de homepage onder Podcasts: de rij "Shows streamen" (verzoek van de eigenaar 26 december 2026), één voorstelling per
   // artiest, de meest bekeken artiesten van de laatste 28 dagen eerst, bij gelijke stand gratis voorstellingen eerst; elke
   // tegel gaat naar de streamingdienst, "Alle shows" naar /streamen/.
+  const bekeken = (s) => (s.metPagina ? weergaven({ artiesten: [s.artiest] }) : 0);
   function streamRij() {
     const gezien = new Set();
-    const bekeken = (s) => (s.metPagina ? weergaven({ artiesten: [s.artiest] }) : 0);
     const gratis = (s) => ["NPO Start", "YouTube"].includes(s.platform) && !s.plus;
     const lijst = streamItems().filter((s) => s.foto?.bestand)
       .sort((x, y) => bekeken(y) - bekeken(x) || gratis(y) - gratis(x) || Boolean(x.oudejaars) - Boolean(y.oudejaars) || (y.oudejaars || 0) - (x.oudejaars || 0))
@@ -1197,8 +1197,9 @@ ${tabBalk(path, section)}${noindex ? "" : `
     // bij een oudejaarsconference het jaar in `oudejaars`; zonder jaar valt een voorstelling weg als je op jaar filtert.
     const jarenVan = (s) => [s.oudejaars || s.jaar || []].flat();
     // Het jaar staat voor de naam en bepaalt de volgorde: nieuwste eerst, zonder jaar achteraan (verzoek van de eigenaar,
-    // 27 december 2026).
+    // 27 december 2026); binnen een jaar de meest bekeken artiesten eerst, net als in de affichewanden (`bekeken()`).
     const nieuwste = (s) => Math.max(0, ...jarenVan(s));
+    const volgorde = (x, y) => nieuwste(y) - nieuwste(x) || bekeken(y) - bekeken(x);
     const jaarTekst = (s) => (jarenVan(s).length ? `<span class="stream-jaartal">${jarenVan(s).join("-")} ·</span> ` : "");
     const gegevens = (s) => ` data-zoek="${esc([metJaar(s), s.naam, s.plus ? "NPO Plus" : s.platform, ...jarenVan(s), s.oudejaars ? "oudejaarsconference" : ""].join(" "))}" data-jaar="${jarenVan(s).join(" ")}"${s.oudejaars ? " data-oud" : ""}${s.plus ? " data-plus" : ""}`;
     const tegel = (s) => `<li class="stream-li"${gegevens(s)}><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metJaar(s)} – ${s.naam}`)}"` : ""}>
@@ -1233,8 +1234,8 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const rijen = diensten.map((d) => {
       const lijst = items.filter((s) => s.platform === d);
       const plus = lijst.filter((s) => s.plus).length;
-      const oudejaars = lijst.filter((s) => s.oudejaars).sort((x, y) => y.oudejaars - x.oudejaars);
-      const rest = lijst.filter((s) => !s.oudejaars).sort((x, y) => nieuwste(y) - nieuwste(x));
+      const oudejaars = lijst.filter((s) => s.oudejaars).sort(volgorde);
+      const rest = lijst.filter((s) => !s.oudejaars).sort(volgorde);
       const oudId = d === "NPO Start" ? "oudejaarsconferences" : `oudejaarsconferences-${slugVan(d)}`;
       return `<section class="stream-rij" aria-labelledby="stream-${slugVan(d)}">
         <div class="stream-rij-kop"><h2 id="stream-${slugVan(d)}">${esc(d)}</h2><p data-soort="${GRATIS.includes(d) ? "Gratis" : "Met abonnement"}">${GRATIS.includes(d) ? "Gratis" : "Met abonnement"} · ${voorstellingen(lijst.length)}${plus ? `, waarvan ${plus} alleen met NPO Plus` : ""}</p></div>
