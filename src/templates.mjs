@@ -1196,11 +1196,15 @@ ${tabBalk(path, section)}${noindex ? "" : `
     // Voor de zoekbalk en filters (agenda.js): `jaar` in data/streamen.json (een getal of een lijst, met bron in `jaarBron`),
     // bij een oudejaarsconference het jaar in `oudejaars`; zonder jaar valt een voorstelling weg als je op jaar filtert.
     const jarenVan = (s) => [s.oudejaars || s.jaar || []].flat();
+    // Het jaar staat voor de naam en bepaalt de volgorde: nieuwste eerst, zonder jaar achteraan (verzoek van de eigenaar,
+    // 27 december 2026).
+    const nieuwste = (s) => Math.max(0, ...jarenVan(s));
+    const jaarTekst = (s) => (jarenVan(s).length ? `<span class="stream-jaartal">${jarenVan(s).join("-")} ·</span> ` : "");
     const gegevens = (s) => ` data-zoek="${esc([metJaar(s), s.naam, s.plus ? "NPO Plus" : s.platform, ...jarenVan(s), s.oudejaars ? "oudejaarsconference" : ""].join(" "))}" data-jaar="${jarenVan(s).join(" ")}"${s.oudejaars ? " data-oud" : ""}${s.plus ? " data-plus" : ""}`;
     const tegel = (s) => `<li class="stream-li"${gegevens(s)}><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metJaar(s)} – ${s.naam}`)}"` : ""}>
       ${beeld(s, `<span class="stream-play">${PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
-      <span class="stream-titel">${esc(metJaar(s))}</span>
-      <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}${s.plus ? " (met NPO Plus)" : ""}</span>${youtubeId(s) ? "" : nieuwTab}
+      <span class="stream-titel">${esc(s.titel)}</span>
+      <span class="stream-naam">${jaarTekst(s)}${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}${s.plus ? " (met NPO Plus)" : ""}</span>${youtubeId(s) ? "" : nieuwTab}
     </a>${speellijst(s)}</li>`;
     // De uitgelichte voorstelling: `uitgelicht: true` in data/streamen.json, anders de eerste gratis met een foto.
     const top = items.find((s) => s.uitgelicht) || items.find((s) => s.platform === "NPO Start" && !s.plus && s.foto?.bestand) || items.find((s) => s.foto?.bestand);
@@ -1208,7 +1212,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
         ${beeld(top, "", false)}
         <div class="stream-top-tekst">
           <h2 id="stream-top-titel">${esc(top.titel)}</h2>
-          <p>${esc(top.naam)}</p>
+          <p>${jaarTekst(top)}${esc(top.naam)}</p>
           <div class="stream-top-knoppen"><a class="stream-kijk" href="${esc(top.url)}" target="_blank" rel="noopener">${PLAY}<span>Kijk ${isGratis(top) ? "gratis " : ""}op ${esc(top.platform)}</span>${nieuwTab}</a>${speellijst(top)}</div>
         </div>
       </article>` : "";
@@ -1230,7 +1234,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       const lijst = items.filter((s) => s.platform === d);
       const plus = lijst.filter((s) => s.plus).length;
       const oudejaars = lijst.filter((s) => s.oudejaars).sort((x, y) => y.oudejaars - x.oudejaars);
-      const rest = lijst.filter((s) => !s.oudejaars);
+      const rest = lijst.filter((s) => !s.oudejaars).sort((x, y) => nieuwste(y) - nieuwste(x));
       const oudId = d === "NPO Start" ? "oudejaarsconferences" : `oudejaarsconferences-${slugVan(d)}`;
       return `<section class="stream-rij" aria-labelledby="stream-${slugVan(d)}">
         <div class="stream-rij-kop"><h2 id="stream-${slugVan(d)}">${esc(d)}</h2><p data-soort="${GRATIS.includes(d) ? "Gratis" : "Met abonnement"}">${GRATIS.includes(d) ? "Gratis" : "Met abonnement"} · ${voorstellingen(lijst.length)}${plus ? `, waarvan ${plus} alleen met NPO Plus` : ""}</p></div>
