@@ -2765,6 +2765,8 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-thuis .stream-tegel:focus-visible .stream-beeld { outline: 3px solid var(--ink); outline-offset: 4px; }
 .stream-thuis .stream-titel { margin-top: 14px; }
 @media (max-width: 760px) { .stream-thuis .stream-tegel { width: 240px; } }
+/* Meer ruimte tussen Shows streamen en Voor de kleintjes (27 december 2026, verzoek van de eigenaar; tot dan 16 px). */
+.stream-thuis + .wall-kinder { padding-top: 40px; }
 
 /* Artiestpagina: shows om te streamen onder de speellijst (27 december 2026, verzoek van de eigenaar), dezelfde tegels
    als op de homepage in het raster van /streamen/. */
