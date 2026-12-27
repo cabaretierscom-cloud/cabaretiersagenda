@@ -1145,6 +1145,25 @@ ${tabBalk(path, section)}${noindex ? "" : `
         ${rest.length ? `<details class="bio-meer stream-meer"><summary>Toon alle ${lijst.length} shows</summary>${raster(rest)}</details>` : ""}
       </section>`;
   }
+  // Een tegel in een rij om opzij te vegen (homepage en de oudejaarspagina); YouTube speelt op de pagina zelf af.
+  const streamRijTegel = (s) => {
+    const dienst = s.plus ? "NPO Plus" : esc(s.platform);
+    return `<a class="pod-tegel stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtube(s)}>
+      ${streamBeeld(s, `<span class="stream-play">${STREAM_PLAY}</span><span class="stream-dienst">${dienst} ↗</span>`)}
+      <span class="stream-titel">${esc(s.titel)}</span>
+      <span class="stream-naam">${jaarTekst(s)}${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${dienst}${youtubeId(s) ? "" : " (opent in een nieuw tabblad)"}</span>
+    </a>`;
+  };
+  // Op /agenda/oudejaarsconference/, onder de boekadvertentie en boven de voorstellingen (27 december 2026, verzoek van de
+  // eigenaar): alle oudejaarsconferences uit data/streamen.json, nieuwste jaar eerst.
+  function oudejaarsTerugkijken() {
+    const lijst = streamItems().filter((s) => s.oudejaars).sort(streamVolgorde);
+    if (lijst.length < 3) return "";
+    return `<section class="stream-thuis stream-terugkijken" aria-labelledby="terugkijken-titel">
+        <div class="stream-artiest-kop"><h2 class="sub-head" id="terugkijken-titel">Oudejaarsconferences terugkijken</h2><p><a href="/streamen/">Meer shows streamen</a></p></div>
+        ${strip("strip-terugkijken", "Oudejaarsconferences om terug te kijken", lijst.map(streamRijTegel).join(""))}
+      </section>`;
+  }
   // Op de homepage onder Podcasts: de rij "Shows streamen" (verzoek van de eigenaar 26 december 2026), één voorstelling per
   // artiest (de nieuwste), in de volgorde van /streamen/ (27 december 2026, verzoek van de eigenaar): nieuwste jaar eerst,
   // binnen een jaar de meest bekeken artiesten; oudejaarsconferences staan er niet in, net als standaard op /streamen/.
@@ -1156,14 +1175,9 @@ ${tabBalk(path, section)}${noindex ? "" : `
       .filter((s) => !gezien.has(s.naam) && gezien.add(s.naam))
       .slice(0, 16);
     if (lijst.length < 3) return "";
-    const tegel = (s) => `<a class="pod-tegel stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener">
-      ${streamBeeld(s, `<span class="stream-play">${STREAM_PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
-      <span class="stream-titel">${esc(s.titel)}</span>
-      <span class="stream-naam">${jaarTekst(s)}${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${s.plus ? "NPO Plus" : esc(s.platform)} (opent in een nieuw tabblad)</span>
-    </a>`;
     return `<section class="wall stream-thuis kleine-kop" aria-labelledby="stream-rij-titel">
   <div class="wrap wall-head"><h2 id="stream-rij-titel">Shows streamen</h2><p><a href="/streamen/">Alle shows</a></p></div>
-  ${strip("strip-streamen", "Cabaretvoorstellingen om thuis te streamen", lijst.map(tegel).join(""))}
+  ${strip("strip-streamen", "Cabaretvoorstellingen om thuis te streamen", lijst.map(streamRijTegel).join(""))}
 </section>`;
   }
   // /podcasts/ (verzoek van de eigenaar 26 december 2026): alle podcasts als raster van tegels, Nederlandstalig en
@@ -3540,6 +3554,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     <section class="block wrap az-blok zaal-lijst genre-lijst" aria-labelledby="lijst-titel">
       ${info.intro ? info.intro(list) : ""}
       ${bolBlok({ genre: g })}
+      ${g === "oudejaarsconference" ? oudejaarsTerugkijken() : ""}
       <h2 class="sub-head" id="lijst-titel">${list.length > MAX ? "Eerstvolgende voorstellingen" : "Alle voorstellingen"}</h2>
       ${filterHtml}
       ${groot ? groot.html : `<div id="gigs">${monthGroups(list, { verbergGenre: g })}</div>
@@ -4205,7 +4220,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <p>Gebruik je <a href="/in-de-buurt/">Voorstellingen in de buurt</a> en geef je toestemming voor je locatie, dan rekent je eigen browser de afstand tot de theaters uit. Je locatie gaat niet naar ons of naar anderen en wordt niet bewaard. Wel onthoudt je eigen browser de plaats of postcode en de afstand van je laatste zoekopdracht (<code>cabaretiers-buurt</code>), of dat je vanaf je locatie zocht, zodat je de volgende keer meteen de voorstellingen in de buurt ziet. Heb je je browser al eerder toestemming gegeven voor je locatie, dan zoekt de pagina meteen vanaf je locatie, zonder het opnieuw te vragen; die toestemming trek je in via de instellingen van je browser.</p>
         <h2 id="video">Video's</h2>
         <p>Op sommige artiestpagina's staan video's van YouTube. Die laden pas als je erop klikt; dan maakt je browser verbinding met YouTube (in de privacyvriendelijke modus zonder cookies vooraf) en gelden de privacyregels van Google.</p>
-        <p>Op <a href="/streamen/">Cabaret streamen</a> en bij de shows om te streamen op artiestpagina's laadt je browser de beelden bij de voorstellingen op YouTube rechtstreeks van YouTube, zodra ze in beeld komen. YouTube ziet dan je IP-adres, maar niet welke pagina je bekijkt. De video zelf laadt pas als je erop klikt, ook in de privacyvriendelijke modus.</p>
+        <p>Op <a href="/streamen/">Cabaret streamen</a>, bij de shows om te streamen op artiestpagina's en bij de <a href="/agenda/oudejaarsconference/">oudejaarsconferences</a> om terug te kijken laadt je browser de beelden bij de voorstellingen op YouTube rechtstreeks van YouTube, zodra ze in beeld komen. YouTube ziet dan je IP-adres, maar niet welke pagina je bekijkt. De video zelf laadt pas als je erop klikt, ook in de privacyvriendelijke modus.</p>
         <h2 id="podcasts">Podcasts</h2>
         <p>Op sommige artiestpagina's staat een podcast van de artiest. De knop <em>Luister</em> laadt de nieuwste aflevering pas als je erop klikt; dan haalt je browser het geluidsbestand op bij de dienst waar de podcast staat, en gelden de privacyregels van die dienst. Via de knoppen Apple Podcasts, Spotify of Website ga je naar die sites zelf. De namen van de podcasts en de nieuwste afleveringen halen we op uit de openbare podcastfeeds; wij geven daarbij geen gegevens over jou door.</p>
         <h2 id="kaarten">Kaarten van Google Maps</h2>

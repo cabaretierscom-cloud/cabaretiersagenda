@@ -2779,3 +2779,9 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 /* De afstand in een agendarij: een klein knopje achter de naam van het theater. Zwaarder dan ".gig .venue span", dat er
    sinds het speldje los naast de zaal staat een balk over de hele breedte van maakte (27 december 2026, verzoek van de eigenaar). */
 .gig .venue .buurt-afstand { display: inline-block; font-size: .8rem; color: var(--ink); margin: 0; }
+
+/* Oudejaarsconferences terugkijken op /agenda/oudejaarsconference/ (27 december 2026, verzoek van de eigenaar): de tegels
+   van de homepage, de rij loopt door tot de rand van het scherm. */
+.stream-terugkijken { margin: 32px 0 36px; }
+.stream-terugkijken .strip-wrap { margin-inline: calc((100% - var(--vb, 100vw)) / 2); }
+.stream-terugkijken .strip { margin-top: 0; }
