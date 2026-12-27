@@ -1105,22 +1105,30 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ? `<img src="${esc(f.bestand)}" alt=""${uitsnede(f, 16 / 9)}${lui ? ' loading="lazy"' : ""} decoding="async" width="${f.breedte || 800}" height="${f.hoogte || 1000}">`
       : `<span class="stream-kaart">${esc(s.titel)}</span>`}${extra}</span>`;
   };
-  // Op de homepage onder Podcasts: de rij "Shows streamen" (verzoek van de eigenaar 26 december 2026), één voorstelling per
-  // artiest, de meest bekeken artiesten van de laatste 28 dagen eerst, bij gelijke stand gratis voorstellingen eerst; elke
-  // tegel gaat naar de streamingdienst, "Alle shows" naar /streamen/.
   const bekeken = (s) => (s.metPagina ? weergaven({ artiesten: [s.artiest] }) : 0);
+  // Voor de zoekbalk en filters (agenda.js): `jaar` in data/streamen.json (een getal of een lijst, met bron in `jaarBron`),
+  // bij een oudejaarsconference het jaar in `oudejaars`; zonder jaar valt een voorstelling weg als je op jaar filtert.
+  const jarenVan = (s) => [s.oudejaars || s.jaar || []].flat();
+  // Het jaar staat voor de naam en bepaalt de volgorde: nieuwste eerst, zonder jaar achteraan (verzoek van de eigenaar,
+  // 27 december 2026); binnen een jaar de meest bekeken artiesten eerst, net als in de affichewanden (`bekeken()`).
+  const nieuwste = (s) => Math.max(0, ...jarenVan(s));
+  const streamVolgorde = (x, y) => nieuwste(y) - nieuwste(x) || bekeken(y) - bekeken(x);
+  const jaarTekst = (s) => (jarenVan(s).length ? `<span class="stream-jaartal">${jarenVan(s).join("-")} ·</span> ` : "");
+  // Op de homepage onder Podcasts: de rij "Shows streamen" (verzoek van de eigenaar 26 december 2026), één voorstelling per
+  // artiest (de nieuwste), in de volgorde van /streamen/ (27 december 2026, verzoek van de eigenaar): nieuwste jaar eerst,
+  // binnen een jaar de meest bekeken artiesten; oudejaarsconferences staan er niet in, net als standaard op /streamen/.
   function streamRij() {
     const gezien = new Set();
     const gratis = (s) => ["NPO Start", "YouTube"].includes(s.platform) && !s.plus;
-    const lijst = streamItems().filter((s) => s.foto?.bestand)
-      .sort((x, y) => bekeken(y) - bekeken(x) || gratis(y) - gratis(x) || Boolean(x.oudejaars) - Boolean(y.oudejaars) || (y.oudejaars || 0) - (x.oudejaars || 0))
+    const lijst = streamItems().filter((s) => s.foto?.bestand && !s.oudejaars)
+      .sort((x, y) => streamVolgorde(x, y) || gratis(y) - gratis(x))
       .filter((s) => !gezien.has(s.naam) && gezien.add(s.naam))
       .slice(0, 16);
     if (lijst.length < 3) return "";
     const tegel = (s) => `<a class="pod-tegel stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener">
       ${streamBeeld(s, `<span class="stream-play">${STREAM_PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
-      <span class="stream-titel">${esc(s.oudejaars && !s.titel.includes(s.oudejaars) ? `${s.titel} (${s.oudejaars})` : s.titel)}</span>
-      <span class="stream-naam">${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${s.plus ? "NPO Plus" : esc(s.platform)} (opent in een nieuw tabblad)</span>
+      <span class="stream-titel">${esc(s.titel)}</span>
+      <span class="stream-naam">${jaarTekst(s)}${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${s.plus ? "NPO Plus" : esc(s.platform)} (opent in een nieuw tabblad)</span>
     </a>`;
     return `<section class="wall stream-thuis kleine-kop" aria-labelledby="stream-rij-titel">
   <div class="wrap wall-head"><h2 id="stream-rij-titel">Shows streamen</h2><p><a href="/streamen/">Alle shows</a></p></div>
@@ -1193,14 +1201,6 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const PLAY = STREAM_PLAY, beeld = streamBeeld;
     const nieuwTab = '<span class="visually-hidden"> (opent in een nieuw tabblad)</span>';
     const speellijst = (s) => (s.metPagina ? `<a class="stream-speel" href="${artiestPad(s.artiest)}">Speellijst<span class="visually-hidden"> van ${esc(s.a.naam)}</span> ›</a>` : "");
-    // Voor de zoekbalk en filters (agenda.js): `jaar` in data/streamen.json (een getal of een lijst, met bron in `jaarBron`),
-    // bij een oudejaarsconference het jaar in `oudejaars`; zonder jaar valt een voorstelling weg als je op jaar filtert.
-    const jarenVan = (s) => [s.oudejaars || s.jaar || []].flat();
-    // Het jaar staat voor de naam en bepaalt de volgorde: nieuwste eerst, zonder jaar achteraan (verzoek van de eigenaar,
-    // 27 december 2026); binnen een jaar de meest bekeken artiesten eerst, net als in de affichewanden (`bekeken()`).
-    const nieuwste = (s) => Math.max(0, ...jarenVan(s));
-    const volgorde = (x, y) => nieuwste(y) - nieuwste(x) || bekeken(y) - bekeken(x);
-    const jaarTekst = (s) => (jarenVan(s).length ? `<span class="stream-jaartal">${jarenVan(s).join("-")} ·</span> ` : "");
     const gegevens = (s) => ` data-zoek="${esc([metJaar(s), s.naam, s.plus ? "NPO Plus" : s.platform, ...jarenVan(s), s.oudejaars ? "oudejaarsconference" : ""].join(" "))}" data-jaar="${jarenVan(s).join(" ")}" data-dienst="${slugVan(s.platform)}"${s.oudejaars ? " data-oud" : ""}${s.plus ? " data-plus" : ""}`;
     const youtube = (s) => (youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metJaar(s)} – ${s.naam}`)}"` : "");
     const tegel = (s) => `<li class="stream-li${s === top ? " bovenaan" : ""}"${gegevens(s)}><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtube(s)}>
@@ -1211,7 +1211,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     // De uitgelichte voorstelling is de eerste in de volgorde (verzoek van de eigenaar, 27 december 2026), zonder
     // de oudejaarsconferences (die staan standaard uit), en met een eigen beeld. In de lijst eronder is ze verborgen
     // (`bovenaan`, CSS), tot je zoekt of een jaar of dienst kiest: dan valt de uitgelichte voorstelling weg.
-    const opVolgorde = [...items].sort(volgorde);
+    const opVolgorde = [...items].sort(streamVolgorde);
     const top = opVolgorde.find((s) => !s.oudejaars && s.foto?.bestand);
     const uitgelicht = top ? `<article class="stream-top" aria-labelledby="stream-top-titel">
         ${beeld(top, "", false)}
