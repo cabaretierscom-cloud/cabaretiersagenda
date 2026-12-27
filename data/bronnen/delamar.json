@@ -1,7 +1,7 @@
 {
   "bron": "delamar",
   "naam": "DeLaMar",
-  "opgehaald": "2026-12-26",
+  "opgehaald": "2026-12-27",
   "theaters": [
     {
       "id": "delamar",
@@ -116,32 +116,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/tis-hier-geen-hotel-3/"
-    },
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "Chantal Janzen"
-      ],
-      "titel": "Cabaret",
-      "genre": "toneel",
-      "datum": "2026-12-26",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/cabaret/"
-    },
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "Chantal Janzen"
-      ],
-      "titel": "Cabaret",
-      "genre": "toneel",
-      "datum": "2026-12-26",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
     {
       "theater": "delamar",
@@ -360,7 +334,7 @@
       "genre": "toneel",
       "datum": "2027-01-16",
       "tijd": "15:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },

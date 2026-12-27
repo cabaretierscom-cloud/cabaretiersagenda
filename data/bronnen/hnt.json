@@ -1,7 +1,7 @@
 {
   "bron": "hnt",
   "naam": "Het Nationale Theater",
-  "opgehaald": "2026-12-26",
+  "opgehaald": "2026-12-27",
   "theaters": [
     {
       "id": "koninklijke-schouwburg",
@@ -13,46 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Alba theaterhuis"
-      ],
-      "titel": "Rendier, raak mij! (6+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-26",
-      "tijd": "13:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/rendier-raak-mij-6-fh25"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Alba theaterhuis"
-      ],
-      "titel": "Rendier, raak mij! (6+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-26",
-      "tijd": "16:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/rendier-raak-mij-6-fh25"
-    },
     {
       "theater": {
         "id": "theater-aan-het-spui-den-haag",
@@ -217,46 +177,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.hnt.nl/nl/voorstellingen/mus-kapitein-kwaadbaard-8-dj1d"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Om de hoek woont een struik (8+)"
-      ],
-      "titel": "Feikeshuis | Plankton",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-02",
-      "tijd": "13:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/om-de-hoek-woont-een-struik-8-ngrj"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Om de hoek woont een struik (8+)"
-      ],
-      "titel": "Feikeshuis | Plankton",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-02",
-      "tijd": "15:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/om-de-hoek-woont-een-struik-8-ngrj"
     }
   ],
   "recensies": {
@@ -279,13 +199,6 @@
         "medium": "Theaterparadijs",
         "sterren": 4,
         "citaat": "wat er met alle doeken en lijnen op het toneel wordt gedaan grenst aan het ongelofelijke"
-      }
-    ],
-    "https://www.hnt.nl/nl/voorstellingen/om-de-hoek-woont-een-struik-8-ngrj": [
-      {
-        "medium": "NRC",
-        "sterren": null,
-        "citaat": "Een wonderlijk feest van winkelwagentjes in polonaise, discoënde flatgebouwen en een schuchter flirtende treurwilg. De wereld, zo blijkt heeft de mens niet nodig om een feestje te vieren"
       }
     ]
   }

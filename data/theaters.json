@@ -557,6 +557,14 @@
     "website": "https://www.brecht.be"
   },
   {
+    "id": "cc-bredene",
+    "naam": "CC Bredene",
+    "plaats": "Bredene",
+    "land": "BE",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "mec-staf-versluys-bredene",
     "naam": "MEC Staf Versluys",
     "plaats": "Bredene",
@@ -2067,6 +2075,14 @@
     "website": "https://www.mortsel.be"
   },
   {
+    "id": "schouwburg-mlc-mortsel",
+    "naam": "Schouwburg MLC",
+    "plaats": "Mortsel",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://www.mortsel.be"
+  },
+  {
     "id": "cc-nova-nazareth",
     "naam": "CC Nova",
     "plaats": "Nazareth",
@@ -3271,7 +3287,10 @@
       "bron": "https://puncher.nl/alkmaar/",
       "breedte": 400,
       "hoogte": 400,
-      "focus": [0.5, 0]
+      "focus": [
+        0.5,
+        0
+      ]
     },
     "placeholder": {
       "bestand": "/fotos/theaters/puncher-comedy-club-logo.jpg",
