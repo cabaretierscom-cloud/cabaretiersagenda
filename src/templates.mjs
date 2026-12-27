@@ -3385,6 +3385,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     },
     oudejaarsconference: {
       kop: `Oudejaarsconference ${oudejaarsJaar}`, meervoud: "oudejaarsvoorstellingen", wie: "cabaretiers", kleur: "rood",
+      // Kop boven de lijst en tekst in de zoekbalk (27 december 2026, verzoek van de eigenaar).
+      lijstKop: "Aankomende conferences", zoekVoorbeeld: "Zoek op artiest, plaats of theater",
       // Google beantwoordt "wie doet de oudejaarsconference" zelf; de titel belooft daarom ook het hele theateraanbod
       // (Search Console, december 2026: 1.609 vertoningen op positie 5,8 met 2,7% klikken). Met de tv-naam: zie onder GENRE_INFO.
       titel: `Oudejaarsconference ${oudejaarsJaar}: op tv en alle theatershows`,
@@ -3538,7 +3540,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     // /artiesten/. Zoeken en filters staan als ronde knopjes direct boven de lijst.
     const MAX = 150, groot = list.length > MAX ? zoekbareLijst(list, { max: MAX, genre: g, metFilters: false }) : null;
     const eerste = groot ? groot.eerste : list;
-    const filterHtml = groot ? filters(list, { genre: false, afstand: true, icoon: true }) : list.length > 12 ? filters(list, { maand: true, afstand: true, icoon: true }) : "";
+    const zoekTekst = info.zoekVoorbeeld ? { voorbeeld: info.zoekVoorbeeld } : {};
+    const filterHtml = groot ? filters(list, { genre: false, afstand: true, icoon: true, ...zoekTekst }) : list.length > 12 ? filters(list, { maand: true, afstand: true, icoon: true, ...zoekTekst }) : "";
     // Korte namen in de rij (verzoek van de eigenaar, november 2026); het huidige genre staat vooraan, zodat je ziet waar je bent.
     const KORT = { muzikaal: "Muzikaal", actueel: "Actueel", improvisatie: "Improvisatie", engelstalig: "Engelstalig" };
     const genreRij = `<nav class="periode genre-rij" aria-label="Genres">${[g, ...GENRE_PAGINAS.filter((x) => x !== g)].map((x) => `<a href="${genrePad(x)}"${x === g ? ' aria-current="page"' : ""}>${esc(KORT[x] || GENRE_INFO[x].kop.replace(/ \d{4}$/, ""))} <span class="genre-n">${genreLijst(x).length}</span></a>`).join("")}</nav>`;
@@ -3555,7 +3558,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       ${info.intro ? info.intro(list) : ""}
       ${bolBlok({ genre: g })}
       ${g === "oudejaarsconference" ? oudejaarsTerugkijken() : ""}
-      <h2 class="sub-head" id="lijst-titel">${list.length > MAX ? "Eerstvolgende voorstellingen" : "Alle voorstellingen"}</h2>
+      <h2 class="sub-head" id="lijst-titel">${info.lijstKop || (list.length > MAX ? "Eerstvolgende voorstellingen" : "Alle voorstellingen")}</h2>
       ${filterHtml}
       ${groot ? groot.html : `<div id="gigs">${monthGroups(list, { verbergGenre: g })}</div>
       ${list.length > 12 ? leegBlok : ""}`}
