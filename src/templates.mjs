@@ -1223,9 +1223,9 @@ ${tabBalk(path, section)}${noindex ? "" : `
           <input id="stream-q" name="q" type="search" autocomplete="off" placeholder="Zoek artiest of voorstelling"><span class="zoek-icoon">${ICON_ZOEK}</span></div>
         <div class="field stream-jaar"><label class="visually-hidden" for="stream-jaar">Jaar</label>
           <select id="stream-jaar" name="jaar"><option value="">Alle jaren</option>${jaren.map((j) => `<option value="${j}">${j}</option>`).join("")}</select></div>
-        ${items.some((s) => s.oudejaars) ? `<div class="field stream-oud"><label class="toggle"><input type="checkbox" id="stream-oud" name="oudejaars" value="1"> Oudejaarsconferences</label></div>` : ""}
+        ${items.some((s) => s.oudejaars) ? `<div class="field stream-oud"><label class="toggle"><input type="checkbox" id="stream-oud" name="oudejaars" value="1"> <span>Oudejaarsconferences</span> <span class="keuze-n"></span></label></div>` : ""}
       </form>
-      <p class="stream-stand" id="stream-stand" role="status" hidden><span></span> <button type="button" hidden></button></p>`;
+      <p class="stream-stand" id="stream-stand" role="status" hidden><span></span> <button type="button" hidden>Wis de filters</button></p>`;
     const rijen = diensten.map((d) => {
       const lijst = items.filter((s) => s.platform === d);
       const plus = lijst.filter((s) => s.plus).length;

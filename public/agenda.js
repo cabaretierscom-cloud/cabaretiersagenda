@@ -724,11 +724,27 @@
     const aantal = (n, een, meer) => `${n} ${n === 1 ? een : meer}`;
     const isOud = (li) => li.hasAttribute("data-oud");
     keuzeVanSelect(jaar, { klasse: "keuze-maand", verborgen: jaar, leeg: "Alle jaren" });
+    // Aantallen in de filters (verzoek van de eigenaar, 27 december 2026): achter elk jaar wat je dan te zien krijgt, en
+    // bij Oudejaarsconferences hoeveel er zijn; ze volgen het zoeken en de andere keuze.
+    const jaarTellers = [...streamFilter.querySelectorAll(".stream-jaar .keuze-lijst label")].map((label) => {
+      const teller = document.createElement("span");
+      teller.className = "keuze-n";
+      label.append(teller);
+      return { label, teller, waarde: label.querySelector("input").value };
+    });
+    const oudTeller = streamFilter.querySelector(".stream-oud .keuze-n");
+    const uitJaar = (li, j) => !j || li.dataset.jaar.split(" ").includes(j);
     const filter = () => {
       const term = q.value.trim();
-      const { lijst, vaag } = zoekIn(tegels, (li) => li.dataset.zoek, term, (li) => !jaar.value || li.dataset.jaar.split(" ").includes(jaar.value));
-      const uit = oud.checked ? 0 : lijst.filter(isOud).length;
-      const zicht = new Set(oud.checked ? lijst : lijst.filter((li) => !isOud(li)));
+      const { lijst, vaag } = zoekIn(tegels, (li) => li.dataset.zoek, term);
+      const mee = oud.checked ? lijst : lijst.filter((li) => !isOud(li));
+      const zicht = new Set(mee.filter((li) => uitJaar(li, jaar.value)));
+      for (const { label, teller, waarde } of jaarTellers) {
+        const n = mee.filter((li) => uitJaar(li, waarde)).length;
+        teller.textContent = n;
+        label.classList.toggle("geen", !n);
+      }
+      if (oudTeller) oudTeller.textContent = lijst.filter((li) => isOud(li) && uitJaar(li, jaar.value)).length;
       const actief = Boolean(term || jaar.value);
       doek.classList.toggle("met-oud", oud.checked);
       tegels.forEach((li) => { li.hidden = !zicht.has(li); });
@@ -743,10 +759,7 @@
       zin.textContent = vaag ? `Niets gevonden voor "${term}". ${n ? `Wel ${aantal(n, "voorstelling die erop lijkt", "voorstellingen die erop lijken")}.` : ""}`
         : n ? `${aantal(n, "voorstelling", "voorstellingen")}${jaar.value ? ` uit ${jaar.value}` : ""}${term ? ` voor "${term}"` : ""}.`
         : `Geen voorstellingen gevonden${term ? ` voor "${term}"` : ""}${jaar.value ? ` uit ${jaar.value}` : ""}.`;
-      // Past er een oudejaarsconference bij terwijl het vinkje uit staat, dan zegt de regel dat, met een knop.
-      knop.hidden = !uit && (n > 0 || !actief);
-      knop.dataset.doe = uit ? "oud" : "wis";
-      knop.textContent = uit ? `Toon ook ${aantal(uit, "oudejaarsconference", "oudejaarsconferences")}` : "Wis de filters";
+      knop.hidden = n > 0 || !actief;
     };
     const adres = () => {
       const p = new URLSearchParams();
@@ -761,8 +774,7 @@
     oud.addEventListener("change", bij);
     streamFilter.addEventListener("submit", (e) => { e.preventDefault(); q.blur(); });
     knop.addEventListener("click", () => {
-      if (knop.dataset.doe === "oud") { oud.checked = true; oud.focus({ preventScroll: true }); }
-      else { q.value = ""; jaar.value = ""; q.focus({ preventScroll: true }); }
+      q.value = ""; jaar.value = ""; q.focus({ preventScroll: true });
       bij();
     });
     const p = new URLSearchParams(location.search);
