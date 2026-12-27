@@ -850,8 +850,8 @@
     return 12742 * Math.asin(Math.sqrt(x));
   };
   // Een agendarij met de afstand erbij (zoals op /in-de-buurt/).
-  // De afstand staat naast het speldje, op één regel met de naam van het theater (als dat past).
-  const metAfstand = (html, km) => html.replace('<span class="visually-hidden">Theater: </span>', `<span class="buurt-afstand">${km < 1 ? "< 1" : Math.round(km)} km</span><span class="visually-hidden">Theater: </span>`);
+  // De afstand staat achter de naam van het theater (zelfde plek als in toonAfstand()).
+  const metAfstand = (html, km) => html.replace(/(<div class="venue"><a [^]*?)<\/a>/, (_, zaal) => `${zaal} <span class="buurt-afstand">${km < 1 ? "&lt; 1" : Math.round(km)} km</span></a>`);
   // De rijen van /agenda/alles.js leesbaar maken (artiesten, zaal, genres en een zoektekst per voorstelling).
   const kaalTekst = (t) => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const leesAlles = (j) => {
@@ -1271,12 +1271,11 @@
     const code = { Nederland: "NL", "België": "BE" };
     for (const z of j.z) if (z.length > 6) geo.set(`${code[z[4]] || z[4]}|${z[2]}`, [z[5], z[6]]);
   });
-  // De afstand naast het speldje zetten of weer weghalen.
+  // De afstand achter de naam van het theater zetten of weer weghalen.
   const toonAfstand = (r, km) => {
     r.querySelector(".buurt-afstand")?.remove();
     if (!km) return;
-    const plek = [...r.querySelectorAll(".visually-hidden")].find((x) => x.textContent === "Theater: ");
-    plek?.insertAdjacentHTML("beforebegin", `<span class="buurt-afstand">${km < 1 ? "< 1" : Math.round(km)} km</span>`);
+    r.querySelector(".venue > a")?.insertAdjacentHTML("beforeend", ` <span class="buurt-afstand">${km < 1 ? "&lt; 1" : Math.round(km)} km</span>`);
   };
 
   const telling = (shown) => shown === rows.length
