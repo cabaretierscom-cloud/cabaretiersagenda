@@ -386,7 +386,7 @@
     else { img.addEventListener("load", kijk); img.addEventListener("error", weg); }
   });
   // Een klik opent de speler (youtube-nocookie.com) in een venster op de pagina; met ctrl of cmd gewoon YouTube in een nieuw tabblad.
-  document.querySelectorAll("a.stream-tegel[data-youtube]").forEach((link) => {
+  document.querySelectorAll("a:is(.stream-tegel, .stream-kijk)[data-youtube]").forEach((link) => {
     link.addEventListener("click", (ev) => {
       if (ev.ctrlKey || ev.metaKey || ev.shiftKey || !window.HTMLDialogElement) return;
       ev.preventDefault();
@@ -712,81 +712,87 @@
   if (maandSel) keuzeVanSelect(maandSel, { klasse: "keuze-maand", verborgen: maandSel, leeg: "Alle maanden" });
 
   // ---------- Zoeken en filteren op /streamen/ (verzoek van de eigenaar, 26 december 2026) ----------
-  // Zoekbalk, jaar en het vinkje Oudejaarsconferences, dat standaard uit staat. In het adres als ?q=, ?jaar= en
-  // ?oudejaars=1. Een dienst of rij zonder voorstellingen valt weg, en de uitgelichte voorstelling zodra je zoekt.
+  // Zoekbalk, streamingdienst, jaar en het vinkje Oudejaarsconferences, dat standaard uit staat. In het adres als ?q=,
+  // ?dienst=, ?jaar= en ?oudejaars=1. De uitgelichte voorstelling valt weg zodra je zoekt of een dienst of jaar kiest.
   const streamFilter = document.getElementById("stream-filter");
   if (streamFilter) {
     const doek = streamFilter.closest(".stream-doek"), tegels = [...doek.querySelectorAll(".stream-li")];
-    const q = document.getElementById("stream-q"), jaar = document.getElementById("stream-jaar");
+    const q = document.getElementById("stream-q"), jaar = document.getElementById("stream-jaar"), dienst = document.getElementById("stream-dienst");
     const oud = document.getElementById("stream-oud") || { checked: false, addEventListener() {} };
     const stand = document.getElementById("stream-stand"), zin = stand.querySelector("span"), knop = stand.querySelector("button");
-    const top = doek.querySelector(".stream-top");
+    const top = doek.querySelector(".stream-top"), kop = document.getElementById("stream-resultaten-titel");
     const aantal = (n, een, meer) => `${n} ${n === 1 ? een : meer}`;
     const isOud = (li) => li.hasAttribute("data-oud");
+    keuzeVanSelect(dienst, { klasse: "keuze-maand", verborgen: dienst, leeg: "Alle diensten" });
     keuzeVanSelect(jaar, { klasse: "keuze-maand", verborgen: jaar, leeg: "Alle jaren" });
-    // Aantallen in de filters (verzoek van de eigenaar, 27 december 2026): achter elk jaar wat je dan te zien krijgt, en
+    // Aantallen in de filters (verzoek van de eigenaar, 27 december 2026): achter elke dienst en elk jaar wat je dan te
+    // zien krijgt, en
     // bij Oudejaarsconferences hoeveel er zijn; ze volgen het zoeken en de andere keuze.
-    const jaarTellers = [...streamFilter.querySelectorAll(".stream-jaar .keuze-lijst label")].map((label) => {
+    const tellersVan = (sel) => [...sel.closest(".field").querySelectorAll(".keuze-lijst label")].map((label) => {
       const teller = document.createElement("span");
       teller.className = "keuze-n";
       label.append(teller);
       return { label, teller, waarde: label.querySelector("input").value };
     });
+    const jaarTellers = tellersVan(jaar), dienstTellers = tellersVan(dienst);
     const oudTeller = streamFilter.querySelector(".stream-oud .keuze-n");
     const uitJaar = (li, j) => !j || li.dataset.jaar.split(" ").includes(j);
+    const opDienst = (li, d) => !d || li.dataset.dienst === d;
+    const tel = (tellers, telt) => tellers.forEach(({ label, teller, waarde }) => {
+      const n = telt(waarde);
+      teller.textContent = n;
+      label.classList.toggle("geen", !n);
+    });
     const filter = () => {
       const term = q.value.trim();
       const { lijst, vaag } = zoekIn(tegels, (li) => li.dataset.zoek, term);
       const mee = oud.checked ? lijst : lijst.filter((li) => !isOud(li));
-      const zicht = new Set(mee.filter((li) => uitJaar(li, jaar.value)));
-      for (const { label, teller, waarde } of jaarTellers) {
-        const n = mee.filter((li) => uitJaar(li, waarde)).length;
-        teller.textContent = n;
-        label.classList.toggle("geen", !n);
-      }
-      if (oudTeller) oudTeller.textContent = lijst.filter((li) => isOud(li) && uitJaar(li, jaar.value)).length;
-      const actief = Boolean(term || jaar.value);
+      const zicht = new Set(mee.filter((li) => uitJaar(li, jaar.value) && opDienst(li, dienst.value)));
+      tel(jaarTellers, (j) => mee.filter((li) => uitJaar(li, j) && opDienst(li, dienst.value)).length);
+      tel(dienstTellers, (d) => mee.filter((li) => uitJaar(li, jaar.value) && opDienst(li, d)).length);
+      if (oudTeller) oudTeller.textContent = lijst.filter((li) => isOud(li) && uitJaar(li, jaar.value) && opDienst(li, dienst.value)).length;
+      const actief = Boolean(term || jaar.value || dienst.value);
       doek.classList.toggle("met-oud", oud.checked);
       tegels.forEach((li) => { li.hidden = !zicht.has(li); });
-      doek.querySelectorAll(".stream-deel, .stream-rij").forEach((s) => { s.hidden = !s.querySelector(".stream-li:not([hidden])"); });
-      doek.querySelectorAll(".stream-rij:not([hidden])").forEach((rij) => {
-        const hier = [...rij.querySelectorAll(".stream-li:not([hidden])")], plus = hier.filter((li) => li.hasAttribute("data-plus")).length;
-        const p = rij.querySelector(".stream-rij-kop p");
-        p.textContent = `${p.dataset.soort} · ${aantal(hier.length, "voorstelling", "voorstellingen")}${plus ? `, waarvan ${plus} alleen met NPO Plus` : ""}`;
-      });
+      kop.textContent = actief ? "Zoekresultaten" : "Alle voorstellingen";
       if (top) top.hidden = actief;
       doek.classList.toggle("met-zoek", actief);
       const n = zicht.size;
+      const gekozen = dienst.selectedOptions[0], plus = [...zicht].filter((li) => li.hasAttribute("data-plus")).length;
+      const waar = `${dienst.value ? ` op ${gekozen.textContent}` : ""}${jaar.value ? ` uit ${jaar.value}` : ""}`;
+      const soort = dienst.value && n ? `, ${gekozen.dataset.soort}${plus ? `, behalve ${plus} met NPO Plus` : ""}` : "";
       zin.textContent = vaag ? `Niets gevonden voor "${term}". ${n ? `Wel ${aantal(n, "voorstelling die erop lijkt", "voorstellingen die erop lijken")}.` : ""}`
-        : n ? `${aantal(n, "voorstelling", "voorstellingen")}${jaar.value ? ` uit ${jaar.value}` : ""}${term ? ` voor "${term}"` : ""}.`
-        : `Geen voorstellingen gevonden${term ? ` voor "${term}"` : ""}${jaar.value ? ` uit ${jaar.value}` : ""}.`;
+        : n ? `${aantal(n, "voorstelling", "voorstellingen")}${waar}${term ? ` voor "${term}"` : ""}${soort}`
+        : `Geen voorstellingen gevonden${waar}${term ? ` voor "${term}"` : ""}.`;
       knop.hidden = n > 0 || !actief;
     };
     const adres = () => {
       const p = new URLSearchParams();
       if (q.value.trim()) p.set("q", q.value.trim());
+      if (dienst.value) p.set("dienst", dienst.value);
       if (jaar.value) p.set("jaar", jaar.value);
       if (oud.checked) p.set("oudejaars", "1");
       history.replaceState(null, "", location.pathname + (p.size ? `?${p}` : ""));
     };
     const bij = () => { filter(); adres(); };
     q.addEventListener("input", bij);
+    dienst.addEventListener("change", bij);
     jaar.addEventListener("change", bij);
     oud.addEventListener("change", bij);
     streamFilter.addEventListener("submit", (e) => { e.preventDefault(); q.blur(); });
     knop.addEventListener("click", () => {
-      q.value = ""; jaar.value = ""; q.focus({ preventScroll: true });
+      q.value = ""; dienst.value = ""; jaar.value = ""; q.focus({ preventScroll: true });
       bij();
     });
     const p = new URLSearchParams(location.search);
     q.value = p.get("q") || "";
-    if ([...jaar.options].some((o) => o.value === p.get("jaar"))) jaar.value = p.get("jaar");
-    // Een link naar de rij Oudejaarsconferences (#oudejaarsconferences) zet het vinkje aan.
+    for (const [sel, naam] of [[dienst, "dienst"], [jaar, "jaar"]]) if ([...sel.options].some((o) => o.value === p.get(naam))) sel.value = p.get(naam);
+    // Een oude link naar de rij Oudejaarsconferences (#oudejaarsconferences) zet het vinkje aan.
     const anker = () => location.hash.startsWith("#oudejaarsconferences");
     oud.checked = p.get("oudejaars") === "1" || anker();
-    streamFilter.hidden = stand.hidden = false;
+    streamFilter.hidden = false;
     filter();
-    if (anker()) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    if (anker()) document.getElementById("stream-resultaten").scrollIntoView();
   }
 
   // Een agendarij uit de gegevens van /agenda/alles.js; dezelfde opmaak als gigRow() in src/templates.mjs (pas ze samen
