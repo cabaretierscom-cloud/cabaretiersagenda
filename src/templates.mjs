@@ -1024,11 +1024,18 @@ ${tabBalk(path, section)}${noindex ? "" : `
     ...(p.hoes ? { image: URL(`/fotos/podcasts/${p.hoes.bestand}`) } : {}),
     ...(p.artiesten.length ? { actor: p.artiesten.map((x) => ({ "@id": artiestLd(x)["@id"] })) } : { publisher: { "@id": URL(`/festivals/${p.festivals[0]}/#festival`) } }),
   });
+  // "nieuw 23 december"; een aflevering van langer dan een half jaar geleden is niet meer nieuw en krijgt maand en jaar
+  // ("laatste december 2025", Voor de Show in Toomler).
+  const podWanneer = (d, tussen, hoofdletter) => {
+    const oud = d < plusDagen(db.today, -180);
+    const woord = oud ? "laatste" : "nieuw";
+    return `${hoofdletter ? woord[0].toUpperCase() + woord.slice(1) : woord}${tussen}${esc(oud ? podDatum(d).replace(/^\d+ /, "") : fmt.dayMonth(d))}`;
+  };
   function podcastKnop(a) {
     const lijst = podcastsVan(a);
     if (!lijst.length) return "";
     const nieuwste = lijst.map((p) => p.laatste?.datum).filter(Boolean).sort().pop();
-    const label = (lijst.length > 1 ? "Podcasts" : "Podcast") + (nieuwste ? ` · nieuw ${esc(fmt.dayMonth(nieuwste))}` : "");
+    const label = (lijst.length > 1 ? "Podcasts" : "Podcast") + (nieuwste ? ` · ${podWanneer(nieuwste, " ")}` : "");
     const naam = lijst.length > 1 ? opsomming(lijst.map((p) => `<span class="pk-n">${esc(p.naam)}</span>`)) : esc(lijst[0].naam);
     return `<a class="pod-knop" href="#podcast"><span class="pod-knop-rond">${ICON_MIC}</span><span class="pod-knop-t"><small>${label}</small><b>${naam}</b></span><svg class="pod-knop-pijl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>`;
   }
@@ -1073,7 +1080,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const tegel = ({ x: p, kleur }) => `<a class="pod-tegel" href="${podPad(p)}#podcast">
       ${podVlak(p, true, kleur)}
       <span class="pod-tegel-wie">${esc(opsomming(podNamen(p)))}</span>
-      <span class="pod-tegel-nieuw">Nieuw · ${esc(fmt.dayMonth(p.laatste.datum))}</span>
+      <span class="pod-tegel-nieuw">${podWanneer(p.laatste.datum, " · ", true)}</span>
       <span class="pod-tegel-afl">${esc(p.laatste.titel)}</span>
     </a>`;
     return `<section class="wall pod-rij kleine-kop" aria-labelledby="pod-rij-titel">
@@ -1191,7 +1198,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <span class="pod-tegel-naam">${esc(p.naam)}</span>
       ${podNamen(p).join() === p.naam ? "" : `<span class="pod-tegel-wie">${p.festivals.length && !p.artiesten.length ? "Van het " : "Van "}${esc(opsomming(podNamen(p)))}</span>`}
       <span class="pod-tegel-zin">${esc(p.omschrijving)}</span>
-      ${p.laatste ? `<span class="pod-tegel-nieuw">Nieuw · ${esc(fmt.dayMonth(p.laatste.datum))}</span>
+      ${p.laatste ? `<span class="pod-tegel-nieuw">${podWanneer(p.laatste.datum, " · ", true)}</span>
       <span class="pod-tegel-afl">${esc(p.laatste.titel)}</span>` : `<span class="pod-tegel-nieuw">${p.spotify ? "Op Spotify" : "Podcast"}</span>`}
     </a></li>`;
     const raster = (lijst) => `<ul class="pod-raster">${afwisselend(lijst, podKleur, { schuiven: false }).map(tegel).join("")}</ul>`;
