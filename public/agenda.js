@@ -755,6 +755,7 @@
         p.textContent = `${p.dataset.soort} · ${aantal(hier.length, "voorstelling", "voorstellingen")}${plus ? `, waarvan ${plus} alleen met NPO Plus` : ""}`;
       });
       if (top) top.hidden = actief;
+      doek.classList.toggle("met-zoek", actief);
       const n = zicht.size;
       zin.textContent = vaag ? `Niets gevonden voor "${term}". ${n ? `Wel ${aantal(n, "voorstelling die erop lijkt", "voorstellingen die erop lijken")}.` : ""}`
         : n ? `${aantal(n, "voorstelling", "voorstellingen")}${jaar.value ? ` uit ${jaar.value}` : ""}${term ? ` voor "${term}"` : ""}.`
