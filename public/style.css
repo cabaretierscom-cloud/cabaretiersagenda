@@ -2767,3 +2767,13 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-thuis .stream-tegel:focus-visible .stream-beeld { outline: 3px solid var(--ink); outline-offset: 4px; }
 .stream-thuis .stream-titel { margin-top: 14px; }
 @media (max-width: 760px) { .stream-thuis .stream-tegel { width: 240px; } }
+
+/* Artiestpagina: shows om te streamen onder de speellijst (27 december 2026, verzoek van de eigenaar), dezelfde tegels
+   als op de homepage in het raster van /streamen/. */
+.stream-artiest { margin-top: 40px; }
+.stream-artiest-kop { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; margin-bottom: 16px; }
+.stream-artiest-kop :is(h2, p) { margin: 0; }
+.stream-artiest-kop h2 { line-height: 1.12; }
+.stream-artiest .stream-tegel { width: auto; color: inherit; }
+.stream-meer { margin-top: 24px; }
+.stream-meer .stream-raster { margin-top: 24px; }
