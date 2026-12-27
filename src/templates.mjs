@@ -1207,8 +1207,9 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <span class="stream-titel">${esc(s.titel)}</span>
       <span class="stream-naam">${jaarTekst(s)}${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}${s.plus ? " (met NPO Plus)" : ""}</span>${youtubeId(s) ? "" : nieuwTab}
     </a>${speellijst(s)}</li>`;
-    // De uitgelichte voorstelling: `uitgelicht: true` in data/streamen.json, anders de eerste gratis met een foto.
-    const top = items.find((s) => s.uitgelicht) || items.find((s) => s.platform === "NPO Start" && !s.plus && s.foto?.bestand) || items.find((s) => s.foto?.bestand);
+    // De uitgelichte voorstelling is de eerste in de volgorde (verzoek van de eigenaar, 27 december 2026): bovenaan bij de
+    // eerste dienst, zonder de oudejaarsconferences (die staan standaard uit), en met een beeld.
+    const top = diensten.flatMap((d) => items.filter((s) => s.platform === d && !s.oudejaars).sort(volgorde)).find((s) => s.foto?.bestand);
     const uitgelicht = top ? `<article class="stream-top" aria-labelledby="stream-top-titel">
         ${beeld(top, "", false)}
         <div class="stream-top-tekst">
