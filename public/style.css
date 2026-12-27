@@ -2683,6 +2683,8 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-stand button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 6px; }
 .js .stream-doek:not(.met-oud) :is(.stream-deel.oud, .stream-deel.oud + .stream-deel h3) { display: none; }
 .js .stream-doek:not(.met-oud) .stream-deel.oud + .stream-deel { margin-top: 0; }
+/* De uitgelichte voorstelling staat niet nog eens in de lijst; bij zoeken of een jaar (class met-zoek) wel. */
+.stream-doek:not(.met-zoek) .stream-li.bovenaan { display: none; }
 @media (max-width: 760px) {
   .stream-filter { gap: 10px 8px; }
   .stream-zoek { flex-basis: 100%; }

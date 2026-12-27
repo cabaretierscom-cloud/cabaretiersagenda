@@ -1202,13 +1202,14 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const volgorde = (x, y) => nieuwste(y) - nieuwste(x) || bekeken(y) - bekeken(x);
     const jaarTekst = (s) => (jarenVan(s).length ? `<span class="stream-jaartal">${jarenVan(s).join("-")} ·</span> ` : "");
     const gegevens = (s) => ` data-zoek="${esc([metJaar(s), s.naam, s.plus ? "NPO Plus" : s.platform, ...jarenVan(s), s.oudejaars ? "oudejaarsconference" : ""].join(" "))}" data-jaar="${jarenVan(s).join(" ")}"${s.oudejaars ? " data-oud" : ""}${s.plus ? " data-plus" : ""}`;
-    const tegel = (s) => `<li class="stream-li"${gegevens(s)}><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metJaar(s)} – ${s.naam}`)}"` : ""}>
+    const tegel = (s) => `<li class="stream-li${s === top ? " bovenaan" : ""}"${gegevens(s)}><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metJaar(s)} – ${s.naam}`)}"` : ""}>
       ${beeld(s, `<span class="stream-play">${PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
       <span class="stream-titel">${esc(s.titel)}</span>
       <span class="stream-naam">${jaarTekst(s)}${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}${s.plus ? " (met NPO Plus)" : ""}</span>${youtubeId(s) ? "" : nieuwTab}
     </a>${speellijst(s)}</li>`;
     // De uitgelichte voorstelling is de eerste in de volgorde (verzoek van de eigenaar, 27 december 2026): bovenaan bij de
-    // eerste dienst, zonder de oudejaarsconferences (die staan standaard uit), en met een beeld.
+    // eerste dienst, zonder de oudejaarsconferences (die staan standaard uit), en met een beeld. In de lijst eronder is ze
+    // verborgen (`bovenaan`, CSS), tot je zoekt of een jaar kiest: dan valt de uitgelichte voorstelling weg.
     const top = diensten.flatMap((d) => items.filter((s) => s.platform === d && !s.oudejaars).sort(volgorde)).find((s) => s.foto?.bestand);
     const uitgelicht = top ? `<article class="stream-top" aria-labelledby="stream-top-titel">
         ${beeld(top, "", false)}
