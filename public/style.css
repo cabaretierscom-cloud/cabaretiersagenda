@@ -2687,8 +2687,8 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .stream-filter { gap: 10px 8px; }
   .stream-zoek { flex-basis: 100%; }
   .stream-jaar { flex: 1000 1 107px; }
-  .stream-jaar .keuze summary { padding: 0 25px 0 10px; }
-  .stream-jaar .keuze summary::after { right: 12px; }
+  .stream-jaar .keuze summary { padding: 0 23px 0 9px; }
+  .stream-jaar .keuze summary::after { right: 11px; }
   .stream-jaar .keuze-maand .keuze-lijst { width: max-content; min-width: 100%; }
   .stream-oud { flex: 1 1 auto; }
   .stream-oud .toggle { width: 100%; padding: 0 8px; gap: 5px; font-size: .9rem; }
