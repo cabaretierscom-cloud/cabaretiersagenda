@@ -1094,6 +1094,10 @@ ${tabBalk(path, section)}${noindex ? "" : `
   }
   const STREAM_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
   const youtubeId = (s) => (s.platform === "YouTube" && new globalThis.URL(s.url).searchParams.get("v")) || "";
+  // `oudejaars` is het jaar van een oudejaarsconference, `plus` is alleen te zien met NPO Plus.
+  const metOudejaar = (s) => (s.oudejaars && !s.titel.includes(s.oudejaars) ? `${s.titel} (${s.oudejaars})` : s.titel);
+  // Hiermee opent agenda.js een voorstelling op YouTube in een venster op de pagina.
+  const youtube = (s) => (youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metOudejaar(s)} – ${s.naam}`)}"` : "");
   const streamBeeld = (s, extra = "", lui = true) => {
     // `focus` in data/streamen.json gaat voor: de uitsnede van een affiche (4:5) past niet altijd liggend.
     const f = s.foto && (s.focus ? { ...s.foto, focus: s.focus } : s.foto);
@@ -1114,6 +1118,33 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const nieuwste = (s) => Math.max(0, ...jarenVan(s));
   const streamVolgorde = (x, y) => nieuwste(y) - nieuwste(x) || bekeken(y) - bekeken(x);
   const jaarTekst = (s) => (jarenVan(s).length ? `<span class="stream-jaartal">${jarenVan(s).join("-")} ·</span> ` : "");
+  // Op de artiestpagina, direct onder de speellijst (27 december 2026, verzoek van de eigenaar): alle voorstellingen van
+  // de artiest die je kunt streamen, ook de oudejaarsconferences en voorstellingen met anderen samen (De Ramadan
+  // Conference), nieuwste eerst. De eerste acht zijn zichtbaar, de rest staat achter "Toon alle … shows".
+  const STREAM_OP_ARTIEST = 8;
+  function streamBlok(a) {
+    const namen = new Set([a.naam, ...(a.ookBekendAls || [])].map(slugVan));
+    const lijst = streamItems()
+      .filter((s) => s.artiest === a.id || (a.ookIn || []).includes(s.artiest) || s.naam.split(/, | en /).some((x) => namen.has(slugVan(x))))
+      .sort(streamVolgorde);
+    if (!lijst.length) return "";
+    const tegel = (s) => {
+      const dienst = s.plus ? "NPO Plus" : esc(s.platform);
+      const onder = [jarenVan(s).join("-"), s.naam === a.naam ? "" : esc(s.naam)].filter(Boolean).join(" · ");
+      return `<li><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtube(s)}>
+          ${streamBeeld(s, `<span class="stream-play">${STREAM_PLAY}</span><span class="stream-dienst">${dienst} ↗</span>`)}
+          <span class="stream-titel">${esc(s.titel)}</span>
+          ${onder ? `<span class="stream-naam">${onder}</span>` : ""}<span class="visually-hidden">, kijk op ${dienst}${youtubeId(s) ? "" : " (opent in een nieuw tabblad)"}</span>
+        </a></li>`;
+    };
+    const raster = (x) => `<ul class="stream-raster">${x.map(tegel).join("")}</ul>`;
+    const rest = lijst.slice(STREAM_OP_ARTIEST);
+    return `<section class="stream-thuis stream-artiest" id="streamen" aria-labelledby="streamen-titel">
+        <div class="stream-artiest-kop"><h2 class="sub-head" id="streamen-titel">${lijst.length > 1 ? "Shows" : "Show"} van ${esc(a.naam)} streamen</h2><p><a href="/streamen/">Alle shows om te streamen</a></p></div>
+        ${raster(lijst.slice(0, STREAM_OP_ARTIEST))}
+        ${rest.length ? `<details class="bio-meer stream-meer"><summary>Toon alle ${lijst.length} shows</summary>${raster(rest)}</details>` : ""}
+      </section>`;
+  }
   // Op de homepage onder Podcasts: de rij "Shows streamen" (verzoek van de eigenaar 26 december 2026), één voorstelling per
   // artiest (de nieuwste), in de volgorde van /streamen/ (27 december 2026, verzoek van de eigenaar): nieuwste jaar eerst,
   // binnen een jaar de meest bekeken artiesten; oudejaarsconferences staan er niet in, net als standaard op /streamen/.
@@ -1193,16 +1224,13 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const n = items.length;
     const diensten = [...new Set(items.map((s) => s.platform))].sort((x, y) => GRATIS.includes(y) - GRATIS.includes(x) || x.localeCompare(y, "nl"));
     const isGratis = (s) => GRATIS.includes(s.platform) && !s.plus;
-    // `oudejaars` (het jaar) zet een voorstelling in de eigen rij Oudejaarsconferences, `plus` is alleen met NPO Plus.
-    const metJaar = (s) => (s.oudejaars && !s.titel.includes(s.oudejaars) ? `${s.titel} (${s.oudejaars})` : s.titel);
     // Ontwerp als een videodienst (26 december 2026, verzoek van de eigenaar): een donker doek met bovenaan één
     // uitgelichte voorstelling en daaronder één raster met alle voorstellingen (27 december 2026, tot dan per dienst): liggende beelden (16:9) en een afspeelknop. Zonder
     // beeld van de voorstelling een titelkaart in de kleur van de artiest. Afspelen gebeurt bij de dienst.
     const PLAY = STREAM_PLAY, beeld = streamBeeld;
     const nieuwTab = '<span class="visually-hidden"> (opent in een nieuw tabblad)</span>';
     const speellijst = (s) => (s.metPagina ? `<a class="stream-speel" href="${artiestPad(s.artiest)}">Speellijst<span class="visually-hidden"> van ${esc(s.a.naam)}</span> ›</a>` : "");
-    const gegevens = (s) => ` data-zoek="${esc([metJaar(s), s.naam, s.plus ? "NPO Plus" : s.platform, ...jarenVan(s), s.oudejaars ? "oudejaarsconference" : ""].join(" "))}" data-jaar="${jarenVan(s).join(" ")}" data-dienst="${slugVan(s.platform)}"${s.oudejaars ? " data-oud" : ""}${s.plus ? " data-plus" : ""}`;
-    const youtube = (s) => (youtubeId(s) ? ` data-youtube="${esc(youtubeId(s))}" data-titel="${esc(`${metJaar(s)} – ${s.naam}`)}"` : "");
+    const gegevens = (s) => ` data-zoek="${esc([metOudejaar(s), s.naam, s.plus ? "NPO Plus" : s.platform, ...jarenVan(s), s.oudejaars ? "oudejaarsconference" : ""].join(" "))}" data-jaar="${jarenVan(s).join(" ")}" data-dienst="${slugVan(s.platform)}"${s.oudejaars ? " data-oud" : ""}${s.plus ? " data-plus" : ""}`;
     const tegel = (s) => `<li class="stream-li${s === top ? " bovenaan" : ""}"${gegevens(s)}><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener"${youtube(s)}>
       ${beeld(s, `<span class="stream-play">${PLAY}</span><span class="stream-dienst">${s.plus ? "NPO Plus" : esc(s.platform)} ↗</span>`)}
       <span class="stream-titel">${esc(s.titel)}</span>
@@ -1282,7 +1310,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ${faqHtml(vragen, "Veelgestelde vragen over cabaret streamen")}
     </section>`;
     return layout({ title: "Cabaret streamen: voorstellingen online kijken", description: zinnen(`${n} cabaretvoorstellingen om thuis te streamen op ${opsomming(diensten)}.`, `Van ${opsomming([...new Set(items.map((s) => s.naam))].slice(0, 3))} en meer.`), path: "/streamen/", section: "streamen", body,
-      schema: { type: "CollectionPage", kruimels: [["Streamen", "/streamen/"]], hoofd: { "@type": "ItemList", numberOfItems: n, itemListElement: items.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: `${s.naam} – ${metJaar(s)}`, url: s.url })) }, extra: [faqLd(vragen, "/streamen/")] } });
+      schema: { type: "CollectionPage", kruimels: [["Streamen", "/streamen/"]], hoofd: { "@type": "ItemList", numberOfItems: n, itemListElement: items.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: `${s.naam} – ${metOudejaar(s)}`, url: s.url })) }, extra: [faqLd(vragen, "/streamen/")] } });
   }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
   // december 2026), boven de lijst.
@@ -2989,6 +3017,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${list.length > 12 ? filters(list, { maand: true, waar: true, icoon: true, voorbeeld: "Zoek op plaats of theater", afstand: new Set(list.map((g) => T.get(g.theater).plaats)).size > 1 }) : ""}
         <div id="gigs">${monthGroups(list, { showArtist: false, geenBeeld: true })}</div>
         ${list.length > 12 ? leegBlok : ""}
+        ${streamBlok(a)}
         ${recensieSamenvatting(a, list.length ? list : eerder)}
         ${podcastBlok(a)}
         ${a.videos?.length ? videosHtml(a) : ""}
@@ -4176,7 +4205,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <p>Gebruik je <a href="/in-de-buurt/">Voorstellingen in de buurt</a> en geef je toestemming voor je locatie, dan rekent je eigen browser de afstand tot de theaters uit. Je locatie gaat niet naar ons of naar anderen en wordt niet bewaard. Wel onthoudt je eigen browser de plaats of postcode en de afstand van je laatste zoekopdracht (<code>cabaretiers-buurt</code>), of dat je vanaf je locatie zocht, zodat je de volgende keer meteen de voorstellingen in de buurt ziet. Heb je je browser al eerder toestemming gegeven voor je locatie, dan zoekt de pagina meteen vanaf je locatie, zonder het opnieuw te vragen; die toestemming trek je in via de instellingen van je browser.</p>
         <h2 id="video">Video's</h2>
         <p>Op sommige artiestpagina's staan video's van YouTube. Die laden pas als je erop klikt; dan maakt je browser verbinding met YouTube (in de privacyvriendelijke modus zonder cookies vooraf) en gelden de privacyregels van Google.</p>
-        <p>Op <a href="/streamen/">Cabaret streamen</a> laadt je browser de beelden bij de voorstellingen op YouTube rechtstreeks van YouTube, zodra ze in beeld komen. YouTube ziet dan je IP-adres, maar niet welke pagina je bekijkt. De video zelf laadt pas als je erop klikt, ook in de privacyvriendelijke modus.</p>
+        <p>Op <a href="/streamen/">Cabaret streamen</a> en bij de shows om te streamen op artiestpagina's laadt je browser de beelden bij de voorstellingen op YouTube rechtstreeks van YouTube, zodra ze in beeld komen. YouTube ziet dan je IP-adres, maar niet welke pagina je bekijkt. De video zelf laadt pas als je erop klikt, ook in de privacyvriendelijke modus.</p>
         <h2 id="podcasts">Podcasts</h2>
         <p>Op sommige artiestpagina's staat een podcast van de artiest. De knop <em>Luister</em> laadt de nieuwste aflevering pas als je erop klikt; dan haalt je browser het geluidsbestand op bij de dienst waar de podcast staat, en gelden de privacyregels van die dienst. Via de knoppen Apple Podcasts, Spotify of Website ga je naar die sites zelf. De namen van de podcasts en de nieuwste afleveringen halen we op uit de openbare podcastfeeds; wij geven daarbij geen gegevens over jou door.</p>
         <h2 id="kaarten">Kaarten van Google Maps</h2>
