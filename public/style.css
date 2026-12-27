@@ -2668,11 +2668,14 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-filter, .stream-stand { --ink: #F4F4F7; --ink-2: #B4B4C2; --paper: #1E1E24; --wash: rgba(255, 255, 255, .1); color-scheme: dark; }
 .stream-filter { display: flex; flex-wrap: wrap; gap: 10px; }
 .stream-filter[hidden], .stream-doek :is(.stream-li, .stream-deel, .stream-rij, .stream-top)[hidden] { display: none; }
-.stream-zoek { position: relative; flex: 1 1 320px; }
+.stream-zoek { position: relative; flex: 1 1 260px; }
 .stream-zoek input { padding-left: 46px; }
 .stream-zoek input::placeholder { color: var(--ink-2); opacity: 1; }
 .stream-zoek .zoek-icoon { position: absolute; left: 16px; top: 50%; translate: 0 -50%; width: 20px; height: 20px; color: var(--ink); pointer-events: none; }
 .stream-jaar { flex: 0 0 170px; }
+/* Aantallen in de filters (27 december 2026): achter elk jaar en als rondje bij Oudejaarsconferences. */
+.stream-jaar .keuze-lijst label.geen { opacity: .5; }
+.stream-oud .keuze-n { margin-left: auto; padding: 2px 8px; border-radius: 999px; background: var(--ink); color: var(--paper); }
 .stream-stand { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; min-height: 44px; margin: 8px 0 18px; color: var(--ink-2); }
 .stream-stand[hidden] { display: none; }
 .stream-stand button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
@@ -2681,13 +2684,16 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .js .stream-doek:not(.met-oud) :is(.stream-deel.oud, .stream-deel.oud + .stream-deel h3) { display: none; }
 .js .stream-doek:not(.met-oud) .stream-deel.oud + .stream-deel { margin-top: 0; }
 @media (max-width: 760px) {
+  .stream-filter { gap: 10px 8px; }
   .stream-zoek { flex-basis: 100%; }
-  .stream-jaar { flex: 1 1 120px; }
-  .stream-jaar .keuze summary { padding: 0 28px 0 11px; }
-  .stream-jaar .keuze summary::after { right: 12px; }
+  .stream-jaar { flex: 1000 1 107px; }
+  .stream-jaar .keuze summary { padding: 0 23px 0 9px; }
+  .stream-jaar .keuze summary::after { right: 11px; }
   .stream-jaar .keuze-maand .keuze-lijst { width: max-content; min-width: 100%; }
   .stream-oud { flex: 1 1 auto; }
-  .stream-oud .toggle { width: 100%; padding: 0 12px; gap: 8px; }
+  .stream-oud .toggle { width: 100%; padding: 0 8px; gap: 5px; font-size: .9rem; }
+  .stream-oud .toggle input { width: 18px; height: 18px; }
+  .stream-oud .keuze-n { padding: 1px 6px; font-size: .75rem; }
 }
 .stream-beeld { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--bg); color: var(--fg); }
 .stream-beeld img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; transition: transform .35s; }
