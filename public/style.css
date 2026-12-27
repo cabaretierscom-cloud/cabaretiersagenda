@@ -1845,8 +1845,6 @@ a.label-genre:active, a.label-soort:active { transform: scale(.96); }
 .artiest-kop .zaal-feiten li > span { font-style: normal; }
 .zaal-lijst > .speellijst-kop { margin-top: 10px; }
 .zaal-lijst > .speellijst-kop + .filters { margin-top: 12px; }
-/* Met de afstand erbij past de zaalnaam op een smal scherm niet naast het speldje: dan de naam eronder laten lopen. */
-.gig .venue a:has(.buurt-afstand) { flex-wrap: wrap; max-width: 100%; row-gap: 2px; }
 /* Maand als uitklapvak (keuzeVanSelect() in agenda.js): veel maanden, dus de lijst scrolt. */
 .keuze-maand .keuze-lijst { max-height: min(60vh, 440px); overflow-y: auto; }
 @media (max-width: 560px) { .buurt-filters .keuze-maand .keuze-lijst { left: auto; right: 0; width: max-content; min-width: 100%; } }
@@ -2777,3 +2775,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-artiest .stream-tegel { width: auto; color: inherit; }
 .stream-meer { margin-top: 24px; }
 .stream-meer .stream-raster { margin-top: 24px; }
+
+/* De afstand in een agendarij: een klein knopje achter de naam van het theater. Zwaarder dan ".gig .venue span", dat er
+   sinds het speldje los naast de zaal staat een balk over de hele breedte van maakte (27 december 2026, verzoek van de eigenaar). */
+.gig .venue .buurt-afstand { display: inline-block; font-size: .8rem; color: var(--ink); margin: 0; }
