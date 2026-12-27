@@ -1007,6 +1007,9 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // voorstel december 2026, verzoek van de eigenaar: de hoes van Nieuwe Maatjes); anders het gekleurde vlak.
   const podKleur = (p) => (p.artiesten.length ? A.get(p.artiesten[0]).kleur : festivalKleur(F.get(p.festivals[0])));
   const podPad = (p) => (p.artiesten.length ? artiestPad(p.artiesten[0]) : `/festivals/${p.festivals[0]}/`);
+  // De makers bij een tegel: artiesten, dan `makers` (namen zonder artiestpagina, zoals Tex de Wit en Anna Gimbrère bij Zo,
+  // Opgelost), dan het festival. Een naam die al in een andere naam staat (Alex Agnew in "Alex Agnew en Andries Beckers") valt weg.
+  const podNamen = (p) => { const n = [...p.artiesten.map((x) => A.get(x).naam), ...(p.makers || []), ...p.festivals.map((x) => F.get(x).naam)]; return n.filter((x) => !n.some((m) => m !== x && m.includes(x))); };
   const podVlak = (p, klein, kleur) => p.hoes
     ? `<span class="pod-vlak pod-hoes${klein ? " klein" : ""}"><img src="/fotos/podcasts/${esc(p.hoes.bestand)}" alt="Hoes van de podcast ${esc(p.naam)}" width="${p.hoes.breedte}" height="${p.hoes.hoogte}" loading="lazy" decoding="async"></span>`
     : `<span class="pod-vlak${klein ? " klein" : ""}" style="${ink(kleur || podKleur(p))}" aria-hidden="true">${ICON_MIC}<span class="pod-vlak-naam">${esc(p.naam)}</span></span>`;
@@ -1022,7 +1025,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     ...(p.feed ? { webFeed: p.feed } : {}),
     ...(() => { const same = [p.apple, p.spotify, p.website].filter(Boolean); return same.length ? { sameAs: same } : {}; })(),
     ...(p.hoes ? { image: URL(`/fotos/podcasts/${p.hoes.bestand}`) } : {}),
-    ...(p.artiesten.length ? { actor: p.artiesten.map((x) => ({ "@id": artiestLd(x)["@id"] })) } : { publisher: { "@id": URL(`/festivals/${p.festivals[0]}/#festival`) } }),
+    ...(p.artiesten.length ? { actor: [...p.artiesten.map((x) => ({ "@id": artiestLd(x)["@id"] })), ...(p.makers || []).map((naam) => ({ "@type": "Person", name: naam }))] } : { publisher: { "@id": URL(`/festivals/${p.festivals[0]}/#festival`) } }),
   });
   // "nieuw 23 december"; een aflevering van langer dan een half jaar geleden is niet meer nieuw en krijgt maand en jaar
   // ("laatste december 2025", Voor de Show in Toomler).
@@ -1045,6 +1048,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const kaart = (p) => {
       // Een duo met deze artiest erin (Alex Agnew en Andries Beckers) noemen we niet nog eens.
       const anderen = p.artiesten.filter((x) => x !== a.id && !A.get(x).naam.includes(a.naam) && !a.naam.includes(A.get(x).naam));
+      const met = [...anderen.map((x) => `<a href="${artiestPad(x)}">${esc(A.get(x).naam)}</a>`), ...(p.makers || []).map(esc)];
       const l = p.laatste;
       const knoppen = [
         p.apple ? `<a class="pod-link" href="${esc(p.apple)}" rel="noopener" target="_blank">Apple Podcasts</a>` : "",
@@ -1055,7 +1059,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
         ${podVlak(p)}
         <div class="pod-tekst">
           <h3 class="pod-titel">${esc(p.naam)}</h3>
-          <p class="pod-wie">Podcast van ${a.festival ? "het " : ""}${esc(a.naam)}${anderen.length ? ` met ${opsomming(anderen.map((x) => `<a href="${artiestPad(x)}">${esc(A.get(x).naam)}</a>`))}` : ""}${p.taal === "en" ? " (Engelstalig)" : ""}</p>
+          <p class="pod-wie">Podcast van ${a.festival ? "het " : ""}${esc(a.naam)}${met.length ? ` met ${opsomming(met)}` : ""}${p.taal === "en" ? " (Engelstalig)" : ""}</p>
           <p class="pod-zin">${esc(p.omschrijving)}</p>
           ${l ? `<div class="pod-nieuw"><p class="pod-label">Nieuwste aflevering · <time datetime="${l.datum}">${esc(fmt.full(l.datum))}</time></p>
           <p class="pod-afl">${esc(l.titel)}</p>
@@ -1075,8 +1079,6 @@ ${tabBalk(path, section)}${noindex ? "" : `
   function podcastRij() {
     const lijst = PODCASTS.filter((p) => p.taal !== "en" && p.laatste).sort((x, y) => y.laatste.datum.localeCompare(x.laatste.datum));
     if (lijst.length < 3) return "";
-    // Namen die al in een andere naam staan (Alex Agnew in "Alex Agnew en Andries Beckers") vallen weg.
-    const podNamen = (p) => { const n = [...p.artiesten.map((x) => A.get(x).naam), ...p.festivals.map((x) => F.get(x).naam)]; return n.filter((x) => !n.some((m) => m !== x && m.includes(x))); };
     const tegel = ({ x: p, kleur }) => `<a class="pod-tegel" href="${podPad(p)}#podcast">
       ${podVlak(p, true, kleur)}
       <span class="pod-tegel-wie">${esc(opsomming(podNamen(p)))}</span>
@@ -1190,7 +1192,6 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // /podcasts/ (verzoek van de eigenaar 26 december 2026): alle podcasts als raster van tegels, Nederlandstalig en
   // Engelstalig apart, nieuwste aflevering eerst; elke tegel gaat naar de podcast op de artiest- of festivalpagina.
   function podcastsPagina() {
-    const podNamen = (p) => { const n = [...p.artiesten.map((x) => A.get(x).naam), ...p.festivals.map((x) => F.get(x).naam)]; return n.filter((x) => !n.some((m) => m !== x && m.includes(x))); };
     const volgorde = (x, y) => (y.laatste?.datum || "").localeCompare(x.laatste?.datum || "") || x.naam.localeCompare(y.naam, "nl");
     const nl = PODCASTS.filter((p) => p.taal !== "en").sort(volgorde), en = PODCASTS.filter((p) => p.taal === "en").sort(volgorde);
     const tegel = ({ x: p, kleur }) => `<li><a class="pod-tegel" href="${podPad(p)}#podcast">
