@@ -4211,7 +4211,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       ["Publiceren", "Nieuwe data staan de volgende ochtend in de agenda, met een link naar de bron."],
     ];
     const body = `${KOP_KLEUR}<div class="home-kop agenda-kop ov-kop"><!--kruimelpad--><section class="wrap" aria-labelledby="t">
-      <div class="ov-kop-grid"><div class="block-head"><h1 id="t">Over Cabaretiers.com</h1>
+      <div class="ov-kop-grid"><div class="block-head"><h1 id="t">Over cabaretiers.com</h1>
         <p class="intro">Alle cabaret en comedy van Nederland en België, op één plek. Van de grootste zaal tot het kleinste podium, van de eerste try-out tot de laatste voorstelling van een tournee.</p></div>
       <dl class="home-cijfers" aria-label="De agenda in cijfers"><div><dt>voorstellingen</dt><dd>${n(tellers.speeldata)}</dd></div><div><dt>artiesten</dt><dd>${tellers.artiesten}</dd></div><div><dt>theaters</dt><dd>${tellers.zalen}</dd></div></dl></div>
     </section></div>
