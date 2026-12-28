@@ -212,6 +212,9 @@ AddType application/manifest+json .webmanifest
   RewriteRule ^artiesten/kor-hoebe/korrelrelatie/?$ https://www.cabaretiers.com/artiesten/kor-hoebe/korrelatie/ [L,R=301]
   # Steff Balm en Kor Hoebe spelen samen een dubbelprogramma van twee try-outs, niet Korrelatie (december 2026).
   RewriteRule ^artiesten/(kor-hoebe/korrelatie-2|steff-balm-en-kor-hoebe)(/.*)?$ https://www.cabaretiers.com/artiesten/kor-hoebe/try-out-dubbelprogramma/ [L,R=301]
+  # Geen theater en geen voorstelling: een aankondiging in de agenda van Micha Wertheim (december 2026).
+  RewriteRule ^theaters/info-amsterdam/?$ https://www.cabaretiers.com/theaters/ [L,R=301]
+  RewriteRule ^artiesten/micha-wertheim/nog-veel-kaartjes-te-koop/?$ https://www.cabaretiers.com/artiesten/micha-wertheim/ [L,R=301]
   # Verwijderde nieuwsberichten (november 2026, oud nieuws): naar de pagina waar het nu staat.
   RewriteRule ^nieuws/comedytrain-verlaat-toomler/?$ https://www.cabaretiers.com/theaters/comedytrain/ [L,R=301]
   RewriteRule ^nieuws/stefano-keizers-heet-nu-donny-ronny/?$ https://www.cabaretiers.com/artiesten/stefano-keizers/ [L,R=301]

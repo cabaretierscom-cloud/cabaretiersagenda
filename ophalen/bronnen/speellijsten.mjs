@@ -150,7 +150,7 @@ const ARTIESTEN = [
   { naam: "Marlijn Weerdenburg", url: "https://www.marlijnweerdenburg.nl/tickets", volgorde: ZP, ruis: /^tickets$/i },
   { naam: "Max van den Burg", url: "https://maxvandenburg.nl/", volgorde: PTZ },
   { naam: "Merijn Scholten", url: "https://merijnscholten.nl/", volgorde: PTZ },
-  { naam: "Micha Wertheim", url: "https://www.michawertheim.nl/agenda/", volgorde: TPZ, splits: /,\s+/, ruis: /^sold out/i, overslaan: /echt gebeurd|brievenbus/i },
+  { naam: "Micha Wertheim", url: "https://www.michawertheim.nl/agenda/", volgorde: TPZ, splits: /,\s+/, ruis: /^sold out/i, overslaan: /echt gebeurd|brievenbus|kaartjes te koop/i },
   { naam: "Michael Van Peel", url: "https://www.michaelvanpeel.be/", volgorde: TPZ, land: "BE" },
   { naam: "Mike Boddé", url: "https://www.mikebodde.nl/", volgorde: ZP },
   { naam: "Mohsin Abbas", url: "https://www.mohsinabbas.be/speellijst", volgorde: TZP, land: "BE" },
