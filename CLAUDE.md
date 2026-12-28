@@ -162,4 +162,6 @@ Heel smalle telefoons (tot 359 px, zoals 320 px; december 2026, verzoek van de e
 
 Koppen in de kopletter over twee regels (h1 in de gekleurde koppen, `.block-head`, `.wall-head`, `.zaal-kop`, `.home-intro`, nieuwsberichten) hebben regelafstand 1,12: met minder liepen de staarten van g en j in de regel eronder (19 december 2026, verzoek van de eigenaar). Koppen in hoofdletters (`.detail-hero`, affiches) hebben geen staarten en blijven krap.
 
+Harde schaduw (de rand rechts en onder bij tegels, kaarten, de zoekbalk op de homepage, boeken en beelden): sinds 28 december 2026 overal dunner (verzoek van de eigenaar): 3 px bij tegels en knoppen (tot dan 4 of 5 px), 4 px bij grote kaarten (tot dan 6 px), 5 px bij het toegangskaartje op de 404-pagina (tot dan 8 px); met de muis erop schuift een tegel 2 px in de schaduw, bij een klik 3 px. Gebruik deze maten ook voor nieuwe onderdelen.
+
 Affichestijl: kleurvlakken in risografie-inkten (tokens `--riso-*` in `public/style.css`), Big Shoulders Display voor koppen, Instrument Sans voor tekst. Kleur alleen in affiches, artiestkaarten en detailkoppen; de speellijst blijft zwart op wit. Elke artiest heeft een vaste `kleur` uit `KLEUREN` in `src/data.mjs`.

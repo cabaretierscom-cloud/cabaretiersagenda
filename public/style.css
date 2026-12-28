@@ -843,7 +843,7 @@ a.label-genre:active, a.label-soort:active { transform: scale(.96); }
    de knop "zoeken" achter een stippellijn als de scheurrand van een kaartje. */
 .home-zoek .vg { position: absolute; left: 18px; top: 50%; transform: translateY(-50%); display: flex; color: #121212; pointer-events: none; }
 .home-zoek .vg svg { width: 22px; height: 22px; }
-.home-zoek input { flex: 1; min-width: 0; min-height: 58px; padding: 0 130px 0 52px; border-radius: 12px; border: 3px solid var(--kop-veldrand, #121212); box-shadow: 5px 5px 0 var(--kop-veldrand, #121212); background: #fff; color: #121212; font: 500 var(--step-1) var(--font-body); }
+.home-zoek input { flex: 1; min-width: 0; min-height: 58px; padding: 0 130px 0 52px; border-radius: 12px; border: 3px solid var(--kop-veldrand, #121212); box-shadow: 3px 3px 0 var(--kop-veldrand, #121212); background: #fff; color: #121212; font: 500 var(--step-1) var(--font-body); }
 .home-zoek input::placeholder { color: #6b6b78; }
 /* Geen omlijning bij selecteren: past niet bij de schaduw (verzoek van de eigenaar, november 2026); de cursor in het veld laat zien dat je kunt typen. */
 .home-zoek input:focus, .home-zoek input:focus-visible { outline: none; }
@@ -898,7 +898,7 @@ a.label-genre:active, a.label-soort:active { transform: scale(.96); }
 /* Dezelfde zoekbalk en tegels zonder geel vlak (bovenaan /alle-cabaretiers/): kleuren van de pagina, ook in donker. */
 .zoek-los { margin-top: 20px; max-width: 760px; }
 .zoek-los .home-zoek-rij { margin-top: 0; }
-.zoek-los .home-zoek input { border-color: var(--ink); background: var(--paper); color: var(--ink); box-shadow: 5px 5px 0 var(--ink); }
+.zoek-los .home-zoek input { border-color: var(--ink); background: var(--paper); color: var(--ink); box-shadow: 3px 3px 0 var(--ink); }
 .zoek-los .home-zoek .vg { color: var(--ink); }
 .zoek-los .home-zoek input:focus-visible, .zoek-los .home-snel a:focus-visible { outline-color: var(--ink); }
 .zoek-los .home-zoek button { background: var(--paper); color: var(--ink); border-left-color: var(--ink); }
@@ -1387,7 +1387,7 @@ a.label-genre:active, a.label-soort:active { transform: scale(.96); }
 /* Nieuwsbericht (/nieuws/<bericht>/) */
 .nieuws-bericht{max-width:760px}
 .nieuws-bericht h1{font-family:var(--font-display);font-weight:900;font-size:var(--step-3);line-height:1.12;margin:10px 0 18px}
-.nb-foto{margin:0 0 22px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);overflow:hidden;aspect-ratio:4/3}
+.nb-foto{margin:0 0 22px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);overflow:hidden;aspect-ratio:4/3}
 .nb-foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 /* Een staand beeld (filmaffiche) heel, niet bijgesneden tot 4:3 (december 2026). */
 .nb-foto.staand{aspect-ratio:auto;max-width:420px}
@@ -2071,8 +2071,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Advertentiekaart van bol (bolBlok() in src/templates.mjs, optie B, verzoek van de eigenaar december 2026):
    wit kaartje met dikke rand en harde schaduw zoals de zoekbalk, omslag, titel in de kopletter en een gele
    kaartjesknop. */
-.bol-kaart { position: relative; display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 20px; align-items: center; max-width: 640px; margin: 28px 0 36px; padding: 16px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 6px 6px 0 var(--ink); }
-.bol-kaart img { display: block; width: 130px; height: auto; border-radius: 4px; box-shadow: 4px 4px 0 var(--ink); }
+.bol-kaart { position: relative; display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 20px; align-items: center; max-width: 640px; margin: 28px 0 36px; padding: 16px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 4px 4px 0 var(--ink); }
+.bol-kaart img { display: block; width: 130px; height: auto; border-radius: 4px; box-shadow: 3px 3px 0 var(--ink); }
 .bol-kaart .bol-titel { margin: 0 0 4px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1; text-transform: uppercase; }
 .bol-kaart .bol-wie { margin: 0 0 10px; font-size: 1.05rem; }
 .bol-kaart .bol-zin { margin: 0 0 14px; color: var(--ink-2); }
@@ -2174,7 +2174,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 }
 .lees-boek { position: relative; flex: 0 0 auto; display: flex; flex-direction: column; width: 150px; scroll-snap-align: start; text-decoration: none; color: var(--ink); }
 .lees-boek .lees-omslag { height: 236px; display: flex; align-items: flex-end; justify-content: center; }
-.lees-boek img { display: block; height: auto; max-height: 224px; width: auto; max-width: 150px; object-fit: contain; border-radius: 3px 6px 6px 3px; box-shadow: 5px 5px 0 var(--ink); transition: transform .2s ease; transform-origin: bottom center; }
+.lees-boek img { display: block; height: auto; max-height: 224px; width: auto; max-width: 150px; object-fit: contain; border-radius: 3px 6px 6px 3px; box-shadow: 3px 3px 0 var(--ink); transition: transform .2s ease; transform-origin: bottom center; }
 .lees-boek .vierkant img { max-height: 150px; }
 .lees-boek:hover img, .lees-boek:focus-visible img { transform: translateY(-8px) rotate(-2deg); }
 .lees-boek:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
@@ -2213,12 +2213,12 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .ov-a { padding-top: 8px; }
 .ov-lead { font-size: 1.2rem; line-height: 1.55; max-width: 60ch; }
 .ov-kaarten { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-.ov-kaarten li { background: var(--paper); color: var(--ink); border: 3px solid var(--ink); border-radius: 14px; box-shadow: 6px 6px 0 var(--ink); padding: 20px 20px 24px; display: grid; gap: 8px; align-content: start; }
+.ov-kaarten li { background: var(--paper); color: var(--ink); border: 3px solid var(--ink); border-radius: 14px; box-shadow: 4px 4px 0 var(--ink); padding: 20px 20px 24px; display: grid; gap: 8px; align-content: start; }
 .ov-kaarten b { font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; line-height: 1.05; }
 .ov-kaarten li > span:last-child { color: var(--ink-2); }
 .ov-nr { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--ink); color: var(--paper); font-family: var(--font-display); font-weight: 900; font-size: 2rem; line-height: 1; }
 @media (max-width: 760px) { .ov-kaarten { grid-template-columns: 1fr; } }
-.ov-ticket { margin: 44px 0 8px; background: var(--paper); border: 3px solid var(--ink); border-radius: 14px; box-shadow: 6px 6px 0 var(--ink); padding: 24px 28px; }
+.ov-ticket { margin: 44px 0 8px; background: var(--paper); border: 3px solid var(--ink); border-radius: 14px; box-shadow: 4px 4px 0 var(--ink); padding: 24px 28px; }
 .ov-ticket h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--step-2); margin: 0 0 6px; }
 .ov-ticket p { margin: 0; max-width: 60ch; }
 @media (max-width: 760px) { .ov-ticket { padding: 20px; } }
@@ -2322,12 +2322,12 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 
 /* Podcasts van artiesten (voorstel december 2026, tak voorstel-podcasts). Geen hoezen: een vlak in de kleur van de
    artiest met het bolletjesraster, een microfoon en de naam in de kopletter. */
-.pod-vlak { position: relative; display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 1; padding: 14px; overflow: hidden; border: 3px solid var(--ink); border-radius: 12px; background: var(--bg); color: var(--fg); box-shadow: 5px 5px 0 var(--ink); }
+.pod-vlak { position: relative; display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 1; padding: 14px; overflow: hidden; border: 3px solid var(--ink); border-radius: 12px; background: var(--bg); color: var(--fg); box-shadow: 3px 3px 0 var(--ink); }
 .pod-vlak::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(circle, color-mix(in srgb, var(--fg) 22%, transparent) 1.2px, transparent 1.6px); background-size: 9px 9px; -webkit-mask-image: linear-gradient(225deg, #000 10%, transparent 70%); mask-image: linear-gradient(225deg, #000 10%, transparent 70%); pointer-events: none; }
 .pod-vlak .ic-mic { position: relative; width: 34px; height: 34px; padding: 7px; border-radius: 50%; background: var(--fg); color: var(--bg); stroke-width: 2.4; }
 .pod-vlak-naam { position: relative; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 1.55rem; line-height: .95; text-transform: uppercase; overflow-wrap: anywhere; }
 .pod-blok { margin: 40px 0 8px; }
-.pod-kaart { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 24px; align-items: start; max-width: 760px; margin: 0 0 28px; padding: 18px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 6px 6px 0 var(--ink); }
+.pod-kaart { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 24px; align-items: start; max-width: 760px; margin: 0 0 28px; padding: 18px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 4px 4px 0 var(--ink); }
 .pod-kaart .pod-titel { margin: 0 0 4px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1; text-transform: uppercase; }
 .pod-kaart .pod-wie { margin: 0 0 8px; font-size: 1.05rem; }
 .pod-kaart .pod-zin { margin: 0 0 14px; color: var(--ink-2); }
@@ -2344,7 +2344,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .pod-link:hover { box-shadow: inset 0 0 0 2px var(--ink); }
 @media (max-width: 760px) {
   .pod-kaart { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; padding: 14px; margin-right: 6px; }
-  .pod-kaart .pod-vlak { grid-row: span 2; padding: 9px; border-radius: 10px; box-shadow: 4px 4px 0 var(--ink); }
+  .pod-kaart .pod-vlak { grid-row: span 2; padding: 9px; border-radius: 10px; box-shadow: 3px 3px 0 var(--ink); }
   .pod-kaart .pod-vlak-naam { display: none; }
   .pod-kaart .pod-vlak .ic-mic { width: 30px; height: 30px; padding: 6px; }
   .pod-kaart .pod-titel { font-size: 1.7rem; }
@@ -2356,8 +2356,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Homepage: de rij Podcasts. */
 .pod-tegel { flex: 0 0 auto; display: flex; flex-direction: column; width: 200px; scroll-snap-align: start; color: var(--ink); text-decoration: none; }
 .pod-tegel .pod-vlak { width: 100%; transition: transform .2s ease, box-shadow .2s ease; }
-.pod-tegel:hover .pod-vlak, .pod-tegel:focus-visible .pod-vlak { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
-.pod-tegel:active .pod-vlak { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
+.pod-tegel:hover .pod-vlak, .pod-tegel:focus-visible .pod-vlak { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.pod-tegel:active .pod-vlak { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
 .pod-tegel:focus-visible { outline: none; }
 .pod-tegel:focus-visible .pod-vlak { outline: 3px solid var(--ink); outline-offset: 4px; }
 .pod-tegel-wie { margin-top: 14px; font-weight: 700; line-height: 1.25; }
@@ -2378,10 +2378,10 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
    (optie C, verzoek van de eigenaar 15 december 2026). Altijd wit met zwarte tekst, ook in donker. */
 @media (prefers-reduced-motion: no-preference) { html:has(.pod-knop) { scroll-behavior: smooth; } }
 #podcast { scroll-margin-top: 90px; }
-.pod-knop { display: flex; align-items: center; gap: 12px; width: fit-content; max-width: min(420px, 100%); margin: 14px 0 0; padding: 8px 14px 8px 8px; border: 2px solid #121212; border-radius: 14px; background: #fff; color: #121212; text-decoration: none; box-shadow: 4px 4px 0 #121212; transition: transform .12s, box-shadow .12s; }
+.pod-knop { display: flex; align-items: center; gap: 12px; width: fit-content; max-width: min(420px, 100%); margin: 14px 0 0; padding: 8px 14px 8px 8px; border: 2px solid #121212; border-radius: 14px; background: #fff; color: #121212; text-decoration: none; box-shadow: 3px 3px 0 #121212; transition: transform .12s, box-shadow .12s; }
 /* Ingedrukt als een knop, zoals de podcasttegels (verzoek van de eigenaar 23 december 2026; tot dan iets omhoog) */
-.pod-knop:hover, .pod-knop:focus-visible { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #121212; }
-.pod-knop:active { transform: translate(4px, 4px); box-shadow: 0 0 0 #121212; transition-duration: .08s; }
+.pod-knop:hover, .pod-knop:focus-visible { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #121212; }
+.pod-knop:active { transform: translate(3px, 3px); box-shadow: 0 0 0 #121212; transition-duration: .08s; }
 .pod-knop:focus-visible { outline: 3px solid #121212; outline-offset: 3px; }
 .pod-knop-rond { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; background: #121212; color: #fff; }
 .pod-knop-rond svg { width: 20px; height: 20px; }
@@ -2419,15 +2419,15 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 /* Festival- en clubkaarten (homepage, /festivals/, /comedy-clubs/) in de stijl van de podcasttegels: dikke zwarte rand,
    hoek 12 px en een harde schaduw; bij aanwijzen en klikken worden ze ingedrukt als een knop (in de schaduw; live
    sinds 16 december 2026, verzoek van de eigenaar, ontwerp op de tak voorstel-kaarten-schaduw). */
-:is(.strip, .festival-kaarten) .artist-card { border: 3px solid var(--ink); border-radius: 12px; box-shadow: 5px 5px 0 var(--ink); }
+:is(.strip, .festival-kaarten) .artist-card { border: 3px solid var(--ink); border-radius: 12px; box-shadow: 3px 3px 0 var(--ink); }
 :is(.strip, .festival-kaarten) .artist-card.actief,
-.strip.vegen .artist-card:not(.actief) { transform: none; box-shadow: 5px 5px 0 var(--ink); }
+.strip.vegen .artist-card:not(.actief) { transform: none; box-shadow: 3px 3px 0 var(--ink); }
 @media (hover: hover) and (pointer: fine) {
-  :is(.strip, .festival-kaarten) .artist-card:is(:hover, :focus-visible) { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
+  :is(.strip, .festival-kaarten) .artist-card:is(:hover, :focus-visible) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
 }
 /* Ook tijdens het vegen op de telefoon (.vegen zet de andere kaarten anders vast; die regel woog zwaarder). */
 :is(.strip, .festival-kaarten) .artist-card:active,
-.strip.vegen .artist-card:not(.actief):active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
+.strip.vegen .artist-card:not(.actief):active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
 /* Evenveel ruimte tussen de festival- en clubkaarten als tussen de podcasttegels (26 px), op de computer en de
    telefoon, op de homepage en op /festivals/ en /comedy-clubs/ (verzoek van de eigenaar 16 december 2026). */
 .strip:has(.artist-card), .festival-kaarten { gap: 26px; }
@@ -2451,7 +2451,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 /* Recensies van de artiest (artiestpagina, december 2026): samenvatting in een kaart met dikke rand en harde schaduw,
    daaronder de citaten met de meeste sterren. */
 .rs { margin-top: 40px; }
-.rs-kaart { max-width: 760px; margin: 0 0 20px; padding: 18px 20px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 6px 6px 0 var(--ink); display: grid; gap: 10px; }
+.rs-kaart { max-width: 760px; margin: 0 0 20px; padding: 18px 20px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; box-shadow: 4px 4px 0 var(--ink); display: grid; gap: 10px; }
 .rs-cijfer { margin: 0; display: flex; align-items: center; gap: 14px; }
 .rs-getal { font-family: "Big Shoulders Display", sans-serif; font-weight: 800; font-size: 3.2rem; line-height: 1; }
 .rs-uit { display: grid; gap: 2px; }
@@ -2481,7 +2481,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .fout-intro h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.3rem, 6vw, 4.2rem); line-height: 1.12; margin: 0; color: var(--kop-inkt); }
 .fout-intro .intro { max-width: 52ch; font-size: 1.1rem; margin: 10px 0 20px; color: var(--kop-inkt); }
 .fout-kaartje { width: 250px; display: flex; flex-direction: column; gap: 6px; padding: 18px 22px 20px; background: #fff; color: #111;
-  border: 3px solid #111; border-radius: 12px; box-shadow: 8px 8px 0 #111; transform: rotate(4deg); font-family: var(--font-display); text-transform: uppercase; }
+  border: 3px solid #111; border-radius: 12px; box-shadow: 5px 5px 0 #111; transform: rotate(4deg); font-family: var(--font-display); text-transform: uppercase; }
 .fk-boven { font-weight: 800; letter-spacing: .12em; font-size: .9rem; }
 .fk-nr { font-weight: 900; font-size: 6.2rem; line-height: .9; letter-spacing: -.02em; }
 .fk-regel { font-size: 1.05rem; font-weight: 600; letter-spacing: .04em; }
@@ -2491,8 +2491,8 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .fout-tips { margin-top: 22px; }
 .fout-tips h2 { font-family: var(--font-display); font-weight: 900; font-size: 1.4rem; margin: 0 0 8px; color: var(--kop-inkt); }
 .fout-tips ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; max-width: 620px; }
-.fout-tips a { display: block; background: var(--paper, #fff); color: var(--ink); border: 2px solid var(--ink); border-radius: 12px; padding: 10px 14px; text-decoration: none; font-weight: 700; box-shadow: 4px 4px 0 var(--ink); transition: transform .1s, box-shadow .1s; }
-.fout-tips a:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+.fout-tips a { display: block; background: var(--paper, #fff); color: var(--ink); border: 2px solid var(--ink); border-radius: 12px; padding: 10px 14px; text-decoration: none; font-weight: 700; box-shadow: 3px 3px 0 var(--ink); transition: transform .1s, box-shadow .1s; }
+.fout-tips a:hover { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
 .fout-tips a span { display: block; font-weight: 400; font-size: .85rem; opacity: .7; overflow-wrap: anywhere; }
 .fout-verder .home-snel { margin-top: 4px; }
 .fout-links { margin: 18px 0 0; font-weight: 600; }
@@ -2501,7 +2501,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 :root[data-theme="dark"] .lees-blok.lees-fout { --paper: #1E1D24; }
 @media (max-width: 760px) {
   .fout-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .fout-kaartje { order: -1; width: auto; max-width: 260px; flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 12px 16px; transform: rotate(-2deg); margin: 4px 0 22px; box-shadow: 5px 5px 0 #111; }
+  .fout-kaartje { order: -1; width: auto; max-width: 260px; flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 12px 16px; transform: rotate(-2deg); margin: 4px 0 22px; box-shadow: 3px 3px 0 #111; }
   .fk-boven { width: 100%; font-size: .8rem; }
   .fk-nr { font-size: 3.4rem; }
   .fk-scheur, .fk-regel:last-child { display: none; }
@@ -2759,9 +2759,9 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 /* De shows in het raster met een witte rand en harde schaduw, en ingedrukt met de muis erop, zoals in de rij Shows
    streamen op de homepage in de nachtmodus (28 december 2026, verzoek van de eigenaar). */
 .stream-doek .stream-raster { column-gap: 26px; }
-.stream-doek .stream-tegel .stream-beeld { border: 3px solid var(--licht); border-radius: 12px; box-shadow: 5px 5px 0 var(--licht); transition: transform .2s ease, box-shadow .2s ease; }
-.stream-doek .stream-tegel:is(:hover, :focus-visible) .stream-beeld { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--licht); }
-.stream-doek .stream-tegel:active .stream-beeld { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--licht); transition-duration: .08s; }
+.stream-doek .stream-tegel .stream-beeld { border: 3px solid var(--licht); border-radius: 12px; box-shadow: 3px 3px 0 var(--licht); transition: transform .2s ease, box-shadow .2s ease; }
+.stream-doek .stream-tegel:is(:hover, :focus-visible) .stream-beeld { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--licht); }
+.stream-doek .stream-tegel:active .stream-beeld { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--licht); transition-duration: .08s; }
 .stream-doek .stream-titel { margin-top: 14px; }
 @media (max-width: 760px) { .stream-doek .stream-raster { column-gap: 18px; } }
 @media (prefers-reduced-motion: reduce) { .stream-doek .stream-tegel .stream-beeld { transition: none; } }
@@ -2771,9 +2771,9 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-thuis { --zacht: var(--ink-2); }
 /* position: relative houdt de tekst voor schermlezers binnen de rij, anders wordt de pagina breder dan het scherm. */
 .stream-thuis .stream-tegel { position: relative; width: 300px; }
-.stream-thuis .stream-beeld { border: 3px solid var(--ink); border-radius: 12px; box-shadow: 5px 5px 0 var(--ink); transition: transform .2s ease, box-shadow .2s ease; }
-.stream-thuis .stream-tegel:is(:hover, :focus-visible) .stream-beeld { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
-.stream-thuis .stream-tegel:active .stream-beeld { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
+.stream-thuis .stream-beeld { border: 3px solid var(--ink); border-radius: 12px; box-shadow: 3px 3px 0 var(--ink); transition: transform .2s ease, box-shadow .2s ease; }
+.stream-thuis .stream-tegel:is(:hover, :focus-visible) .stream-beeld { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.stream-thuis .stream-tegel:active .stream-beeld { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); transition-duration: .08s; }
 .stream-thuis .stream-tegel:focus-visible .stream-beeld { outline: 3px solid var(--ink); outline-offset: 4px; }
 .stream-thuis .stream-titel { margin-top: 14px; }
 @media (max-width: 760px) { .stream-thuis .stream-tegel { width: 240px; } }
