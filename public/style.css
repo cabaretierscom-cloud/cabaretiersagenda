@@ -2756,6 +2756,16 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 @media (max-width: 359px) { .stream-titel { font-size: .82rem; overflow-wrap: anywhere; } }
 @media (prefers-reduced-motion: reduce) { .stream-beeld img, .stream-play { transition: none; } }
 
+/* De shows in het raster met een witte rand en harde schaduw, en ingedrukt met de muis erop, zoals in de rij Shows
+   streamen op de homepage in de nachtmodus (28 december 2026, verzoek van de eigenaar). */
+.stream-doek .stream-raster { column-gap: 26px; }
+.stream-doek .stream-tegel .stream-beeld { border: 3px solid var(--licht); border-radius: 12px; box-shadow: 5px 5px 0 var(--licht); transition: transform .2s ease, box-shadow .2s ease; }
+.stream-doek .stream-tegel:is(:hover, :focus-visible) .stream-beeld { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--licht); }
+.stream-doek .stream-tegel:active .stream-beeld { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--licht); transition-duration: .08s; }
+.stream-doek .stream-titel { margin-top: 14px; }
+@media (max-width: 760px) { .stream-doek .stream-raster { column-gap: 18px; } }
+@media (prefers-reduced-motion: reduce) { .stream-doek .stream-tegel .stream-beeld { transition: none; } }
+
 /* Homepage: de rij Shows streamen onder Podcasts (26 december 2026, verzoek van de eigenaar): liggende beelden zoals op
    /streamen/, met de rand, schaduw en het indrukken van de podcasttegels. */
 .stream-thuis { --zacht: var(--ink-2); }
