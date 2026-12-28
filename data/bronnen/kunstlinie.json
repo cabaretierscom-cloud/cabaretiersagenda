@@ -1,7 +1,7 @@
 {
   "bron": "kunstlinie",
   "naam": "Kunstlinie",
-  "opgehaald": "2026-12-27",
+  "opgehaald": "2026-12-28",
   "theaters": [
     {
       "id": "kunstlinie",
@@ -42,15 +42,15 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Steven Brunswijk"
+        "Deng Boy"
       ],
-      "titel": "Steven Brunswijk",
+      "titel": "Deng Boy",
       "genre": "cabaret",
-      "datum": "2027-04-23",
+      "datum": "2027-05-28",
       "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://kunstlinie.nl/programma/steven-brunswijk-2/"
+      "bron": "https://kunstlinie.nl/programma/deng-boy-5/"
     },
     {
       "theater": "kunstlinie",
@@ -68,6 +68,19 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
+        "Cameretten"
+      ],
+      "titel": "Cameretten",
+      "genre": "cabaret",
+      "datum": "2027-05-21",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/cameretten/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
         "De musical zonder billen (4+)"
       ],
       "titel": "De musical zonder billen (4+)",
@@ -81,28 +94,15 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Deng Boy"
+        "Steven Brunswijk"
       ],
-      "titel": "Deng Boy",
+      "titel": "Steven Brunswijk",
       "genre": "cabaret",
-      "datum": "2027-05-28",
+      "datum": "2027-04-23",
       "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://kunstlinie.nl/programma/deng-boy-5/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Cameretten"
-      ],
-      "titel": "Cameretten",
-      "genre": "cabaret",
-      "datum": "2027-05-21",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/cameretten/"
+      "bron": "https://kunstlinie.nl/programma/steven-brunswijk-2/"
     },
     {
       "theater": "kunstlinie",
@@ -120,19 +120,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Jörgen Raymann"
-      ],
-      "titel": "Jörgen Raymann",
-      "genre": "cabaret",
-      "datum": "2027-02-28",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/jorgen-raymann/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "Klaas van der Eerden"
       ],
       "titel": "Klaas van der Eerden",
@@ -142,6 +129,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/klaas-van-der-eerden-2/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Jörgen Raymann"
+      ],
+      "titel": "Jörgen Raymann",
+      "genre": "cabaret",
+      "datum": "2027-02-28",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/jorgen-raymann/"
     },
     {
       "theater": "kunstlinie",
@@ -285,19 +285,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/jeroens-clan/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Pinokkio (7+)"
-      ],
-      "titel": "Pinokkio (7+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-04-11",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/pinokkio-7/"
     },
     {
       "theater": "kunstlinie",
@@ -480,19 +467,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/glodi-lugungu/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Wildebras | Overleven In De Jungle (6+)"
-      ],
-      "titel": "Wildebras | Overleven In De Jungle (6+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-27",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/wildebras-overleven-in-de-jungle-8/"
     },
     {
       "theater": "kunstlinie",
@@ -870,6 +844,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/premiere-wie-is-hier-nou-gek-10/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Pinokkio (7+)"
+      ],
+      "titel": "Pinokkio (7+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-11",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/pinokkio-7/"
     }
   ],
   "recensies": {
@@ -883,18 +870,6 @@
         "medium": "Theaterkrant",
         "sterren": null,
         "citaat": "Razend knap verpakt Boban een persoonlijk verhaal in fiscale adviezen. (…) Een Annie M.G. Schmidtprijs-waardig liefdeslied."
-      }
-    ],
-    "https://kunstlinie.nl/programma/pinokkio-7/": [
-      {
-        "medium": "NRC",
-        "sterren": 4,
-        "citaat": "Met de familievoorstelling Reinaert de V. bewijst Holland Opera dat het bijna 800 jaar oude verhaal nog steeds actueel én grappig is"
-      },
-      {
-        "medium": "de Volkskrant",
-        "sterren": 4,
-        "citaat": "…een antropomorfische fabel over de kracht van samenwerken en diversiteit. Ook deze moderne, doorgecomponeerde operabewerking is aanstekelijk en toegankelijk"
       }
     ],
     "https://kunstlinie.nl/programma/andries-tunru/": [
@@ -1122,6 +1097,23 @@
         "medium": "NRC",
         "sterren": null,
         "citaat": "Een van Kroezens leuke talenten: snel hardop situaties overanalyseren. … blijkt een prima verteller, lekker beweeglijk en energiek en prettig intelligent."
+      }
+    ],
+    "https://kunstlinie.nl/programma/pinokkio-7/": [
+      {
+        "medium": "NRC",
+        "sterren": 4,
+        "citaat": "Met de familievoorstelling Reinaert de V. bewijst Holland Opera dat het bijna 800 jaar oude verhaal nog steeds actueel én grappig is"
+      },
+      {
+        "medium": "de Volkskrant",
+        "sterren": 4,
+        "citaat": "…een antropomorfische fabel over de kracht van samenwerken en diversiteit. Ook deze moderne, doorgecomponeerde operabewerking is aanstekelijk en toegankelijk"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Componist Oene van Geel creëerde een prachtige nieuwe compositie, sfeervol, poëtisch met spanningslijnen die het verhaal van de houten pop in klank oproepen, soms zoet, dan weer met ruwe dissonanten."
       }
     ]
   }

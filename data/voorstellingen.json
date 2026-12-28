@@ -449,6 +449,13 @@
     "theater": "amai-comedy-club-gent"
   },
   {
+    "id": "amai-comedy-gold-nl-met-special-guest-stijn-verdegem-amai-comedy-club-gent",
+    "titel": "Amai Comedy Gold (NL) met special guest Stijn Verdegem",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "amai-comedy-club-gent"
+  },
+  {
     "id": "amai-improcomedy-legends-amai-comedy-club-gent",
     "titel": "Amai Improcomedy Legends",
     "artiesten": [],
@@ -1560,6 +1567,14 @@
         "bron": "https://stadsgehoorzaal.nl/programma/bros"
       }
     ]
+  },
+  {
+    "id": "broder-niels",
+    "titel": "Niels",
+    "artiesten": [
+      "broder"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "broeders-van-andere-moeders-comedy-zonder-script-improvisatietheater",
@@ -3354,6 +3369,13 @@
       "staatsopera-van-stara-zagora-bg"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "de-plaats-die-ik-inneem-de-warande-turnhout",
+    "titel": "De plaats die ik inneem",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "de-warande-turnhout"
   },
   {
     "id": "de-poes-van-usi-loes-joshua-timisela",
@@ -5420,6 +5442,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "het-filiaal-theatermakers-de-jongen-die-van-de-wereld-hield",
+    "titel": "De jongen die van de wereld hield",
+    "artiesten": [
+      "het-filiaal-theatermakers"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "het-filiaal-theatermakers-en-nederlandse-bachvereniging-meiden-en-prinsen",
     "titel": "Meiden & Prinsen",
     "artiesten": [
@@ -5832,6 +5862,12 @@
         "medium": "NRC",
         "sterren": 4,
         "citaat": "Met de familievoorstelling Reinaert de V. bewijst Holland Opera dat het bijna 800 jaar oude verhaal nog steeds actueel én grappig is",
+        "bron": "https://kunstlinie.nl/programma/pinokkio-7/"
+      },
+      {
+        "medium": "Theaterkrant",
+        "sterren": null,
+        "citaat": "Componist Oene van Geel creëerde een prachtige nieuwe compositie, sfeervol, poëtisch met spanningslijnen die het verhaal van de houten pop in klank oproepen, soms zoet, dan weer met ruwe dissonanten.",
         "bron": "https://kunstlinie.nl/programma/pinokkio-7/"
       }
     ]
@@ -6409,8 +6445,7 @@
     ],
     "genre": "oudejaarsconference",
     "ookGenres": [
-      "actueel",
-      "cabaret"
+      "actueel"
     ]
   },
   {
@@ -6798,6 +6833,14 @@
     ]
   },
   {
+    "id": "karolien-verlinden-de-formatie-en-zonzo-compagnie-re-beat",
+    "titel": "Re:Beat",
+    "artiesten": [
+      "karolien-verlinden-de-formatie-en-zonzo-compagnie"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "kasper-van-der-laan-ruim",
     "titel": "Ruim",
     "artiesten": [
@@ -7154,6 +7197,14 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "klein-amsterdam-producties-gonnie-en-gijsje-samen-op-stap",
+    "titel": "Gonnie en Gijsje samen op stap",
+    "artiesten": [
+      "klein-amsterdam-producties"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
     "id": "klein-amsterdam-producties-nijntje-op-de-fiets",
     "titel": "nijntje op de fiets",
     "artiesten": [
@@ -7179,9 +7230,10 @@
   {
     "id": "klein-klein-vogeltje-lloydscompany",
     "titel": "Klein, klein vogeltje",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "kunstlinie"
+    "artiesten": [
+      "lloydscompany"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "kleur-cc-gildhof-tielt",
@@ -7343,6 +7395,14 @@
     "artiesten": [],
     "genre": "kindervoorstellingen",
     "theater": "de-warande-turnhout"
+  },
+  {
+    "id": "kunst-in-zicht-plantartica",
+    "titel": "Plantartica",
+    "artiesten": [
+      "kunst-in-zicht"
+    ],
+    "genre": "kindervoorstellingen"
   },
   {
     "id": "kunstendag-voor-kinderen-sprookjes-enzo-sssstt",
@@ -9097,6 +9157,13 @@
     "theater": "theater-aan-de-parade"
   },
   {
+    "id": "nuff-said-de-warande-turnhout",
+    "titel": "'Nuff Said",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "de-warande-turnhout"
+  },
+  {
     "id": "nuff-said-schouwburg-kortrijk",
     "titel": "'Nuff Said",
     "artiesten": [],
@@ -9132,6 +9199,22 @@
       "olga-koch"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "om-de-hoek-woont-een-struik-feikeshuis-plankton",
+    "titel": "Feikeshuis | Plankton",
+    "artiesten": [
+      "om-de-hoek-woont-een-struik"
+    ],
+    "genre": "kindervoorstellingen",
+    "recensies": [
+      {
+        "medium": "NRC",
+        "sterren": null,
+        "citaat": "Een wonderlijk feest van winkelwagentjes in polonaise, discoënde flatgebouwen en een schuchter flirtende treurwilg. De wereld, zo blijkt heeft de mens niet nodig om een feestje te vieren",
+        "bron": "https://www.hnt.nl/nl/voorstellingen/om-de-hoek-woont-een-struik-8-ngrj"
+      }
+    ]
   },
   {
     "id": "oneliner-extravaganza-oudejaars-editie-2026-in-oneliners-comedyhuis-utrecht",
@@ -9797,6 +9880,9 @@
         "citaat": "Pieter Verelst bewijst opnieuw tot de strafste cabaretiers van Vlaanderen te behoren: een show die tegelijk bulderlach, chaos en ontroering serveert.",
         "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/altijd-aan-pieter-verelst"
       }
+    ],
+    "ookGenres": [
+      "stand-up"
     ]
   },
   {
@@ -11693,6 +11779,13 @@
     "genre": "kindervoorstellingen"
   },
   {
+    "id": "stormopkomst-dagpas-de-warande-turnhout",
+    "titel": "Stormopkomst dagpas",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "de-warande-turnhout"
+  },
+  {
     "id": "strijkersensemble-waterviool-e-a-concertzaal-tilburg",
     "titel": "Strijkersensemble Waterviool e.a",
     "artiesten": [],
@@ -11825,6 +11918,14 @@
     "titel": "Bibliotheek Turnhout",
     "artiesten": [
       "taal-op-zijn-kop"
+    ],
+    "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "tafel-van-vijf-museum-huis-doorn-mata-hari-returns",
+    "titel": "Mata Hari Returns",
+    "artiesten": [
+      "tafel-van-vijf-museum-huis-doorn"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -12825,6 +12926,13 @@
     "genre": "stand-up"
   },
   {
+    "id": "uit-het-donker-audiovisueel-parcours-de-warande-turnhout",
+    "titel": "Uit het Donker audiovisueel parcours",
+    "artiesten": [],
+    "genre": "kindervoorstellingen",
+    "theater": "de-warande-turnhout"
+  },
+  {
     "id": "urbanus-non-stop",
     "titel": "Non-Stop",
     "artiesten": [
@@ -13038,6 +13146,13 @@
       "de-gruffalo-en-over-een-kleine-mol"
     ],
     "genre": "kindervoorstellingen"
+  },
+  {
+    "id": "veenendaal-lacht-comedy-night-theater-lampegiet",
+    "titel": "Veenendaal Lacht - Comedy Night",
+    "artiesten": [],
+    "genre": "stand-up",
+    "theater": "theater-lampegiet"
   },
   {
     "id": "veenendaal-lacht-talent-night-theater-lampegiet",
@@ -13440,6 +13555,17 @@
       "williams-en-coppens"
     ],
     "genre": "cabaret"
+  },
+  {
+    "id": "wilminktheater-en-muziekcentrum-enschede-twentse-eindejaarsconference-2027",
+    "titel": "Twentse Eindejaarsconference 2027",
+    "artiesten": [
+      "wilminktheater-en-muziekcentrum-enschede"
+    ],
+    "genre": "oudejaarsconference",
+    "ookGenres": [
+      "actueel"
+    ]
   },
   {
     "id": "wim-helsen-de-sitcom-van-met-de-hoe",

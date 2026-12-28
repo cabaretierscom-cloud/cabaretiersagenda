@@ -1,7 +1,7 @@
 {
   "bron": "delamar",
   "naam": "DeLaMar",
-  "opgehaald": "2026-12-27",
+  "opgehaald": "2026-12-28",
   "theaters": [
     {
       "id": "delamar",
@@ -22,7 +22,7 @@
       "genre": "komedie",
       "datum": "2027-01-15",
       "tijd": "20:30",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/huub-stapel/"
     },
@@ -124,32 +124,6 @@
       ],
       "titel": "Cabaret",
       "genre": "toneel",
-      "datum": "2026-12-27",
-      "tijd": "14:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/cabaret/"
-    },
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "Chantal Janzen"
-      ],
-      "titel": "Cabaret",
-      "genre": "toneel",
-      "datum": "2026-12-27",
-      "tijd": "19:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/cabaret/"
-    },
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "Chantal Janzen"
-      ],
-      "titel": "Cabaret",
-      "genre": "toneel",
       "datum": "2026-12-30",
       "tijd": "15:00",
       "status": "uitverkocht",
@@ -217,7 +191,7 @@
       "genre": "toneel",
       "datum": "2027-01-07",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -230,7 +204,7 @@
       "genre": "toneel",
       "datum": "2027-01-08",
       "tijd": "15:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -256,7 +230,7 @@
       "genre": "toneel",
       "datum": "2027-01-09",
       "tijd": "15:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -269,7 +243,7 @@
       "genre": "toneel",
       "datum": "2027-01-09",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -295,7 +269,7 @@
       "genre": "toneel",
       "datum": "2027-01-14",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -321,7 +295,7 @@
       "genre": "toneel",
       "datum": "2027-01-15",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -347,7 +321,7 @@
       "genre": "toneel",
       "datum": "2027-01-16",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -522,32 +496,6 @@
     },
     {
       "theater": "delamar",
-      "artiesten": [
-        "Buurman & Buurman (4+)"
-      ],
-      "titel": "Buurman & Buurman bouwen een feestje",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-27",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/buurman-buurman/"
-    },
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "Buurman & Buurman (4+)"
-      ],
-      "titel": "Buurman & Buurman bouwen een feestje",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-27",
-      "tijd": "15:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/buurman-buurman/"
-    },
-    {
-      "theater": "delamar",
       "artiesten": [],
       "titel": "De Kleine Prins (8+)",
       "genre": "kindervoorstellingen",
@@ -597,7 +545,7 @@
       "genre": "cabaret",
       "datum": "2027-01-10",
       "tijd": "14:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/we-zijn-toch-familie/"
     },
