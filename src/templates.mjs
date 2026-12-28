@@ -65,8 +65,8 @@ const ICON = {
 // grenzen zoals de G van Google: oranje boven, roze op de uithaal, groen onder, geel links.
 // LOGO_SVG staat op een zwart vlak (kop, tabbladicoontje, app-icoon); LOGO_OMGEKEERD_SVG is zonder vlak
 // en dient voor de zwarte footer.
-// Menu onderin op de telefoon (december 2026, verzoek van de eigenaar, optie F van de tak voorstel-tabbalk-f): Home,
-// In de buurt, Artiesten, Agenda; de CSS (.tabbalk) toont hem alleen tot 760 px.
+// Menu onderin op de telefoon (december 2026, verzoek van de eigenaar, optie F van de tak voorstel-tabbalk-f): Home, Agenda,
+// In de buurt, Artiesten, Theaters; de CSS (.tabbalk) toont hem alleen tot 760 px.
 const TAB_ICON = {
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg>',
   buurt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
@@ -77,7 +77,7 @@ const TAB_ICON = {
 };
 function tabBalk(path, section) {
   const actief = path === "/" ? "home" : path.startsWith("/in-de-buurt/") ? "buurt" : section === "artiesten" ? "artiesten" : section === "theaters" || section === "comedyclubs" ? "theaters" : section === "agenda" ? "agenda" : "";
-  return `<nav class="tabbalk" aria-label="Snelmenu">${[["buurt", "/in-de-buurt/", "In de buurt"], ["agenda", "/agenda/", "Agenda"], ["home", "/", "Home"], ["artiesten", "/artiesten/", "Artiesten"], ["theaters", "/theaters/", "Theaters"]]
+  return `<nav class="tabbalk" aria-label="Snelmenu">${[["home", "/", "Home"], ["agenda", "/agenda/", "Agenda"], ["buurt", "/in-de-buurt/", "In de buurt"], ["artiesten", "/artiesten/", "Artiesten"], ["theaters", "/theaters/", "Theaters"]]
     .map(([k, href, label]) => `<a href="${href}"${k === actief ? ' aria-current="page"' : ""}><span class="tab-ic">${TAB_ICON[k]}</span><span class="tab-label" data-nosnippet>${label}</span></a>`).join("")}</nav>`;
 }
 
