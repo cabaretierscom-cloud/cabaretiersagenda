@@ -2797,3 +2797,44 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-terugkijken { margin: 32px 0 36px; }
 .stream-terugkijken .strip-wrap { margin-inline: calc((100% - var(--vb, 100vw)) / 2); }
 .stream-terugkijken .strip { margin-top: 0; }
+
+/* Compacte koppen (28 december 2026, verzoek van de eigenaar): de koppen en de witruimte eromheen nemen minder
+   plek in, zodat de inhoud eerder in beeld komt. Eén maat voor elke h1 (--kop-1) en één voor elke h2 (--kop-2); de h1
+   blijft altijd duidelijk groter. #koppen bestaat niet, het laat deze regels alleen zwaarder wegen dan de maten hierboven.
+   Niet voor de voet, de tegels van het dashboard, de blokjes Adres en Bereikbaarheid en de boektitels in advertenties. */
+:root { --kop-1: 2.6rem; --kop-2: 1.7rem; }
+@media (max-width: 760px) { :root { --kop-1: 1.95rem; --kop-2: 1.5rem; } }
+@media (max-width: 359px) { :root { --kop-1: 1.75rem; --kop-2: 1.4rem; } }
+:is(main, #koppen) h1 { font-size: var(--kop-1); line-height: 1.12; }
+:is(main, #koppen) h2:not(.bol-titel, .ga-tegel h2, .let-op h2, .zaal-adres h2, .zaal-bereik h2, .stream-top-tekst h2, .fout-tips h2) { font-size: var(--kop-2); line-height: 1.12; }
+/* Witruimte in de gekleurde koppen */
+:is(main, #koppen) .home-intro { padding-block: 22px 8px; }
+:is(main, #koppen) .home-intro .intro { margin-top: 6px; }
+:is(main, #koppen) .home-zoek-rij { margin-top: 14px; }
+:is(main, #koppen) .home-kop > .wall { padding-top: 14px; }
+:is(main, #koppen) .agenda-kop { padding-top: 14px; }
+:is(main, #koppen) .agenda-kop:not(.genre-kop:has(> .wall), .artiesten-kop) { padding-bottom: 18px; }
+:is(main, #koppen) .home-kop .kruimelpad ol { padding-block: 0 2px; }
+:is(main, #koppen) .home-kop:has(> .kruimelpad) { padding-top: 4px; }
+:is(main, #koppen) .agenda-kop :is(.filters, .az-tools, .periode, .plaats-knoppen) { margin-top: 10px; }
+:is(main, #koppen) .zaal-kop .kruimelpad ol { padding-block: 4px 0; }
+:is(main, #koppen) .zaal-kop > .wrap { padding-block: 6px 20px; }
+:is(main, #koppen) .zaal-kop h1 { margin-top: 0; }
+:is(main, #koppen) .zaal-kop :is(.zaal-feiten, .artiest-links) { margin-top: 10px; }
+/* Titel en de regel erachter: past het niet naast elkaar, dan dicht onder elkaar */
+:is(main, #koppen) .block-head { row-gap: 2px; margin-bottom: 14px; }
+:is(main, #koppen) .home-kop .block-head { margin-bottom: 0; }
+/* Witruimte rond de tussenkoppen */
+:is(main, #koppen) > .block.ruim-boven:first-child { padding-top: 20px; }
+:is(main, #koppen) .sub-head { margin-block: 22px 10px; }
+:is(main, #koppen) :is(.az-blok, .bio, .pod-overzicht) > .sub-head:first-child, :is(main, #koppen) .stream-artiest-kop .sub-head { margin-top: 0; }
+:is(main, #koppen) .detail-body { padding-top: 14px; }
+:is(main, #koppen) .detail-body > .sub-head:first-child { margin-top: 0; }
+:is(main, #koppen) .zaal-locatie { margin-block: 4px 20px; }
+:is(main, #koppen) .home-snel-blok { padding-top: 20px; }
+:is(main, #koppen) .wall.wall-premiere { padding-top: 26px; }
+:is(main, #koppen) .zaal-lijst #gigs > .month-group:first-child h3 { margin-top: 8px; padding-top: 6px; }
+/* Op de computer staan de drie cijfers van de homepage dichter op elkaar, zodat ze het vlak niet hoger maken dan de tekst */
+@media (min-width: 901px) { .home-intro .home-cijfers > div { padding: 2px 0; } .home-intro .home-cijfers dd { font-size: 2.5rem; } }
+/* /over/: de intro is een alinea en blijft onder de titel staan */
+:is(main, #koppen) .ov-kop h1 { flex-basis: 100%; margin-bottom: 0; }
