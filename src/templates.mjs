@@ -221,12 +221,12 @@ export function createTemplates(db, { ga = null } = {}) {
   function layout({ title, description = SITE.description, path, section, body, schema, noindex = false, canonical = path }) {
     if (!noindex) body = interneLinks(body, path);
     const foto = schema?.foto?.foto;
+    // Plaatsen staat sinds 28 december 2026 niet meer in het menu (het werd te vol, verzoek van de eigenaar), wel in de voet.
     const nav = [
       ["agenda", "/agenda/", "Agenda"],
       ["artiesten", "/artiesten/", "Artiesten"],
       ["theaters", "/theaters/", "Theaters"],
       ["comedyclubs", "/comedy-clubs/", "Comedyclubs"],
-      ["plaatsen", "/plaatsen/", "Plaatsen"],
       ["festivals", "/festivals/", "Festivals"],
       ["podcasts", "/podcasts/", "Podcasts"],
       ["streamen", "/streamen/", "Streamen"],
