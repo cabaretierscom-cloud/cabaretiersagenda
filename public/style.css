@@ -1453,8 +1453,8 @@ a.label-genre:active, a.label-soort:active { transform: scale(.96); }
 .buurt-straal button { font: 600 .9rem/1 var(--font-body); border: 2px solid var(--ink); border-radius: 999px; padding: 8px 14px; background: transparent; color: var(--ink); cursor: pointer; }
 .buurt-straal button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 .buurt-status { margin: 6px 0 4px; color: var(--ink-2); min-height: 1.4em; }
-.buurt-dag { font-family: var(--font-display); font-weight: 800; font-size: var(--step-1); margin: 22px 0 4px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
-.buurt-dag::first-letter { text-transform: uppercase; }
+.buurt-maandkop { font-family: var(--font-display); font-weight: 800; font-size: var(--step-2); margin: 28px 0 0; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.buurt-maandkop::first-letter { text-transform: uppercase; }
 .buurt-afstand { display: inline-block; font: 700 .72rem/1 var(--font-body); background: var(--paper-2); color: var(--ink); border-radius: 999px; padding: 4px 8px; margin: 0 6px 0 2px; vertical-align: 2px; white-space: nowrap; }
 /* Afstand op /agenda/: met het speldje van de locatie in het vak; op de telefoon even breed als de andere velden. */
 .filters .afstand-veld { flex: 0 1 240px; }
@@ -1662,7 +1662,7 @@ a.label-genre:active, a.label-soort:active { transform: scale(.96); }
 .periode a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 .periode a:focus-visible { outline: 3px solid var(--kop-inkt); outline-offset: 2px; }
 .agenda-lijst { padding-top: 8px; }
-.agenda-lijst > #gigs > .week-groep:first-child h3 { padding-top: 20px; }
+.agenda-lijst > #gigs > .month-group:first-child h3 { padding-top: 20px; }
 @media (max-width: 760px) {
   .agenda-kop { padding-block: 20px 24px; }
   /* Telefoon: de periodes in één rij om opzij te vegen, tot de rand van het scherm. */
@@ -2550,10 +2550,10 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .pt .ga-twee > :last-child:nth-child(odd) .ga-landkaart { max-width: 640px; display: block; margin: 0 auto; }
 @media (min-width: 900px) { .pt .ga-twee { grid-template-columns: 1fr 1fr; } }
 
-/* Compactere weekkop op /agenda/ (24 december 2026, verzoek van de eigenaar): kleiner en met minder ruimte, zodat er meer van de lijst te zien is. */
-.agenda-lijst .week-groep h3 { font-size: 1.4rem; line-height: 1.2; padding-block: 6px 4px; margin-top: 12px; }
-.agenda-lijst .week-groep h3 small { font-size: .9rem; }
-.agenda-lijst .month-group.week-groep:first-child h3 { margin-top: 14px; padding-top: 6px; }
+/* Compactere maandkop op /agenda/ (24 december 2026, verzoek van de eigenaar; tot 28 december 2026 een kop per week): kleiner en met minder ruimte, zodat er meer van de lijst te zien is. */
+.agenda-lijst .month-group h3 { font-size: 1.4rem; line-height: 1.2; padding-block: 6px 4px; margin-top: 12px; }
+.agenda-lijst .month-group h3::first-letter { text-transform: uppercase; }
+.agenda-lijst .month-group:first-child h3 { margin-top: 14px; padding-top: 6px; }
 
 /* De maand in drie letters (24 december 2026, verzoek van de eigenaar, optie A van twee op de tak `voorstel-maand-achter-datum`) achter het datumcijfer ("24 dec"), kleiner in de kopletter
    op dezelfde basislijn. De datumkolom is daarvoor iets breder; smaller staan dag en tijd onder het cijfer. */

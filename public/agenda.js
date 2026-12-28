@@ -899,7 +899,7 @@
       .then((j) => (j.z.some((z) => z.length > 6) ? j : fetch(buurt.dataset.alles, { cache: "reload" }).then((r) => r.json())))
       .then((j) => (data = leesAlles(j)));
     const afstand = afstandKm;
-    const nl = new Intl.DateTimeFormat("nl-NL", { weekday: "long", day: "numeric", month: "long" });
+    const maandJaar = new Intl.DateTimeFormat("nl-NL", { month: "long", year: "numeric" });
     const zetKnoppen = () => buurt.querySelectorAll(".buurt-straal button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.km === km)));
     const bewaarAdres = () => {
       const p = new URLSearchParams();
@@ -910,12 +910,14 @@
       if (uitverkocht.checked) p.set("uitverkocht", "1");
       history.replaceState(null, "", p.toString() ? `?${adres(p)}` : location.pathname);
     };
+    // Per maand onder een kop; dag en datum staan al in elke rij (28 december 2026, verzoek van de eigenaar; tot dan een kop per dag).
     const toonTot = (n) => {
       const doel = Math.min(n, lijst.length);
-      let html = "", vorige = getoond ? lijst[getoond - 1].g.datum : "";
+      let html = "", vorige = getoond ? lijst[getoond - 1].g.datum.slice(0, 7) : "";
       for (; getoond < doel; getoond++) {
         const { g, km: afst } = lijst[getoond];
-        if (g.datum !== vorige) { html += `<h3 class="buurt-dag">${nl.format(new Date(g.datum + "T12:00:00"))}</h3>`; vorige = g.datum; }
+        const maand = g.datum.slice(0, 7);
+        if (maand !== vorige) { html += `<h3 class="buurt-maandkop">${maandJaar.format(new Date(g.datum + "T12:00:00"))}</h3>`; vorige = maand; }
         html += metAfstand(rijVoor(data, g), afst);
       }
       lijstEl.insertAdjacentHTML("beforeend", html);
@@ -1075,11 +1077,7 @@
     const laadMeer = document.getElementById("laad-meer"), laadKnop = document.getElementById("laad-week"), naarMaand = document.getElementById("naar-maand");
     const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
     const nl = (o) => new Intl.DateTimeFormat("nl-NL", o);
-    const fDag = nl({ day: "numeric", month: "long" }), fVol = nl({ day: "numeric", month: "long", year: "numeric" }), fKort = nl({ weekday: "short" });
-    const d = (iso) => new Date(iso + "T12:00:00");
-    const maandag = (iso) => { const x = new Date(iso + "T12:00:00Z"); return new Date(x.getTime() - ((x.getUTCDay() + 6) % 7) * 864e5).toISOString().slice(0, 10); };
-    const zondag = (iso) => new Date(new Date(maandag(iso) + "T12:00:00Z").getTime() + 6 * 864e5).toISOString().slice(0, 10);
-    const label = (van, tot) => van === tot ? fDag.format(d(van)) : van.slice(0, 7) === tot.slice(0, 7) ? `${d(van).getDate()} – ${fDag.format(d(tot))}` : `${fDag.format(d(van))} – ${fDag.format(d(tot))}`;
+    const maandJaar = nl({ month: "long", year: "numeric" });
     const aantal = (n) => `${n} ${n === 1 ? "voorstelling" : "voorstellingen"}`;
 
     let data = null, laden = null, vaagGevonden = false;
@@ -1115,18 +1113,16 @@
     // de knop laadt dan alles uit /agenda/alles.js en toont de volgende 50.
     let lijst = [], getoond = 0, uitPagina = true;
     const telAlles = () => +alles.dataset.totaal - (genre?.kinder || 0);
-    // Rijen toevoegen tot en met nummer n, per week onder een kop (een week kan over twee porties lopen).
+    // Rijen toevoegen tot en met nummer n, per maand onder een kop (een maand kan over meer porties lopen).
     const toonTot = (n) => {
       const doel = Math.min(n, lijst.length);
       let sectie = alles.lastElementChild;
       const nieuw = [];
       for (; getoond < doel; getoond++) {
-        const g = lijst[getoond], w = maandag(g.datum);
-        if (!sectie || sectie.dataset.week !== w) {
-          const zelfdeWeek = lijst.filter((x) => maandag(x.datum) === w);
-          const eind = zelfdeWeek.at(-1).datum > zondag(w) ? zelfdeWeek.at(-1).datum : zondag(w);
+        const g = lijst[getoond], maand = g.datum.slice(0, 7);
+        if (!sectie || sectie.dataset.maand !== maand) {
           const plek = document.createElement("div");
-          plek.innerHTML = `<section class="month-group week-groep" data-week="${w}"><h3>${label(zelfdeWeek[0].datum, eind)} <small>${aantal(zelfdeWeek.length)}</small></h3></section>`;
+          plek.innerHTML = `<section class="month-group" data-maand="${maand}"><h3>${maandJaar.format(new Date(g.datum + "T12:00:00"))}</h3></section>`;
           sectie = plek.firstElementChild;
           alles.append(sectie);
           nieuw.push(sectie);
