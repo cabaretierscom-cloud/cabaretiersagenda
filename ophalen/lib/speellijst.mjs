@@ -17,7 +17,7 @@ const DATUMS = [
 ];
 
 // Tekst die niets over de avond zegt, of alleen de status.
-const KNOP = /^(tickets?|kaarten|koop( je)? (tickets?|kaarten)|bestel(len)?|reserveer|reserveren|info|meer info|lees meer|bekijk|details?|boek nu|koop|buy tickets?|naar de site|>|»|→|uitverkocht|wachtlijst|geannuleerd|afgelast|verplaatst|laatste kaarten|bijna uitverkocht|extra voorstelling|try[ -]?out|premi[eè]re|reprise|derni[eè]re|nieuw|tickets via .*|via theater)$/i;
+const KNOP = /^(tickets?|kaarten|koop( je)? (tickets?|kaarten)|bestel(len)?|reserveer|reserveren|(?:meer )?info(?: ?[»›>→])?|lees meer|bekijk|details?|boek nu|koop|buy tickets?|naar de site|>|»|→|uitverkocht|wachtlijst|geannuleerd|afgelast|verplaatst|laatste kaarten|bijna uitverkocht|extra voorstelling|try[ -]?out|premi[eè]re|reprise|derni[eè]re|nieuw|tickets via .*|via theater)$/i;
 const ZAALWOORD = /theater|schouwburg|zaal|podium|cultu|huis\b|kerk|concert|cc\b|^cc |kulturhus|comedy|club|park|paviljoen|tent|kade|hal\b|doelen|kunst|stadsgehoorzaal|auditorium|centrum|de [A-Z]|het [A-Z]/i;
 
 function tokens(htmlRuw) {
