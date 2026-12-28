@@ -2797,3 +2797,22 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-terugkijken { margin: 32px 0 36px; }
 .stream-terugkijken .strip-wrap { margin-inline: calc((100% - var(--vb, 100vw)) / 2); }
 .stream-terugkijken .strip { margin-top: 0; }
+
+/* Voorstel kleinere koppen (28 december 2026, verzoek van de eigenaar): elke h1 de helft van de oude maat en elke h2 even
+   groot als "cabaretiers" in het logo (zelfde lettertype, dus dezelfde maat als .wordmark). --h1-min is de kleinste
+   maat van een h1: 0 is letterlijk de helft, var(--kop-logo) houdt de h1 minstens zo groot als de h2's.
+   #koppen bestaat niet, het laat deze regels alleen zwaarder wegen dan de maten hierboven. Niet voor de voet,
+   de tegels van het dashboard en de boektitels in advertenties. */
+:root { --kop-logo: 1.85rem; --h1-min: 0rem; }
+@media (max-width: 359px) { :root { --kop-logo: 1.6rem; } }
+:is(main, #koppen) h2:not(.bol-titel, .ga-tegel h2, .let-op h2) { font-size: var(--kop-logo); line-height: 1.12; }
+:is(main, #koppen) h1 { --h1-oud: var(--step-3); font-size: max(var(--h1-min), calc(var(--h1-oud) / 2)); line-height: 1.12; }
+@media (max-width: 600px) { :is(main, #koppen) .block-head h1 { --h1-oud: clamp(1.6rem, 8.4vw, 2.1rem); } }
+:is(main, #koppen) .agenda-kop .block-head h1 { --h1-oud: clamp(2.6rem, 7vw, 4.2rem); }
+@media (max-width: 379px) { :is(main, #koppen) .agenda-kop .block-head h1 { --h1-oud: 2.1rem; } }
+:is(main, #koppen) .zaal-kop h1 { --h1-oud: clamp(2.6rem, 7vw, 5rem); }
+:is(main, #koppen) .artiest-kop h1.lang { --h1-oud: clamp(2.2rem, 6vw, 4.2rem); }
+:is(main, #koppen) .home-intro h1 { --h1-oud: clamp(2.1rem, 5.2vw, 3.9rem); }
+@media (max-width: 900px) { :is(main, #koppen) .home-intro h1 { --h1-oud: clamp(2.4rem, 6vw, 4.6rem); } }
+:is(main, #koppen) .fout-intro h1 { --h1-oud: clamp(2.3rem, 6vw, 4.2rem); }
+:is(main, #koppen) .stream-kop h1 { --h1-oud: clamp(1.9rem, 4.5vw, 2.8rem); }
