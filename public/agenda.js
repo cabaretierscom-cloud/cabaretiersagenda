@@ -899,7 +899,7 @@
       .then((j) => (j.z.some((z) => z.length > 6) ? j : fetch(buurt.dataset.alles, { cache: "reload" }).then((r) => r.json())))
       .then((j) => (data = leesAlles(j)));
     const afstand = afstandKm;
-    const nl = new Intl.DateTimeFormat("nl-NL", { weekday: "long", day: "numeric", month: "long" });
+    const maandJaar = new Intl.DateTimeFormat("nl-NL", { month: "long", year: "numeric" });
     const zetKnoppen = () => buurt.querySelectorAll(".buurt-straal button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.km === km)));
     const bewaarAdres = () => {
       const p = new URLSearchParams();
@@ -910,12 +910,14 @@
       if (uitverkocht.checked) p.set("uitverkocht", "1");
       history.replaceState(null, "", p.toString() ? `?${adres(p)}` : location.pathname);
     };
+    // Per maand onder een kop; dag en datum staan al in elke rij (28 december 2026, verzoek van de eigenaar; tot dan een kop per dag).
     const toonTot = (n) => {
       const doel = Math.min(n, lijst.length);
-      let html = "", vorige = getoond ? lijst[getoond - 1].g.datum : "";
+      let html = "", vorige = getoond ? lijst[getoond - 1].g.datum.slice(0, 7) : "";
       for (; getoond < doel; getoond++) {
         const { g, km: afst } = lijst[getoond];
-        if (g.datum !== vorige) { html += `<h3 class="buurt-dag">${nl.format(new Date(g.datum + "T12:00:00"))}</h3>`; vorige = g.datum; }
+        const maand = g.datum.slice(0, 7);
+        if (maand !== vorige) { html += `<h3 class="buurt-maandkop">${maandJaar.format(new Date(g.datum + "T12:00:00"))}</h3>`; vorige = maand; }
         html += metAfstand(rijVoor(data, g), afst);
       }
       lijstEl.insertAdjacentHTML("beforeend", html);
