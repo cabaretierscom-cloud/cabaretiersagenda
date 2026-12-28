@@ -2798,7 +2798,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-terugkijken .strip-wrap { margin-inline: calc((100% - var(--vb, 100vw)) / 2); }
 .stream-terugkijken .strip { margin-top: 0; }
 
-/* Compacte koppen (voorstel, 28 december 2026, verzoek van de eigenaar): de koppen en de witruimte eromheen nemen minder
+/* Compacte koppen (28 december 2026, verzoek van de eigenaar): de koppen en de witruimte eromheen nemen minder
    plek in, zodat de inhoud eerder in beeld komt. Eén maat voor elke h1 (--kop-1) en één voor elke h2 (--kop-2); de h1
    blijft altijd duidelijk groter. #koppen bestaat niet, het laat deze regels alleen zwaarder wegen dan de maten hierboven.
    Niet voor de voet, de tegels van het dashboard, de blokjes Adres en Bereikbaarheid en de boektitels in advertenties. */
