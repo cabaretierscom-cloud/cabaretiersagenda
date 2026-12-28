@@ -2576,7 +2576,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 @media (min-width: 1024px) {
   .gig { grid-template-columns: 270px minmax(0, 1fr) minmax(0, 18rem) auto; }
   .gig .date { grid-template-columns: 116px auto; }
-  .gig .date small { font-size: 1.4rem; }
+  .gig .date small { font-size: 1.1rem; }
   .gig.zonder-beeld { grid-template-columns: 124px minmax(0, 1fr) minmax(0, 18rem) auto; }
 }
 @media (min-width: 761px) and (max-width: 1023px) {
