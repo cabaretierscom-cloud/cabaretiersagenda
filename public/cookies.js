@@ -1,7 +1,10 @@
-// Cookiemelding en Google Analytics. Analytics laadt pas na "Akkoord"; de keuze staat in de browser
-// (localStorage "cabaretiers-cookies": "ja" of "nee"). Zonder JavaScript wordt er niets gemeten.
+// Cookiemelding, Google Analytics en Microsoft Clarity. Beide laden pas na "Akkoord"; de keuze staat in de browser
+// (localStorage "cabaretiers-cookies": "ja2" of "nee"). Zonder JavaScript wordt er niets gemeten.
+// "ja" is een akkoord van vóór 28 december 2026, toen de melding alleen over Google Analytics ging: dan laadt
+// Analytics gewoon, maar Clarity niet, en vraagt de melding het nog een keer.
 (() => {
   const id = document.currentScript?.dataset.ga;
+  const clarityId = document.currentScript?.dataset.clarity;
   const SLEUTEL = "cabaretiers-cookies";
   const melding = document.getElementById("cookies");
   const lees = () => { try { return localStorage.getItem(SLEUTEL); } catch { return null; } };
@@ -62,11 +65,23 @@
     }, true);
   }
 
-  // Na "Liever niet" de cookies van Analytics weghalen (voor wie eerder akkoord gaf).
+  // Microsoft Clarity: opnames van bezoeken en heatmaps. Het script van Microsoft, plus de toestemming die Clarity in
+  // Europa verwacht (Consent API v2): wel meten, geen advertenties.
+  function laadClarity() {
+    if (!clarityId || window.clarity) return;
+    window.clarity = function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = `https://www.clarity.ms/tag/${encodeURIComponent(clarityId)}`;
+    document.head.appendChild(s);
+  }
+
+  // Na "Liever niet" de cookies van Analytics en Clarity weghalen (voor wie eerder akkoord gaf).
   function wisCookies() {
     for (const c of document.cookie.split(";")) {
       const naam = c.split("=")[0].trim();
-      if (!/^_ga/.test(naam)) continue;
+      if (!/^(_ga|_clck|_clsk)/.test(naam)) continue;
       for (const domein of ["", location.hostname, `.${location.hostname.replace(/^www\./, "")}`]) {
         document.cookie = `${naam}=; Max-Age=0; path=/${domein ? `; domain=${domein}` : ""}`;
       }
@@ -74,16 +89,18 @@
   }
 
   const keuze = lees();
-  if (keuze === "ja") laadAnalytics();
-  else if (!keuze && melding) melding.hidden = false;
+  if (keuze === "ja" || keuze === "ja2") laadAnalytics();
+  if (keuze === "ja2") laadClarity();
+  else if (keuze !== "nee" && melding) melding.hidden = false;
 
   melding?.addEventListener("click", (e) => {
     const knop = e.target.closest("[data-keuze]");
     if (!knop) return;
-    bewaar(knop.dataset.keuze);
+    const ja = knop.dataset.keuze === "ja";
+    bewaar(ja ? "ja2" : "nee");
     melding.hidden = true;
-    if (knop.dataset.keuze === "ja") laadAnalytics();
-    else { wisCookies(); if (window.gtag) location.reload(); }
+    if (ja) { laadAnalytics(); laadClarity(); }
+    else { wisCookies(); if (window.gtag || window.clarity) location.reload(); }
   });
 
   // Privacypagina: keuze opnieuw maken.

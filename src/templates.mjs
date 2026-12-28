@@ -30,6 +30,8 @@ export const SITE = {
   email: "hallo@cabaretiers.com",
   // Google Analytics 4; laadt pas na toestemming via de cookiemelding (public/cookies.js).
   analytics: "G-MWXCPP6KM0",
+  // Microsoft Clarity (opnames en heatmaps); laadt ook pas na toestemming (public/cookies.js).
+  clarity: "10022qy9gkc",
   // Eigendomsverificatie van Bing Webmaster Tools, alleen op de homepage: nooit weghalen.
   bing: "6BF8E06C4045816E5FAACED9E7B06085",
   description: "De theateragenda van Nederland en België: alle aankomende cabaret- en comedyvoorstellingen, theaters en artiesten op één plek.",
@@ -312,10 +314,10 @@ ${body.includes("<!--kruimelpad-->") ? body.replace("<!--kruimelpad-->", kruimel
 </footer>
 ${tabBalk(path, section)}${noindex ? "" : `
 <div class="cookies" id="cookies" data-nosnippet role="region" aria-label="Cookiemelding" hidden>
-  <p>Mogen we met cookies meten hoe de site wordt gebruikt? Dat helpt ons de agenda beter te maken. <a href="/privacy/">Privacyverklaring</a>.</p>
+  <p>Mogen we met cookies van Google Analytics en Microsoft Clarity meten en opnemen hoe je de site gebruikt? Dat helpt ons de agenda beter te maken. <a href="/privacy/">Privacyverklaring</a>.</p>
   <div class="cookies-knoppen"><button type="button" data-keuze="nee">Liever niet</button><button type="button" data-keuze="ja">Akkoord</button></div>
 </div>
-<script src="/cookies.js?v=${VERSIE["cookies.js"]}" data-ga="${SITE.analytics}" defer></script>`}
+<script src="/cookies.js?v=${VERSIE["cookies.js"]}" data-ga="${SITE.analytics}" data-clarity="${SITE.clarity}" defer></script>`}
 <script src="/agenda.js?v=${VERSIE["agenda.js"]}" defer></script>
 </body>
 </html>
@@ -4224,10 +4226,13 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <p>Cabaretiers.com is een agenda: je hoeft geen account te maken en we vragen je geen gegevens. Wat we wel doen, staat hieronder.</p>
         <h2 id="analytics">Bezoekersstatistieken (Google Analytics)</h2>
         <p>Alleen als je in de cookiemelding op <em>Akkoord</em> klikt, meten we met Google Analytics hoe de site wordt gebruikt: welke pagina's je bekijkt, via welke site of zoekterm je binnenkomt, het soort apparaat en browser, en ongeveer in welk land of welke plaats je bent. We tellen ook wat je in de zoekvelden op de site intypt, zodat we zien waar bezoekers naar zoeken. We tellen ook op welke knop <em>Tickets</em> of <em>Meer info</em> je klikt (bij welk theater, welke artiest en welke voorstelling), zodat we theaters en artiesten kunnen laten zien hoeveel bezoekers we naar hun kaartverkoop sturen. Google Analytics zet daarvoor cookies (<code>_ga</code>). Klik je op <em>Liever niet</em>, dan laden we Google Analytics niet en worden er geen cookies gezet.</p>
+        <p>Google bewaart de gegevens maximaal 14 maanden. Google kan gegevens verwerken in de Verenigde Staten, onder het EU-VS-gegevensprivacykader.</p>
+        <h2 id="microsoft-clarity">Opnames en heatmaps (Microsoft Clarity)</h2>
+        <p>Klik je op <em>Akkoord</em>, dan gebruiken we ook Microsoft Clarity. Dat neemt op hoe je de site gebruikt: welke pagina's je bekijkt, waar je klikt en hoe je scrolt en je muis beweegt, met het soort apparaat en browser en ongeveer waar je bent. We kunnen zo'n bezoek terugkijken en zien op een kaart van de pagina waar veel wordt geklikt, zodat we merken wat niet goed werkt. Wat je in een zoekveld typt, maakt Clarity onleesbaar; een zoekopdracht kan nog wel te zien zijn in het adres of de tekst van een pagina.</p>
+        <p>Clarity zet daarvoor cookies: <code>_clck</code> en <code>_clsk</code> op onze site, en cookies van Microsoft zelf, zoals <code>CLID</code> en <code>MUID</code>. We geven geen toestemming om ze voor advertenties te gebruiken. Een opname blijft meestal 30 dagen bewaard, andere gegevens maximaal 13 maanden. Microsoft verwerkt de gegevens ook zelf, en kan dat in de Verenigde Staten doen; daarvoor geldt de <a href="https://privacy.microsoft.com/nl-nl/privacystatement" rel="noopener">privacyverklaring van Microsoft</a>. Klik je op <em>Liever niet</em>, dan laden we Clarity niet.</p>
+        <p><button type="button" class="knop-secundair" data-cookies-wijzig hidden>Cookiekeuze wijzigen</button></p>
         <h2 id="bol">Advertenties van bol</h2>
         <p>Op sommige artiest- en voorstellingspagina's staat een advertentie voor een boek of ander product bij bol. Dat is een gewone link: we laden niets van bol op onze pagina's en zetten er geen cookies voor. Klik je erop, dan ga je naar bol.com; bol ziet dan dat je via Cabaretiers.com komt, en koop je iets, dan krijgen wij een kleine vergoeding. Wat bol op zijn eigen site doet, staat in de privacyverklaring van bol. Heb je op <em>Akkoord</em> geklikt, dan tellen we met Google Analytics ook hoe vaak er op zo'n kaartje wordt geklikt.</p>
-        <p>Google bewaart de gegevens maximaal 14 maanden. Google kan gegevens verwerken in de Verenigde Staten, onder het EU-VS-gegevensprivacykader.</p>
-        <p><button type="button" class="knop-secundair" data-cookies-wijzig hidden>Cookiekeuze wijzigen</button></p>
         <h2 id="opslag">Wat er in je browser blijft staan</h2>
         <p>Je keuze in de cookiemelding bewaren we in je eigen browser (<code>cabaretiers-cookies</code>), zodat we het niet elke keer opnieuw vragen, net als je keuze voor een lichte of donkere weergave met de knop Nachtmodus/Dagmodus onderaan elke pagina (<code>cabaretiers-weergave</code>). Dat gaat niet naar ons of naar anderen.</p>
         <h2 id="locatie">Voorstellingen in de buurt</h2>
