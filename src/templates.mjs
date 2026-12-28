@@ -221,7 +221,7 @@ export function createTemplates(db, { ga = null } = {}) {
       ["agenda", "/agenda/", "Agenda"],
       ["artiesten", "/artiesten/", "Artiesten"],
       ["theaters", "/theaters/", "Theaters"],
-      ["comedyclubs", "/comedy-clubs/", "Comedy Clubs"],
+      ["comedyclubs", "/comedy-clubs/", "Comedyclubs"],
       ["plaatsen", "/plaatsen/", "Plaatsen"],
       ["festivals", "/festivals/", "Festivals"],
       ["podcasts", "/podcasts/", "Podcasts"],
