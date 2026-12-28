@@ -73,7 +73,7 @@
     window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
     const s = document.createElement("script");
     s.async = true;
-    s.src = `https://www.clarity.ms/tag/${encodeURIComponent(clarityId)}?ref=bwt`;
+    s.src = `https://www.clarity.ms/tag/${encodeURIComponent(clarityId)}`;
     document.head.appendChild(s);
   }
 

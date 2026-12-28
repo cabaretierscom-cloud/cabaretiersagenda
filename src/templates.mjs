@@ -31,7 +31,7 @@ export const SITE = {
   // Google Analytics 4; laadt pas na toestemming via de cookiemelding (public/cookies.js).
   analytics: "G-MWXCPP6KM0",
   // Microsoft Clarity (opnames en heatmaps); laadt ook pas na toestemming (public/cookies.js).
-  clarity: "1001x8bm83j",
+  clarity: "10022qy9gkc",
   // Eigendomsverificatie van Bing Webmaster Tools, alleen op de homepage: nooit weghalen.
   bing: "6BF8E06C4045816E5FAACED9E7B06085",
   description: "De theateragenda van Nederland en België: alle aankomende cabaret- en comedyvoorstellingen, theaters en artiesten op één plek.",
