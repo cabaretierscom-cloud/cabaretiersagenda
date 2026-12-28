@@ -30,6 +30,8 @@ export const SITE = {
   email: "hallo@cabaretiers.com",
   // Google Analytics 4; laadt pas na toestemming via de cookiemelding (public/cookies.js).
   analytics: "G-MWXCPP6KM0",
+  // Eigendomsverificatie van Bing Webmaster Tools, alleen op de homepage: nooit weghalen.
+  bing: "6BF8E06C4045816E5FAACED9E7B06085",
   description: "De theateragenda van Nederland en België: alle aankomende cabaret- en comedyvoorstellingen, theaters en artiesten op één plek.",
   // Sociale media: icoon in de footer en sameAs in de gestructureerde gegevens van de organisatie.
   social: [
@@ -243,7 +245,8 @@ export function createTemplates(db, { ga = null } = {}) {
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE.url}${canonical}">${noindex ? `
-<meta name="robots" content="noindex, nofollow">` : ""}
+<meta name="robots" content="noindex, nofollow">` : ""}${path === "/" ? `
+<meta name="msvalidate.01" content="${SITE.bing}">` : ""}
 <meta property="og:title" content="${esc(title || SITE.name)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website">${foto ? `
