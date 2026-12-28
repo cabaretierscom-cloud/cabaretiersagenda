@@ -115,6 +115,7 @@ jobs:
           git push
 
       - name: Site op Cloud86 zetten
+        id: plaatsen
         env:
           HOST: ${{ secrets.CLOUD86_HOST }}
           GEBRUIKER: ${{ secrets.CLOUD86_USER }}
@@ -131,7 +132,8 @@ jobs:
             echo "lftp niet te installeren; de site gaat via scripts/sftp-plaatsen.py."
             python3 -m pip install --quiet paramiko
             python3 scripts/sftp-plaatsen.py
-            exit $?
+            echo "geplaatst=ja" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
           lftp --version | head -1
           verbind="set sftp:auto-confirm yes; set net:max-retries 3; set net:timeout 30; open --env-password -u $GEBRUIKER sftp://$HOST"
@@ -169,3 +171,34 @@ jobs:
           fi
           # 3. dist/ naar $DOEL/. Wat niet meer in dist staat, verdwijnt; .well-known blijft staan.
           lftp -c "$verbind; mirror --reverse --delete --parallel=8 --verbose=1 --exclude-glob .well-known/ dist/ $DOEL/"
+          echo "geplaatst=ja" >> "$GITHUB_OUTPUT"
+
+      # Nieuwe, gewijzigde en verdwenen pagina's melden bij IndexNow (Bing en andere zoekmachines, niet Google), pas als de
+      # site echt geplaatst is. De stand van de vorige melding staat in de cache van GitHub Actions. Mislukt het melden,
+      # dan blijft de site gewoon staan en gaan dezelfde pagina's de volgende keer mee.
+      - name: Vorige IndexNow-stand terugzetten
+        if: steps.plaatsen.outputs.geplaatst == 'ja'
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: data/indexnow-stand.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: indexnow-
+
+      - name: Wijzigingen melden bij IndexNow
+        id: indexnow
+        if: steps.plaatsen.outputs.geplaatst == 'ja'
+        run: |
+          if node scripts/indexnow.mjs; then
+            echo "gelukt=ja" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Melden bij IndexNow niet gelukt; de volgende keer gaan deze pagina's weer mee."
+          fi
+
+      - name: IndexNow-stand bewaren voor de volgende run
+        if: steps.indexnow.outputs.gelukt == 'ja'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: data/indexnow-stand.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
