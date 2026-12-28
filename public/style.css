@@ -2223,6 +2223,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
 .ov-ticket p { margin: 0; max-width: 60ch; }
 @media (max-width: 760px) { .ov-ticket { padding: 20px; } }
 /* Foto van de maker bij Contact (19 december 2026, verzoek van de eigenaar): rond, oranje vlak met het bolletjesraster. */
+.ov-contactblok { scroll-margin-top: 90px; }
 .ov-contact { display: flex; align-items: center; gap: 24px; max-width: 68ch; }
 .ov-contact img { flex: none; width: 160px; height: 160px; border-radius: 50%; border: 3px solid var(--ink); }
 .ov-contact p { margin: 0; font-size: 1.1rem; }
