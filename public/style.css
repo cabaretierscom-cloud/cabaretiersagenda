@@ -2300,7 +2300,8 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
    zoekveld (verzoek van de eigenaar 14 december 2026, ontwerp op de tak voorstel-menu-desktop). "Over
    Cabaretiers.com" staat dan alleen in de voet. Smaller blijft het uitklapmenu. Sinds Podcasts en Streamen erbij staan
    (negen links, verzoek van de eigenaar 26 december 2026) staan de links dichter op elkaar en zijn ze iets kleiner,
-   anders valt de zoekbalk buiten beeld. */
+   anders valt de zoekbalk buiten beeld. Sinds 28 december 2026 staat Plaatsen niet meer in het menu (acht links) en is
+   er weer 12 px ruimte aan weerszijden van elke link (was 8,5 px). */
 @media (min-width: 1240px) {
   .js .menu-knop, .js .menu-achtergrond, .js .menu-sluit, .js .nav .menu-over { display: none; }
   .js .nav, .js .nav.zichtbaar, .js .nav.open {
@@ -2308,7 +2309,7 @@ a:hover > .pk-stip, a:focus > .pk-stip { transform: scale(1.25); }
     margin: 0 0 0 8px; padding: 0; border: 0; box-shadow: none; background: none; transform: none; visibility: visible;
     transition: none; -webkit-backdrop-filter: none; backdrop-filter: none; order: 1;
   }
-  .js .nav a { padding: 9px 8.5px; border-radius: 999px; font-size: calc(var(--step-0) * .95); font-weight: 600; }
+  .js .nav a { padding: 9px 12px; border-radius: 999px; font-size: calc(var(--step-0) * .95); font-weight: 600; }
   .js .nav a:hover { background: var(--paper-2); }
   /* Geen rond knopje voor de pagina waar je bent (verzoek van de eigenaar 14 december 2026). */
   .js .nav a[aria-current="page"] { background: none; color: var(--ink); }
