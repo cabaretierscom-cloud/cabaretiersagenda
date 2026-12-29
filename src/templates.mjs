@@ -1229,14 +1229,11 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ...(en.length ? [["Zijn er ook Engelstalige comedypodcasts?", `Ja, van comedians die ook in Nederland en België spelen: ${opsomming(en.map((p) => `<em>${esc(p.naam)}</em> (${esc(opsomming(podNamen(p)))})`))}.`]] : []),
       ["Mist er een podcast?", `Maakt een cabaretier of comedian uit de agenda een podcast die hier niet staat? Mail de naam naar <a href="mailto:${SITE.email}">${SITE.email}</a>.`],
     ];
-    const body = `${KOP_KLEUR}<div class="home-kop agenda-kop pod-kop"><!--kruimelpad--><section class="wrap" aria-labelledby="t">
-      <div class="block-head"><h1 id="t">Podcasts van cabaretiers</h1>
-        <p class="intro">${n} podcasts van cabaretiers en comedians, met de nieuwste aflevering. Klik op een podcast en luister meteen.</p></div>
-    </section></div>
-    <section class="block wrap pod-overzicht" aria-label="Alle podcasts">
-      ${nl.length ? `<h2 class="sub-head">Nederlandstalige podcasts</h2>${raster(nl)}` : ""}
-      ${en.length ? `<h2 class="sub-head">Engelstalige podcasts</h2>${raster(en)}` : ""}
-      ${los.length ? `<section class="pod-blok" aria-labelledby="pod-los-titel"><h2 class="sub-head" id="pod-los-titel">Luister op deze pagina</h2>${los.map((p) => podKaart(p)).join("")}</section>` : ""}
+    const body = `<section class="block wrap ruim-boven pod-overzicht" aria-labelledby="t">
+      <div class="block-head"><h1 id="t">Podcasts van cabaretiers</h1><p>${n} podcasts van cabaretiers en comedians, met de nieuwste aflevering.</p></div>
+      ${nl.length ? `<h2 class="sub-head festival-kop">Nederlandstalige podcasts</h2>${raster(nl)}` : ""}
+      ${en.length ? `<h2 class="sub-head festival-kop">Engelstalige podcasts</h2>${raster(en)}` : ""}
+      ${los.length ? `<section class="pod-blok" aria-labelledby="pod-los-titel"><h2 class="sub-head festival-kop" id="pod-los-titel">Luister op deze pagina</h2>${los.map((p) => podKaart(p)).join("")}</section>` : ""}
       <section class="seo-tekst prose" aria-labelledby="over-titel">
         <h2 id="over-titel">Podcasts van cabaretiers en comedians</h2>
         ${tekst.join("\n        ")}
