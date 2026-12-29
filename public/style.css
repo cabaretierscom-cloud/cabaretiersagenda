@@ -2839,3 +2839,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 @media (min-width: 901px) { .home-intro .home-cijfers > div { padding: 2px 0; } .home-intro .home-cijfers dd { font-size: 2.5rem; } }
 /* /over/: de intro is een alinea en blijft onder de titel staan */
 :is(main, #koppen) .ov-kop h1 { flex-basis: 100%; margin-bottom: 0; }
+
+/* Podcast zonder geluidsbestanden (Cocktails & Comedy, december 2026): geen lege plek waar anders de speelknop staat. */
+.pod-eps:not(:has(button)) .pod-ep { display: block; }
+.pod-eps:not(:has(button)) .pod-ep-speel.leeg { display: none; }
