@@ -1226,7 +1226,12 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const versie = createHash("sha1").update(JSON.stringify(alles)).digest("hex").slice(0, 10);
     const json = JSON.stringify({ podcasts: gegevens, eerst: alles.slice(0, POD_SPELER_EERST) }).replace(/</g, "\\u003c");
     const [id, titel, datum, sec] = alles[0], p = met.find((x) => x.id === id);
-    const keuzes = met.some((x) => x.taal === "en") ? '<option value="nl">Nederlandstalig</option><option value="en">Engelstalig</option>' : "";
+    // Achter elke keuze het aantal afleveringen (verzoek van de eigenaar, 29 december 2026); agenda.js zet data-n erachter.
+    const aantal = (past) => alles.filter((x) => past(gegevens[x[0]], x[0])).length;
+    const keuze = (waarde, naam, n) => `<option value="${esc(waarde)}" data-n="${n.toLocaleString("nl-NL")}">${esc(naam)}</option>`;
+    const keuzes = keuze("", "Alle podcasts", alles.length)
+      + (met.some((x) => x.taal === "en") ? [["nl", "Nederlandstalig"], ["en", "Engelstalig"]].map(([t, naam]) => keuze(t, naam, aantal((g) => g.t === t))).join("") : "")
+      + met.map((x) => keuze(x.id, x.naam, aantal((g, id) => id === x.id))).join("");
     const spoel = (n, d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/><text x="12" y="16" text-anchor="middle" fill="currentColor" stroke="none" font-size="8" font-weight="700">${n}</text></svg>`;
     return `<section class="ps" id="podcast-speler" aria-labelledby="ps-kop" data-alles="/podcasts/alles.js?v=${versie}" data-totaal="${alles.length}">
       <h2 class="visually-hidden" id="ps-kop">Luister naar alle podcasts</h2>
@@ -1251,7 +1256,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <div class="ps-lijst">
         <div class="ps-filters">
           <div class="field ps-zoek"><label class="visually-hidden" for="ps-q">Zoek een aflevering of podcast</label><input id="ps-q" type="search" autocomplete="off" placeholder="Zoeken"><span class="zoek-icoon">${ICON_ZOEK}</span></div>
-          <div class="field ps-kies"><label class="visually-hidden" for="ps-podcast">Podcast</label><select id="ps-podcast"><option value="">Alle podcasts</option>${keuzes}${met.map((x) => `<option value="${esc(x.id)}">${esc(x.naam)}</option>`).join("")}</select></div>
+          <div class="field ps-kies"><label class="visually-hidden" for="ps-podcast">Podcast</label><select id="ps-podcast">${keuzes}</select></div>
         </div>
         <div class="ps-rol" id="ps-rol"><ol class="ps-eps" id="ps-eps"></ol>
           <p class="ps-geen" id="ps-geen" hidden>Geen afleveringen gevonden.</p>

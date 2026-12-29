@@ -2882,7 +2882,11 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .ps-zoek .zoek-icoon { position: absolute; left: 15px; top: 50%; translate: 0 -50%; width: 20px; height: 20px; pointer-events: none; }
 .ps-zoek .zoek-icoon svg { display: block; width: 20px; height: 20px; }
 .ps-kies .keuze { min-width: 0; }
-.ps-kies .keuze-lijst { left: auto; right: 0; max-height: 340px; overflow-y: auto; }
+/* De keuzelijst is zo breed als de langste naam, op de telefoon tot de rand van het scherm; een nog langere naam loopt
+   door op een tweede regel, dus nooit opzij scrollen (verzoek van de eigenaar, 29 december 2026). */
+.ps-kies .keuze .keuze-lijst { left: auto; right: 0; width: max-content; min-width: 100%; max-width: min(400px, calc(100vw - 32px)); max-height: min(60vh, 440px); overflow: hidden auto; }
+.field.ps-kies .keuze .keuze-lijst label { white-space: normal; padding-block: 6px; line-height: 1.25; }
+.ps-kies .keuze-lijst label span:first-of-type { min-width: 0; overflow-wrap: anywhere; }
 .ps-rol { position: relative; height: 376px; overflow-y: auto; border-top: 2px dashed var(--ink); border-radius: 0 0 13px 0; scrollbar-width: thin; }
 .ps-eps { list-style: none; margin: 0; padding: 0; }
 .ps-eps li + li { border-top: 1px solid var(--rule); }

@@ -595,7 +595,7 @@ let zoekIn;
     const labelId = `${sel.id}-label`;
     const el = document.createElement("details");
     el.className = `keuze ${klasse}`;
-    el.innerHTML = `<summary aria-describedby="${labelId}">${pin}<span class="keuze-tekst"></span></summary><div class="keuze-lijst" role="radiogroup" aria-labelledby="${labelId}">${[...sel.options].map((o) => `<label><input type="radio" name="${sel.id}-keuze" value="${o.value}"><span>${o.textContent}</span></label>`).join("")}</div>`;
+    el.innerHTML = `<summary aria-describedby="${labelId}">${pin}<span class="keuze-tekst"></span></summary><div class="keuze-lijst" role="radiogroup" aria-labelledby="${labelId}">${[...sel.options].map((o) => `<label><input type="radio" name="${sel.id}-keuze" value="${o.value}"><span>${o.textContent}</span>${o.dataset.n ? `<span class="keuze-n">${o.dataset.n}</span>` : ""}</label>`).join("")}</div>`;
     const label = sel.closest(".field").querySelector("label");
     if (label) { label.id = labelId; label.removeAttribute("for"); }
     verborgen.after(el);
@@ -1581,7 +1581,8 @@ let zoekIn;
     let schuif = 0;
     if (r.right > vw - M) schuif = vw - M - r.right;
     if (r.left + schuif < M) schuif = M - r.left;
-    if (schuif) { l.style.right = "auto"; l.style.left = `${l.offsetLeft + schuif}px`; }
+    const links = l.offsetLeft; // vóór right: auto, anders springt een rechts uitgelijnde lijst eerst terug
+    if (schuif) { l.style.right = "auto"; l.style.left = `${links + schuif}px`; }
   };
   document.addEventListener("toggle", (e) => { if (e.target.matches?.("details.keuze") && e.target.open) pas(e.target); }, true);
   addEventListener("resize", () => document.querySelectorAll("details.keuze[open]").forEach(pas));
