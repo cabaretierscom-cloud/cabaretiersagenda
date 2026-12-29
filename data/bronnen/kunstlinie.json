@@ -1,7 +1,7 @@
 {
   "bron": "kunstlinie",
   "naam": "Kunstlinie",
-  "opgehaald": "2026-12-28",
+  "opgehaald": "2026-12-29",
   "theaters": [
     {
       "id": "kunstlinie",
@@ -42,6 +42,19 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
+        "De musical zonder billen (4+)"
+      ],
+      "titel": "De musical zonder billen (4+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-09",
+      "tijd": "14:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/de-musical-zonder-billen-4/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
         "Deng Boy"
       ],
       "titel": "Deng Boy",
@@ -51,19 +64,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/deng-boy-5/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Roué Verveer"
-      ],
-      "titel": "Roué Verveer",
-      "genre": "cabaret",
-      "datum": "2027-05-29",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/roue-verveer-4/"
     },
     {
       "theater": "kunstlinie",
@@ -81,15 +81,15 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "De musical zonder billen (4+)"
+        "Roué Verveer"
       ],
-      "titel": "De musical zonder billen (4+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-09",
-      "tijd": "14:00",
+      "titel": "Roué Verveer",
+      "genre": "cabaret",
+      "datum": "2027-05-29",
+      "tijd": "20:30",
       "status": "gepland",
       "soort": null,
-      "bron": "https://kunstlinie.nl/programma/de-musical-zonder-billen-4/"
+      "bron": "https://kunstlinie.nl/programma/roue-verveer-4/"
     },
     {
       "theater": "kunstlinie",
@@ -107,19 +107,6 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
-        "Team Ricky Risolles"
-      ],
-      "titel": "Team Ricky Risolles",
-      "genre": "cabaret",
-      "datum": "2027-03-21",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/team-ricky-risolles/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
         "Klaas van der Eerden"
       ],
       "titel": "Klaas van der Eerden",
@@ -133,6 +120,19 @@
     {
       "theater": "kunstlinie",
       "artiesten": [
+        "Team Ricky Risolles"
+      ],
+      "titel": "Team Ricky Risolles",
+      "genre": "cabaret",
+      "datum": "2027-03-21",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/team-ricky-risolles/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
         "Jörgen Raymann"
       ],
       "titel": "Jörgen Raymann",
@@ -142,19 +142,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/jorgen-raymann/"
-    },
-    {
-      "theater": "kunstlinie",
-      "artiesten": [
-        "Lebbis"
-      ],
-      "titel": "Lebbis",
-      "genre": "cabaret",
-      "datum": "2027-01-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://kunstlinie.nl/programma/lebbis-2/"
     },
     {
       "theater": "kunstlinie",
@@ -857,6 +844,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://kunstlinie.nl/programma/pinokkio-7/"
+    },
+    {
+      "theater": "kunstlinie",
+      "artiesten": [
+        "Lebbis"
+      ],
+      "titel": "Lebbis",
+      "genre": "cabaret",
+      "datum": "2027-01-28",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://kunstlinie.nl/programma/lebbis-2/"
     }
   ],
   "recensies": {

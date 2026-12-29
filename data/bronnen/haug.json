@@ -1,7 +1,7 @@
 {
   "bron": "haug",
   "naam": "Comedy Club Haug",
-  "opgehaald": "2026-12-28",
+  "opgehaald": "2026-12-29",
   "theaters": [
     {
       "id": "comedy-club-haug-rotterdam",
@@ -13,6 +13,28 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [],
+      "titel": "Best of Stand-Up Early Show",
+      "genre": "stand-up",
+      "datum": "2027-01-23",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/best-of-stand-up-early-show-111737894"
+    },
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "artiesten": [],
+      "titel": "Best of Stand-Up Early Show",
+      "genre": "stand-up",
+      "datum": "2027-01-15",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyclubhaug.com/shows/best-of-stand-up-early-show-111737893"
+    },
     {
       "theater": "comedy-club-haug-rotterdam",
       "artiesten": [

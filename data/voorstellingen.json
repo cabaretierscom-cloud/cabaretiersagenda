@@ -7,13 +7,6 @@
     "theater": "delamar"
   },
   {
-    "id": "15-30-uur-siegfried-en-ralph-oftewel-howard-komproe-en-murth-mossel-comedytrain",
-    "titel": "15:30 uur | Siegfried & Ralph (oftewel Howard Komproe & Murth Mossel)",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "comedytrain"
-  },
-  {
     "id": "155-en-maas-theater-en-dans-controle",
     "titel": "Controle",
     "artiesten": [
@@ -669,14 +662,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "angelina-sibran-sampers",
-    "titel": "Angelina",
-    "artiesten": [
-      "sibran-sampers"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "anne-en-bas-de-natte-dromen-revue",
     "titel": "De Natte Dromen Revue",
     "artiesten": [
@@ -1042,14 +1027,6 @@
       "oortwolk"
     ],
     "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "belachelijk-henk-rijckaert",
-    "titel": "Henk Rijckaert",
-    "artiesten": [
-      "belachelijk"
-    ],
-    "genre": "stand-up"
   },
   {
     "id": "berit-companjen-en-het-comedy-talent-van-het-moment-lachen-met-volle-mond-2",
@@ -1433,16 +1410,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "bonte-avonden-de-spil",
-    "titel": "Bonte Avonden",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "de-spil",
-    "ookGenres": [
-      "muzikaal"
-    ]
-  },
-  {
     "id": "bonte-hond-wauw",
     "titel": "Wauw",
     "artiesten": [
@@ -1567,14 +1534,6 @@
         "bron": "https://stadsgehoorzaal.nl/programma/bros"
       }
     ]
-  },
-  {
-    "id": "broder-niels",
-    "titel": "Niels",
-    "artiesten": [
-      "broder"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "broeders-van-andere-moeders-comedy-zonder-script-improvisatietheater",
@@ -1825,6 +1784,14 @@
   {
     "id": "cafe-komedie-stand-up-night",
     "titel": "Stand-Up Night",
+    "artiesten": [
+      "cafe-komedie"
+    ],
+    "genre": "cabaret"
+  },
+  {
+    "id": "cafe-komedie-the-stand-up-club",
+    "titel": "The Stand-Up Club",
     "artiesten": [
       "cafe-komedie"
     ],
@@ -3369,13 +3336,6 @@
       "staatsopera-van-stara-zagora-bg"
     ],
     "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "de-plaats-die-ik-inneem-de-warande-turnhout",
-    "titel": "De plaats die ik inneem",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "de-warande-turnhout"
   },
   {
     "id": "de-poes-van-usi-loes-joshua-timisela",
@@ -5442,14 +5402,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "het-filiaal-theatermakers-de-jongen-die-van-de-wereld-hield",
-    "titel": "De jongen die van de wereld hield",
-    "artiesten": [
-      "het-filiaal-theatermakers"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "het-filiaal-theatermakers-en-nederlandse-bachvereniging-meiden-en-prinsen",
     "titel": "Meiden & Prinsen",
     "artiesten": [
@@ -6021,14 +5973,6 @@
     "titel": "Het Beste Ooit",
     "artiesten": [
       "iwein-segers"
-    ],
-    "genre": "stand-up"
-  },
-  {
-    "id": "jacques-vermeire-comedyshows-presenteert",
-    "titel": "Comedyshows presenteert:",
-    "artiesten": [
-      "jacques-vermeire"
     ],
     "genre": "stand-up"
   },
@@ -6705,14 +6649,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "jupi-deschonecompanie-en-il-gardellino",
-    "titel": "Jupi",
-    "artiesten": [
-      "deschonecompanie-en-il-gardellino"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "k3-show-superhelden",
     "titel": "Superhelden",
     "artiesten": [
@@ -6831,14 +6767,6 @@
     "ookGenres": [
       "improvisatie"
     ]
-  },
-  {
-    "id": "karolien-verlinden-de-formatie-en-zonzo-compagnie-re-beat",
-    "titel": "Re:Beat",
-    "artiesten": [
-      "karolien-verlinden-de-formatie-en-zonzo-compagnie"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "kasper-van-der-laan-ruim",
@@ -7157,30 +7085,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "klassiek-voor-kleintjes-krulmuziek-babyconcert",
-    "titel": "Krulmuziek - Babyconcert",
-    "artiesten": [
-      "klassiek-voor-kleintjes"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "klassiek-voor-kleintjes-krulmuziek-dreumesconcert",
-    "titel": "Krulmuziek - Dreumesconcert",
-    "artiesten": [
-      "klassiek-voor-kleintjes"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "klassiek-voor-kleintjes-krulmuziek-peuter-kleuterconcert",
-    "titel": "Krulmuziek - Peuter/Kleuterconcert",
-    "artiesten": [
-      "klassiek-voor-kleintjes"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
     "id": "klein-amsterdam-producties-de-ridder-zonder-billen",
     "titel": "De ridder zonder billen",
     "artiesten": [
@@ -7191,14 +7095,6 @@
   {
     "id": "klein-amsterdam-producties-gewoon-zoals-je-bent",
     "titel": "Gewoon zoals je bent",
-    "artiesten": [
-      "klein-amsterdam-producties"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "klein-amsterdam-producties-gonnie-en-gijsje-samen-op-stap",
-    "titel": "Gonnie en Gijsje samen op stap",
     "artiesten": [
       "klein-amsterdam-producties"
     ],
@@ -7395,14 +7291,6 @@
     "artiesten": [],
     "genre": "kindervoorstellingen",
     "theater": "de-warande-turnhout"
-  },
-  {
-    "id": "kunst-in-zicht-plantartica",
-    "titel": "Plantartica",
-    "artiesten": [
-      "kunst-in-zicht"
-    ],
-    "genre": "kindervoorstellingen"
   },
   {
     "id": "kunstendag-voor-kinderen-sprookjes-enzo-sssstt",
@@ -8671,14 +8559,6 @@
     "genre": "cabaret"
   },
   {
-    "id": "moortelvet-premiere-dagmar-verfaillie",
-    "titel": "Dagmar Verfaillie",
-    "artiesten": [
-      "moortelvet-premiere"
-    ],
-    "genre": "stand-up"
-  },
-  {
     "id": "morgan-jay-stadsschouwburg-antwerpen",
     "titel": "Morgan Jay",
     "artiesten": [],
@@ -8688,6 +8568,16 @@
       "improvisatie",
       "muzikaal"
     ]
+  },
+  {
+    "id": "murth-mossel-howard-komproe-siegfried-ralph-dubbel",
+    "titel": "Dubbel",
+    "artiesten": [
+      "murth-mossel",
+      "howard-komproe-siegfried",
+      "ralph"
+    ],
+    "genre": "stand-up"
   },
   {
     "id": "mus-en-kapitein-kwaadbaard-de-harmonie",
@@ -8854,14 +8744,6 @@
       "nat-theaterweekend"
     ],
     "genre": "cabaret"
-  },
-  {
-    "id": "natalia-s-han-solo-s-comedy-cafe",
-    "titel": "Han Solo's Comedy Café",
-    "artiesten": [
-      "natalia-s"
-    ],
-    "genre": "stand-up"
   },
   {
     "id": "nathalie-baartman-de-bossels-van-baartman-ii",
@@ -9157,13 +9039,6 @@
     "theater": "theater-aan-de-parade"
   },
   {
-    "id": "nuff-said-de-warande-turnhout",
-    "titel": "'Nuff Said",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "de-warande-turnhout"
-  },
-  {
     "id": "nuff-said-schouwburg-kortrijk",
     "titel": "'Nuff Said",
     "artiesten": [],
@@ -9405,6 +9280,14 @@
       "otto-orgel"
     ],
     "genre": "stand-up"
+  },
+  {
+    "id": "oudejaarsconferhans-2026-hans-tervoort",
+    "titel": "Hans Tervoort",
+    "artiesten": [
+      "oudejaarsconferhans-2026"
+    ],
+    "genre": "cabaret"
   },
   {
     "id": "over-een-kleine-mol-die-goudse-schouwburg",
@@ -9880,9 +9763,6 @@
         "citaat": "Pieter Verelst bewijst opnieuw tot de strafste cabaretiers van Vlaanderen te behoren: een show die tegelijk bulderlach, chaos en ontroering serveert.",
         "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/altijd-aan-pieter-verelst"
       }
-    ],
-    "ookGenres": [
-      "stand-up"
     ]
   },
   {
@@ -11779,13 +11659,6 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "stormopkomst-dagpas-de-warande-turnhout",
-    "titel": "Stormopkomst dagpas",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "de-warande-turnhout"
-  },
-  {
     "id": "strijkersensemble-waterviool-e-a-concertzaal-tilburg",
     "titel": "Strijkersensemble Waterviool e.a",
     "artiesten": [],
@@ -11918,14 +11791,6 @@
     "titel": "Bibliotheek Turnhout",
     "artiesten": [
       "taal-op-zijn-kop"
-    ],
-    "genre": "kindervoorstellingen"
-  },
-  {
-    "id": "tafel-van-vijf-museum-huis-doorn-mata-hari-returns",
-    "titel": "Mata Hari Returns",
-    "artiesten": [
-      "tafel-van-vijf-museum-huis-doorn"
     ],
     "genre": "kindervoorstellingen"
   },
@@ -12926,13 +12791,6 @@
     "genre": "stand-up"
   },
   {
-    "id": "uit-het-donker-audiovisueel-parcours-de-warande-turnhout",
-    "titel": "Uit het Donker audiovisueel parcours",
-    "artiesten": [],
-    "genre": "kindervoorstellingen",
-    "theater": "de-warande-turnhout"
-  },
-  {
     "id": "urbanus-non-stop",
     "titel": "Non-Stop",
     "artiesten": [
@@ -13148,26 +13006,11 @@
     "genre": "kindervoorstellingen"
   },
   {
-    "id": "veenendaal-lacht-comedy-night-theater-lampegiet",
-    "titel": "Veenendaal Lacht - Comedy Night",
-    "artiesten": [],
-    "genre": "stand-up",
-    "theater": "theater-lampegiet"
-  },
-  {
     "id": "veenendaal-lacht-talent-night-theater-lampegiet",
     "titel": "Veenendaal Lacht - Talent Night",
     "artiesten": [],
     "genre": "cabaret",
     "theater": "theater-lampegiet"
-  },
-  {
-    "id": "veldeke-theater-aajdjaorscabberet-eve-oonder-us",
-    "titel": "Aajdjaorscabberèt: Eve oonder us",
-    "artiesten": [
-      "veldeke-theater"
-    ],
-    "genre": "cabaret"
   },
   {
     "id": "veldhuis-en-kemper-nieuw-programma",

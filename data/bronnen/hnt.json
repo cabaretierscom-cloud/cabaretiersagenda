@@ -1,7 +1,7 @@
 {
   "bron": "hnt",
   "naam": "Het Nationale Theater",
-  "opgehaald": "2026-12-28",
+  "opgehaald": "2026-12-29",
   "theaters": [
     {
       "id": "koninklijke-schouwburg",
@@ -13,26 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Alba theaterhuis"
-      ],
-      "titel": "Rendier, raak mij! (6+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-28",
-      "tijd": "13:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/rendier-raak-mij-6-fh25"
-    },
     {
       "theater": {
         "id": "theater-aan-het-spui-den-haag",
@@ -164,86 +144,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.hnt.nl/nl/voorstellingen/om-de-hoek-woont-een-struik-8-ngrj"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Kim van Zeben Theaterproducties"
-      ],
-      "titel": "Beuk (4+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-02",
-      "tijd": "14:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/beuk-4-c4tn"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Het Filiaal theatermakers"
-      ],
-      "titel": "De jongen die van de wereld hield (9+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-03",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/de-jongen-die-van-de-wereld-hield-9-ngsz"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Mata Hari Returns (14+)"
-      ],
-      "titel": "Tafel van Vijf | Museum Huis Doorn",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-14",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/mata-hari-returns-14-smjg"
-    },
-    {
-      "theater": {
-        "id": "theater-aan-het-spui-den-haag",
-        "naam": "Theater aan het Spui",
-        "plaats": "Den Haag",
-        "land": "NL",
-        "soort": "theater",
-        "website": null
-      },
-      "artiesten": [
-        "Margriet van der Linden"
-      ],
-      "titel": "Annie, are you OK?",
-      "genre": "cabaret",
-      "datum": "2027-01-15",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.hnt.nl/nl/voorstellingen/margriet-van-der-linden-rw2p"
     }
   ],
   "recensies": {
@@ -266,13 +166,6 @@
         "medium": "NRC",
         "sterren": null,
         "citaat": "Een wonderlijk feest van winkelwagentjes in polonaise, discoënde flatgebouwen en een schuchter flirtende treurwilg. De wereld, zo blijkt heeft de mens niet nodig om een feestje te vieren"
-      }
-    ],
-    "https://www.hnt.nl/nl/voorstellingen/beuk-4-c4tn": [
-      {
-        "medium": "Het Parool",
-        "sterren": null,
-        "citaat": "Heerlijke, dolkomische slapstick, die de fantasie prikkelt. (…) Voor zowel kinderen als ouders is er genoeg te lachen, zonder dat het oppervlakkig wordt."
       }
     ]
   }

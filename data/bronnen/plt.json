@@ -1,7 +1,7 @@
 {
   "bron": "plt",
   "naam": "PLT (Parkstad Limburg Theaters)",
-  "opgehaald": "2026-12-28",
+  "opgehaald": "2026-12-29",
   "theaters": [
     {
       "id": "theater-heerlen",
@@ -67,19 +67,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/richard-groenendijk-gelukkig-heb-je-mij-nog/05-03-2027-20-00"
-    },
-    {
-      "theater": "theater-heerlen",
-      "artiesten": [
-        "Claudia de Breij"
-      ],
-      "titel": "Oudejaarsconference 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-28",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/claudia-de-breij-oudejaarsconference-2026/28-12-2026-20-00"
     },
     {
       "theater": "theater-heerlen",
@@ -676,19 +663,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.plt.nl/programma/jandino-de-grote-jubileumshow/16-02-2027-20-00"
-    },
-    {
-      "theater": "toon-hermans-theater-sittard",
-      "artiesten": [
-        "Staatsopera van Stara Zagora (BG)"
-      ],
-      "titel": "De Notenkraker (8+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-28",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.plt.nl/programma/de-notenkraker-staatsopera-van-stara-zagora/28-12-2026-19-30"
     },
     {
       "theater": "theater-kerkrade",
@@ -2843,28 +2817,6 @@
     }
   ],
   "recensies": {
-    "https://www.plt.nl/programma/claudia-de-breij-oudejaarsconference-2026/28-12-2026-20-00": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": 5,
-        "citaat": "2022 was óók het jaar waarin Claudia de Breij haar oudejaarsstijl heeft geperfectioneerd."
-      },
-      {
-        "medium": "Trouw",
-        "sterren": null,
-        "citaat": "Zowel muzikaal als visueel is De Breij’s Oudejaarsconference 2022 rijk bedeeld."
-      },
-      {
-        "medium": "NRC",
-        "sterren": null,
-        "citaat": "Een sterke en afwisselende oudejaarsconference met een goede balans tussen licht en zwaarder."
-      },
-      {
-        "medium": "Het Parool",
-        "sterren": null,
-        "citaat": "Nuances aanbrengen, verbinding zoeken en troosten: dat zijn als altijd drie belangrijke pijlers onder De Breij’s werk."
-      }
-    ],
     "https://www.plt.nl/programma/claudia-de-breij-oudejaarsconference-2026/29-12-2026-20-00": [
       {
         "medium": "de Volkskrant",

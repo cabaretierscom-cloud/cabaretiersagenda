@@ -1,7 +1,7 @@
 {
   "bron": "delamar",
   "naam": "DeLaMar",
-  "opgehaald": "2026-12-28",
+  "opgehaald": "2026-12-29",
   "theaters": [
     {
       "id": "delamar",
@@ -22,7 +22,7 @@
       "genre": "komedie",
       "datum": "2027-01-15",
       "tijd": "20:30",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/huub-stapel/"
     },
@@ -217,7 +217,7 @@
       "genre": "toneel",
       "datum": "2027-01-08",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -282,7 +282,7 @@
       "genre": "toneel",
       "datum": "2027-01-15",
       "tijd": "15:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/cabaret/"
     },
@@ -501,17 +501,6 @@
       "genre": "kindervoorstellingen",
       "datum": "2027-01-02",
       "tijd": "14:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/de-kleine-prins/"
-    },
-    {
-      "theater": "delamar",
-      "artiesten": [],
-      "titel": "De Kleine Prins (8+)",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-01-02",
-      "tijd": "19:30",
       "status": "gepland",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/de-kleine-prins/"
@@ -1166,19 +1155,6 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/aladdin-de-musical/"
-    },
-    {
-      "theater": "delamar",
-      "artiesten": [
-        "Freek de Jonge"
-      ],
-      "titel": "Wisten wij veel",
-      "genre": "cabaret",
-      "datum": "2026-12-28",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://delamar.nl/voorstellingen/freek-de-jonge/"
     },
     {
       "theater": "delamar",

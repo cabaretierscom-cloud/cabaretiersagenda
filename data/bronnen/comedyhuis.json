@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-12-28",
+  "opgehaald": "2026-12-29",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -13,17 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Oneliner Extravaganza, oudejaars editie: 2026 In Oneliners.",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-28",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/maandagavondshow-feestdageneditie-28-december-2026/"
-    },
     {
       "theater": "comedyhuis-utrecht",
       "artiesten": [],
@@ -248,6 +237,45 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/all-english-comedy-night-utrecht-9-january-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "Writers Room Open Mic",
+      "genre": "open-mic",
+      "datum": "2027-01-10",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/writers-room-open-mic-utrecht-10-januari/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Kartoffel",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": null
+      },
+      "artiesten": [],
+      "titel": "International Comedy Showcase",
+      "genre": "stand-up",
+      "datum": "2027-01-10",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/international-comedy-showcase-10-january-2027/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [],
+      "titel": "NL Talentenpoule",
+      "genre": "stand-up",
+      "datum": "2027-01-10",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/nl-talentenpoule-10-januari-2027/"
     }
   ],
   "recensies": {}

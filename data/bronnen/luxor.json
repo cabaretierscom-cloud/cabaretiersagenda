@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-28",
+  "opgehaald": "2026-12-29",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -654,7 +654,7 @@
       "genre": "cabaret",
       "datum": "2027-01-02",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/esther-van-der-voort-57396/"
     },
@@ -1493,7 +1493,7 @@
     {
       "theater": "nieuwe-luxor",
       "artiesten": [
-        "Aladdin"
+        "Aladdin (4+)"
       ],
       "titel": "De Van Hoorne Sprookjesmusical",
       "genre": "kindervoorstellingen",
@@ -1766,7 +1766,7 @@
     {
       "theater": "nieuwe-luxor",
       "artiesten": [
-        "Efteling vertelt…Baron 1898"
+        "Efteling vertelt…Baron 1898 (8+)"
       ],
       "titel": "Een spannende musical voor de hele familie",
       "genre": "kindervoorstellingen",
@@ -1788,19 +1788,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/wim-helsen-55815/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "Guido Weijers"
-      ],
-      "titel": "Oudejaarsconference 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-28",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
     },
     {
       "theater": "oude-luxor",

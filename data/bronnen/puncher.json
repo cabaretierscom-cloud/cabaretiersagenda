@@ -1,7 +1,7 @@
 {
   "bron": "puncher",
   "naam": "Puncher Comedy Club",
-  "opgehaald": "2026-12-28",
+  "opgehaald": "2026-12-29",
   "theaters": [
     {
       "id": "puncher-comedy-club-alkmaar",
@@ -45,50 +45,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "puncher-comedy-club-wormerveer",
-      "artiesten": [],
-      "titel": "Comedy Night",
-      "genre": "stand-up",
-      "datum": "2026-12-28",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://puncher.nl/show/comedy-night-wormerveer-december-2026/"
-    },
-    {
-      "theater": "puncher-comedy-club-alkmaar",
-      "artiesten": [],
-      "titel": "Start-up Comedy",
-      "genre": "stand-up",
-      "datum": "2027-01-01",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://puncher.nl/show/start-up-comedy-nederlands-01-01-2027/"
-    },
-    {
-      "theater": "puncher-comedy-club-haarlem",
-      "artiesten": [],
-      "titel": "Start-up Comedy",
-      "genre": "stand-up",
-      "datum": "2027-01-01",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://puncher.nl/show/start-up-comedy-01-01-2027/"
-    },
-    {
-      "theater": "puncher-comedy-club-bloemendaal",
-      "artiesten": [],
-      "titel": "Comedy Night",
-      "genre": "stand-up",
-      "datum": "2027-01-01",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://puncher.nl/show/comedy-night-bloemendaal-januari-2027/"
-    },
     {
       "theater": "puncher-comedy-club-alkmaar",
       "artiesten": [],
@@ -189,17 +145,6 @@
       "bron": "https://puncher.nl/show/start-up-comedy-english-28-01-2027/"
     },
     {
-      "theater": "puncher-comedy-club-alkmaar",
-      "artiesten": [],
-      "titel": "Start-up Comedy",
-      "genre": "stand-up",
-      "datum": "2027-01-29",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://puncher.nl/show/start-up-comedy-nederlands-29-01-2027/"
-    },
-    {
       "theater": "puncher-comedy-club-wormerveer",
       "artiesten": [],
       "titel": "Comedy Night",
@@ -209,6 +154,17 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://puncher.nl/show/comedy-night-wormerveer-januari-2027/"
+    },
+    {
+      "theater": "puncher-comedy-club-alkmaar",
+      "artiesten": [],
+      "titel": "Start-up Comedy",
+      "genre": "stand-up",
+      "datum": "2027-01-29",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://puncher.nl/show/start-up-comedy-nederlands-29-01-2027/"
     },
     {
       "theater": "puncher-comedy-club-uitgeest",
@@ -244,17 +200,6 @@
       "bron": "https://puncher.nl/show/start-up-comedy-nederlands-05-02-2027/"
     },
     {
-      "theater": "puncher-comedy-club-haarlem",
-      "artiesten": [],
-      "titel": "Start-up Comedy",
-      "genre": "stand-up",
-      "datum": "2027-02-05",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://puncher.nl/show/start-up-comedy-05-02-2027/"
-    },
-    {
       "theater": "puncher-comedy-club-bloemendaal",
       "artiesten": [],
       "titel": "Comedy Night",
@@ -264,6 +209,17 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://puncher.nl/show/comedy-night-bloemendaal-februari-2027/"
+    },
+    {
+      "theater": "puncher-comedy-club-haarlem",
+      "artiesten": [],
+      "titel": "Start-up Comedy",
+      "genre": "stand-up",
+      "datum": "2027-02-05",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://puncher.nl/show/start-up-comedy-05-02-2027/"
     },
     {
       "theater": "puncher-comedy-club-alkmaar",
@@ -321,17 +277,6 @@
       "bron": "https://puncher.nl/show/comedy-xl-nederlands-26/"
     },
     {
-      "theater": "puncher-comedy-club-alkmaar",
-      "artiesten": [],
-      "titel": "Start-up Comedy",
-      "genre": "stand-up",
-      "datum": "2027-02-19",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://puncher.nl/show/start-up-comedy-nederlands-19-02-2027/"
-    },
-    {
       "theater": "puncher-comedy-club-haarlem",
       "artiesten": [],
       "titel": "Start-up Comedy",
@@ -341,6 +286,17 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://puncher.nl/show/start-up-comedy-19-02-2027/"
+    },
+    {
+      "theater": "puncher-comedy-club-alkmaar",
+      "artiesten": [],
+      "titel": "Start-up Comedy",
+      "genre": "stand-up",
+      "datum": "2027-02-19",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://puncher.nl/show/start-up-comedy-nederlands-19-02-2027/"
     },
     {
       "theater": "puncher-comedy-club-alkmaar",
@@ -552,17 +508,6 @@
       "bron": "https://puncher.nl/show/comedy-xl-nederlands-32/"
     },
     {
-      "theater": "puncher-comedy-club-alkmaar",
-      "artiesten": [],
-      "titel": "Start-up Comedy",
-      "genre": "stand-up",
-      "datum": "2027-04-02",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://puncher.nl/show/start-up-comedy-nederlands-02-04-2027/"
-    },
-    {
       "theater": "puncher-comedy-club-bloemendaal",
       "artiesten": [],
       "titel": "Comedy Night",
@@ -572,6 +517,17 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://puncher.nl/show/comedy-night-bloemendaal-april-2027/"
+    },
+    {
+      "theater": "puncher-comedy-club-alkmaar",
+      "artiesten": [],
+      "titel": "Start-up Comedy",
+      "genre": "stand-up",
+      "datum": "2027-04-02",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://puncher.nl/show/start-up-comedy-nederlands-02-04-2027/"
     },
     {
       "theater": "puncher-comedy-club-alkmaar",
@@ -684,17 +640,6 @@
       "bron": "https://puncher.nl/show/comedy-xl-nederlands-36/"
     },
     {
-      "theater": "puncher-comedy-club-alkmaar",
-      "artiesten": [],
-      "titel": "Start-up Comedy",
-      "genre": "stand-up",
-      "datum": "2027-04-30",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://puncher.nl/show/start-up-comedy-nederlands-30-04-2027/"
-    },
-    {
       "theater": "puncher-comedy-club-wormerveer",
       "artiesten": [],
       "titel": "Comedy Night",
@@ -704,6 +649,17 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://puncher.nl/show/comedy-night-wormerveer-april-2027/"
+    },
+    {
+      "theater": "puncher-comedy-club-alkmaar",
+      "artiesten": [],
+      "titel": "Start-up Comedy",
+      "genre": "stand-up",
+      "datum": "2027-04-30",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://puncher.nl/show/start-up-comedy-nederlands-30-04-2027/"
     },
     {
       "theater": "puncher-comedy-club-alkmaar",
