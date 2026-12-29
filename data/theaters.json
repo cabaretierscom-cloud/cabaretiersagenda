@@ -5813,7 +5813,16 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://theaterspeelhuis.nl",
-    "foto": false,
+    "foto": {
+      "bestand": "/fotos/theaters/theater-het-speelhuis.jpg",
+      "alt": "Theater Het Speelhuis in Helmond",
+      "promo": true,
+      "van": "Eigenaar van Cabaretiers.com",
+      "toestemming": "Door de eigenaar van Cabaretiers.com aangeleverd (29 december 2026): het gebouw van Theater Het Speelhuis in Helmond.",
+      "bron": "https://theaterspeelhuis.nl",
+      "breedte": 800,
+      "hoogte": 534
+    },
     "oudeIds": [
       "theater-speelhuis-den-haag"
     ]
