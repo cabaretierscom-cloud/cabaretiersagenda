@@ -1,5 +1,7 @@
 // Filters op speellijsten, de zoekvelden op de artiesten- en plaatsenpagina en de knoppen van de affichewand.
 // Alle pagina's werken ook zonder dit script: dan staat de volledige lijst er.
+// Zoeken met tikfouten; staat hier buiten omdat de lijst met podcastafleveringen onderaan dit bestand het ook gebruikt.
+let zoekIn;
 (() => {
   const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Amsterdam" });
 
@@ -78,7 +80,7 @@
     return f;
   };
   // Filtert een lijst; past er streng niets, dan nog een keer met tikfouten. Geeft { lijst, vaag }.
-  const zoekIn = (items, tekstVan, q, ookPassend = () => true) => {
+  zoekIn = (items, tekstVan, q, ookPassend = () => true) => {
     const z = zoeker(q);
     let lijst = items.filter((x) => ookPassend(x) && z(tekstVan(x)));
     if (!lijst.length && z.kanVaag) { z.vaag = true; lijst = items.filter((x) => ookPassend(x) && z(tekstVan(x))); }
@@ -781,7 +783,7 @@
       }
     };
     const mis = () => {
-      $("fout").innerHTML = `Deze aflevering speelt nu niet af. Luister via <a href="${escPs(podcasts[nu[0]].l)}">de pagina van ${escPs(podcasts[nu[0]].n)}</a>.`;
+      $("fout").innerHTML = `Deze aflevering speelt nu niet af. Luister via ${podcasts[nu[0]].x ? `<a href="${escPs(podcasts[nu[0]].x[0])}" rel="noopener" target="_blank">${escPs(podcasts[nu[0]].x[1])}</a>` : `<a href="${escPs(podcasts[nu[0]].l)}">de pagina van ${escPs(podcasts[nu[0]].n)}</a>`}.`;
       $("fout").hidden = false;
       stand();
     };
@@ -814,9 +816,6 @@
     $("balk").addEventListener("change", () => { sleept = false; geluid.currentTime = +$("balk").value; });
     geluid.addEventListener("loadedmetadata", () => { if (Number.isFinite(geluid.duration)) { $("balk").max = geluid.duration; $("duur").textContent = klok(geluid.duration); } $("balk").disabled = false; });
     geluid.addEventListener("timeupdate", tijd);
-    // Onder de tegels kan nog een podcastkaart met een eigen speler staan: nooit twee tegelijk.
-    geluid.addEventListener("play", () => { for (const a of document.querySelectorAll("audio")) a.pause(); });
-    document.addEventListener("play", (e) => { if (e.target !== geluid) geluid.pause(); }, true);
     for (const e of ["play", "pause", "ended"]) geluid.addEventListener(e, stand);
     geluid.addEventListener("error", () => { if (geluid.getAttribute("src")) mis(); });
     if ("mediaSession" in navigator) for (const [naam, doe] of [["play", wissel], ["pause", wissel], ["seekbackward", () => spring(-15)], ["seekforward", () => spring(30)], ["nexttrack", volgende]]) {
@@ -837,6 +836,25 @@
     $("podcast").addEventListener("change", opnieuw);
     keuzeVanSelect($("podcast"), { klasse: "keuze-maand", verborgen: $("podcast"), leeg: "Alle podcasts" });
     teken();
+    // Een podcast zonder eigen pagina (De Stijn, Tobi en Jeppe Show) linkt naar /podcasts/#podcast-<id>: die podcast
+    // kiezen, de nieuwste aflevering klaarzetten (niet als er al iets speelt) en naar de speler gaan.
+    const uitAdres = async (hash) => {
+      const id = hash.replace("#podcast-", "");
+      if (!hash.startsWith("#podcast-") || !podcasts[id]) return;
+      $("q").value = ""; $("podcast").value = id;
+      ps.scrollIntoView();
+      try { await haal(); } catch { return; }
+      filter(); getoond = smal.matches ? 5 : 20; teken(); $("rol").scrollTop = 0;
+      if (geluid.paused && lijst[0]) { kies(lijst[0]); $("label").textContent = "Nieuwste aflevering"; }
+      ps.scrollIntoView();
+    };
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest('a[href^="/podcasts/#podcast-"]');
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey || !podcasts[a.hash.slice(9)]) return;
+      e.preventDefault(); history.replaceState(null, "", a.hash); uitAdres(a.hash);
+    });
+    addEventListener("hashchange", () => uitAdres(location.hash));
+    uitAdres(location.hash);
   }
 
   // ---------- Zoeken en filteren op /streamen/ (verzoek van de eigenaar, 26 december 2026) ----------

@@ -45,8 +45,11 @@ for (const p of podcasts) {
     })).filter((x) => !isNaN(x.datum));
     lijst.sort((a, b) => b.datum - a.datum);
     const n = lijst[0];
-    // Zonder de naam van de podcast achter de titel ("… | RADIO WILLEKEUR").
-    const schoon = (t) => t.replace(/\s*[|–-]\s*([^|–-]+)$/, (m, x) => (/^(spears|radio willekeur)/i.test(x.trim()) || x.trim().toLowerCase() === p.naam.toLowerCase() ? "" : m));
+    // Zonder de naam van de podcast achter de titel ("… | RADIO WILLEKEUR") en zonder dag en datum ("… - vrijdag 18
+    // december 2026", Weer een dag): de datum staat al bij de aflevering.
+    // En zonder de naam vóór een afleveringsnummer ("Mosselen om Half Twee #385 - …").
+    const zonderNaam = (t) => (t.toLowerCase().startsWith(`${p.naam.toLowerCase()} #`) ? t.slice(p.naam.length + 1) : t);
+    const schoon = (t) => zonderNaam(t).replace(/\s+[|–-]\s+(?:maan|dins|woens|donder|vrij|zater|zon)dag \d{1,2} [a-z]+ \d{4}$/i, "").replace(/\s*[|–-]\s*([^|–-]+)$/, (m, x) => (/^(spears|radio willekeur)/i.test(x.trim()) || x.trim().toLowerCase() === p.naam.toLowerCase() ? "" : m));
     const dag = (d) => d.toLocaleDateString("sv-SE", { timeZone: "Europe/Amsterdam" });
     // Compact: t titel, d datum, s seconden, a geluidsbestand.
     archief[p.id] = lijst.map((x) => ({ t: schoon(x.titel), d: dag(x.datum), ...(x.duur ? { s: x.duur } : {}), ...(x.audio ? { a: x.audio } : {}) }));
