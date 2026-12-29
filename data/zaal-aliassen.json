@@ -1,6 +1,7 @@
 {
   "_uitleg": "Opschoning van zalen. 'zalen': een zaalnaam uit een speellijst (plaats|zaal, als slug) hoort bij dit theater. 'samenvoegen': deze zaal is dezelfde als die andere; de speeldata gaan mee en de dubbele zaal verdwijnt. 'verbeteren': naam, plaats of land van een zaal met de hand rechtzetten (\"website\": false = nooit een website uit een speellijst overnemen).",
   "zalen": {
+    "emmen|atlas-teather": "atlas-theater-emmen",
     "heerlen|parkstad-limburg-theaters": "theater-heerlen",
     "heerlen|plt": "theater-heerlen",
     "heerlen|theater-heerlen-plt": "theater-heerlen",
