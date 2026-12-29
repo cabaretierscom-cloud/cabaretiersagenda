@@ -24,6 +24,10 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Altijd de nieuwste stand van de tak, niet die van het moment van de push: een run die
+          # wachtte op de dagelijkse update zette anders de agenda van gisteren terug op de site.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v4
         with:
