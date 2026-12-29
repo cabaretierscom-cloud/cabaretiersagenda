@@ -142,6 +142,15 @@ export function createTemplates(db, { ga = null } = {}) {
   const artiestPad = (id) => (isFestival(id) ? `/festivals/${festivalVan.get(id)}/` : `/artiesten/${id}/`);
 
   // Voorstellingen zonder vaste artiest (clubavonden, open mics) tonen hun titel als naam.
+  // Staan er in een lijst meer voorstellingen met dezelfde titel ("Dubbel" bij Comedytrain, elke keer met een ander),
+  // dan komt erachter met wie: " met Theo Maassen" (29 december 2026, verzoek van de eigenaar). `zonder` zijn de
+  // artiesten van de pagina zelf.
+  const metWie = (vid, vids, zonder) => {
+    const sleutel = (x) => slugVan(V.get(x).titel);
+    if (!vids.some((x) => x !== vid && sleutel(x) === sleutel(vid))) return "";
+    const anderen = V.get(vid).artiesten.filter((x) => !zonder.includes(x)).map((x) => A.get(x).naam);
+    return anderen.length ? ` met ${opsomming(anderen)}` : "";
+  };
   const artistNames = (vid) => V.get(vid).artiesten.map((a) => A.get(a).naam).join(" & ") || V.get(vid).titel;
   const leadInk = (vid) => A.get(V.get(vid).artiesten[0])?.kleur || "blauw";
   const artistLinks = (vid) =>
@@ -2983,9 +2992,10 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   // nieuwste eerst, zonder kaartjesknoppen.
   function eerderBlok(a, eerder) {
     const zaal = (id) => (zaalHeeftPagina(id) ? `<a href="/theaters/${id}/">${esc(T.get(id).naam)}</a>` : esc(T.get(id).naam));
+    const ids = eerder.map((g) => g.voorstelling);
     const rijen = eerder.slice(0, 15).map((g) => {
       const t = echteTitel(g.voorstelling);
-      return `<li>${esc(fmt.long(g.datum))}: ${t ? `<em>${showLink(g.voorstelling, esc(t))}</em> in ` : ""}${zaal(g.theater)}, ${esc(T.get(g.theater).plaats)}</li>`;
+      return `<li>${esc(fmt.long(g.datum))}: ${t ? `<em>${showLink(g.voorstelling, esc(t))}</em>${esc(metWie(g.voorstelling, ids, [a.id]))} in ` : ""}${zaal(g.theater)}, ${esc(T.get(g.theater).plaats)}</li>`;
     }).join("");
     return `<section class="seo-tekst prose eerder" aria-labelledby="eerder-titel">
           <h2 id="eerder-titel">Eerder te zien</h2>
@@ -3085,7 +3095,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
           ${artiestLinks}
           <p class="zaal-aantal">${aantal}</p>
           ${artiestIntro(a, list)}
-          ${showIds.length ? `<ul class="zaal-feiten">${showIds.map((vid) => `<li>${voorstellingPad.has(vid) ? `<a href="${voorstellingPad.get(vid)}">“${esc(V.get(vid).titel)}”</a>` : `<span>“${esc(V.get(vid).titel)}”</span>`}</li>`).join("")}</ul>` : ""}
+          ${showIds.length ? `<ul class="zaal-feiten">${showIds.map((vid) => { const naam = `“${esc(V.get(vid).titel)}”${esc(metWie(vid, showIds, [a.id]))}`; return `<li>${voorstellingPad.has(vid) ? `<a href="${voorstellingPad.get(vid)}">${naam}</a>` : `<span>${naam}</span>`}</li>`; }).join("")}</ul>` : ""}
           ${extra ? `<p class="kop-extra">${extra}</p>` : ""}
           ${podcastKnop(a)}
         </div>
@@ -3152,7 +3162,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     if (tekst) zinnen.push(`<p>${tekst}</p>`);
     const anderen = v.artiesten.flatMap((a) => db.gigsForArtist(a).map((g) => g.voorstelling))
       .filter((x, i, arr) => x !== vid && voorstellingPad.has(x) && arr.indexOf(x) === i);
-    zinnen.push(`<p>${anderen.length ? `Ook op de speellijst van ${esc(namen)}: ${opsomming(anderen.slice(0, 4).map((x) => `<a href="${voorstellingPad.get(x)}">${esc(V.get(x).titel)}</a>`))}. ` : ""}${kaartenZin}</p>`);
+    zinnen.push(`<p>${anderen.length ? `Ook op de speellijst van ${esc(namen)}: ${opsomming(anderen.slice(0, 4).map((x) => `<a href="${voorstellingPad.get(x)}">${esc(V.get(x).titel)}</a>${esc(metWie(x, [vid, ...anderen], v.artiesten))}`))}. ` : ""}${kaartenZin}</p>`);
     return `<section class="seo-tekst prose" aria-labelledby="over-titel">
         <h2 id="over-titel">${esc(v.titel)} van ${esc(namen)} zien</h2>
         ${zinnen.join("\n        ")}
