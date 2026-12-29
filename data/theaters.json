@@ -5075,13 +5075,16 @@
     "website": "https://www.theater-voorhuys.nl"
   },
   {
-    "id": "atlas-teather-emmen",
-    "naam": "ATLAS Teather",
+    "id": "atlas-theater-emmen",
+    "naam": "Atlas Theater",
     "plaats": "Emmen",
     "land": "NL",
     "soort": "theater",
     "website": "https://www.atlastheater.nl",
-    "foto": null
+    "foto": null,
+    "oudeIds": [
+      "atlas-teather-emmen"
+    ]
   },
   {
     "id": "de-drom-enkhuizen",

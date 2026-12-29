@@ -4091,7 +4091,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
   function eigenBio(t, list) {
     const soort = t.soort === "comedyclub" ? "een comedyclub" : t.soort === "café" ? "een café met cabaret en comedy"
       : t.soort === "cultuurcentrum" || /^(CC|GC|OC)\b|cultuurcentrum|gemeenschapscentrum/i.test(t.naam) ? "een cultuurcentrum"
-      : /schouwburg/i.test(t.naam) ? "een schouwburg" : /comedy/i.test(t.naam) ? "een comedypodium" : /theat|tejater|teather/i.test(t.naam) ? "een theater" : "een zaal";
+      : /schouwburg/i.test(t.naam) ? "een schouwburg" : /comedy/i.test(t.naam) ? "een comedypodium" : /theat|tejater/i.test(t.naam) ? "een theater" : "een zaal";
     const zinnen = [`${esc(t.naam)} is ${soort} in ${esc(t.plaats)}${t.land === "BE" ? ", België" : ""}.`];
     const NAAM = { ...GENRE_TEKST, kindervoorstellingen: "kindervoorstellingen", "open-mic": "open mics" };
     const genres = telPer(list.flatMap((g) => genresVanV(V.get(g.voorstelling))), (x) => x).filter(([x]) => NAAM[x]).slice(0, 3);
