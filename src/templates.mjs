@@ -3075,7 +3075,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     // filters onder de stippellijn.
     const extra = [
       partners.length ? `Samen met ${opsomming(partners.map((p) => `<a href="${artiestPad(p)}">${esc(A.get(p).naam)}</a>`))}.` : "",
-      (a.ookIn || []).filter((x) => A.has(x)).length ? `Ook te zien als ${opsomming(a.ookIn.filter((x) => A.has(x)).map((x) => `<a href="${artiestPad(x)}">${esc(A.get(x).naam)}</a>`))}.` : "",
+      (a.ookIn || []).filter((x) => A.has(x)).length ? `Ook te zien ${a.ookIn.every((x) => A.get(x)?.geenArtiest) ? "in" : "als"} ${opsomming(a.ookIn.filter((x) => A.has(x)).map((x) => `<a href="${artiestPad(x)}">${esc(A.get(x).naam)}</a>`))}.` : "",
       festival ? `Onderdeel van <a href="/festivals/${festival.id}/">${esc(festival.naam)}</a>.` : "",
     ].filter(Boolean).join(" ");
     const aantal = list.length ? `${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(cityCount, "plaats", "plaatsen")}` : a.nietOpTournee ? `Op dit moment staan er geen voorstellingen van ${esc(a.naam)} in de agenda.` : "Op dit moment staan er geen voorstellingen gepland.";
