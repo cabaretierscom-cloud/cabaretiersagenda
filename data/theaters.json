@@ -5146,7 +5146,16 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.wilminktheater.nl",
-    "foto": null
+    "foto": {
+      "bestand": "/fotos/theaters/de-kleine-willem.jpg",
+      "alt": "De Kleine Willem in Enschede",
+      "promo": true,
+      "van": "Eigenaar van Cabaretiers.com",
+      "toestemming": "Door de eigenaar van Cabaretiers.com aangeleverd (29 december 2026): het gebouw van De Kleine Willem in Enschede.",
+      "bron": "https://www.wilminktheater.nl",
+      "breedte": 800,
+      "hoogte": 500
+    }
   },
   {
     "id": "externe-locatie-enschede",
