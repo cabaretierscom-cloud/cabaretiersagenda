@@ -1,5 +1,7 @@
 // Filters op speellijsten, de zoekvelden op de artiesten- en plaatsenpagina en de knoppen van de affichewand.
 // Alle pagina's werken ook zonder dit script: dan staat de volledige lijst er.
+// Zoeken met tikfouten; staat hier buiten omdat de lijst met podcastafleveringen onderaan dit bestand het ook gebruikt.
+let zoekIn;
 (() => {
   const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Amsterdam" });
 
@@ -78,7 +80,7 @@
     return f;
   };
   // Filtert een lijst; past er streng niets, dan nog een keer met tikfouten. Geeft { lijst, vaag }.
-  const zoekIn = (items, tekstVan, q, ookPassend = () => true) => {
+  zoekIn = (items, tekstVan, q, ookPassend = () => true) => {
     const z = zoeker(q);
     let lijst = items.filter((x) => ookPassend(x) && z(tekstVan(x)));
     if (!lijst.length && z.kanVaag) { z.vaag = true; lijst = items.filter((x) => ookPassend(x) && z(tekstVan(x))); }
