@@ -46,7 +46,9 @@ for (const p of podcasts) {
     lijst.sort((a, b) => b.datum - a.datum);
     const n = lijst[0];
     // Zonder de naam van de podcast achter de titel ("… | RADIO WILLEKEUR").
-    const schoon = (t) => t.replace(/\s*[|–-]\s*([^|–-]+)$/, (m, x) => (/^(spears|radio willekeur)/i.test(x.trim()) || x.trim().toLowerCase() === p.naam.toLowerCase() ? "" : m));
+    // En zonder de naam vóór een afleveringsnummer ("Mosselen om Half Twee #385 - …").
+    const zonderNaam = (t) => (t.toLowerCase().startsWith(`${p.naam.toLowerCase()} #`) ? t.slice(p.naam.length + 1) : t);
+    const schoon = (t) => zonderNaam(t).replace(/\s*[|–-]\s*([^|–-]+)$/, (m, x) => (/^(spears|radio willekeur)/i.test(x.trim()) || x.trim().toLowerCase() === p.naam.toLowerCase() ? "" : m));
     const dag = (d) => d.toLocaleDateString("sv-SE", { timeZone: "Europe/Amsterdam" });
     // Compact: t titel, d datum, s seconden, a geluidsbestand.
     archief[p.id] = lijst.map((x) => ({ t: schoon(x.titel), d: dag(x.datum), ...(x.duur ? { s: x.duur } : {}), ...(x.audio ? { a: x.audio } : {}) }));
