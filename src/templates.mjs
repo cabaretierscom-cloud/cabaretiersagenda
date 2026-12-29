@@ -1274,16 +1274,19 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const raster = (lijst, naam) => `<ul class="pod-raster"${naam ? ` aria-label="${naam}"` : ""}>${afwisselend(lijst, podKleur, { schuiven: false }).map(tegel).join("")}</ul>`;
     const makers = [...new Set(PODCASTS.flatMap((p) => p.artiesten))];
     const makerLink = (id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`;
+    // Engelstalig: van comedians die hier spelen, of van makers die niet in de agenda staan (Amy Poehler).
+    const enHier = en.filter((p) => !podLos(p)), enLos = en.filter(podLos);
+    const enNaam = (p) => `<em>${esc(p.naam)}</em> (${esc(opsomming(podNamen(p)))})`;
     const n = PODCASTS.length;
     const tekst = [
       `<p>Veel cabaretiers en comedians maken naast hun voorstellingen ook een podcast. Op deze pagina staan ${n} podcasts die de artiesten zelf maken of vast presenteren, van ${opsomming(makers.slice(0, 8).map(makerLink))}${makers.length > 8 ? " en meer" : ""}. Staat de maker in de agenda, dan vind je de podcast ook op zijn of haar pagina, naast de speellijst met alle voorstellingen.</p>`,
       `<p>Bij elke podcast zie je de nieuwste aflevering. Luister bovenaan meteen naar de nieuwste afleveringen van alle podcasts, klik op een podcast voor meer over de makers, of luister via Apple Podcasts, Spotify of de website van de podcast. De afleveringen worden elke nacht bijgewerkt.</p>`,
-      en.length ? `<p>Er staan ook Engelstalige podcasts van comedians op deze pagina: ${opsomming(en.map((p) => `<em>${esc(p.naam)}</em>`))}.</p>` : "",
+      enHier.length ? `<p>Ook Engelstalige comedians die in Nederland en België optreden hebben een podcast, zoals ${opsomming(enHier.map((p) => `<em>${esc(p.naam)}</em>`))}.${enLos.length ? ` Daarnaast ${enLos.length === 1 ? "staat" : "staan"} hier ${opsomming(enLos.map((p) => `<em>${esc(p.naam)}</em>`))}.` : ""}</p>` : "",
     ].filter(Boolean);
     const vragen = [
       ["Welke cabaretiers hebben een podcast?", `Op Cabaretiers.com staan podcasts van ${opsomming(makers.map(makerLink))}. Het gaat om podcasts die de artiesten zelf maken of vast presenteren.`],
       ["Waar kan ik podcasts van cabaretiers luisteren?", "Bovenaan deze pagina en op de pagina van de artiest kun je de nieuwste en eerdere afleveringen meteen afspelen. Je vindt de podcasts ook in Apple Podcasts, Spotify en andere podcastapps."],
-      ...(en.length ? [["Zijn er ook Engelstalige comedypodcasts?", `Ja, op deze pagina staan ook podcasts van Engelstalige comedians: ${opsomming(en.map((p) => `<em>${esc(p.naam)}</em> (${esc(opsomming(podNamen(p)))})`))}.`]] : []),
+      ...(en.length ? [["Zijn er ook Engelstalige comedypodcasts?", `${enHier.length ? `Ja, van comedians die ook in Nederland en België spelen: ${opsomming(enHier.map(enNaam))}.` : "Ja."}${enLos.length ? ` En van comedians die hier niet in de agenda staan: ${opsomming(enLos.map(enNaam))}.` : ""}`]] : []),
       ["Mist er een podcast?", `Maakt een cabaretier of comedian uit de agenda een podcast die hier niet staat? Mail de naam naar <a href="mailto:${SITE.email}">${SITE.email}</a>.`],
     ];
     const body = `<section class="block wrap ruim-boven pod-overzicht" aria-labelledby="t">
