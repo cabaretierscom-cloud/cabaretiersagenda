@@ -1194,6 +1194,54 @@ ${tabBalk(path, section)}${noindex ? "" : `
   ${strip("strip-streamen", "Cabaretvoorstellingen om thuis te streamen", lijst.map(streamRijTegel).join(""))}
 </section>`;
   }
+  // De speler bovenaan /podcasts/ (voorstel 29 december 2026, verzoek van de eigenaar): alle afleveringen van alle podcasts
+  // in één lijst, nieuwste bovenaan. De eerste twintig staan in de pagina, de rest laadt agenda.js uit /podcasts/alles.js
+  // (podAlles(), door build.mjs). Afleveringen zonder geluidsbestand (Nerdland) kunnen hier niet spelen en staan er niet in.
+  const POD_SPELER_EERST = 20;
+  const podAlles = () => PODCASTS.flatMap((p) => (POD_ARCHIEF[p.id] || []).filter((x) => x.a).map((x) => [p.id, x.t, x.d, x.s || 0, x.a]))
+    .sort((x, y) => y[2].localeCompare(x[2]));
+  function podSpeler() {
+    const alles = podAlles();
+    if (!alles.length) return "";
+    const met = PODCASTS.filter((p) => alles.some((x) => x[0] === p.id)).sort((x, y) => x.naam.localeCompare(y.naam, "nl"));
+    const gegevens = Object.fromEntries(met.map((p) => [p.id, { n: p.naam, w: podNamen(p).join() === p.naam ? "" : opsomming(podNamen(p)), l: `${podPad(p)}#podcast`, h: p.hoes?.bestand || "", t: p.taal || "nl" }]));
+    const versie = createHash("sha1").update(JSON.stringify(alles)).digest("hex").slice(0, 10);
+    const json = JSON.stringify({ podcasts: gegevens, eerst: alles.slice(0, POD_SPELER_EERST) }).replace(/</g, "\\u003c");
+    const [id, titel, datum, sec] = alles[0], p = met.find((x) => x.id === id);
+    const keuzes = met.some((x) => x.taal === "en") ? '<option value="nl">Nederlandstalig</option><option value="en">Engelstalig</option>' : "";
+    const spoel = (n, d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/><text x="12" y="16" text-anchor="middle" fill="currentColor" stroke="none" font-size="8" font-weight="700">${n}</text></svg>`;
+    return `<section class="ps" id="podcast-speler" aria-labelledby="ps-kop" data-alles="/podcasts/alles.js?v=${versie}" data-totaal="${alles.length}">
+      <h2 class="visually-hidden" id="ps-kop">Luister naar alle podcasts</h2>
+      <div class="ps-nu">
+        <div class="ps-hoes" id="ps-hoes">${podVlak(p, true)}</div>
+        <div class="ps-tekst"><p class="ps-label" id="ps-label">Nieuwste aflevering</p>
+          <p class="ps-titel" id="ps-titel">${esc(titel)}</p>
+          <p class="ps-wie"><a id="ps-link" href="${podPad(p)}#podcast">${esc(p.naam)}</a> <span id="ps-meta">${esc(podDatum(datum))}</span></p></div>
+        <div class="ps-bediening">
+          <div class="ps-balk"><input type="range" id="ps-balk" min="0" max="${sec || 1}" value="0" step="1" aria-label="Plek in de aflevering" disabled>
+            <span id="ps-tijd">0:00</span><span id="ps-duur">${sec ? `${Math.floor(sec / 3600) ? `${Math.floor(sec / 3600)}:${String(Math.floor(sec / 60) % 60).padStart(2, "0")}` : Math.floor(sec / 60)}:${String(sec % 60).padStart(2, "0")}` : ""}</span></div>
+          <div class="ps-knoppen">
+            <button type="button" id="ps-snelheid" class="ps-snel" aria-label="Snelheid: 1 keer">1×</button>
+            <button type="button" id="ps-terug" aria-label="15 seconden terug">${spoel(15, "M4.5 8.5A9 9 0 1 1 3 13M4 3.5v5h5")}</button>
+            <button type="button" id="ps-speel" class="ps-speel" aria-label="Luister"><svg class="i-speel" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><svg class="i-pauze" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z" fill="currentColor"/></svg></button>
+            <button type="button" id="ps-vooruit" aria-label="30 seconden vooruit">${spoel(30, "M19.5 8.5A9 9 0 1 0 21 13M20 3.5v5h-5")}</button>
+            <button type="button" id="ps-volgende" aria-label="Volgende aflevering in de lijst"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14l10.5-7zM16.5 5H19v14h-2.5z" fill="currentColor"/></svg></button>
+          </div>
+          <p class="ps-fout" id="ps-fout" role="status" hidden></p>
+        </div>
+      </div>
+      <div class="ps-lijst">
+        <div class="ps-filters">
+          <div class="field ps-zoek"><label class="visually-hidden" for="ps-q">Zoek een aflevering of podcast</label><input id="ps-q" type="search" autocomplete="off" placeholder="Zoeken"><span class="zoek-icoon">${ICON_ZOEK}</span></div>
+          <div class="field ps-kies"><label class="visually-hidden" for="ps-podcast">Podcast</label><select id="ps-podcast"><option value="">Alle podcasts</option>${keuzes}${met.map((x) => `<option value="${esc(x.id)}">${esc(x.naam)}</option>`).join("")}</select></div>
+        </div>
+        <div class="ps-rol" id="ps-rol"><ol class="ps-eps" id="ps-eps"></ol>
+          <p class="ps-geen" id="ps-geen" hidden>Geen afleveringen gevonden.</p>
+          <p class="ps-meer-p"><button type="button" class="btn" id="ps-meer">Toon meer afleveringen</button></p></div>
+      </div>
+      <script type="application/json" id="ps-data">${json}</script>
+    </section>`;
+  }
   // /podcasts/ (verzoek van de eigenaar 26 december 2026): alle podcasts als raster van tegels, Nederlandstalig en
   // Engelstalig apart, nieuwste aflevering eerst; elke tegel gaat naar de podcast op de artiest- of festivalpagina.
   function podcastsPagina() {
@@ -1213,22 +1261,20 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const n = PODCASTS.length;
     const tekst = [
       `<p>Veel cabaretiers en comedians maken naast hun voorstellingen ook een podcast. Op deze pagina staan ${n} podcasts die de artiesten zelf maken of vast presenteren, van ${opsomming(makers.slice(0, 8).map(makerLink))}${makers.length > 8 ? " en meer" : ""}. Elke podcast staat ook op de pagina van de maker, naast de speellijst met alle voorstellingen.</p>`,
-      `<p>Bij elke podcast zie je de nieuwste aflevering. Klik op een podcast om de afleveringen meteen te beluisteren, of luister via Apple Podcasts, Spotify of de website van de podcast. De afleveringen worden elke nacht bijgewerkt.</p>`,
+      `<p>Bij elke podcast zie je de nieuwste aflevering. Luister bovenaan meteen naar de nieuwste afleveringen van alle podcasts, klik op een podcast voor meer over de makers, of luister via Apple Podcasts, Spotify of de website van de podcast. De afleveringen worden elke nacht bijgewerkt.</p>`,
       en.length ? `<p>Ook Engelstalige comedians die in Nederland en België optreden hebben een podcast, zoals ${opsomming(en.map((p) => `<em>${esc(p.naam)}</em>`))}.</p>` : "",
     ].filter(Boolean);
     const vragen = [
       ["Welke cabaretiers hebben een podcast?", `Op Cabaretiers.com staan podcasts van ${opsomming(makers.map(makerLink))}. Het gaat om podcasts die de artiesten zelf maken of vast presenteren.`],
-      ["Waar kan ik podcasts van cabaretiers luisteren?", "Op de pagina van de artiest kun je de nieuwste en eerdere afleveringen meteen afspelen. Je vindt de podcasts ook in Apple Podcasts, Spotify en andere podcastapps."],
+      ["Waar kan ik podcasts van cabaretiers luisteren?", "Bovenaan deze pagina en op de pagina van de artiest kun je de nieuwste en eerdere afleveringen meteen afspelen. Je vindt de podcasts ook in Apple Podcasts, Spotify en andere podcastapps."],
       ...(en.length ? [["Zijn er ook Engelstalige comedypodcasts?", `Ja, van comedians die ook in Nederland en België spelen: ${opsomming(en.map((p) => `<em>${esc(p.naam)}</em> (${esc(opsomming(podNamen(p)))})`))}.`]] : []),
       ["Mist er een podcast?", `Maakt een cabaretier of comedian uit de agenda een podcast die hier niet staat? Mail de naam naar <a href="mailto:${SITE.email}">${SITE.email}</a>.`],
     ];
-    const body = `${KOP_KLEUR}<div class="home-kop agenda-kop pod-kop"><!--kruimelpad--><section class="wrap" aria-labelledby="t">
-      <div class="block-head"><h1 id="t">Podcasts van cabaretiers</h1>
-        <p class="intro">${n} podcasts van cabaretiers en comedians, met de nieuwste aflevering. Luister meteen op de pagina van de maker.</p></div>
-    </section></div>
-    <section class="block wrap pod-overzicht" aria-label="Alle podcasts">
-      ${nl.length ? `<h2 class="sub-head">Nederlandstalige podcasts</h2>${raster(nl)}` : ""}
-      ${en.length ? `<h2 class="sub-head">Engelstalige podcasts</h2>${raster(en)}` : ""}
+    const body = `<section class="block wrap ruim-boven pod-overzicht" aria-labelledby="t">
+      <div class="block-head"><h1 id="t">Podcasts van cabaretiers</h1><p>${n} podcasts van cabaretiers en comedians, met de nieuwste aflevering.</p></div>
+      ${podSpeler()}
+      ${nl.length ? `<h2 class="sub-head festival-kop">Nederlandstalige podcasts</h2>${raster(nl)}` : ""}
+      ${en.length ? `<h2 class="sub-head festival-kop">Engelstalige podcasts</h2>${raster(en)}` : ""}
       <section class="seo-tekst prose" aria-labelledby="over-titel">
         <h2 id="over-titel">Podcasts van cabaretiers en comedians</h2>
         ${tekst.join("\n        ")}
@@ -4240,7 +4286,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         <p>Op sommige artiestpagina's staan video's van YouTube. Die laden pas als je erop klikt; dan maakt je browser verbinding met YouTube (in de privacyvriendelijke modus zonder cookies vooraf) en gelden de privacyregels van Google.</p>
         <p>Op <a href="/streamen/">Cabaret streamen</a>, bij de shows om te streamen op artiestpagina's en bij de <a href="/agenda/oudejaarsconference/">oudejaarsconferences</a> om terug te kijken laadt je browser de beelden bij de voorstellingen op YouTube rechtstreeks van YouTube, zodra ze in beeld komen. YouTube ziet dan je IP-adres, maar niet welke pagina je bekijkt. De video zelf laadt pas als je erop klikt, ook in de privacyvriendelijke modus.</p>
         <h2 id="podcasts">Podcasts</h2>
-        <p>Op sommige artiestpagina's staat een podcast van de artiest. De knop <em>Luister</em> laadt de nieuwste aflevering pas als je erop klikt; dan haalt je browser het geluidsbestand op bij de dienst waar de podcast staat, en gelden de privacyregels van die dienst. Via de knoppen Apple Podcasts, Spotify of Website ga je naar die sites zelf. De namen van de podcasts en de nieuwste afleveringen halen we op uit de openbare podcastfeeds; wij geven daarbij geen gegevens over jou door.</p>
+        <p>Op <a href="/podcasts/">Podcasts</a> staat een speler met alle podcasts, en op sommige artiestpagina's staat een podcast van de artiest. Een aflevering laadt pas als je op afspelen klikt; dan haalt je browser het geluidsbestand op bij de dienst waar de podcast staat, en gelden de privacyregels van die dienst. Via de knoppen Apple Podcasts, Spotify of Website ga je naar die sites zelf. De namen van de podcasts en de nieuwste afleveringen halen we op uit de openbare podcastfeeds; wij geven daarbij geen gegevens over jou door.</p>
         <h2 id="kaarten">Kaarten van Google Maps</h2>
         <p>Op de pagina's van theaters staat een kaart van Google Maps met het adres van de zaal. Die kaart laadt meteen als je de pagina opent. Je browser maakt dan verbinding met Google, en Google kan daarbij gegevens verwerken, zoals je IP-adres, en cookies zetten of lezen, ook als je in de cookiemelding <em>Liever niet</em> kiest. Daarvoor gelden de <a href="https://policies.google.com/privacy?hl=nl" rel="noopener">privacyregels van Google</a>; Google kan gegevens verwerken in de Verenigde Staten, onder het EU-VS-gegevensprivacykader. Wij krijgen van Google geen gegevens over jou door die kaart.</p>
         <h2 id="links">Links naar theaters en sociale media</h2>
@@ -4739,7 +4785,7 @@ ${lachendLezen("fout")}`;
     geoPlaats,
     adresVan,
     genrePad, controlePagina, dashboardPagina, dashboardPad, partnerPagina, partnerPad, nieuwsPagina, nieuwsBericht, inDeBuurtPagina,
-    home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, ketenPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, zaalHeeftPagina, about, privacy, notFound,
+    home, agendaIndex, agendaData, podArchief: () => POD_ARCHIEF, podAlles, agendaMaand, dagPagina, stadPaginas, plaatsIndex, plaatsPagina, artistIndex, comedyclubsPagina, ketenPagina, festivalVan, genrePagina, GENRE_PAGINAS, cabaretiersPagina, artistPage, theaterIndex, theaterPage, zaalHeeftPagina, about, privacy, notFound,
     voorstellingPagina, podcastsPagina, streamenPagina, festivalIndex, festivalPagina, maanden, plaatsen, plaatsId, plaatsPad, maandId, tryoutPagina, tryoutLijst, premierePagina, premiereLijst, genrePlaatsPaginas, genrePlaatsPagina, genrePlaatsPad, voorstellingPaden: voorstellingPad, oudVoorstellingPad,
   };
 }

@@ -711,6 +711,131 @@
   const maandSel = document.getElementById("f-maand");
   if (maandSel) keuzeVanSelect(maandSel, { klasse: "keuze-maand", verborgen: maandSel, leeg: "Alle maanden" });
 
+  // ---------- Speler op /podcasts/ (voorstel 29 december 2026) ----------
+  // Eén speler voor alle afleveringen van alle podcasts, nieuwste bovenaan. Pas bij een klik op afspelen laadt de browser
+  // het geluid, rechtstreeks van de podcast. De rest van de lijst komt uit /podcasts/alles.js.
+  const ps = document.getElementById("podcast-speler");
+  if (ps) {
+    const $ = (id) => document.getElementById("ps-" + id);
+    const { podcasts, eerst } = JSON.parse($("data").textContent);
+    const escPs = (x) => String(x).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const klok = (s) => { s = Math.max(0, Math.floor(s || 0)); const u = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return `${u ? `${u}:${String(m).padStart(2, "0")}` : m}:${String(s % 60).padStart(2, "0")}`; };
+    const dag = (d, lang) => new Date(d + "T12:00:00Z").toLocaleDateString("nl-NL", { day: "numeric", month: "long", timeZone: "UTC", ...(lang || d.slice(0, 4) !== eerst[0][2].slice(0, 4) ? { year: "numeric" } : {}) });
+    const hoes = (id) => (podcasts[id].h ? `<img src="/fotos/podcasts/${escPs(podcasts[id].h)}" alt="" width="56" height="56" loading="lazy" decoding="async">` : '<span class="ps-geenhoes"></span>');
+    const icoon = $("speel").innerHTML;
+    const smal = matchMedia("(max-width: 900px)");
+    const geluid = new Audio();
+    geluid.preload = "none";
+    let alles = null, laden = null, lijst = eerst, nu = eerst[0], getoond = smal.matches ? 5 : 20, sleept = false, snelheid = 1;
+    const totaal = +ps.dataset.totaal;
+    const haal = () => (laden ??= fetch(ps.dataset.alles).then((r) => { if (!r.ok) throw Error(r.status); return r.json(); }).then((x) => (alles = x)).catch((e) => { laden = null; throw e; }));
+    const gefilterd = () => $("q").value.trim() || $("podcast").value;
+    const rij = (x) => `<li><button type="button" class="ps-ep" data-audio="${escPs(x[4])}"><span class="ps-ep-hoes">${hoes(x[0])}<span class="ps-ep-i">${icoon}</span></span><span class="ps-ep-t"><span class="ps-ep-titel">${escPs(x[1])}</span><span class="ps-ep-meta"><b>${escPs(podcasts[x[0]].n)}</b> · ${dag(x[2])}${x[3] >= 60 ? ` · ${Math.round(x[3] / 60)} min` : ""}</span></span></button></li>`;
+    const stand = () => {
+      const speelt = !geluid.paused;
+      ps.classList.toggle("speelt", speelt);
+      $("speel").setAttribute("aria-label", speelt ? "Pauze" : "Luister");
+      for (const k of $("eps").querySelectorAll(".ps-ep")) {
+        const deze = k.dataset.audio === nu[4];
+        k.classList.toggle("nu", deze);
+        k.classList.toggle("speelt", deze && speelt);
+        if (deze) k.setAttribute("aria-current", "true"); else k.removeAttribute("aria-current");
+      }
+      $("volgende").disabled = lijst.indexOf(nu) === lijst.length - 1;
+    };
+    const teken = () => {
+      $("eps").innerHTML = lijst.slice(0, getoond).map(rij).join("");
+      $("geen").hidden = lijst.length > 0;
+      $("meer").parentElement.hidden = getoond >= (alles || gefilterd() ? lijst.length : totaal);
+      stand();
+    };
+    const filter = () => {
+      const keuze = $("podcast").value;
+      const past = (x) => !keuze || x[0] === keuze || podcasts[x[0]].t === keuze;
+      lijst = zoekIn(alles, (x) => `${x[1]} ${podcasts[x[0]].n} ${podcasts[x[0]].w}`, $("q").value, past).lijst;
+      // Na het laden zijn het nieuwe regels: dezelfde aflevering weer aanwijzen.
+      nu = alles.find((x) => x[4] === nu[4]) || nu;
+    };
+    const kies = (x, speel) => {
+      nu = x;
+      const p = podcasts[x[0]];
+      $("hoes").innerHTML = `<span class="pod-vlak pod-hoes klein">${hoes(x[0])}</span>`;
+      $("titel").textContent = x[1];
+      $("link").textContent = p.n; $("link").href = p.l;
+      $("meta").textContent = dag(x[2], true);
+      $("label").textContent = "Nu te horen";
+      $("fout").hidden = true;
+      $("balk").value = 0; $("balk").max = x[3] || 1; $("balk").disabled = true;
+      $("balk").style.setProperty("--deel", "0%");
+      $("tijd").textContent = "0:00"; $("duur").textContent = x[3] ? klok(x[3]) : "";
+      if (speel) { geluid.src = x[4]; start(); }
+      stand();
+    };
+    const start = () => {
+      if (geluid.src !== new URL(nu[4], location.href).href) geluid.src = nu[4];
+      geluid.defaultPlaybackRate = geluid.playbackRate = snelheid;
+      geluid.play().catch((e) => { if (e.name !== "AbortError") mis(); });
+      if ("mediaSession" in navigator) {
+        const p = podcasts[nu[0]];
+        navigator.mediaSession.metadata = new MediaMetadata({ title: nu[1], artist: p.n, artwork: p.h ? [{ src: `/fotos/podcasts/${p.h}` }] : [] });
+      }
+    };
+    const mis = () => {
+      $("fout").innerHTML = `Deze aflevering speelt nu niet af. Luister via <a href="${escPs(podcasts[nu[0]].l)}">de pagina van ${escPs(podcasts[nu[0]].n)}</a>.`;
+      $("fout").hidden = false;
+      stand();
+    };
+    const wissel = () => { if (geluid.paused) start(); else geluid.pause(); };
+    const spring = (n) => { if (geluid.readyState) geluid.currentTime = Math.min(Math.max(0, geluid.currentTime + n), geluid.duration || Infinity); };
+    const tijd = () => {
+      if (sleept) return;
+      $("balk").value = geluid.currentTime;
+      $("tijd").textContent = klok(geluid.currentTime);
+      $("balk").setAttribute("aria-valuetext", `${klok(geluid.currentTime)} van ${klok(+$("balk").max)}`);
+      $("balk").style.setProperty("--deel", `${(100 * geluid.currentTime) / (+$("balk").max || 1)}%`);
+    };
+    const volgende = async () => {
+      if (!alles) { try { await haal(); filter(); } catch { /* dan alleen de eerste twintig */ } }
+      const x = lijst[lijst.indexOf(nu) + 1];
+      if (x) { if (lijst.indexOf(x) >= getoond) { getoond += 10; teken(); } kies(x, true); }
+    };
+    $("speel").addEventListener("click", wissel);
+    $("terug").addEventListener("click", () => spring(-15));
+    $("vooruit").addEventListener("click", () => spring(30));
+    $("volgende").addEventListener("click", volgende);
+    $("snelheid").addEventListener("click", () => {
+      const stappen = [1, 1.25, 1.5, 2];
+      snelheid = stappen[(stappen.indexOf(snelheid) + 1) % stappen.length];
+      geluid.defaultPlaybackRate = geluid.playbackRate = snelheid;
+      const t = String(snelheid).replace(".", ",");
+      $("snelheid").textContent = `${t}×`; $("snelheid").setAttribute("aria-label", `Snelheid: ${t} keer`);
+    });
+    $("balk").addEventListener("input", () => { sleept = true; $("tijd").textContent = klok($("balk").value); $("balk").style.setProperty("--deel", `${(100 * $("balk").value) / $("balk").max}%`); });
+    $("balk").addEventListener("change", () => { sleept = false; geluid.currentTime = +$("balk").value; });
+    geluid.addEventListener("loadedmetadata", () => { if (Number.isFinite(geluid.duration)) { $("balk").max = geluid.duration; $("duur").textContent = klok(geluid.duration); } $("balk").disabled = false; });
+    geluid.addEventListener("timeupdate", tijd);
+    for (const e of ["play", "pause", "ended"]) geluid.addEventListener(e, stand);
+    geluid.addEventListener("error", () => { if (geluid.getAttribute("src")) mis(); });
+    if ("mediaSession" in navigator) for (const [naam, doe] of [["play", wissel], ["pause", wissel], ["seekbackward", () => spring(-15)], ["seekforward", () => spring(30)], ["nexttrack", volgende]]) {
+      try { navigator.mediaSession.setActionHandler(naam, doe); } catch { /* niet elke browser kent ze allemaal */ }
+    }
+    $("eps").addEventListener("click", (e) => {
+      const k = e.target.closest(".ps-ep");
+      if (!k) return;
+      if (k.dataset.audio === nu[4]) wissel(); else kies(lijst.find((x) => x[4] === k.dataset.audio), true);
+    });
+    $("meer").addEventListener("click", async () => {
+      try { await haal(); } catch { return; }
+      filter(); getoond += smal.matches ? 10 : 20; teken();
+    });
+    let wacht;
+    const opnieuw = () => { clearTimeout(wacht); wacht = setTimeout(async () => { try { await haal(); } catch { return; } filter(); getoond = smal.matches ? 5 : 20; teken(); $("rol").scrollTop = 0; }, 150); };
+    $("q").addEventListener("input", opnieuw);
+    $("podcast").addEventListener("change", opnieuw);
+    keuzeVanSelect($("podcast"), { klasse: "keuze-maand", verborgen: $("podcast"), leeg: "Alle podcasts" });
+    teken();
+  }
+
   // ---------- Zoeken en filteren op /streamen/ (verzoek van de eigenaar, 26 december 2026) ----------
   // Zoekbalk, streamingdienst, jaar en het vinkje Oudejaarsconferences, dat standaard uit staat. In het adres als ?q=,
   // ?dienst=, ?jaar= en ?oudejaars=1. De uitgelichte voorstelling valt weg zodra je zoekt of een dienst of jaar kiest.
