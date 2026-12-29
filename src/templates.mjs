@@ -1023,6 +1023,8 @@ ${tabBalk(path, section)}${noindex ? "" : `
   // voorstel december 2026, verzoek van de eigenaar: de hoes van Nieuwe Maatjes); anders het gekleurde vlak.
   const podKleur = (p) => (p.artiesten.length ? A.get(p.artiesten[0]).kleur : p.festivals.length ? festivalKleur(F.get(p.festivals[0])) : "roze");
   const podPad = (p) => (p.artiesten.length ? artiestPad(p.artiesten[0]) : p.festivals.length ? `/festivals/${p.festivals[0]}/` : "/podcasts/");
+  // Een podcast van makers zonder eigen pagina (podLos) linkt naar /podcasts/#podcast-<id>: agenda.js kiest hem dan in de
+  // speler bovenaan; zonder JavaScript is het de tegel zelf.
   const podLos = (p) => !p.artiesten.length && !p.festivals.length;
   const podLink = (p) => `${podPad(p)}#podcast${podLos(p) ? "-" + p.id : ""}`;
   // De makers bij een tegel: artiesten, dan `makers` (namen zonder artiestpagina, zoals Tex de Wit en Anna Gimbrère bij Zo,
@@ -1060,10 +1062,10 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const naam = lijst.length > 1 ? opsomming(lijst.map((p) => `<span class="pk-n">${esc(p.naam)}</span>`)) : esc(lijst[0].naam);
     return `<a class="pod-knop" href="#podcast"><span class="pod-knop-rond">${ICON_MIC}</span><span class="pod-knop-t"><small>${label}</small><b>${naam}</b></span><svg class="pod-knop-pijl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>`;
   }
-  // De kaart van een podcast op de pagina van artiest of festival `a`; zonder `a` (podLos) op /podcasts/.
+  // De kaart van een podcast op de pagina van artiest of festival `a`.
   const podKaart = (p, a) => {
     // Een duo met deze artiest erin (Alex Agnew en Andries Beckers) noemen we niet nog eens.
-    const anderen = !a ? [] : p.artiesten.filter((x) => x !== a.id && !A.get(x).naam.includes(a.naam) && !a.naam.includes(A.get(x).naam));
+    const anderen = p.artiesten.filter((x) => x !== a.id && !A.get(x).naam.includes(a.naam) && !a.naam.includes(A.get(x).naam));
     const met = [...anderen.map((x) => `<a href="${artiestPad(x)}">${esc(A.get(x).naam)}</a>`), ...(p.makers || []).map(esc)];
     const l = p.laatste;
     const knoppen = [
@@ -1071,11 +1073,11 @@ ${tabBalk(path, section)}${noindex ? "" : `
       p.spotify ? `<a class="pod-link" href="${esc(p.spotify)}" rel="noopener" target="_blank">Spotify</a>` : "",
       p.website ? `<a class="pod-link" href="${esc(metUtm(p.website))}" rel="noopener" target="_blank">Website</a>` : "",
     ].join("");
-    return `<article class="pod-kaart"${a ? "" : ` id="podcast-${esc(p.id)}"`}>
+    return `<article class="pod-kaart">
       ${podVlak(p)}
       <div class="pod-tekst">
         <h3 class="pod-titel">${esc(p.naam)}</h3>
-        <p class="pod-wie">Podcast van ${a ? `${a.festival ? "het " : ""}${esc(a.naam)}${met.length ? ` met ${opsomming(met)}` : ""}` : opsomming(met)}${p.taal === "en" ? " (Engelstalig)" : ""}</p>
+        <p class="pod-wie">Podcast van ${a.festival ? "het " : ""}${esc(a.naam)}${met.length ? ` met ${opsomming(met)}` : ""}${p.taal === "en" ? " (Engelstalig)" : ""}</p>
         <p class="pod-zin">${esc(p.omschrijving)}</p>
         ${l ? `<div class="pod-nieuw"><p class="pod-label">Nieuwste aflevering · <time datetime="${l.datum}">${esc(fmt.full(l.datum))}</time></p>
         <p class="pod-afl">${esc(l.titel)}</p>
@@ -1218,7 +1220,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const alles = podAlles();
     if (!alles.length) return "";
     const met = PODCASTS.filter((p) => alles.some((x) => x[0] === p.id)).sort((x, y) => x.naam.localeCompare(y.naam, "nl"));
-    const gegevens = Object.fromEntries(met.map((p) => [p.id, { n: p.naam, w: podNamen(p).join() === p.naam ? "" : opsomming(podNamen(p)), l: podLink(p), h: p.hoes?.bestand || "", t: p.taal || "nl" }]));
+    const gegevens = Object.fromEntries(met.map((p) => [p.id, { n: p.naam, w: podNamen(p).join() === p.naam ? "" : opsomming(podNamen(p)), l: podLink(p), ...(podLos(p) ? { x: p.apple ? [p.apple, "Apple Podcasts"] : p.spotify ? [p.spotify, "Spotify"] : [metUtm(p.website), "de website"] } : {}), h: p.hoes?.bestand || "", t: p.taal || "nl" }]));
     const versie = createHash("sha1").update(JSON.stringify(alles)).digest("hex").slice(0, 10);
     const json = JSON.stringify({ podcasts: gegevens, eerst: alles.slice(0, POD_SPELER_EERST) }).replace(/</g, "\\u003c");
     const [id, titel, datum, sec] = alles[0], p = met.find((x) => x.id === id);
@@ -1261,7 +1263,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
   function podcastsPagina() {
     const volgorde = (x, y) => (y.laatste?.datum || "").localeCompare(x.laatste?.datum || "") || x.naam.localeCompare(y.naam, "nl");
     const nl = PODCASTS.filter((p) => p.taal !== "en").sort(volgorde), en = PODCASTS.filter((p) => p.taal === "en").sort(volgorde);
-    const tegel = ({ x: p, kleur }) => `<li><a class="pod-tegel" href="${podLink(p)}">
+    const tegel = ({ x: p, kleur }) => `<li><a class="pod-tegel"${podLos(p) ? ` id="podcast-${esc(p.id)}"` : ""} href="${podLink(p)}">
       ${podVlak(p, true, kleur)}
       <span class="pod-tegel-naam">${esc(p.naam)}</span>
       ${podNamen(p).join() === p.naam ? "" : `<span class="pod-tegel-wie">${p.festivals.length && !p.artiesten.length ? "Van het " : "Van "}${esc(opsomming(podNamen(p)))}</span>`}
@@ -1269,12 +1271,10 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ${p.laatste ? `<span class="pod-tegel-nieuw">${podWanneer(p.laatste.datum, " · ", true)}</span>
       <span class="pod-tegel-afl">${esc(p.laatste.titel)}</span>` : `<span class="pod-tegel-nieuw">${p.spotify ? "Op Spotify" : "Podcast"}</span>`}
     </a></li>`;
-    const raster = (lijst) => `<ul class="pod-raster">${afwisselend(lijst, podKleur, { schuiven: false }).map(tegel).join("")}</ul>`;
+    const raster = (lijst, naam) => `<ul class="pod-raster"${naam ? ` aria-label="${naam}"` : ""}>${afwisselend(lijst, podKleur, { schuiven: false }).map(tegel).join("")}</ul>`;
     const makers = [...new Set(PODCASTS.flatMap((p) => p.artiesten))];
     const makerLink = (id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`;
     const n = PODCASTS.length;
-    // Podcasts van makers zonder eigen pagina: de kaart met de afleveringen staat hier, onder de tegels.
-    const los = PODCASTS.filter(podLos);
     const tekst = [
       `<p>Veel cabaretiers en comedians maken naast hun voorstellingen ook een podcast. Op deze pagina staan ${n} podcasts die de artiesten zelf maken of vast presenteren, van ${opsomming(makers.slice(0, 8).map(makerLink))}${makers.length > 8 ? " en meer" : ""}. Staat de maker in de agenda, dan vind je de podcast ook op zijn of haar pagina, naast de speellijst met alle voorstellingen.</p>`,
       `<p>Bij elke podcast zie je de nieuwste aflevering. Luister bovenaan meteen naar de nieuwste afleveringen van alle podcasts, klik op een podcast voor meer over de makers, of luister via Apple Podcasts, Spotify of de website van de podcast. De afleveringen worden elke nacht bijgewerkt.</p>`,
@@ -1287,11 +1287,10 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ["Mist er een podcast?", `Maakt een cabaretier of comedian uit de agenda een podcast die hier niet staat? Mail de naam naar <a href="mailto:${SITE.email}">${SITE.email}</a>.`],
     ];
     const body = `<section class="block wrap ruim-boven pod-overzicht" aria-labelledby="t">
-      <div class="block-head"><h1 id="t">Podcasts van cabaretiers</h1><p>${n} podcasts van cabaretiers en comedians, met de nieuwste aflevering.</p></div>
+      <div class="block-head"><h1 id="t">Podcasts</h1><p>${n} podcasts van cabaretiers en comedians, met de nieuwste aflevering.</p></div>
       ${podSpeler()}
-      ${nl.length ? `<h2 class="sub-head festival-kop">Nederlandstalige podcasts</h2>${raster(nl)}` : ""}
+      ${nl.length ? raster(nl, "Nederlandstalige podcasts") : ""}
       ${en.length ? `<h2 class="sub-head festival-kop">Engelstalige podcasts</h2>${raster(en)}` : ""}
-      ${los.length ? `<section class="pod-blok" aria-labelledby="pod-los-titel"><h2 class="sub-head festival-kop" id="pod-los-titel">Luister op deze pagina</h2>${los.map((p) => podKaart(p)).join("")}</section>` : ""}
       <section class="seo-tekst prose" aria-labelledby="over-titel">
         <h2 id="over-titel">Podcasts van cabaretiers en comedians</h2>
         ${tekst.join("\n        ")}
