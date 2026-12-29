@@ -25,7 +25,13 @@ const seconden = (d) => { if (!d) return null; const s = d.split(":").map(Number
 
 const uit = {};
 for (const p of podcasts) {
-  if (!p.feed) continue; // alleen op Spotify (Achter het lied): geen feed, dus geen nieuwste aflevering
+  if (!p.feed) {
+    // Zonder feed (Achter het lied: alleen op Spotify) halen we niets op; met de hand ingevulde afleveringen
+    // (Cocktails & Comedy, zonder geluidsbestand) blijven staan.
+    if (oud[p.id]) uit[p.id] = oud[p.id];
+    if (oudArchief[p.id]) archief[p.id] = oudArchief[p.id];
+    continue;
+  }
   try {
     const xml = await getText(p.feed);
     const items = xml.split(/<item\b/i).slice(1);
