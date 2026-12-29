@@ -7381,7 +7381,16 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.theaterwalhalla.nl",
-    "foto": false
+    "foto": {
+      "bestand": "/fotos/theaters/theater-walhalla.jpg",
+      "alt": "Theater Walhalla in Rotterdam",
+      "promo": true,
+      "van": "Eigenaar van Cabaretiers.com",
+      "toestemming": "Door de eigenaar van Cabaretiers.com aangeleverd (29 december 2026): het gebouw van Theater Walhalla in Rotterdam.",
+      "bron": "https://www.theaterwalhalla.nl",
+      "breedte": 800,
+      "hoogte": 600
+    }
   },
   {
     "id": "theater-zuidplein",
