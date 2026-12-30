@@ -4581,7 +4581,8 @@ ${lachendLezen("fout")}`;
     const dagen = ga.overzicht;
     const som = (rijen, k) => rijen.reduce((s, r) => s + Number(r[k] || 0), 0);
     const bezoeken = som(dagen, "sessions"), weergaven = som(dagen, "screenPageViews");
-    const klikken = som(ga.tickets || [], "eventCount");
+    // Het echte totaal; cijfers van vóór 31 december 2026 in de cache hebben alleen de 100 grootste rijen.
+    const klikken = ga.ticketsTotaal ?? som(ga.tickets || [], "eventCount");
     const dagNaam = (iso) => `${fmt.weekday(iso)} ${fmt.dayMonth(iso)}`;
 
     // Bezoeken (staven) en paginaweergaven (lijn) per dag, gewone HTML met een SVG-lijn: werkt zonder JavaScript.
