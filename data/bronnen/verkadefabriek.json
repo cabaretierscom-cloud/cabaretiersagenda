@@ -1,7 +1,7 @@
 {
   "bron": "verkadefabriek",
   "naam": "Verkadefabriek",
-  "opgehaald": "2026-12-29",
+  "opgehaald": "2026-12-30",
   "theaters": [
     {
       "id": "verkadefabriek-s-hertogenbosch",
@@ -51,19 +51,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.verkadefabriek.nl/agenda/club-haug-the-stand-up-club-162234"
-    },
-    {
-      "theater": "verkadefabriek-s-hertogenbosch",
-      "artiesten": [
-        "Kiki Schippers"
-      ],
-      "titel": "Oudejaarsconference",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-29",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": "try-out",
-      "bron": "https://www.verkadefabriek.nl/agenda/kiki-schippers-oudejaarsconferance-try-out-162259"
     },
     {
       "theater": "verkadefabriek-s-hertogenbosch",
@@ -841,7 +828,7 @@
       "genre": "cabaret",
       "datum": "2027-05-13",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.verkadefabriek.nl/agenda/hidde-van-gestel-nieuw-programma-try-out-162892"
     },
@@ -932,7 +919,7 @@
       "genre": "cabaret",
       "datum": "2027-01-09",
       "tijd": "20:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.verkadefabriek.nl/agenda/schrale-troost-de-nieuwjaarsvoorstelling-167826"
     },

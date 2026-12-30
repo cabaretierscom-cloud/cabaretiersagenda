@@ -1,7 +1,7 @@
 {
   "bron": "castellum",
   "naam": "Castellum",
-  "opgehaald": "2026-12-29",
+  "opgehaald": "2026-12-30",
   "theaters": [
     {
       "id": "castellum",
@@ -329,19 +329,6 @@
     {
       "theater": "castellum",
       "artiesten": [
-        "Elfie Tromp"
-      ],
-      "titel": "Aai Poesje Aai Poesje",
-      "genre": "cabaret",
-      "datum": "2026-12-29",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://castellum.nl/theater/elfie-tromp-aai-poesje"
-    },
-    {
-      "theater": "castellum",
-      "artiesten": [
         "Buurman en Buurman"
       ],
       "titel": "bouwen een feestje",
@@ -377,19 +364,6 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://castellum.nl/theater/cameretten-finalistentournee"
-    },
-    {
-      "theater": "castellum",
-      "artiesten": [
-        "Introdans"
-      ],
-      "titel": "Swan Lake",
-      "genre": "kindervoorstellingen",
-      "datum": "2026-12-29",
-      "tijd": "19:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://castellum.nl/theater/introdans-swan-lake"
     },
     {
       "theater": "castellum",
@@ -765,35 +739,6 @@
         "medium": "Dagblad van het Noorden",
         "sterren": null,
         "citaat": "Sterk verhaal met een lawine aan grappen."
-      }
-    ],
-    "https://castellum.nl/theater/elfie-tromp-aai-poesje": [
-      {
-        "medium": "de Volkskrant",
-        "sterren": null,
-        "citaat": "Zinderende muziek, mooie liedjes, slimme overgangen en observaties."
-      },
-      {
-        "medium": "AD",
-        "sterren": null,
-        "citaat": "Liedjes met een stem, zo warm, zo diep. Tromp boeit vanaf de eerste seconde."
-      }
-    ],
-    "https://castellum.nl/theater/introdans-swan-lake": [
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "Deze ‘Swan Lake’ is erg levendig. De kostuums zijn kleurrijk en feestelijk, de conventies van de klassieke ballettaal worden humoristisch ondermijnd en de bewegingen van de zwanen zijn intrigerend: eerder dierlijk grillig dan romantisch sierlijk."
-      },
-      {
-        "medium": "de Volkskrant",
-        "sterren": null,
-        "citaat": "Boksbewegingen en dierenmanieren: deze vrije versie van ‘Het Zwanenmeer’ zit vol vrolijke verrassingen."
-      },
-      {
-        "medium": "Theaterparadijs",
-        "sterren": null,
-        "citaat": "De nieuwe moderne versie van Swan Lake bij Introdans oogt jeugdig en fris."
       }
     ],
     "https://castellum.nl/theater/daan-van-der-hoeven-mensenmens": [

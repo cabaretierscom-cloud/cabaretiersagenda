@@ -1,7 +1,7 @@
 {
   "bron": "westrand",
   "naam": "Westrand",
-  "opgehaald": "2026-12-21",
+  "opgehaald": "2026-12-30",
   "theaters": [
     {
       "id": "westrand-dilbeek",
@@ -29,9 +29,9 @@
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
-        "Woest (10-110)"
+        "Goele Denil"
       ],
-      "titel": "Goele Denil",
+      "titel": "Woest (10-110)",
       "genre": "kindervoorstellingen",
       "datum": "2027-01-15",
       "tijd": "19:30",
@@ -133,15 +133,171 @@
     {
       "theater": "westrand-dilbeek",
       "artiesten": [
-        "Meneer Beer, De terugkeer (5+)"
+        "Urbanus"
       ],
-      "titel": "Theater Tieret & Walrus",
+      "titel": "Non-Stop",
+      "genre": "comedy",
+      "datum": "2027-03-24",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/urbanus-qlbg"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Urbanus"
+      ],
+      "titel": "Non-Stop",
+      "genre": "comedy",
+      "datum": "2027-05-02",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/urbanus-qlbg"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "DOOD hoezo DOOD"
+      ],
+      "titel": "Another Hero / Ilse de Koe, Hendrik Van Doorn, Julie Delrue",
+      "genre": "comedy",
+      "datum": "2027-04-29",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/dood-hoezo-dood-ymq1"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "In eigen nat"
+      ],
+      "titel": "Blafwaf",
+      "genre": "comedy",
+      "datum": "2027-04-30",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/blafwaf-8pbv"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Nacht (8-108)"
+      ],
+      "titel": "Mayo (Mats Vandroogenbroeck & Jonas Baeke) / DE MAAN",
       "genre": "kindervoorstellingen",
-      "datum": "2027-02-06",
+      "datum": "2027-05-01",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/nacht-8-108-fywf"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Hans Cools"
+      ],
+      "titel": "Zolang de voorraad strekt",
+      "genre": "comedy",
+      "datum": "2027-05-15",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/zolang-de-voorraad-strekt-ymnt"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Rosalie Custers"
+      ],
+      "titel": "Vaas",
+      "genre": "comedy",
+      "datum": "2027-05-19",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/rosalie-custers-tgkp"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Frames"
+      ],
+      "titel": "Alexander Vantournhout / Not Standing",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-22",
       "tijd": "17:00",
       "status": "gepland",
       "soort": null,
-      "bron": "https://www.westrand.be/programma/meneer-beer-de-terugkeer-5-jvnq"
+      "bron": "https://www.westrand.be/programma/frames-tgkk"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Frames"
+      ],
+      "titel": "Alexander Vantournhout / Not Standing",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-22",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/frames-tgkk"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Frames"
+      ],
+      "titel": "Alexander Vantournhout / Not Standing",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-23",
+      "tijd": "17:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/frames-tgkk"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Dries Heyneman"
+      ],
+      "titel": "Voor normale mensen",
+      "genre": "comedy",
+      "datum": "2027-05-26",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/dries-heyneman-mcjy"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Rust Roest"
+      ],
+      "titel": "Het Prethuis en Safier",
+      "genre": "comedy",
+      "datum": "2027-05-28",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/rust-roest-x1sg"
+    },
+    {
+      "theater": "westrand-dilbeek",
+      "artiesten": [
+        "Trix (4+)"
+      ],
+      "titel": "Theater FroeFroe",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-30",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.westrand.be/programma/trix-4-r4b8"
     },
     {
       "theater": "westrand-dilbeek",
@@ -165,11 +321,11 @@
         "citaat": "Recensie X tot de zoveelste (8+) door Compagnie Frieda"
       }
     ],
-    "https://www.westrand.be/programma/meneer-beer-de-terugkeer-5-jvnq": [
+    "https://www.westrand.be/programma/rosalie-custers-tgkp": [
       {
-        "medium": "Gazet van Antwerpen",
+        "medium": "De Standaard",
         "sterren": null,
-        "citaat": "Een pareltje en must-see-muziektheater. Dankzij deze warme voorstelling zal u het zeker niet koud hebben."
+        "citaat": "Een voorstelling vol bloemrijke taal, maar ook breekbaar als een scherf."
       }
     ]
   }

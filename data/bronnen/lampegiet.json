@@ -1,7 +1,7 @@
 {
   "bron": "lampegiet",
   "naam": "Theater Lampegiet",
-  "opgehaald": "2026-12-29",
+  "opgehaald": "2026-12-30",
   "theaters": [
     {
       "id": "theater-lampegiet",
@@ -25,6 +25,45 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.lampegiet.nl/agenda/de-kersthaas-4-6qtn"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Nigel Otermans"
+      ],
+      "titel": "De Tijdreiziger (6+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-07",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/de-tijdreiziger-6-zmxj"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Kees van Amstel"
+      ],
+      "titel": "Mogen we eerder weg?",
+      "genre": "cabaret",
+      "datum": "2027-02-18",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/kees-van-amstel-917n"
+    },
+    {
+      "theater": "theater-lampegiet",
+      "artiesten": [
+        "Kees van Amstel"
+      ],
+      "titel": "Mogen we eerder weg?",
+      "genre": "cabaret",
+      "datum": "2027-02-19",
+      "tijd": "20:15",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.lampegiet.nl/agenda/kees-van-amstel-917n"
     }
   ],
   "recensies": {}

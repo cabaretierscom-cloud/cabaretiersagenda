@@ -1,7 +1,7 @@
 {
   "bron": "spot-groningen",
   "naam": "SPOT Groningen",
-  "opgehaald": "2026-12-29",
+  "opgehaald": "2026-12-30",
   "theaters": [
     {
       "id": "de-oosterpoort",
@@ -54,19 +54,6 @@
   ],
   "speeldata": [
     {
-      "theater": "stadsschouwburg-groningen",
-      "artiesten": [
-        "Vrouwejaars 2026"
-      ],
-      "titel": "Met o.v.b. Yora Rienstra, Kim Schuddeboom en Marie Koet",
-      "genre": "cabaret",
-      "datum": "2026-12-29",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.spotgroningen.nl/programma/yora-rienstra-vera-marijt-e-a-2/"
-    },
-    {
       "theater": "de-oosterpoort",
       "artiesten": [
         "Joosen en De Jager"
@@ -75,7 +62,7 @@
       "genre": "cabaret",
       "datum": "2027-01-05",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.spotgroningen.nl/programma/joosen-en-de-jager-2/"
     },
@@ -153,7 +140,7 @@
       "genre": "cabaret",
       "datum": "2027-02-02",
       "tijd": "20:15",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.spotgroningen.nl/programma/richard-groenendijk-5/"
     },
