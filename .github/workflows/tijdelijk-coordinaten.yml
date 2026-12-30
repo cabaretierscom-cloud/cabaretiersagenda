@@ -1,0 +1,20 @@
+name: Coördinaten opzoeken (tijdelijk)
+on:
+  push:
+    branches: [claude/project-thread-emzmmp]
+    paths: ["tijdelijk/geo.mjs"]
+permissions:
+  contents: write
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tijdelijk/geo.mjs
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tijdelijk/uit.json && git commit -m "Coördinaten (tijdelijk)" && git push
