@@ -128,12 +128,17 @@ async function dashboardPeriode(token, bereik) {
     }
     uit[naam] = alsRijen(r);
   }
+  // Het rapport tickets geeft alleen de 100 grootste combinaties van theater, artiest en voorstelling; de tegel
+  // Tickets-klikken heeft het echte totaal nodig, dus zonder dimensies (en dus zonder limiet).
+  try {
+    uit.ticketsTotaal = alsRijen(await rapport(token, { metrics: [{ name: "eventCount" }], dimensionFilter: tickets, dateRanges: bereik }))[0]?.eventCount || 0;
+  } catch (e) { console.error(`Totaal Tickets-klikken mislukt: ${e.message}`); }
   // Weergaven per theater-, artiest- en plaatspagina (met alles eronder); de dashboardpagina telt ze per id op.
   for (const [naam, begin] of [["theaters", "/theaters/"], ["artiesten", "/artiesten/"], ["plaatsen", "/plaatsen/"]]) {
     const r = await rapport(token, {
       dimensions: [{ name: "pagePath" }], metrics: [{ name: "screenPageViews" }], dateRanges: bereik,
       dimensionFilter: { filter: { fieldName: "pagePath", stringFilter: { matchType: "BEGINS_WITH", value: begin } } },
-      orderBys: [{ metric: { metricName: "screenPageViews" }, desc: true }], limit: 1000,
+      orderBys: [{ metric: { metricName: "screenPageViews" }, desc: true }], limit: 10000,
     });
     uit[naam] = alsRijen(r);
   }
@@ -141,7 +146,7 @@ async function dashboardPeriode(token, bereik) {
   uit.plaatsen.push(...alsRijen(await rapport(token, {
     dimensions: [{ name: "pagePath" }], metrics: [{ name: "screenPageViews" }], dateRanges: bereik,
     dimensionFilter: { filter: { fieldName: "pagePath", stringFilter: { matchType: "BEGINS_WITH", value: "/theaters-in-" } } },
-    orderBys: [{ metric: { metricName: "screenPageViews" }, desc: true }], limit: 1000,
+    orderBys: [{ metric: { metricName: "screenPageViews" }, desc: true }], limit: 10000,
   })));
   // Bezoekers per plaats (volgens Google Analytics, op basis van het internetadres) voor de kaart op het dashboard.
   uit.steden = alsRijen(await rapport(token, {
