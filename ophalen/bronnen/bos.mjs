@@ -12,6 +12,8 @@ const BASIS = "https://www.bostheaterproducties.nl/producties/";
 const PRODUCTIES = [
   // Eigenaar van Cabaretiers.com, november 2026: een oudejaarsconference.
   { pad: "de-grote-oudejaars-kwis-2026/", artiest: "Joep van Deudekom & Rob Urgert", titel: "De Grote Oudejaars Kwis 2026", genre: "oudejaarsconference" },
+  // Eigenaar van Cabaretiers.com, december 2026: politiek cabaret met muziek van Sem Konijn.
+  { pad: "populisme-de-musical/", artiest: "Sem Konijn", titel: "Populisme de Musical", genre: "cabaret" },
 ];
 const MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
 const tekst = (s) => decodeEntities(stripTags(s || "")).replace(/\s+/g, " ").trim();
@@ -20,6 +22,8 @@ export default {
   id: "bos",
   naam: "Bos Theaterproducties",
   soort: "speellijst",
+  // De producent weet welke avond de première is, ook als het theater dat niet noemt.
+  leidend: true,
   theaters: [],
 
   async ophalen({ log, vandaag }) {
