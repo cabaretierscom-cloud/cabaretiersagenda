@@ -1,7 +1,7 @@
 {
   "bron": "comedyhuis",
   "naam": "Comedyhuis Utrecht",
-  "opgehaald": "2026-12-29",
+  "opgehaald": "2026-12-31",
   "theaters": [
     {
       "id": "comedyhuis-utrecht",
@@ -13,45 +13,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "De Jongejaars",
-      "genre": "stand-up",
-      "datum": "2026-12-29",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/de-jongejaars-29-december-2026/"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "TivoliVredenburg",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": "https://www.tivolivredenburg.nl"
-      },
-      "artiesten": [],
-      "titel": "Comedy Cloud",
-      "genre": "stand-up",
-      "datum": "2026-12-30",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/comedycloud-kerstspecial-30-december-2026/"
-    },
-    {
-      "theater": "comedyhuis-utrecht",
-      "artiesten": [],
-      "titel": "Open Mic Comedyhuis Regulars",
-      "genre": "open-mic",
-      "datum": "2026-12-30",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://comedyhuis.nl/shows/open-mic-comedyhuis-regulars-30-december-2026/"
-    },
     {
       "theater": "comedyhuis-utrecht",
       "artiesten": [],
@@ -276,6 +237,66 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://comedyhuis.nl/shows/nl-talentenpoule-10-januari-2027/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Venster",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": null
+      },
+      "artiesten": [],
+      "titel": "Comedy & Diner The Writers Room",
+      "genre": "stand-up",
+      "datum": "2027-01-11",
+      "tijd": "18:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/comedy-diner-the-writers-room-venster-utrecht-11-januari/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [
+        "Utrechts International Comedy Festival"
+      ],
+      "titel": "Comedy Talent Award – Try-out halvefinalisten",
+      "genre": "stand-up",
+      "datum": "2027-01-11",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://comedyhuis.nl/shows/comedy-talent-award-try-out-halvefinalisten-1-11-januari-2027/"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "De Kargadoor",
+        "plaats": "Utrecht",
+        "land": "NL",
+        "website": "https://www.kargadoor.nl"
+      },
+      "artiesten": [],
+      "titel": "I Hate Mondays – English Stand-Up Comedy Open Mic",
+      "genre": "open-mic",
+      "datum": "2027-01-11",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://comedyhuis.nl/shows/i-hate-mondays-english-open-mic-2027-01-11/"
+    },
+    {
+      "theater": "comedyhuis-utrecht",
+      "artiesten": [
+        "Utrechts International Comedy Festival"
+      ],
+      "titel": "Comedy Talent Award – Try-out halvefinalisten",
+      "genre": "stand-up",
+      "datum": "2027-01-12",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": "try-out",
+      "bron": "https://comedyhuis.nl/shows/comedy-talent-award-try-out-halvefinalisten-2-12-januari-2027/"
     }
   ],
   "recensies": {}

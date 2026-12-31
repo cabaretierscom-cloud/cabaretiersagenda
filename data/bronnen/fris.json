@@ -2,7 +2,7 @@
   "bron": "fris",
   "naam": "Agenda van Theaterbureau Fr!S",
   "soort": "speellijst",
-  "opgehaald": "2026-12-29",
+  "opgehaald": "2026-12-31",
   "theaters": [],
   "speeldata": [
     {
@@ -422,25 +422,6 @@
       "status": "gepland",
       "soort": "dernière",
       "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/in-perspectief-stefan-hendrikx"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Verkadefabriek",
-        "plaats": "Den Bosch",
-        "land": "NL",
-        "website": "https://www.verkadefabriek.nl"
-      },
-      "artiesten": [
-        "Kiki Schippers"
-      ],
-      "titel": "De Grote Hoop – Oudejaarsconference",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-29",
-      "tijd": "20:15",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://www.verkadefabriek.nl/agenda/kiki-schippers-oudejaarsconferance-try-out-162259"
     },
     {
       "theater": {
@@ -1965,63 +1946,6 @@
     {
       "theater": {
         "zoeken": true,
-        "naam": "Stadsschouwburg Utrecht",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": "https://stadsschouwburg-utrecht.nl"
-      },
-      "artiesten": [
-        "Andries Tunru & Stefan Hendrikx"
-      ],
-      "titel": "De nogal hyperbijzondere oudejaars-improvisatie-extravaganza",
-      "genre": "improvisatie",
-      "datum": "2026-12-29",
-      "tijd": "20:00",
-      "status": "uitverkocht",
-      "soort": null,
-      "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Stadsschouwburg Utrecht",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": "https://stadsschouwburg-utrecht.nl"
-      },
-      "artiesten": [
-        "Andries Tunru & Stefan Hendrikx"
-      ],
-      "titel": "De nogal hyperbijzondere oudejaars-improvisatie-extravaganza",
-      "genre": "improvisatie",
-      "datum": "2026-12-30",
-      "tijd": "15:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx"
-    },
-    {
-      "theater": {
-        "zoeken": true,
-        "naam": "Stadsschouwburg Utrecht",
-        "plaats": "Utrecht",
-        "land": "NL",
-        "website": "https://stadsschouwburg-utrecht.nl"
-      },
-      "artiesten": [
-        "Andries Tunru & Stefan Hendrikx"
-      ],
-      "titel": "De nogal hyperbijzondere oudejaars-improvisatie-extravaganza",
-      "genre": "improvisatie",
-      "datum": "2026-12-30",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx"
-    },
-    {
-      "theater": {
-        "zoeken": true,
         "naam": "Schouwburg De Lawei",
         "plaats": "Drachten",
         "land": "NL",
@@ -2305,18 +2229,5 @@
       "bron": "https://www.theaterbellevue.nl/agenda/finalistentournee-jp2h"
     }
   ],
-  "recensies": {
-    "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/de-nogal-hyperbijzondere-oudejaa-andries-tunru-stefan-hendrikx": [
-      {
-        "medium": "NRC",
-        "sterren": null,
-        "citaat": "Het talent van Tunru en Hendrikx is onmiskenbaar."
-      },
-      {
-        "medium": "Theaterkrant",
-        "sterren": null,
-        "citaat": "Voor Hendrikx en Tunru bestaat er geen alledaagsheid. Ze kijken naar de wereld door een bril van soapseries, misdaadthrillers en musicals."
-      }
-    ]
-  }
+  "recensies": {}
 }

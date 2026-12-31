@@ -1,7 +1,7 @@
 {
   "bron": "vrijthof",
   "naam": "Theater aan het Vrijthof",
-  "opgehaald": "2026-12-30",
+  "opgehaald": "2026-12-31",
   "theaters": [
     {
       "id": "theater-aan-het-vrijthof",
@@ -21,6 +21,19 @@
     }
   ],
   "speeldata": [
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [
+        "Marie Koet"
+      ],
+      "titel": "Eindspel",
+      "genre": "cabaret",
+      "datum": "2027-04-22",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/eindspel-marie-koet"
+    },
     {
       "theater": "ainsi-maastricht",
       "artiesten": [
@@ -375,19 +388,6 @@
     {
       "theater": "theater-aan-het-vrijthof",
       "artiesten": [
-        "Marie Koet"
-      ],
-      "titel": "Eindspel",
-      "genre": "cabaret",
-      "datum": "2027-04-22",
-      "tijd": "20:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/eindspel-marie-koet"
-    },
-    {
-      "theater": "theater-aan-het-vrijthof",
-      "artiesten": [
         "Luuk Weggemans"
       ],
       "titel": "Lach maar om mij",
@@ -436,6 +436,17 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/beperkt-houdbaar-andries-tunru-stefan-hendrikx"
+    },
+    {
+      "theater": "theater-aan-het-vrijthof",
+      "artiesten": [],
+      "titel": "- Knock Out Comedy Crew",
+      "genre": "cabaret",
+      "datum": "2027-04-06",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theateraanhetvrijthof.nl/voorstellingen/cabaret/knock-out-comedy-crew"
     }
   ],
   "recensies": {

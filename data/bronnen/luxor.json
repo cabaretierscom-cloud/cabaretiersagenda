@@ -1,7 +1,7 @@
 {
   "bron": "luxor",
   "naam": "Luxor Theater",
-  "opgehaald": "2026-12-30",
+  "opgehaald": "2026-12-31",
   "theaters": [
     {
       "id": "nieuwe-luxor",
@@ -420,7 +420,7 @@
       "genre": "cabaret",
       "datum": "2027-01-15",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": "reprise",
       "bron": "https://luxortheater.nl/agenda/daan-van-der-hoeven-58104/"
     },
@@ -1415,19 +1415,6 @@
     {
       "theater": "oude-luxor",
       "artiesten": [
-        "Comedytrain on Tour"
-      ],
-      "titel": "De plek waar de grootste comedians van Nederland begonnen",
-      "genre": "cabaret",
-      "datum": "2027-01-26",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/comedytrain-on-tour-61177/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
         "De Kleine Prins (8+)"
       ],
       "titel": "Met René van Kooten",
@@ -1489,19 +1476,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/paw-patrol-61527/"
-    },
-    {
-      "theater": "nieuwe-luxor",
-      "artiesten": [
-        "Aladdin (4+)"
-      ],
-      "titel": "De Van Hoorne Sprookjesmusical",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-05-02",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/aladdin-58808/"
     },
     {
       "theater": "nieuwe-luxor",
@@ -1779,15 +1753,54 @@
     {
       "theater": "oude-luxor",
       "artiesten": [
-        "Guido Weijers"
+        "David van Rosmalen"
       ],
-      "titel": "Oudejaarsconference 2026",
-      "genre": "oudejaarsconference",
-      "datum": "2026-12-30",
+      "titel": "Als ik jou was",
+      "genre": "cabaret",
+      "datum": "2027-12-03",
       "tijd": "20:00",
-      "status": "uitverkocht",
+      "status": "gepland",
       "soort": null,
-      "bron": "https://luxortheater.nl/agenda/guido-weijers-51204/"
+      "bron": "https://luxortheater.nl/agenda/david-van-rosmalen-62343/"
+    },
+    {
+      "theater": "oude-luxor",
+      "artiesten": [
+        "Mus & Kapitein Kwaadbaard (8+)"
+      ],
+      "titel": "Gebaseerd op het boek van Kevin Hassing",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-28",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/mus-kapitein-kwaadbaard-8-58025/"
+    },
+    {
+      "theater": "oude-luxor",
+      "artiesten": [
+        "Comedytrain on Tour"
+      ],
+      "titel": "De plek waar de grootste comedians van Nederland begonnen",
+      "genre": "cabaret",
+      "datum": "2027-01-26",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/comedytrain-on-tour-61177/"
+    },
+    {
+      "theater": "nieuwe-luxor",
+      "artiesten": [
+        "Aladdin (4+)"
+      ],
+      "titel": "De Van Hoorne Sprookjesmusical",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-02",
+      "tijd": "13:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://luxortheater.nl/agenda/aladdin-58808/"
     },
     {
       "theater": "nieuwe-luxor",
@@ -1866,32 +1879,6 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://luxortheater.nl/agenda/101-dalmatiers-56673/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "David van Rosmalen"
-      ],
-      "titel": "Als ik jou was",
-      "genre": "cabaret",
-      "datum": "2027-12-03",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/david-van-rosmalen-62343/"
-    },
-    {
-      "theater": "oude-luxor",
-      "artiesten": [
-        "Mus & Kapitein Kwaadbaard (8+)"
-      ],
-      "titel": "Gebaseerd op het boek van Kevin Hassing",
-      "genre": "kindervoorstellingen",
-      "datum": "2027-02-28",
-      "tijd": "13:30",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://luxortheater.nl/agenda/mus-kapitein-kwaadbaard-8-58025/"
     }
   ],
   "recensies": {}

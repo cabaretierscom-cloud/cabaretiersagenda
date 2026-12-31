@@ -1,7 +1,7 @@
 {
   "bron": "beatvenues",
   "naam": "Stadsschouwburg Antwerpen en Capitole Gent",
-  "opgehaald": "2026-12-30",
+  "opgehaald": "2026-12-31",
   "theaters": [
     {
       "id": "stadsschouwburg-antwerpen",
@@ -21,19 +21,6 @@
     }
   ],
   "speeldata": [
-    {
-      "theater": "stadsschouwburg-antwerpen",
-      "artiesten": [
-        "Yannick Noben"
-      ],
-      "titel": "Eindejaarsconference 2027",
-      "genre": "oudejaarsconference",
-      "datum": "2028-01-14",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/yannick-noben-3c0025eb"
-    },
     {
       "theater": "stadsschouwburg-antwerpen",
       "artiesten": [],
@@ -88,6 +75,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/cinderella-69ae61de"
+    },
+    {
+      "theater": "stadsschouwburg-antwerpen",
+      "artiesten": [
+        "Yannick Noben"
+      ],
+      "titel": "Eindejaarsconference 2027",
+      "genre": "oudejaarsconference",
+      "datum": "2028-01-14",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.stadsschouwburg-antwerpen.be/evenement/yannick-noben-3c0025eb"
     },
     {
       "theater": "stadsschouwburg-antwerpen",
@@ -243,19 +243,6 @@
     },
     {
       "theater": "capitole-gent",
-      "artiesten": [
-        "Yannick Noben"
-      ],
-      "titel": "Eindejaarsconference 2027",
-      "genre": "oudejaarsconference",
-      "datum": "2028-01-21",
-      "tijd": "20:00",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.capitole-gent.be/evenement/yannick-noben-3c0025eb"
-    },
-    {
-      "theater": "capitole-gent",
       "artiesten": [],
       "titel": "Cinderella, de musical",
       "genre": "kindervoorstellingen",
@@ -286,6 +273,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.capitole-gent.be/evenement/cinderella-69ae61de"
+    },
+    {
+      "theater": "capitole-gent",
+      "artiesten": [
+        "Yannick Noben"
+      ],
+      "titel": "Eindejaarsconference 2027",
+      "genre": "oudejaarsconference",
+      "datum": "2028-01-21",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.capitole-gent.be/evenement/yannick-noben-3c0025eb"
     },
     {
       "theater": "capitole-gent",

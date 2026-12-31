@@ -18,8 +18,8 @@
       "titel": "Strot",
       "genre": "cabaret",
       "datum": "2027-01-16",
-      "tijd": "20:30",
-      "status": "uitverkocht",
+      "tijd": null,
+      "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterpand.nl/event/99d60dc8/"
     },
@@ -312,13 +312,5 @@
       "bron": "https://go-leerdam.nl/"
     }
   ],
-  "recensies": {
-    "https://www.theaterbellevue.nl/agenda/strot-tjqt": [
-      {
-        "medium": "Theaterparadijs",
-        "sterren": 4,
-        "citaat": "Met STROT zetten De Gestampte Meisjes een voorstelling neer waarin verschillende emoties ruimschoots aan bod komen."
-      }
-    ]
-  }
+  "recensies": {}
 }
