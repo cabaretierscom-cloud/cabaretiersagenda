@@ -2,6 +2,9 @@
 // afleveringen van NPO Start, uit de gegevens die in de gewone, openbare seriepagina staan (robots.txt staat dat toe).
 // Draait elke nacht in bijwerken.yml, dus een nieuwe aflevering of een nieuw seizoen komt er vanzelf bij en een verdwenen
 // aflevering gaat weg. Met de hand ingevuld: `id`, `titel`, `makers`, `comedians`, `omschrijving`, `platform`, `url`, `bron`.
+// NPO Start geeft bij oude seizoenen van sommige series (Sluipschutters, Draadstaal) de datum van een herhaling, soms zelfs
+// in de toekomst. Daarom met de hand per seizoen het echte jaar in `jaren` ({ "1": 2013 }), met bron in `jarenBron`: een
+// aflevering met een ander jaar krijgt dan alleen dat jaar als datum. Een datum in de toekomst bewaren we nooit.
 // Van elke aflevering bewaren we het beeld van die aflevering (besluit van de eigenaar, 26 december 2026) in
 // public/fotos/streamen/<serie>/. Lukt er iets niet, dan blijft de serie zoals hij was.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -37,6 +40,12 @@ async function beeld(serie, naam, adres, breedte) {
     return bestand;
   } catch (e) { console.warn(`Beeld niet gelukt: ${adres} (${e.message})`); return undefined; }
 }
+// De dag van de eerste uitzending, of alleen het jaar als NPO Start die van een herhaling geeft.
+function uitgezonden(a, jaar) {
+  const d = a.firstBroadcastDate ? dag(new Date(a.firstBroadcastDate * 1000)) : undefined;
+  if (jaar && d?.slice(0, 4) !== String(jaar)) return String(jaar);
+  return d && d <= vandaag ? d : undefined;
+}
 // Breedte en hoogte van een jpg, uit de kop van het bestand.
 function maten(bestand) {
   const b = readFileSync(new URL(`../public${bestand}`, import.meta.url));
@@ -70,7 +79,7 @@ for (const s of lijst) {
         rij.push({
           nummer: Number(a.programKey) || undefined,
           ...(a.title && a.title.toLowerCase() !== s.titel.toLowerCase() ? { titel: a.title } : {}),
-          datum: a.firstBroadcastDate ? dag(new Date(a.firstBroadcastDate * 1000)) : undefined,
+          datum: uitgezonden(a, s.jaren?.[z.seasonKey]),
           minuten: a.durationInSeconds ? Math.floor(a.durationInSeconds / 60) : undefined,
           url: `https://npo.nl/start/afspelen/${a.slug}`,
           ...(gratis ? {} : { plus: true }),
