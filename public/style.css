@@ -2663,7 +2663,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-kop h1 { margin: 0; font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.12; }
 .stream-kop p { margin: 0; color: var(--zacht); }
 /* Zoekbalk en filters op /streamen/ (26 december 2026): de gewone velden in kleuren voor het donkere doek. De
-   oudejaarsconferences zijn met JavaScript verborgen tot het vinkje aan staat (class met-oud, agenda.js). */
+   oudejaarsconferences zijn met JavaScript verborgen tot die soort aangevinkt is (class met-oud, agenda.js). */
 .stream-filter, .stream-stand { --ink: #F4F4F7; --ink-2: #B4B4C2; --paper: #1E1E24; --wash: rgba(255, 255, 255, .1); color-scheme: dark; }
 .stream-filter { display: flex; flex-wrap: wrap; gap: 10px; }
 .stream-filter[hidden], .stream-doek :is(.stream-li, .stream-top)[hidden] { display: none; }
@@ -2672,9 +2672,9 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
 .stream-zoek input::placeholder { color: var(--ink-2); opacity: 1; }
 .stream-zoek .zoek-icoon { position: absolute; left: 16px; top: 50%; translate: 0 -50%; width: 20px; height: 20px; color: var(--ink); pointer-events: none; }
 .stream-keuze { flex: 0 0 180px; }
-/* Aantallen in de filters (27 december 2026): achter elke dienst, elk jaar en als rondje bij Oudejaarsconferences. */
+/* Aantallen in de filters (27 december 2026): achter elke dienst, elk jaar en elke soort. */
 .stream-keuze .keuze-lijst label.geen { opacity: .5; }
-.stream-oud .keuze-n { margin-left: auto; padding: 2px 8px; border-radius: 999px; background: var(--ink); color: var(--paper); }
+.stream-soort { flex-basis: 300px; }
 .stream-stand { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; margin: 0; color: var(--ink-2); }
 .stream-stand button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .stream-stand button[hidden] { display: none; }
@@ -2687,8 +2687,7 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .stream-zoek { flex-basis: 100%; }
   .stream-keuze { flex: 1 1 calc(50% - 4px); min-width: 0; }
   .stream-keuze .keuze-maand .keuze-lijst { width: max-content; min-width: 100%; }
-  .stream-oud { flex: 1 1 100%; }
-  .stream-oud .toggle { width: 100%; }
+  .stream-soort { flex-basis: 100%; }
 }
 .stream-beeld { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--bg); color: var(--fg); }
 .stream-beeld img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; transition: transform .35s; }
