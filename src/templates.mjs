@@ -1389,8 +1389,10 @@ ${tabBalk(path, section)}${noindex ? "" : `
       </article>` : "";
     // Zoekbalk en filters (verzoek van de eigenaar 26 december 2026): zoeken op artiest of voorstelling, één dienst en één jaar
     // kiezen (de dienst sinds 27 december 2026), en
-    // het vinkje Oudejaarsconferences, dat standaard uit staat: met JavaScript zijn die voorstellingen dan verborgen (de CSS
-    // doet dat meteen, `.js .stream-doek:not(.met-oud)`). Zonder JavaScript geen filters en staat alles er.
+    // een uitklapvak met de soorten (31 december 2026, verzoek van de eigenaar; tot dan alleen een vinkje
+    // Oudejaarsconferences): cabaretvoorstellingen en series staan aan, oudejaarsconferences uit. Met JavaScript zijn die
+    // dan verborgen (de CSS doet dat meteen, `.js .stream-doek:not(.met-oud)`). Zonder JavaScript geen filters en staat alles er.
+    const soorten = [["cabaret", "Cabaretvoorstellingen", items.some((s) => !s.oudejaars)], ["series", "Series", SERIES.length], ["oudejaars", "Oudejaarsconferences", items.some((s) => s.oudejaars)]].filter(([, , er]) => er);
     const jaren = [...new Set([...items, ...SERIES].flatMap(jarenVan))].sort((x, y) => y - x);
     const filter = `<form class="stream-filter" id="stream-filter" role="search" aria-label="Voorstellingen zoeken en filteren" hidden>
         <div class="field stream-zoek"><label class="visually-hidden" for="stream-q">Zoek op artiest of voorstelling</label>
@@ -1399,7 +1401,9 @@ ${tabBalk(path, section)}${noindex ? "" : `
           <select id="stream-dienst" name="dienst"><option value="">Alle diensten</option>${diensten.map((d) => `<option value="${slugVan(d)}" data-soort="${GRATIS.includes(d) ? "gratis" : "met abonnement"}">${esc(d)}</option>`).join("")}</select></div>
         <div class="field stream-keuze"><label class="visually-hidden" for="stream-jaar">Jaar</label>
           <select id="stream-jaar" name="jaar"><option value="">Alle jaren</option>${jaren.map((j) => `<option value="${j}">${j}</option>`).join("")}</select></div>
-        ${items.some((s) => s.oudejaars) ? `<div class="field stream-oud"><label class="toggle"><input type="checkbox" id="stream-oud" name="oudejaars" value="1"> <span>Oudejaarsconferences</span> <span class="keuze-n"></span></label></div>` : ""}
+        <div class="field stream-keuze stream-soort"><span class="visually-hidden" id="stream-soort-label">Soort</span>
+          <details class="keuze" id="stream-soort"><summary aria-describedby="stream-soort-label"><span class="keuze-tekst">Alle soorten</span></summary>
+            <div class="keuze-lijst" role="group" aria-labelledby="stream-soort-label">${soorten.map(([id, naam]) => `<label><input type="checkbox" value="${id}"${id === "oudejaars" ? "" : " checked"}><span>${naam}</span><span class="keuze-n"></span></label>`).join("")}</div></details></div>
       </form>`;
     // Alle diensten samen in één blok (verzoek van de eigenaar, 27 december 2026; tot dan per dienst een blok).
     const resultaten = `<section class="stream-resultaten" id="stream-resultaten" aria-labelledby="stream-resultaten-titel">
@@ -1422,7 +1426,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       opPagina.length ? `<p>Wil je een cabaretier ook live zien? ${new Set(opPagina.map((s) => s.artiest)).size} van deze artiesten staan nu of binnenkort in het theater, onder meer ${opsomming([...new Set(opPagina.map((s) => s.artiest))].slice(0, 6).map((id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`))}. Onder elke voorstelling staat een link naar de speellijst.</p>` : "",
       SERIES.length ? `<p>Ook comedyseries kun je hier vinden: ${opsomming(SERIES.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.titel)}</a> van ${esc(s.naam)} op ${esc(s.platform)} (${serieAantal(s)})`))}. Een serie staat als één tegel tussen de voorstellingen; klik erop voor alle afleveringen per seizoen.</p>` : "",
       oudejaars.length ? `<p>Op ${oudejaarsOp} staan ook ${oudejaars.length} oudejaarsconferences, van ${oudejaars.at(-1).oudejaars} tot en met ${oudejaars[0].oudejaars}, met ${esc(opsomming([...new Set(oudejaars.map((s) => s.naam))].slice(0, 6)))} en meer. Wie er dit jaar een oudejaarsconference speelt, lees je bij <a href="/agenda/oudejaarsconference/">oudejaarsconferences in het theater</a>.</p>` : "",
-      `<p>Zoek bovenaan op een artiest of voorstelling, kies een streamingdienst of een jaar: het jaar waarin de voorstelling is opgenomen, voor het eerst op tv of online te zien was, of in première ging. Weten we dat niet zeker, dan zie je de voorstelling alleen bij alle jaren.${oudejaars.length ? " De oudejaarsconferences verschijnen als je <em>Oudejaarsconferences</em> aanvinkt." : ""}</p>`,
+      `<p>Zoek bovenaan op een artiest of voorstelling, kies een streamingdienst of een jaar: het jaar waarin de voorstelling is opgenomen, voor het eerst op tv of online te zien was, of in première ging. Weten we dat niet zeker, dan zie je de voorstelling alleen bij alle jaren.${oudejaars.length ? " Met het filter op soort kies je cabaretvoorstellingen, series en oudejaarsconferences; die laatste verschijnen als je ze aanvinkt." : ""}</p>`,
       `<p>Het aanbod van streamingdiensten verandert vaak. ${betaald.length || diensten.includes("NPO Start") ? `We kijken elke nacht of de voorstellingen op ${opsomming(diensten.filter((d) => d !== "YouTube"))} nog te zien zijn en halen weg wat verdwenen is.` : ""}${diensten.includes("YouTube") ? " Van YouTube nemen we alleen hele voorstellingen op die op het kanaal van de artiest zelf staan." : ""}</p>`,
     ].filter(Boolean);
     const vragen = [
