@@ -1,11 +1,11 @@
 {
-  "datum": "2026-12-30",
+  "datum": "2026-12-31",
   "totaal": {
-    "speeldata": 10553,
-    "komend": 7398,
+    "speeldata": 10545,
+    "komend": 7357,
     "artiesten": 971,
-    "zalen": 831,
-    "plaatsen": 541,
+    "zalen": 817,
+    "plaatsen": 531,
     "voorstellingen": 1408
   },
   "bronnen": [
@@ -630,7 +630,7 @@
       "naam": "Bos Theaterproducties",
       "opgehaald": "2026-12-30",
       "speeldata": 59,
-      "vorige": 1,
+      "vorige": 59,
       "dubbel": 4
     },
     {
@@ -773,9 +773,9 @@
       "bron": "speellijsten",
       "naam": "Speellijsten van artiesten",
       "opgehaald": "2026-12-30",
-      "speeldata": 2321,
+      "speeldata": 2322,
       "vorige": 2316,
-      "dubbel": 1071
+      "dubbel": 1072
     },
     {
       "bron": "stek",
@@ -819,187 +819,12 @@
     }
   ],
   "nieuw": {
-    "artiesten": [
-      {
-        "id": "editie-54",
-        "naam": "Editie 54"
-      },
-      {
-        "id": "efteling-producties",
-        "naam": "Efteling producties"
-      },
-      {
-        "id": "frames",
-        "naam": "Frames"
-      },
-      {
-        "id": "in-eigen-nat",
-        "naam": "In eigen nat"
-      },
-      {
-        "id": "karolien-verlinden-de-formatie-en-zonzo-compagnie",
-        "naam": "Karolien Verlinden/de Formatie & Zonzo Compagnie"
-      },
-      {
-        "id": "kunst-in-zicht",
-        "naam": "Kunst in Zicht"
-      },
-      {
-        "id": "laros-en-de-jong-beeldmakerij",
-        "naam": "Laros & de Jong beeldmakerij"
-      },
-      {
-        "id": "natalia-s",
-        "naam": "Natalia's"
-      },
-      {
-        "id": "serioos",
-        "naam": "Serioos"
-      },
-      {
-        "id": "theater-froefroe",
-        "naam": "Theater FroeFroe"
-      }
-    ],
+    "artiesten": [],
     "zalen": [],
-    "voorstellingen": [
-      {
-        "id": "de-plaats-die-ik-inneem-de-warande-turnhout",
-        "titel": "De plaats die ik inneem",
-        "artiesten": []
-      },
-      {
-        "id": "dikkie-dik-krijgt-bezoek-cc-de-schakel",
-        "titel": "Dikkie Dik krijgt bezoek",
-        "artiesten": []
-      },
-      {
-        "id": "dood-hoezo-dood-westrand-dilbeek",
-        "titel": "DOOD hoezo DOOD",
-        "artiesten": []
-      },
-      {
-        "id": "editie-54-kerstwintercircus-2026",
-        "titel": "Kerstwintercircus 2026",
-        "artiesten": [
-          "editie-54"
-        ]
-      },
-      {
-        "id": "efteling-producties-efteling-vertelt-baron-1898",
-        "titel": "Efteling vertelt… Baron 1898",
-        "artiesten": [
-          "efteling-producties"
-        ]
-      },
-      {
-        "id": "frames-alexander-vantournhout-not-standing",
-        "titel": "Alexander Vantournhout / Not Standing",
-        "artiesten": [
-          "frames"
-        ]
-      },
-      {
-        "id": "fufu-vs-fries-english-comedy-show-amai-comedy-club-gent",
-        "titel": "Fufu vs Fries - English Comedy Show",
-        "artiesten": []
-      },
-      {
-        "id": "in-eigen-nat-blafwaf",
-        "titel": "Blafwaf",
-        "artiesten": [
-          "in-eigen-nat"
-        ]
-      },
-      {
-        "id": "jacques-vermeire-comedyshows-presenteert",
-        "titel": "Comedyshows presenteert:",
-        "artiesten": [
-          "jacques-vermeire"
-        ]
-      },
-      {
-        "id": "jeritza-toney-parktheater-eindhoven",
-        "titel": "Jeritza Toney",
-        "artiesten": []
-      },
-      {
-        "id": "karolien-verlinden-de-formatie-en-zonzo-compagnie-re-beat",
-        "titel": "Re:Beat",
-        "artiesten": [
-          "karolien-verlinden-de-formatie-en-zonzo-compagnie"
-        ]
-      },
-      {
-        "id": "kunst-in-zicht-plantartica",
-        "titel": "Plantartica",
-        "artiesten": [
-          "kunst-in-zicht"
-        ]
-      },
-      {
-        "id": "laros-en-de-jong-beeldmakerij-mis-poes",
-        "titel": "Mis Poes",
-        "artiesten": [
-          "laros-en-de-jong-beeldmakerij"
-        ]
-      },
-      {
-        "id": "natalia-s-han-solo-s-comedy-cafe",
-        "titel": "Han Solo's Comedy Café",
-        "artiesten": [
-          "natalia-s"
-        ]
-      },
-      {
-        "id": "nuff-said-de-warande-turnhout",
-        "titel": "'Nuff Said",
-        "artiesten": []
-      },
-      {
-        "id": "serioos-diep",
-        "titel": "Diep",
-        "artiesten": [
-          "serioos"
-        ]
-      },
-      {
-        "id": "sprookjes-enzo-zee",
-        "titel": "Zee",
-        "artiesten": [
-          "sprookjes-enzo"
-        ]
-      },
-      {
-        "id": "stormopkomst-dagpas-de-warande-turnhout",
-        "titel": "Stormopkomst dagpas",
-        "artiesten": []
-      },
-      {
-        "id": "theater-froefroe-trix",
-        "titel": "Trix",
-        "artiesten": [
-          "theater-froefroe"
-        ]
-      },
-      {
-        "id": "uit-het-donker-audiovisueel-parcours-de-warande-turnhout",
-        "titel": "Uit het Donker audiovisueel parcours",
-        "artiesten": []
-      }
-    ]
+    "voorstellingen": []
   },
   "controleren": 0,
   "geschiedenis": [
-    {
-      "datum": "2026-10-28",
-      "speeldata": 5971,
-      "komend": 5882,
-      "artiesten": 462,
-      "zalen": 579,
-      "plaatsen": 424,
-      "voorstellingen": 665
-    },
     {
       "datum": "2026-10-29",
       "speeldata": 5996,
@@ -1529,6 +1354,15 @@
       "artiesten": 971,
       "zalen": 831,
       "plaatsen": 541,
+      "voorstellingen": 1408
+    },
+    {
+      "datum": "2026-12-31",
+      "speeldata": 10545,
+      "komend": 7357,
+      "artiesten": 971,
+      "zalen": 817,
+      "plaatsen": 531,
       "voorstellingen": 1408
     }
   ]

@@ -1,7 +1,16 @@
 {
   "_uitleg": "Verbeteringen van impresariaten en artiesten. titels: avonden van deze artiest met een van deze titels (of zonder titel) krijgen de titel 'naar'. reprise: elke avond van deze voorstelling zonder soort is een reprise. Verwerkt in ophalen/samenvoegen.mjs. genres: deze voorstelling krijgt dit genre, wat de zalen ook zeggen (hun genre gaat naar ookGenres, of de ookGenres die erbij staan); zonder genre komen alleen de ookGenres erbij en blijft het hoofdgenre (Muzikaal, Satire, Actueel). zaalmeldingen: wat een zaal zelf meldt over haar eigen avonden (theater, datum en artiest of titel): status (uitverkocht of gepland), weg (de avond staat er niet zo) of artiestErbij (die artiest staat in de line-up van die avond), of tijd (beginuur voor avonden zonder tijd; zonder datum voor alle avonden van die zaal); gaat voor wat de bronnen zeggen.",
   "titels": [
-    { "artiest": "Utrechts International Comedy Festival", "van": ["Halve Finale - Comedy Talent Award", "Halve Finale Comedy Talent Award"], "naar": "Comedy Talent Award – Halve finale", "leeg": false, "bron": "https://utrechtinternationalcomedyfestival.nl/programma/comedy-talent-award/ (december 2026): de halve finales heten daar Comedy Talent Award – Halve finale" },
+    {
+      "artiest": "Utrechts International Comedy Festival",
+      "van": [
+        "Halve Finale - Comedy Talent Award",
+        "Halve Finale Comedy Talent Award"
+      ],
+      "naar": "Comedy Talent Award – Halve finale",
+      "leeg": false,
+      "bron": "https://utrechtinternationalcomedyfestival.nl/programma/comedy-talent-award/ (december 2026): de halve finales heten daar Comedy Talent Award – Halve finale"
+    },
     {
       "artiest": "Cabarestafette",
       "van": [
@@ -779,6 +788,24 @@
       "tijd": "20:30",
       "bron": "https://theaterkerkwadway.nl",
       "opmerking": "Mail van Koos Blauw (programmeur Theaterkerk Wadway) aan de eigenaar, 11 december 2026: \"Onze voorstellingen beginnen om 20.30 uur.\""
+    },
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "datum": "2026-12-31",
+      "artiest": "Hidde van Gestel",
+      "titel": "Cum Laude",
+      "weg": true,
+      "bron": "https://comedyclubhaug.com/shows/nye-stand-up-show-party-111719342",
+      "opmerking": "Volgens de pagina van de club (gelezen op 31 december 2026) staat Hidde van Gestel die avond in de line-up van de NYE Stand Up Show en is de show uitverkocht; op zijn eigen site heet de avond Oudejaarsconference"
+    },
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "datum": "2026-12-31",
+      "titel": "NYE Stand Up Show & PARTY!",
+      "artiestErbij": "Hidde van Gestel",
+      "status": "uitverkocht",
+      "bron": "https://comedyclubhaug.com/shows/nye-stand-up-show-party-111719342",
+      "opmerking": "Volgens de pagina van de club (gelezen op 31 december 2026) staat Hidde van Gestel die avond in de line-up van de NYE Stand Up Show en is de show uitverkocht; op zijn eigen site heet de avond Oudejaarsconference"
     }
   ]
 }

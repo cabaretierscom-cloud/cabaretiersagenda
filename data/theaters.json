@@ -57,7 +57,10 @@
     "plaats": "Aartselaar",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.cc-aa.be"
+    "website": "https://www.cc-aa.be",
+    "oudeIds": [
+      "aartselaar-antwerpen"
+    ]
   },
   {
     "id": "cc-de-meent-alsemberg",
@@ -75,14 +78,6 @@
     "soort": "theater",
     "website": "https://www.alveringem.be",
     "foto": null
-  },
-  {
-    "id": "aartselaar-antwerpen",
-    "naam": "Aartselaar",
-    "plaats": "Antwerpen",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
   },
   {
     "id": "arenberg",
@@ -228,14 +223,6 @@
     "soort": "theater",
     "website": "http://toneelhuis.be",
     "foto": null
-  },
-  {
-    "id": "wilrijk-antwerpen",
-    "naam": "Wilrijk",
-    "plaats": "Antwerpen",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
   },
   {
     "id": "wolf-antwerpen",
@@ -618,7 +605,10 @@
     "plaats": "Brugge",
     "land": "BE",
     "soort": "theater",
-    "website": null
+    "website": null,
+    "oudeIds": [
+      "brugge-west-vlaanderen"
+    ]
   },
   {
     "id": "magdalenazaal-brugge",
@@ -1582,7 +1572,10 @@
     "plaats": "Knokke-Heist",
     "land": "BE",
     "soort": "theater",
-    "website": "http://cultuur.knokke-heist.be"
+    "website": "http://cultuur.knokke-heist.be",
+    "oudeIds": [
+      "knokke-heist-west-vlaanderen"
+    ]
   },
   {
     "id": "cc-de-balluchon-koekelare",
@@ -2158,30 +2151,6 @@
     "website": null
   },
   {
-    "id": "ronse-oost-vlaanderen",
-    "naam": "Ronse",
-    "plaats": "Oost-Vlaanderen",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "waasmunster-oost-vlaanderen",
-    "naam": "Waasmunster",
-    "plaats": "Oost-Vlaanderen",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "zottegem-oost-vlaanderen",
-    "naam": "Zottegem",
-    "plaats": "Oost-Vlaanderen",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
-  },
-  {
     "id": "coretec-dome-oostende",
     "naam": "Coretec Dôme",
     "plaats": "Oostende",
@@ -2473,7 +2442,10 @@
     "plaats": "Ronse",
     "land": "BE",
     "soort": "theater",
-    "website": null
+    "website": null,
+    "oudeIds": [
+      "ronse-oost-vlaanderen"
+    ]
   },
   {
     "id": "koetshuis-roosdaal",
@@ -2842,7 +2814,10 @@
     "plaats": "Waasmunster",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.waasmunster.be"
+    "website": "https://www.waasmunster.be",
+    "oudeIds": [
+      "waasmunster-oost-vlaanderen"
+    ]
   },
   {
     "id": "nerdland-festival-wachtebeke",
@@ -2909,30 +2884,6 @@
     "soort": "theater",
     "website": "https://www.wervik.be",
     "foto": null
-  },
-  {
-    "id": "brugge-west-vlaanderen",
-    "naam": "Brugge",
-    "plaats": "West-Vlaanderen",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "knokke-heist-west-vlaanderen",
-    "naam": "Knokke-Heist",
-    "plaats": "West-Vlaanderen",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "zedelgem-west-vlaanderen",
-    "naam": "Zedelgem",
-    "plaats": "West-Vlaanderen",
-    "land": "BE",
-    "soort": "theater",
-    "website": null
   },
   {
     "id": "zoerla-westerlo",
@@ -3004,7 +2955,10 @@
     "plaats": "Wilrijk",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.schouwburgdekern.be"
+    "website": "https://www.schouwburgdekern.be",
+    "oudeIds": [
+      "wilrijk-antwerpen"
+    ]
   },
   {
     "id": "cc-de-wissel-wingene",
@@ -3079,7 +3033,10 @@
     "plaats": "Zedelgem",
     "land": "BE",
     "soort": "theater",
-    "website": "https://inschrijvingen.zedelgem.be"
+    "website": "https://inschrijvingen.zedelgem.be",
+    "oudeIds": [
+      "zedelgem-west-vlaanderen"
+    ]
   },
   {
     "id": "gc-de-wiek-zele",
@@ -3119,7 +3076,10 @@
     "plaats": "Zottegem",
     "land": "BE",
     "soort": "theater",
-    "website": "https://cczoetegem.be"
+    "website": "https://cczoetegem.be",
+    "oudeIds": [
+      "zottegem-oost-vlaanderen"
+    ]
   },
   {
     "id": "wholly-spirits-zottegem",
@@ -3867,7 +3827,10 @@
     "plaats": "Amsterdam",
     "land": "NL",
     "soort": "theater",
-    "website": null
+    "website": null,
+    "oudeIds": [
+      "meldingen-x"
+    ]
   },
   {
     "id": "de-dillewijn-ankeveen",
@@ -4229,14 +4192,6 @@
     }
   },
   {
-    "id": "theater-aan-de-noordkade-blauwe-kei",
-    "naam": "Theater aan de Noordkade",
-    "plaats": "Blauwe Kei",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://www.blauwekei.nl"
-  },
-  {
     "id": "theater-t-web-bleiswijk",
     "naam": "Theater ´t Web",
     "plaats": "Bleiswijk",
@@ -4434,20 +4389,15 @@
     "website": null
   },
   {
-    "id": "spant-bussem",
-    "naam": "Spant",
-    "plaats": "Bussem",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://www.spant.org"
-  },
-  {
     "id": "spant-bussum",
     "naam": "Spant",
     "plaats": "Bussum",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.spant.org"
+    "website": "https://www.spant.org",
+    "oudeIds": [
+      "spant-bussem"
+    ]
   },
   {
     "id": "isala-theater-capelle-aan-den-ijssel",
@@ -4555,14 +4505,6 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://www.theaterdestoomfabriek.nl"
-  },
-  {
-    "id": "de-cabaret-club-de-kring",
-    "naam": "De Cabaret Club",
-    "plaats": "De Kring",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://www.dekringroosendaal.nl"
   },
   {
     "id": "groene-zwaan-de-rijp",
@@ -5013,6 +4955,14 @@
     "foto": null
   },
   {
+    "id": "comedy-in-de-knop-t-rozenknopje",
+    "naam": "’t Rozenknopje",
+    "plaats": "Eindhoven",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
+  },
+  {
     "id": "muziekgebouw-frits-philips-eindhoven",
     "naam": "Muziekgebouw Frits Philips",
     "plaats": "Eindhoven",
@@ -5271,6 +5221,14 @@
     "land": "NL",
     "soort": "theater",
     "website": "https://ccgr.nl"
+  },
+  {
+    "id": "comedytunes-t-beest",
+    "naam": "’t Beest",
+    "plaats": "Goes",
+    "land": "NL",
+    "soort": "theater",
+    "website": null
   },
   {
     "id": "theater-de-mythe-goes",
@@ -6385,14 +6343,6 @@
     "foto": null
   },
   {
-    "id": "nationaal-theaterweekend-lindenberg",
-    "naam": "Nationaal Theaterweekend",
-    "plaats": "Lindenberg",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://www.delindenberg.com"
-  },
-  {
     "id": "theater-floralis-lisse",
     "naam": "Theater Floralis",
     "plaats": "Lisse",
@@ -6665,7 +6615,8 @@
     "soort": "theater",
     "website": "https://www.delindenberg.com",
     "oudeIds": [
-      "lindenberg-den-haag"
+      "lindenberg-den-haag",
+      "nationaal-theaterweekend-lindenberg"
     ]
   },
   {
@@ -6950,14 +6901,6 @@
     "website": null
   },
   {
-    "id": "comedy-club-haug-oudejaarsconference",
-    "naam": "Comedy Club Haug",
-    "plaats": "Oudejaarsconference",
-    "land": "NL",
-    "soort": "comedyclub",
-    "website": "https://comedyclubhaug.com"
-  },
-  {
     "id": "fidei-et-arti-oudenbosch",
     "naam": "Fidei et Arti",
     "plaats": "Oudenbosch",
@@ -7215,7 +7158,10 @@
     "plaats": "Roosendaal",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.dekringroosendaal.nl"
+    "website": "https://www.dekringroosendaal.nl",
+    "oudeIds": [
+      "de-cabaret-club-de-kring"
+    ]
   },
   {
     "id": "perron-3-rosmalen",
@@ -7269,7 +7215,8 @@
       "hoogte": 412
     },
     "oudeIds": [
-      "comedy-club-haug-best-of-stand-up"
+      "comedy-club-haug-best-of-stand-up",
+      "comedy-club-haug-oudejaarsconference"
     ],
     "kleur": "paars",
     "placeholder": {
@@ -7752,22 +7699,6 @@
     "website": null
   },
   {
-    "id": "comedytunes-t-beest",
-    "naam": "Comedytunes",
-    "plaats": "t Beest",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
-    "id": "comedy-in-de-knop-t-rozenknopje",
-    "naam": "Comedy in de Knop",
-    "plaats": "t Rozenknopje",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
-  },
-  {
     "id": "scheldetheater-terneuzen",
     "naam": "Scheldetheater",
     "plaats": "Terneuzen",
@@ -8195,7 +8126,10 @@
     "plaats": "Veghel",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.blauwekei.nl"
+    "website": "https://www.blauwekei.nl",
+    "oudeIds": [
+      "theater-aan-de-noordkade-blauwe-kei"
+    ]
   },
   {
     "id": "theater-de-schalm-veldhoven",
@@ -8585,14 +8519,6 @@
       "toestemming": "Door de eigenaar van Cabaretiers.com aangeleverd (19 december 2026) als beeld voor voorstellingen van Puncher Comedy Club zonder eigen foto: het logo op een zwarte achtergrond.",
       "bron": "https://puncher.nl/"
     }
-  },
-  {
-    "id": "meldingen-x",
-    "naam": "Meldingen",
-    "plaats": "X",
-    "land": "NL",
-    "soort": "theater",
-    "website": null
   },
   {
     "id": "zaantheater",
