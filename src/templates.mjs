@@ -1330,7 +1330,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const id = `serie-${s.id}`;
     const aflevering = (x) => `<li><a class="serie-afl" href="${esc(x.url)}" target="_blank" rel="noopener">
             <span class="serie-afl-beeld" aria-hidden="true">${x.beeld ? `<img src="${esc(x.beeld)}" alt="" loading="lazy" decoding="async" width="600" height="338">` : ""}<span class="stream-play">${STREAM_PLAY}</span></span>
-            <span class="serie-afl-tekst"><b>${x.nummer ? `Aflevering ${x.nummer}` : esc(x.titel || s.titel)}</b>${x.nummer && x.titel ? `<span>${esc(x.titel)}</span>` : ""}<span>${[x.datum && podDatum(x.datum), x.minuten && `${x.minuten} min`, x.plus && "NPO Plus"].filter(Boolean).join(" · ")}</span></span><span class="visually-hidden"> (opent ${esc(s.platform)} in een nieuw tabblad)</span>
+            <span class="serie-afl-tekst"><b>${x.nummer ? `Aflevering ${x.nummer}` : esc(x.titel || s.titel)}</b>${x.nummer && x.titel ? `<span>${esc(x.titel)}</span>` : ""}<span>${[x.datum && (x.datum.length === 4 ? x.datum : podDatum(x.datum)), x.minuten && `${x.minuten} min`, x.plus && "NPO Plus"].filter(Boolean).join(" · ")}</span></span><span class="visually-hidden"> (opent ${esc(s.platform)} in een nieuw tabblad)</span>
           </a></li>`;
     const alleGratis = GRATIS.includes(s.platform) && s.afleveringen.every((x) => !x.plus);
     return `<dialog class="serie-venster" id="${id}" aria-labelledby="${id}-titel">
