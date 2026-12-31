@@ -1297,7 +1297,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ["Mist er een podcast?", `Maakt een cabaretier of comedian uit de agenda een podcast die hier niet staat? Mail de naam naar <a href="mailto:${SITE.email}">${SITE.email}</a>.`],
     ];
     const body = `<section class="block wrap ruim-boven pod-overzicht" aria-labelledby="t">
-      <div class="block-head"><h1 id="t">Podcasts</h1><p>${n} podcasts van cabaretiers en comedians, met de nieuwste aflevering.</p></div>
+      <div class="block-head"><h1 id="t">Podcasts</h1><p>${n} podcasts van cabaretiers en makers, over podiumkunsten of gewoon met humor.</p></div>
       ${podSpeler()}
       ${nl.length ? raster(nl, "Nederlandstalige podcasts") : ""}
       ${en.length ? `<h2 class="sub-head festival-kop">Engelstalige podcasts</h2>${raster(en)}` : ""}
