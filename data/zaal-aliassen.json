@@ -35,7 +35,8 @@
     "beusichem|theater-heerenlogement-dubbel-met-farida-laan": "het-heerenlogement-beusichem",
     "kerkrade|plt-theater-kerkrade": "theater-kerkrade",
     "oostknollendam|pook": "dorpshuis-oostknollendam",
-    "oostknollendam|stichting-pook": "dorpshuis-oostknollendam"
+    "oostknollendam|stichting-pook": "dorpshuis-oostknollendam",
+    "zwolle|hanzestrohmzaal": "odeon-zwolle"
   },
   "samenvoegen": {
     "cc-ter-vesten-beveren-waas": "cc-ter-vesten-beveren",
@@ -109,7 +110,21 @@
     "icoontheater-den-haag": "icoontheater-amersfoort",
     "musis-stadstheater-den-haag": "stadstheater-arnhem",
     "lindenberg-den-haag": "lindenberg-cultuurhuis-nijmegen",
-    "pook-oostknollendam": "dorpshuis-oostknollendam"
+    "pook-oostknollendam": "dorpshuis-oostknollendam",
+    "comedy-club-haug-oudejaarsconference": "comedy-club-haug-rotterdam",
+    "theater-aan-de-noordkade-blauwe-kei": "theater-de-blauwe-kei-veghel",
+    "spant-bussem": "spant-bussum",
+    "nationaal-theaterweekend-lindenberg": "lindenberg-cultuurhuis-nijmegen",
+    "de-cabaret-club-de-kring": "schouwburg-de-kring-roosendaal",
+    "zedelgem-west-vlaanderen": "gc-de-groene-meersen-zedelgem",
+    "knokke-heist-west-vlaanderen": "cc-scharpoord-knokke-heist",
+    "zottegem-oost-vlaanderen": "cc-zoetegem-zottegem",
+    "wilrijk-antwerpen": "schouwburg-de-kern-wilrijk",
+    "ronse-oost-vlaanderen": "coc-ronse",
+    "waasmunster-oost-vlaanderen": "theaterzaal-de-meermin-waasmunster",
+    "brugge-west-vlaanderen": "concertgebouw-brugge",
+    "aartselaar-antwerpen": "cultuur-centraal-aartselaar",
+    "meldingen-x": "ziggodome-amsterdam"
   },
   "verbeteren": {
     "oc-de-wervel-bellegem": {
@@ -228,6 +243,14 @@
     },
     "kimpel-bilzen": {
       "naam": "De Kimpel"
+    },
+    "comedytunes-t-beest": {
+      "naam": "’t Beest",
+      "plaats": "Goes"
+    },
+    "comedy-in-de-knop-t-rozenknopje": {
+      "naam": "’t Rozenknopje",
+      "plaats": "Eindhoven"
     }
   }
 }

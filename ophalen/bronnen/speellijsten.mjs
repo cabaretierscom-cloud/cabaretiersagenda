@@ -62,6 +62,9 @@ function stuk(html, [van, tot]) {
   return e < 0 ? rest : rest.slice(0, e + 1);
 }
 
+// "Blauwe Kei, Theater aan de Noordkade" is één zaal (in Veghel); de komma of het streepje maakte er een plaats van.
+const NOORDKADE = [[/Blauwe Kei\s*(?:,|-|–|&ndash;|&#8211;)\s*Theater aan de Noordkade/gi, "Theater De Blauwe Kei"]];
+
 const ARTIESTEN = [
   { naam: "Alex Agnew", url: "https://alexagnew.be/tour-data/", volgorde: ["-", "titel", "plaats", "zaal"], land: "BE", alleen: /^Comedy\b/ },
   { naam: "Alex Ploeg", url: "https://www.alexploeg.nl/", volgorde: PZT },
@@ -81,8 +84,8 @@ const ARTIESTEN = [
   { naam: "Daan van der Hoeven", url: "https://www.daanvanderhoeven.nl/", volgorde: PZ },
   { naam: "David Linszen", url: "https://davidlinszen.nl/", volgorde: TPZ },
   { naam: "De Broers van Arkel", url: "https://www.debroersvanarkel.nl/speellijst", volgorde: PZ },
-  { naam: "De Cabaret Club", url: "https://decabaretclub.nl/", volgorde: ZPT },
-  { naam: "De Interventie", url: "https://www.deinterventie.com/speellijst", volgorde: ZP },
+  { naam: "De Cabaret Club", url: "https://decabaretclub.nl/", volgorde: ZPT, herschrijf: NOORDKADE },
+  { naam: "De Interventie", url: "https://www.deinterventie.com/speellijst", volgorde: ZP, ruis: /^nationaal theaterweekend$/i },
   { naam: "De Mugge van Brugge", url: "https://www.demuggevanbrugge.be/", volgorde: PZ, land: "BE", ruis: /^pre ?mi[eè]re$|^\d+u\b/i },
   { naam: "De Volksjury", url: "https://www.devolksjury.be/", volgorde: TPZ, land: "BE", splits: /\s*\(B\)\s*|\s+[-–—/|]\s+|,\s+/, ruis: /^read more|^sold out$|^laatste tickets$/i },
   { naam: "Die Verdammte Spielerei", url: "https://www.dieverdammtespielerei.be/agenda-and-tickets", volgorde: TPZ, land: "BE", scheiding: /\s*✦\s*/g, alleen: /Porselijm/ },
@@ -90,7 +93,7 @@ const ARTIESTEN = [
   { naam: "Dorine Wiersma", url: "https://www.dorinewiersma.nl/speellijst", volgorde: PZ, titel: "Gaandeweg" },
   { naam: "Elfie Tromp", url: "https://elfietromp.nl/speellijst/", volgorde: ZPT },
   { naam: "Erhan Demirci", url: "https://www.erhandemirci.be/", volgorde: PZ, titel: "Made in cité", land: "BE", deel: [/Speeldata Made In Cit/i, null] },
-  { naam: "Esther van der Voort", url: "https://esthervandervoort.com/", volgorde: ZP },
+  { naam: "Esther van der Voort", url: "https://esthervandervoort.com/", volgorde: ZP, herschrijf: NOORDKADE },
   { naam: "Fabian Franciscus", url: "https://www.fabianfranciscus.nl/", volgorde: TZP, ruis: /^(grote|kleine|middel)\s*zaal$/i },
   { naam: "Femke Vernij", url: "https://www.femkevernij.nl/adhd", volgorde: ["plaats", "-", "-", "zaal"], titel: "Alle Dagen Heel Divers", ruis: /^(jan|feb|mrt|apr|april|mei|jun|juni|jul|juli|aug|sep|sept|okt|nov|dec|theaterdiner|matinee)\b/i },
   { naam: "Fieke Opdam", url: "https://www.fiekeopdam.nl/", volgorde: ZP },
@@ -109,7 +112,8 @@ const ARTIESTEN = [
   { naam: "Hans Teeuwen", url: "https://www.hansteeuwen.nl/", volgorde: ZP, weekdagControle: true },
   { naam: "Helligen Hendrik", url: "https://www.helligenhendrik.nl/tourschema/", volgorde: PZ },
   { naam: "Hetty Helsmoortel", url: "https://www.hettyhelsmoortel.be/", volgorde: TPZ, land: "BE", nederlands: /Goirle/, titel: "Missie 2026", ruis: /^(try-out|tour)\s*\(16\+\)$|^___/i },
-  { naam: "Hidde van Gestel", url: "https://www.hiddevangestel.nl/", volgorde: ZP, titel: "Cum Laude" },
+  // Per rij eerst de naam van de avond ("Oudejaarsconference", "Best of Stand-Up"), dan de zaal en de plaats.
+  { naam: "Hidde van Gestel", url: "https://www.hiddevangestel.nl/", volgorde: TZP, titel: "Cum Laude" },
   { naam: "Jacques Vermeire", url: "https://www.jacquesvermeire.be/", volgorde: PZ, land: "BE", nederlands: /Terneuzen|Roosendaal/, splits: /\s*[-–—]\s*(?=\d)|\s+[-–—/|]\s+|,\s*/ },
   { naam: "Jade Mintjens", url: "https://jademintjens.be/speellijst/", volgorde: ZP, land: "BE" },
   { naam: "Jan Jaap van der Wal", url: "https://www.janjaapvanderwal.nl/speellijst/", volgorde: PZT, belgisch: /vlaanderen/i },
@@ -214,6 +218,17 @@ const ARTIESTEN = [
 const lijktPlaats = (p) => p && p.length <= 40 && p.split(/\s+/).length <= 5 && !/\d|[!?:()]/.test(p) && !/theater|schouwburg|comedy|club|caf[eé]|\bzaal\b|podium|\bplt\b/i.test(p);
 const lijktZaal = (z) => z && z.length <= 70 && z.split(/\s+/).length <= 9 && !/[!?]$/.test(z);
 
+// Bestaat de plaats niet, maar staat er verderop in de rij wel een echte plaats, dan stond er nog iets voor de zaal
+// (de naam van de avond): "Oudejaarsconference | Comedy Club Haug | Rotterdam" werd de plaats Oudejaarsconference
+// (31 december 2026). Dan is dat de plaats, en het stukje ervoor de zaal. Plaatsnamen uit data/plaatsen-geo.json (GeoNames).
+const plaatsSleutel = (p) => String(p).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+const PLAATSNAMEN = new Set(Object.keys(JSON.parse(readFileSync(new URL("../../data/plaatsen-geo.json", import.meta.url), "utf8")).plaatsen).map((k) => plaatsSleutel(k.split("|")[2])));
+export function plaatsVerderop(r) {
+  if (!r.plaats || PLAATSNAMEN.has(plaatsSleutel(r.plaats))) return r;
+  const i = r.delen.findIndex((d, n) => n >= 2 && PLAATSNAMEN.has(plaatsSleutel(d)) && [r.plaats, r.zaal].includes(r.delen[n - 1]) && [r.plaats, r.zaal].includes(r.delen[n - 2]));
+  return i < 0 ? r : { ...r, plaats: r.delen[i], zaal: r.delen[i - 1] };
+}
+
 // De site van de zaal uit de kaartlink van een rij: niet die van de artiest zelf, een kaartverkoper,
 // sociale media of een kaart.
 const GEEN_ZAAL = /facebook|instagram|youtube|twitter|x\.com|tiktok|google|maps|ticketmaster|eventim|ticketcounter|stager|eventbrite|tickettailor|ticketkantoor|paylogic|ticketscript|seetickets|yourticketprovider|weeztix|eventix|tixly|ticketmatic|avayo|comedyshows|captaincomedy|ticketshop|fullhouse|uitinvlaanderen|uitbureau|your-tickets|tickoweb|weticket|ticket\.monster|ticketgang|utick|ordolio|stamhoofd|ticketsforme|wicket|eventsquare|entrytickets|comedytunes|jobra|recreatex|tixbe|mailchi|wix|linktr|spotify|apple/i;
@@ -261,7 +276,7 @@ export default {
         if (rij.datum < vandaag || (a.weekdagControle && !weekdagKlopt(rij))) continue;
         const tekst = rij.cellen.join(" ");
         if ((a.alleen && !a.alleen.test(tekst)) || (a.overslaan && a.overslaan.test(tekst)) || /besloten|privé|bedrijfsvoorstelling|personeelsfeest|feestavond voor|mantelzorg|niet openbaar/i.test(tekst)) continue;
-        const r = leesRij(rij, { ...a, naam: a.naam });
+        const r = plaatsVerderop(leesRij(rij, { ...a, naam: a.naam }));
         if (r.plaats) r.plaats = netteNaam(r.plaats);
         if (a.belgisch?.test(tekst)) r.land = "BE";
         if (a.nederlands?.test(tekst)) r.land = "NL";
