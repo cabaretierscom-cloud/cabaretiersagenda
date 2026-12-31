@@ -415,6 +415,41 @@ let zoekIn;
     });
   });
 
+  // Een serie op /streamen/ (30 december 2026): de tegel opent een venster met de afleveringen per seizoen. Het adres krijgt
+  // #serie-<id>, zodat je ernaar kunt linken; met ctrl of cmd, of zonder JavaScript, gaat de tegel naar de streamingdienst.
+  document.querySelectorAll("a[data-venster]").forEach((link) => {
+    const venster = document.getElementById(link.dataset.venster);
+    if (!venster || !window.HTMLDialogElement) return;
+    const anker = `#${venster.id}`;
+    const open = () => {
+      if (venster.open) return;
+      venster.showModal();
+      venster.scrollTop = 0;
+      venster.querySelector("h2").focus({ preventScroll: true });
+      if (location.hash !== anker) history.replaceState(null, "", anker);
+    };
+    link.setAttribute("aria-haspopup", "dialog");
+    link.addEventListener("click", (ev) => {
+      if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+      ev.preventDefault();
+      open();
+    });
+    venster.querySelector(".serie-dicht").addEventListener("click", () => venster.close());
+    venster.addEventListener("click", (e) => { if (e.target === venster) venster.close(); });
+    venster.addEventListener("close", () => {
+      if (location.hash === anker) history.replaceState(null, "", location.pathname + location.search);
+      link.focus({ preventScroll: true });
+    });
+    const knoppen = [...venster.querySelectorAll("[data-seizoen]")], seizoenen = venster.querySelectorAll(".serie-seizoen");
+    knoppen.forEach((knop) => knop.addEventListener("click", () => {
+      knoppen.forEach((k) => k.setAttribute("aria-pressed", String(k === knop)));
+      seizoenen.forEach((z, i) => { z.hidden = i !== Number(knop.dataset.seizoen); });
+    }));
+    const viaAdres = () => { if (location.hash === anker) open(); };
+    window.addEventListener("hashchange", viaAdres);
+    viaAdres();
+  });
+
   // ---------- Zet in je agenda ----------
   // Knop naast Tickets bij elke voorstelling met data-wat (niet bij geannuleerd of verplaatst):
   // Google Agenda als link, Apple en Outlook als .ics-bestand. Zonder tijd wordt het een hele dag;
@@ -903,12 +938,14 @@ let zoekIn;
       kop.textContent = actief ? "Zoekresultaten" : "Alle voorstellingen";
       if (top) top.hidden = actief;
       doek.classList.toggle("met-zoek", actief);
-      const n = zicht.size;
+      // Een serie telt niet als voorstelling: "184 voorstellingen en 1 serie".
+      const n = zicht.size, series = [...zicht].filter((li) => li.hasAttribute("data-serie")).length;
+      const wat = [n - series && aantal(n - series, "voorstelling", "voorstellingen"), series && aantal(series, "serie", "series")].filter(Boolean).join(" en ");
       const gekozen = dienst.selectedOptions[0], plus = [...zicht].filter((li) => li.hasAttribute("data-plus")).length;
       const waar = `${dienst.value ? ` op ${gekozen.textContent}` : ""}${jaar.value ? ` uit ${jaar.value}` : ""}`;
       const soort = dienst.value && n ? `, ${gekozen.dataset.soort}${plus ? `, behalve ${plus} met NPO Plus` : ""}` : "";
-      zin.textContent = vaag ? `Niets gevonden voor "${term}". ${n ? `Wel ${aantal(n, "voorstelling die erop lijkt", "voorstellingen die erop lijken")}.` : ""}`
-        : n ? `${aantal(n, "voorstelling", "voorstellingen")}${waar}${term ? ` voor "${term}"` : ""}${soort}`
+      zin.textContent = vaag ? `Niets gevonden voor "${term}". ${n ? `Wel ${wat} ${n === 1 ? "die erop lijkt" : "die erop lijken"}.` : ""}`
+        : n ? `${wat}${waar}${term ? ` voor "${term}"` : ""}${soort}`
         : `Geen voorstellingen gevonden${waar}${term ? ` voor "${term}"` : ""}.`;
       knop.hidden = n > 0 || !actief;
     };

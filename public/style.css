@@ -2922,3 +2922,52 @@ main > .block.ruim-boven:first-child { padding-top: 40px; }
   .ps-kies .keuze summary::after { right: 13px; }
 }
 @media (max-width: 359px) { .ps-nu { grid-template-columns: 80px minmax(0, 1fr); gap: 12px; padding: 12px; } .ps-knoppen button { width: 42px; height: 42px; } .ps-knoppen .ps-speel { width: 60px; height: 60px; } }
+
+/* Series op /streamen/ (30 december 2026, verzoek van de eigenaar): één tegel met een stapeltje erachter, en een venster
+   met de afleveringen per seizoen. */
+.stream-serie .stream-tegel { position: relative; }
+.stream-serie .stream-tegel::before, .stream-serie .stream-tegel::after { content: ""; position: absolute; height: 3px; border-radius: 3px; background: var(--licht); }
+.stream-serie .stream-tegel::before { top: -7px; left: 10px; right: 10px; opacity: .75; }
+.stream-serie .stream-tegel::after { top: -14px; left: 22px; right: 22px; opacity: .45; }
+.serie-label { position: absolute; z-index: 1; left: 10px; top: 10px; padding: 3px 9px; border-radius: 6px; background: var(--riso-yellow); color: #121212; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+html:has(.serie-venster[open]) { overflow: hidden; }
+.serie-venster { width: min(860px, calc(100vw - 32px)); max-width: none; max-height: min(88vh, 1000px); max-height: min(88dvh, 1000px); padding: 0; border: 3px solid var(--licht); border-radius: 16px; background: #1A1A20; color: var(--licht); overflow: hidden auto; overscroll-behavior: contain; }
+.serie-venster::backdrop { background: rgba(0, 0, 0, .8); }
+.serie-kop { display: block; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; }
+.serie-dicht { position: sticky; z-index: 3; top: 12px; float: right; display: grid; place-items: center; width: 44px; height: 44px; margin: 12px 12px -56px 0; padding: 0; border: 2.5px solid #121212; border-radius: 50%; background: #fff; color: #121212; cursor: pointer; }
+.serie-dicht svg { width: 22px; height: 22px; }
+.serie-binnen { padding: 22px 28px 28px; }
+.serie-binnen p { margin: 0 0 10px; line-height: 1.5; }
+.serie-binnen h2 { margin: 0 0 4px; font-size: var(--kop-2); line-height: 1.12; outline: none; }
+.serie-binnen .serie-feiten { color: var(--zacht); font-weight: 600; }
+.serie-met a { text-underline-offset: 3px; }
+.serie-seizoenen { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
+.serie-seizoenen button { min-height: 44px; padding: 0 16px; border: 2px solid var(--licht); border-radius: 999px; background: none; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.serie-seizoenen button[aria-pressed="true"] { background: var(--licht); color: #121212; }
+.serie-seizoen { margin-top: 22px; }
+.serie-seizoen-kop { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; margin-bottom: 6px; }
+.serie-seizoen-kop h3 { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; }
+.serie-seizoen-kop p { margin: 0; color: var(--zacht); }
+.serie-seizoen ol { list-style: none; margin: 0; padding: 0; }
+.serie-seizoen li { border-top: 1px solid rgba(255, 255, 255, .18); }
+.serie-afl { display: flex; align-items: center; gap: 18px; padding: 12px 0; text-decoration: none; }
+.serie-afl-beeld { position: relative; flex: 0 0 170px; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: #2C2C35; }
+.serie-afl-beeld img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.serie-afl-beeld .stream-play { left: 8px; bottom: 8px; width: 34px; height: 34px; }
+.serie-afl-beeld .stream-play svg { width: 19px; height: 19px; }
+.serie-afl:is(:hover, :focus-visible) .stream-play { transform: scale(1.15); background: var(--riso-yellow); }
+.serie-afl:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.serie-afl-tekst { min-width: 0; }
+.serie-afl-tekst > * { display: block; }
+.serie-afl-tekst b { font-size: 1.08rem; }
+.serie-afl-tekst span { color: var(--zacht); }
+.serie-venster :is(a, button):focus-visible { outline: 3px solid var(--licht); outline-offset: 2px; }
+@media (max-width: 760px) {
+  .serie-label { left: 8px; top: 8px; padding: 2px 6px; font-size: .72rem; }
+  .serie-venster { width: 100%; max-height: 92vh; max-height: 92dvh; margin: auto 0 0; border-width: 3px 0 0; border-radius: 16px 16px 0 0; }
+  .serie-binnen { padding: 16px 16px calc(24px + env(safe-area-inset-bottom)); }
+  .serie-seizoenen { flex-wrap: nowrap; margin-inline: -16px; padding: 4px 16px; overflow-x: auto; scrollbar-width: none; }
+  .serie-seizoenen button { flex: none; }
+  .serie-afl { gap: 14px; }
+  .serie-afl-beeld { flex-basis: 128px; }
+}

@@ -1141,7 +1141,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ? `<img src="${esc(f.bestand)}" alt=""${uitsnede(f, 16 / 9)}${lui ? ' loading="lazy"' : ""} decoding="async" width="${f.breedte || 800}" height="${f.hoogte || 1000}">`
       : `<span class="stream-kaart">${esc(s.titel)}</span>`}${extra}</span>`;
   };
-  const bekeken = (s) => (s.metPagina ? weergaven({ artiesten: [s.artiest] }) : 0);
+  const bekeken = (s) => (s.comedians ? Math.max(0, ...s.comedians.filter((c) => A.has(c.artiest)).map((c) => weergaven({ artiesten: [c.artiest] }))) : s.metPagina ? weergaven({ artiesten: [s.artiest] }) : 0);
   // Voor de zoekbalk en filters (agenda.js): `jaar` in data/streamen.json (een getal of een lijst, met bron in `jaarBron`),
   // bij een oudejaarsconference het jaar in `oudejaars`; zonder jaar valt een voorstelling weg als je op jaar filtert.
   const jarenVan = (s) => [s.oudejaars || s.jaar || []].flat();
@@ -1316,6 +1316,38 @@ ${tabBalk(path, section)}${noindex ? "" : `
   const STREAMEN = (() => {
     try { return JSON.parse(readFileSync(new globalThis.URL("../data/streamen.json", import.meta.url), "utf8")).filter((s) => !s.weg && !s.fout); } catch { return []; }
   })();
+  // Series met seizoenen (30 december 2026, verzoek van de eigenaar): data/streamseries.json, elke nacht bijgewerkt door
+  // scripts/streamseries.mjs. Een serie is op /streamen/ één tegel, hoeveel afleveringen er ook zijn; een klik opent een
+  // venster met de afleveringen per seizoen (`serieVenster()`, agenda.js). Ze tellen niet mee als voorstelling.
+  const SERIES = (() => {
+    try { return JSON.parse(readFileSync(new globalThis.URL("../data/streamseries.json", import.meta.url), "utf8")).filter((s) => !s.weg && !s.fout && s.seizoenen?.length); } catch { return []; }
+  })().map((s) => ({ ...s, serie: true, naam: s.makers, a: { kleur: s.kleur || "paars" }, afleveringen: s.seizoenen.flatMap((z) => z.afleveringen),
+    jaar: [...new Set(s.seizoenen.flatMap((z) => z.afleveringen.map((x) => Number(x.datum?.slice(0, 4)))).filter(Boolean))].sort((x, y) => x - y) }));
+  const serieJaren = (s) => [...new Set([s.jaar[0], s.jaar.at(-1)].filter(Boolean))].join("-");
+  const serieAantal = (s) => `${s.seizoenen.length > 1 ? `${s.seizoenen.length} seizoenen, ` : ""}${plural(s.afleveringen.length, "aflevering", "afleveringen")}`;
+  const seizoenNaam = (z) => (z.nummer ? `Seizoen ${z.nummer}` : "Afleveringen");
+  function serieVenster(s) {
+    const id = `serie-${s.id}`;
+    const aflevering = (x) => `<li><a class="serie-afl" href="${esc(x.url)}" target="_blank" rel="noopener">
+            <span class="serie-afl-beeld" aria-hidden="true">${x.beeld ? `<img src="${esc(x.beeld)}" alt="" loading="lazy" decoding="async" width="600" height="338">` : ""}<span class="stream-play">${STREAM_PLAY}</span></span>
+            <span class="serie-afl-tekst"><b>${x.nummer ? `Aflevering ${x.nummer}` : esc(x.titel || s.titel)}</b>${x.nummer && x.titel ? `<span>${esc(x.titel)}</span>` : ""}<span>${[x.datum && podDatum(x.datum), x.minuten && `${x.minuten} min`, x.plus && "NPO Plus"].filter(Boolean).join(" · ")}</span></span><span class="visually-hidden"> (opent ${esc(s.platform)} in een nieuw tabblad)</span>
+          </a></li>`;
+    const alleGratis = GRATIS.includes(s.platform) && s.afleveringen.every((x) => !x.plus);
+    return `<dialog class="serie-venster" id="${id}" aria-labelledby="${id}-titel">
+        <button type="button" class="serie-dicht" aria-label="Sluiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        ${s.foto?.bestand ? `<img class="serie-kop" src="${esc(s.foto.bestand)}" alt="" loading="lazy" decoding="async" width="${s.foto.breedte || 1500}" height="${s.foto.hoogte || 643}">` : ""}
+        <div class="serie-binnen">
+          <h2 id="${id}-titel" tabindex="-1">${esc(s.titel)}</h2>
+          <p class="serie-feiten">${serieJaren(s)} · ${serieAantal(s)} · ${alleGratis ? "gratis " : ""}op ${esc(s.platform)}</p>
+          <p>${esc(s.omschrijving)}</p>
+          ${s.comedians?.length ? `<p class="serie-met">Met ${opsomming(s.comedians.map((c) => (A.has(c.artiest) ? `<a href="${artiestPad(c.artiest)}">${esc(c.naam)}</a>` : esc(c.naam))))}.</p>` : ""}
+          ${s.seizoenen.length > 1 ? `<div class="serie-seizoenen" role="group" aria-label="Seizoen">${s.seizoenen.map((z, i) => `<button type="button" aria-pressed="${!i}" data-seizoen="${i}">${seizoenNaam(z)}</button>`).join("")}</div>` : ""}
+          ${s.seizoenen.map((z, i) => `<section class="serie-seizoen"${i ? " hidden" : ""} aria-label="${seizoenNaam(z)}">
+          <div class="serie-seizoen-kop"><h3>${seizoenNaam(z)}</h3><p>${plural(z.afleveringen.length, "aflevering", "afleveringen")}, nieuwste eerst</p></div>
+          <ol reversed>${z.afleveringen.map(aflevering).join("")}</ol></section>`).join("")}
+        </div>
+      </dialog>`;
+  }
   // Diensten waar kijken gratis is (NPO Start met uitzondering van `plus`); die staan vooraan op de pagina.
   const GRATIS = ["NPO Start", "YouTube"];
   function streamenPagina() {
@@ -1335,6 +1367,13 @@ ${tabBalk(path, section)}${noindex ? "" : `
       <span class="stream-titel">${esc(s.titel)}</span>
       <span class="stream-naam">${jaarTekst(s)}${esc(s.naam)}</span><span class="visually-hidden">, kijk op ${esc(s.platform)}${s.plus ? " (met NPO Plus)" : ""}</span>${youtubeId(s) ? "" : nieuwTab}
     </a>${speellijst(s)}</li>`;
+    // Een serie: één tegel met een stapeltje erachter en het aantal afleveringen; zonder JavaScript gaat ze naar de dienst.
+    const STAPEL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h9"/></svg>';
+    const serieTegel = (s) => `<li class="stream-li stream-serie" data-serie data-zoek="${esc([s.titel, s.naam, ...(s.comedians || []).map((c) => c.naam), s.platform, "serie", ...s.jaar].join(" "))}" data-jaar="${s.jaar.join(" ")}" data-dienst="${slugVan(s.platform)}"><a class="stream-tegel" href="${esc(s.url)}" target="_blank" rel="noopener" data-venster="serie-${esc(s.id)}">
+      ${beeld(s, `<span class="serie-label">Serie · ${plural(s.afleveringen.length, "aflevering", "afleveringen")}</span><span class="stream-play">${STAPEL}</span><span class="stream-dienst">${esc(s.platform)}</span>`)}
+      <span class="stream-titel">${esc(s.titel)}</span>
+      <span class="stream-naam"><span class="stream-jaartal">${serieJaren(s)} ·</span> ${esc(s.naam)}</span><span class="visually-hidden">, bekijk alle afleveringen</span>
+    </a></li>`;
     // De uitgelichte voorstelling is de eerste in de volgorde (verzoek van de eigenaar, 27 december 2026), zonder
     // de oudejaarsconferences (die staan standaard uit), en met een eigen beeld. In de lijst eronder is ze verborgen
     // (`bovenaan`, CSS), tot je zoekt of een jaar of dienst kiest: dan valt de uitgelichte voorstelling weg.
@@ -1352,7 +1391,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     // kiezen (de dienst sinds 27 december 2026), en
     // het vinkje Oudejaarsconferences, dat standaard uit staat: met JavaScript zijn die voorstellingen dan verborgen (de CSS
     // doet dat meteen, `.js .stream-doek:not(.met-oud)`). Zonder JavaScript geen filters en staat alles er.
-    const jaren = [...new Set(items.flatMap(jarenVan))].sort((x, y) => y - x);
+    const jaren = [...new Set([...items, ...SERIES].flatMap(jarenVan))].sort((x, y) => y - x);
     const filter = `<form class="stream-filter" id="stream-filter" role="search" aria-label="Voorstellingen zoeken en filteren" hidden>
         <div class="field stream-zoek"><label class="visually-hidden" for="stream-q">Zoek op artiest of voorstelling</label>
           <input id="stream-q" name="q" type="search" autocomplete="off" placeholder="Zoek artiest of voorstelling"><span class="zoek-icoon">${ICON_ZOEK}</span></div>
@@ -1365,8 +1404,9 @@ ${tabBalk(path, section)}${noindex ? "" : `
     // Alle diensten samen in één blok (verzoek van de eigenaar, 27 december 2026; tot dan per dienst een blok).
     const resultaten = `<section class="stream-resultaten" id="stream-resultaten" aria-labelledby="stream-resultaten-titel">
         <div class="stream-resultaten-kop"><h2 id="stream-resultaten-titel">Alle voorstellingen</h2>
-          <p class="stream-stand" id="stream-stand" role="status"><span>${n} voorstellingen</span> <button type="button" hidden>Wis de filters</button></p></div>
-        <ul class="stream-raster">${opVolgorde.map(tegel).join("")}</ul>
+          <p class="stream-stand" id="stream-stand" role="status"><span>${n} voorstellingen${SERIES.length ? ` en ${plural(SERIES.length, "serie", "series")}` : ""}</span> <button type="button" hidden>Wis de filters</button></p></div>
+        <ul class="stream-raster">${[...items, ...SERIES].sort(streamVolgorde).map((s) => (s.serie ? serieTegel(s) : tegel(s))).join("")}</ul>
+        ${SERIES.map(serieVenster).join("\n        ")}
       </section>`;
     const opPagina = items.filter((s) => s.metPagina && db.gigsForArtist(s.artiest).length);
     // NPO Start en YouTube zijn gratis, voor de andere diensten is een abonnement nodig.
@@ -1380,6 +1420,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
     const tekst = [
       `<p>Niet elke avond kun je naar het theater. Gelukkig staan er ook cabaretvoorstellingen online. Op deze pagina staan ${n} voorstellingen die je kunt streamen op ${opsomming(diensten)}, zoals ${esc(voorbeeld)}. Klik op een voorstelling om haar meteen te bekijken${diensten.includes("YouTube") ? ": de video's van YouTube spelen op deze pagina, de andere bij de streamingdienst" : " bij de streamingdienst"}.${gratis.length ? ` ${opsomming(gratisOp)} ${gratisOp.length === 1 ? "is" : "zijn"} gratis${plus.length ? `, behalve de voorstellingen met het label NPO Plus: daarvoor heb je een abonnement op NPO Plus nodig` : ""}.` : ""}${betaald.length ? ` Voor ${opsomming(betaald)} heb je een abonnement nodig.` : ""}</p>`,
       opPagina.length ? `<p>Wil je een cabaretier ook live zien? ${new Set(opPagina.map((s) => s.artiest)).size} van deze artiesten staan nu of binnenkort in het theater, onder meer ${opsomming([...new Set(opPagina.map((s) => s.artiest))].slice(0, 6).map((id) => `<a href="${artiestPad(id)}">${esc(A.get(id).naam)}</a>`))}. Onder elke voorstelling staat een link naar de speellijst.</p>` : "",
+      SERIES.length ? `<p>Ook comedyseries kun je hier vinden: ${opsomming(SERIES.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.titel)}</a> van ${esc(s.naam)} op ${esc(s.platform)} (${serieAantal(s)})`))}. Een serie staat als één tegel tussen de voorstellingen; klik erop voor alle afleveringen per seizoen.</p>` : "",
       oudejaars.length ? `<p>Op ${oudejaarsOp} staan ook ${oudejaars.length} oudejaarsconferences, van ${oudejaars.at(-1).oudejaars} tot en met ${oudejaars[0].oudejaars}, met ${esc(opsomming([...new Set(oudejaars.map((s) => s.naam))].slice(0, 6)))} en meer. Wie er dit jaar een oudejaarsconference speelt, lees je bij <a href="/agenda/oudejaarsconference/">oudejaarsconferences in het theater</a>.</p>` : "",
       `<p>Zoek bovenaan op een artiest of voorstelling, kies een streamingdienst of een jaar: het jaar waarin de voorstelling is opgenomen, voor het eerst op tv of online te zien was, of in première ging. Weten we dat niet zeker, dan zie je de voorstelling alleen bij alle jaren.${oudejaars.length ? " De oudejaarsconferences verschijnen als je <em>Oudejaarsconferences</em> aanvinkt." : ""}</p>`,
       `<p>Het aanbod van streamingdiensten verandert vaak. ${betaald.length || diensten.includes("NPO Start") ? `We kijken elke nacht of de voorstellingen op ${opsomming(diensten.filter((d) => d !== "YouTube"))} nog te zien zijn en halen weg wat verdwenen is.` : ""}${diensten.includes("YouTube") ? " Van YouTube nemen we alleen hele voorstellingen op die op het kanaal van de artiest zelf staan." : ""}</p>`,
@@ -1409,7 +1450,7 @@ ${tabBalk(path, section)}${noindex ? "" : `
       ${faqHtml(vragen, "Veelgestelde vragen over cabaret streamen")}
     </section>`;
     return layout({ title: "Cabaret streamen: voorstellingen online kijken", description: zinnen(`${n} cabaretvoorstellingen om thuis te streamen op ${opsomming(diensten)}.`, `Van ${opsomming([...new Set(items.map((s) => s.naam))].slice(0, 3))} en meer.`), path: "/streamen/", section: "streamen", body,
-      schema: { type: "CollectionPage", kruimels: [["Streamen", "/streamen/"]], hoofd: { "@type": "ItemList", numberOfItems: n, itemListElement: items.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: `${s.naam} – ${metOudejaar(s)}`, url: s.url })) }, extra: [faqLd(vragen, "/streamen/")] } });
+      schema: { type: "CollectionPage", kruimels: [["Streamen", "/streamen/"]], hoofd: { "@type": "ItemList", numberOfItems: n, itemListElement: items.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: `${s.naam} – ${metOudejaar(s)}`, url: s.url })) }, extra: [...SERIES.map((s) => ({ "@type": "TVSeries", name: s.titel, url: s.url, description: s.omschrijving, numberOfSeasons: s.seizoenen.length, numberOfEpisodes: s.afleveringen.length, ...(s.comedians?.length ? { actor: s.comedians.map((c) => ({ "@type": "Person", name: c.naam })) } : {}) })), faqLd(vragen, "/streamen/")] } });
   }
   // Op een genrepagina (`genre`) de producten met dat genre in `genres` (Jips jaaroverzicht op de oudejaarspagina,
   // december 2026), boven de lijst.
