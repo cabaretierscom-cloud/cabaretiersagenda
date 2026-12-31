@@ -3162,7 +3162,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
         ${podcastBlok(a)}
         ${a.videos?.length ? videosHtml(a) : ""}
         ${artiestBio(a)}
-        ${a.nietOpTournee ? `<section class="seo-tekst prose" aria-labelledby="over-titel">
+        ${a.nietOpTournee && !list.length ? `<section class="seo-tekst prose" aria-labelledby="over-titel">
           <h2 id="over-titel">Speelt ${esc(a.naam)} nog?</h2>
           ${a.nietOpTournee.alineas.map((x) => `<p>${esc(x)}</p>`).join("")}
           <p>Bronnen: ${opsomming(a.nietOpTournee.bronnen.map(([n, u]) => `<a href="${esc(u)}" rel="noopener">${esc(n)}</a>`))} (bekeken ${esc(fmt.long(a.nietOpTournee.gecontroleerd))}). Zodra er nieuwe speeldata zijn, staan ze hier. Tot die tijd: bekijk <a href="/alle-cabaretiers/">alle cabaretiers</a> die nu op tournee zijn.</p>
@@ -3174,7 +3174,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       </div>`;
     const desc = list.length
       ? zinnen(`${a.naam} speellijst: ${plural(list.length, "voorstelling", "voorstellingen")}${titles.length === 1 ? ` van ${titles[0]}` : ""} in ${plural(cityCount, "plaats", "plaatsen")}.`, `Alle data ${jarenZin} en tickets via het theater.`, "Bekijk de hele speellijst.")
-      : a.nietOpTournee ? zinnen(`${a.naam} speellijst: staan er voorstellingen gepland? ${a.nietOpTournee.alineas[0].split(":")[0]}.`, "Lees hoe het zit en wat hij nu doet.")
+      : a.nietOpTournee ? zinnen(`${a.naam} speellijst: staan er voorstellingen gepland? ${a.nietOpTournee.alineas[0].split(":")[0]}.`, `Lees hoe het zit en wat ${a.geslacht === "vrouw" ? "ze" : "hij"} nu doet.`)
       : eerder.length ? zinnen(`Op dit moment staan er geen voorstellingen van ${a.naam} in de agenda.`, eerderTitels.length ? `Eerder te zien met ${opsomming(eerderTitels.slice(0, 3))}.`.replace(/([!?.])\.$/, "$1") : "", "Zodra er nieuwe speeldata zijn, staan ze hier.")
       : `${a.naam} op Cabaretiers.com.`;
     // Titel kort genoeg voor Google (met " | Cabaretiers.com" erachter): bij een lange naam zonder het tweede deel.

@@ -497,6 +497,25 @@
       "naar": "Mata Hari Returns",
       "leeg": false,
       "bron": "Eigenaar van Cabaretiers.com (25 december 2026): Mata Hari Returns van De Tafel van Vijf Muziektheater stond onder twee schrijfwijzen in de agenda"
+    },
+    {
+      "artiest": "Marco Lopes",
+      "van": [
+        "Holy Moly Try out Special",
+        "Holy Moly Comedy Club"
+      ],
+      "naar": "Holy Moly Comedy Night",
+      "bron": "https://www.marcolopes.nl/speellijst2026/ (31 december 2026): comedyavonden met meer comedians, geen eigen voorstelling",
+      "leeg": false
+    },
+    {
+      "artiest": "Marco Lopes",
+      "van": [
+        "CAMERETTEN COMEDY CLASS"
+      ],
+      "naar": "Cameretten Comedy Class",
+      "leeg": false,
+      "bron": "https://devaillant.nl/agenda/cameretten-comedy-class-111733478 (31 december 2026): eindpresentatie van de gevorderden, gepresenteerd door Marco Lopes"
     }
   ],
   "reprise": [
@@ -806,6 +825,39 @@
       "status": "uitverkocht",
       "bron": "https://comedyclubhaug.com/shows/nye-stand-up-show-party-111719342",
       "opmerking": "Volgens de pagina van de club (gelezen op 31 december 2026) staat Hidde van Gestel die avond in de line-up van de NYE Stand Up Show en is de show uitverkocht; op zijn eigen site heet de avond Oudejaarsconference"
+    },
+    {
+      "theater": "comedy-club-haug-rotterdam",
+      "datum": "2027-04-19",
+      "titel": "The Grapevyne 'Old School' Comedy Night!",
+      "artiestErbij": "Fuad Hassen",
+      "bron": "https://comedyclubhaug.com/shows/the-grapevyne-old-school-comedy-night-111695662",
+      "opmerking": "Volgens de pagina van de club (gelezen op 31 december 2026) staat Fuad Hassen die avond in de line-up"
+    },
+    {
+      "theater": "holy-moly-comedy-club-breda",
+      "datum": "2027-01-02",
+      "artiest": "Marco Lopes",
+      "status": "uitverkocht",
+      "bron": "https://holymolybreda.nl/evenement/jay-francis/",
+      "opmerking": "Marco Lopes is een van de comedians op de avond van Jay Francis (zijn speellijst linkt naar die avond); de club meldt dat de avond uitverkocht is (gelezen op 31 december 2026)",
+      "tijd": "20:30"
+    },
+    {
+      "theater": "holy-moly-comedy-club-breda",
+      "datum": "2027-01-13",
+      "artiest": "Marco Lopes",
+      "tijd": "20:30",
+      "bron": "https://holymolybreda.nl/evenement/comedy-club-13-01-2027/",
+      "opmerking": "Beginuur van de show volgens de club (gelezen op 31 december 2026)"
+    },
+    {
+      "theater": "theater-de-vaillant-den-haag",
+      "datum": "2027-01-15",
+      "artiest": "Marco Lopes",
+      "tijd": "20:00",
+      "bron": "https://devaillant.nl/agenda/cameretten-comedy-class-111733478",
+      "opmerking": "Beginuur volgens de zaal (gelezen op 31 december 2026)"
     }
   ]
 }
