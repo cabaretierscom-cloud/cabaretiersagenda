@@ -1,12 +1,12 @@
 {
   "datum": "2026-12-31",
   "totaal": {
-    "speeldata": 10558,
-    "komend": 7371,
-    "artiesten": 971,
-    "zalen": 817,
+    "speeldata": 10561,
+    "komend": 7374,
+    "artiesten": 976,
+    "zalen": 818,
     "plaatsen": 531,
-    "voorstellingen": 1408
+    "voorstellingen": 1410
   },
   "bronnen": [
     {
@@ -686,7 +686,7 @@
       "naam": "De Gestampte Meisjes",
       "opgehaald": "2026-12-31",
       "speeldata": 14,
-      "vorige": 0,
+      "vorige": 14,
       "dubbel": 3
     },
     {
@@ -781,8 +781,8 @@
       "bron": "speellijsten",
       "naam": "Speellijsten van artiesten",
       "opgehaald": "2026-12-30",
-      "speeldata": 2322,
-      "vorige": 2316,
+      "speeldata": 2325,
+      "vorige": 2319,
       "dubbel": 1072
     },
     {
@@ -829,7 +829,22 @@
   "nieuw": {
     "artiesten": [],
     "zalen": [],
-    "voorstellingen": []
+    "voorstellingen": [
+      {
+        "id": "marco-lopes-cameretten-comedy-class",
+        "titel": "Cameretten Comedy Class",
+        "artiesten": [
+          "marco-lopes"
+        ]
+      },
+      {
+        "id": "marco-lopes-holy-moly-comedy-night",
+        "titel": "Holy Moly Comedy Night",
+        "artiesten": [
+          "marco-lopes"
+        ]
+      }
+    ]
   },
   "controleren": 0,
   "geschiedenis": [
@@ -1366,12 +1381,12 @@
     },
     {
       "datum": "2026-12-31",
-      "speeldata": 10558,
-      "komend": 7371,
-      "artiesten": 971,
-      "zalen": 817,
+      "speeldata": 10561,
+      "komend": 7374,
+      "artiesten": 976,
+      "zalen": 818,
       "plaatsen": 531,
-      "voorstellingen": 1408
+      "voorstellingen": 1410
     }
   ]
 }

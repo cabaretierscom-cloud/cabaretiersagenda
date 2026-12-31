@@ -151,6 +151,7 @@ const ARTIESTEN = [
   { naam: "Maartje en Kine", url: "https://www.maartjeenkine.nl/speellijst/", volgorde: PZT },
   { naam: "Marja van Katendrecht", url: "https://marjavankatendrecht.nl/tickets/", volgorde: TZP },
   { naam: "Marjolijn van Kooten", url: "https://www.marjolijnvankooten.nl/speellijst/", volgorde: PZT },
+  { naam: "Marco Lopes", url: "https://www.marcolopes.nl/speellijst2026/", volgorde: TPZ, genre: "stand-up" },
   { naam: "Marlijn Weerdenburg", url: "https://www.marlijnweerdenburg.nl/tickets", volgorde: ZP, ruis: /^tickets$/i },
   { naam: "Max van den Burg", url: "https://maxvandenburg.nl/", volgorde: PTZ },
   { naam: "Merijn Scholten", url: "https://merijnscholten.nl/", volgorde: PTZ },
