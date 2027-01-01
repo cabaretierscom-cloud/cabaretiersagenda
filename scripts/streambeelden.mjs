@@ -43,7 +43,7 @@ function beeldenVan(html, pagina) {
 
 const vondsten = [];
 for (const s of lijst) {
-  if (s.weg || s.fout || s.foto) continue;
+  if (s.weg || s.fout || s.foto || s.platform === "YouTube") continue; // YouTube weigert robots: daar halen we niets op
   const v = { url: s.url, naam: s.naam, titel: s.titel, platform: s.platform };
   try {
     const html = await getText(s.url);
