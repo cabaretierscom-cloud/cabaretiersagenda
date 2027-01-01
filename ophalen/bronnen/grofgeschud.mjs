@@ -67,15 +67,21 @@ export default {
     const html = await getText(SITE);
     const out = avonden(html, vandaag);
     const nonce = html.match(/var ajax_action = \{[^}]*"ajax_nonce":"([^"]+)"/)?.[1];
-    const blok = html.match(/<div class="ajax-grid-block[^"]*"[^>]*data-opts='([^']*)' data-filter='([^']*)'/);
+    // Sinds december 2026 staat er een tweede rooster op de homepage (alleen de show in OLT Rivierenhof) vóór de hele
+    // speellijst; elk rooster heeft zijn eigen "Toon meer", dus allemaal doorlopen en dubbele avonden overslaan.
+    const blokken = [...html.matchAll(/<div class="ajax-grid-block[^"]*"[^>]*data-opts='([^']*)' data-filter='([^']*)'[^>]*?(?:data-module-opts='([^']*)')?[^>]*>/g)];
     const module = html.match(/data-module-opts='([^']*)'/)?.[1];
-    if (!nonce || !blok || !module) throw new Error("agenda of 'Toon meer'-gegevens niet gevonden");
-    const [opts, filter, moduleOpts] = [JSON.parse(decodeEntities(blok[1])), JSON.parse(decodeEntities(blok[2])), JSON.parse(decodeEntities(module))];
-    for (let pagina = 2; pagina <= 20; pagina++) {
-      const res = (await postForm(AJAX, velden({ action: opts.action, ajax_nonce: nonce, opts: { ...opts, paged: pagina }, filter, module_opts: moduleOpts }), { headers: { "x-requested-with": "XMLHttpRequest" } })).text;
-      const nieuw = avonden(res, vandaag);
-      if (!nieuw.length) break;
-      out.push(...nieuw);
+    if (!nonce || !blokken.length || !module) throw new Error("agenda of 'Toon meer'-gegevens niet gevonden");
+    const sleutel = (r) => `${r.datum}|${r.theater.naam}|${r.bron}`;
+    const gezien = new Set(out.map(sleutel));
+    for (const [, o, f, m] of blokken) {
+      const [opts, filter, moduleOpts] = [o, f, m || module].map((x) => JSON.parse(decodeEntities(x)));
+      for (let pagina = 2; pagina <= 20; pagina++) {
+        const res = (await postForm(AJAX, velden({ action: opts.action, ajax_nonce: nonce, opts: { ...opts, paged: pagina }, filter, module_opts: moduleOpts }), { headers: { "x-requested-with": "XMLHttpRequest" } })).text;
+        const avondenHier = avonden(res, vandaag);
+        if (!avondenHier.length) break;
+        for (const r of avondenHier) if (!gezien.has(sleutel(r))) { gezien.add(sleutel(r)); out.push(r); }
+      }
     }
     log(`${out.length} voorstellingen vanaf vandaag`);
     return out;

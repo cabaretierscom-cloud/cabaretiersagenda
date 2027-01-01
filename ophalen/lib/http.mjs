@@ -132,7 +132,7 @@ export async function get(url, opts = {}) {
         await new Promise((r) => setTimeout(r, wacht));
         continue;
       }
-      if (!res.ok) throw new Error(`HTTP ${res.status} voor ${url}`);
+      if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status} voor ${url}`), { status: res.status });
       return { text, url: finalUrl };
     }
   });

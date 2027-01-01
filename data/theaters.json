@@ -2638,6 +2638,14 @@
     "website": "https://www.cultuurhuisstekene.be"
   },
   {
+    "id": "cc-strombeek",
+    "naam": "CC Strombeek",
+    "plaats": "Strombeek",
+    "land": "BE",
+    "soort": "theater",
+    "website": "https://www.ccstrombeek.be"
+  },
+  {
     "id": "festivel-temse",
     "naam": "Festivel",
     "plaats": "Temse",
@@ -2833,15 +2841,10 @@
     "plaats": "Waregem",
     "land": "BE",
     "soort": "theater",
-    "website": "https://www.ccdeschakel.be"
-  },
-  {
-    "id": "schouwburg-waregem",
-    "naam": "Schouwburg Waregem",
-    "plaats": "Waregem",
-    "land": "BE",
-    "soort": "theater",
-    "website": "https://www.ccdeschakel.be"
+    "website": "https://www.ccdeschakel.be",
+    "oudeIds": [
+      "schouwburg-waregem"
+    ]
   },
   {
     "id": "waregem-expo",
@@ -8121,20 +8124,15 @@
     "website": "https://www.bilenti.com"
   },
   {
-    "id": "spectrum-veenendaal",
-    "naam": "Spectrum",
-    "plaats": "Veenendaal",
-    "land": "NL",
-    "soort": "theater",
-    "website": "https://www.lampegiet.nl"
-  },
-  {
     "id": "theater-lampegiet",
     "naam": "Theater Lampegiet",
     "plaats": "Veenendaal",
     "land": "NL",
     "soort": "theater",
-    "website": "https://www.lampegiet.nl"
+    "website": "https://www.lampegiet.nl",
+    "oudeIds": [
+      "spectrum-veenendaal"
+    ]
   },
   {
     "id": "comedy-cafe-noordkade-veghel",
