@@ -32,6 +32,9 @@ export default {
       const url = BASIS + p.pad;
       const html = await getText(url);
       let n = 0;
+      // Staat dezelfde kaartlink bij twee zalen (december 2026: Posttheater Arnhem kreeg die van Bellevue), dan
+      // hoort hij bij de eerste; de andere zaal krijgt de productiepagina als link.
+      const zaalVanLink = new Map();
       // Per maandblok de kop en de tabelrijen (de mobiele weergave erboven is dezelfde lijst nog een keer).
       for (const blok of html.split(/<div class="playlists">/).slice(1)) {
         const [, maand, jaar] = tekst(blok.match(/<h4[^>]*>([\s\S]*?)<\/h4>/)?.[1]).toLowerCase().match(/^(\p{L}+) (\d{4})$/u) || [];
@@ -46,8 +49,11 @@ export default {
           const tijd = cel("time").match(/^(\d{1,2})[:.](\d{2})$/);
           const link = rij[1].match(/href="?([^"\s>]+)/)?.[1] || "";
           const knop = rij[1].match(/class="button ([^"]*)"/)?.[1] || "";
+          const zaal = cel("theater");
+          if (link && !zaalVanLink.has(link)) zaalVanLink.set(link, zaal);
+          const eigenLink = /^https?:\/\//.test(link) && zaalVanLink.get(link) === zaal;
           out.push({
-            theater: { zoeken: true, naam: netteNaam(cel("theater")), plaats: netteNaam(cel("city")).replace(/^Den Bosch$/, "'s-Hertogenbosch"), land: "NL" },
+            theater: { zoeken: true, naam: netteNaam(zaal), plaats: netteNaam(cel("city")).replace(/^Den Bosch$/, "'s-Hertogenbosch"), land: "NL" },
             artiesten: [p.artiest],
             titel: p.titel,
             genre: p.genre,
@@ -55,7 +61,7 @@ export default {
             tijd: tijd ? `${tijd[1].padStart(2, "0")}:${tijd[2]}` : null,
             status: /button--sold/.test(knop) ? "uitverkocht" : /geannuleerd|afgelast/i.test(rij[1]) ? "geannuleerd" : "gepland",
             soort: herkenSoort(cel("type")),
-            bron: /^https?:\/\//.test(link) ? decodeEntities(link) : url,
+            bron: eigenLink ? decodeEntities(link) : url,
           });
           n++;
         }
