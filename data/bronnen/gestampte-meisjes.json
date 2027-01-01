@@ -2,7 +2,7 @@
   "bron": "gestampte-meisjes",
   "naam": "De Gestampte Meisjes",
   "soort": "speellijst",
-  "opgehaald": "2026-12-31",
+  "opgehaald": "2027-01-01",
   "theaters": [],
   "speeldata": [
     {
@@ -18,8 +18,8 @@
       "titel": "Strot",
       "genre": "cabaret",
       "datum": "2027-01-16",
-      "tijd": null,
-      "status": "gepland",
+      "tijd": "20:30",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterpand.nl/event/99d60dc8/"
     },
@@ -198,7 +198,7 @@
       "titel": "Strot",
       "genre": "cabaret",
       "datum": "2027-04-03",
-      "tijd": "20:00",
+      "tijd": null,
       "status": "gepland",
       "soort": null,
       "bron": "https://theaterdekrocht.nl/tc-event/strot/"
@@ -312,5 +312,13 @@
       "bron": "https://go-leerdam.nl/"
     }
   ],
-  "recensies": {}
+  "recensies": {
+    "https://www.theaterbellevue.nl/agenda/strot-tjqt": [
+      {
+        "medium": "Theaterparadijs",
+        "sterren": 4,
+        "citaat": "Met STROT zetten De Gestampte Meisjes een voorstelling neer waarin verschillende emoties ruimschoots aan bod komen."
+      }
+    ]
+  }
 }

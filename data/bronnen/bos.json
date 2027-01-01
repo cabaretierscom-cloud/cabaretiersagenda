@@ -3,7 +3,7 @@
   "naam": "Bos Theaterproducties",
   "soort": "speellijst",
   "leidend": true,
-  "opgehaald": "2026-12-31",
+  "opgehaald": "2027-01-01",
   "theaters": [],
   "speeldata": [
     {
@@ -23,6 +23,24 @@
       "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://depurmaryn.nl/agenda/seizoen-2026-2027/sem-konijn/?eventId=5213970689-1759179180"
+    },
+    {
+      "theater": {
+        "zoeken": true,
+        "naam": "Theater De Purmaryn",
+        "plaats": "Purmerend",
+        "land": "NL"
+      },
+      "artiesten": [
+        "Sem Konijn"
+      ],
+      "titel": "Populisme de Musical",
+      "genre": "cabaret",
+      "datum": "2027-01-13",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "http://www.depurmaryn.nl"
     },
     {
       "theater": {
