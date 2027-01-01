@@ -387,10 +387,12 @@ details.keuze:not([open]) .keuze-lijst { display: none; }
 /* Schaduw bij aanwijzen alleen onder het kleurvlak, zodat er geen rand om de knipgaten komt.
    Daarvoor mag de kaart niet meer bijsnijden (overflow); de foto en de stippen hebben eigen ronde hoeken. */
 .poster-foto { overflow: visible; }
-.poster-foto.actief { box-shadow: none; }
+/* De hoeken blijven 18px, net als die van het kleurvlak: met de 22px van .poster.actief bleef er in de onderhoeken
+   een wit randje over tussen de kaart en de schaduw (1 januari 2027, verzoek van de eigenaar). */
+.poster-foto.actief { box-shadow: none; border-radius: 18px; }
 .poster-foto.actief .poster-vlak { box-shadow: 0 22px 40px -18px rgba(0,0,0,.6); }
 @media (hover: hover) and (pointer: fine) {
-  .poster-foto:hover, .poster-foto:focus-visible { box-shadow: none; }
+  .poster-foto:hover, .poster-foto:focus-visible { box-shadow: none; border-radius: 18px; }
   .poster-foto:hover .poster-vlak, .poster-foto:focus-visible .poster-vlak { box-shadow: 0 22px 40px -18px rgba(0,0,0,.6); }
   .poster-foto:hover .poster-vlak::before, .poster-foto:focus-visible .poster-vlak::before { opacity: .38; }
 }
