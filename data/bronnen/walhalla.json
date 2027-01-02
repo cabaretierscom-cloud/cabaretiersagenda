@@ -1,7 +1,7 @@
 {
   "bron": "walhalla",
   "naam": "Theater Walhalla",
-  "opgehaald": "2027-01-01",
+  "opgehaald": "2027-01-02",
   "theaters": [
     {
       "id": "theater-walhalla",
@@ -82,6 +82,19 @@
     {
       "theater": "theater-walhalla",
       "artiesten": [
+        "Tussen Kunst en Kids"
+      ],
+      "titel": "7+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-10",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/tussen-kunst-en-kids-7-7/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
         "Isabelle Kafando"
       ],
       "titel": "Rof daaimund",
@@ -143,6 +156,19 @@
       "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.theaterwalhalla.nl/voorstelling/klaas-van-der-eerden-imperfect-try-out/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Zingeling"
+      ],
+      "titel": "2+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-01-24",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/zingeling-2-t-m-5-jaar-3/"
     },
     {
       "theater": "theater-walhalla",
@@ -260,6 +286,17 @@
       "bron": "https://www.theaterwalhalla.nl/voorstelling/david-van-rosmalen-als-ik-jou-was/"
     },
     {
+      "theater": "werkplaats-walhalla",
+      "artiesten": [],
+      "titel": "Het Ministerie van Inwendige Zaken",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-06",
+      "tijd": "20:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/het-ministerie-van-inwendige-zaken/"
+    },
+    {
       "theater": "theater-walhalla",
       "artiesten": [
         "De Tunes"
@@ -327,6 +364,19 @@
     {
       "theater": "theater-walhalla",
       "artiesten": [
+        "Tussen Kunst en Kids"
+      ],
+      "titel": "7+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-14",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/tussen-kunst-en-kids-7-8/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
         "Gavin Reijnders"
       ],
       "titel": "Jazzebelle",
@@ -366,6 +416,45 @@
     {
       "theater": "theater-walhalla",
       "artiesten": [
+        "Bliep Bliep"
+      ],
+      "titel": "Dender Cartoontheater",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-21",
+      "tijd": "11:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/bliep-bliep-5-t-m-12-jaar-dender-cartoontheater/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "De Ridder Zonder Billen"
+      ],
+      "titel": "3+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-23",
+      "tijd": "11:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/de-ridder-zonder-billen-3-t-m-8-jaar/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "De Ridder Zonder Billen"
+      ],
+      "titel": "3+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-23",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/de-ridder-zonder-billen-3-t-m-8-jaar-2/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
         "Viggo Waas & Eddie B. Wahr & Kees van der Vooren"
       ],
       "titel": "Eigenlijk (werkvoorstelling)",
@@ -375,6 +464,19 @@
       "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.theaterwalhalla.nl/voorstelling/viggo-waas-eddie-b-wahr-kees-van-der-vooren-eigenlijk-try-out/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Bon Dia In De Jungle"
+      ],
+      "titel": "Izaline Calister & Thijs Borsten",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-25",
+      "tijd": "11:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/bon-dia-in-de-jungle-4-t-m-8-jaar-izaline-calister-thijs-borsten/"
     },
     {
       "theater": "theater-walhalla",
@@ -401,6 +503,17 @@
       "bron": "https://www.theaterwalhalla.nl/voorstelling/alina-sharipova-try-out/"
     },
     {
+      "theater": "theater-walhalla",
+      "artiesten": [],
+      "titel": "Het Lievelingseten van… Isaï",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-26",
+      "tijd": "18:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/het-lievelingseten-van-isai/"
+    },
+    {
       "theater": "kleine-walhalla",
       "artiesten": [
         "Schaft"
@@ -412,6 +525,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/schaft-serveersuggestie/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Murphy"
+      ],
+      "titel": "Groen & Van Lien",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-26",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/murphy-8-t-m-12-jaar-groen-van-lien/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Zingeling"
+      ],
+      "titel": "2+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-28",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/zingeling-2-t-m-5-jaar-6/"
     },
     {
       "theater": "theater-walhalla",
@@ -453,6 +592,58 @@
     {
       "theater": "theater-walhalla",
       "artiesten": [
+        "Als Ik De Baas Was…"
+      ],
+      "titel": "Lab Lento",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-07",
+      "tijd": "11:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/als-ik-de-baas-was-6-t-m-9-jaar/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Klassiek Voor Dreumesen"
+      ],
+      "titel": "Krulmuziek",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-10",
+      "tijd": "09:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/klassiek-voor-dreumesen-15-krulmuziek/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Klassiek Voor Baby’s"
+      ],
+      "titel": "Krulmuziek",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-10",
+      "tijd": "10:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/klassiek-voor-babys-05-krulmuziek/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Klassiek Voor Peuters en Kleuters"
+      ],
+      "titel": "Krulmuziek",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-10",
+      "tijd": "11:15",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/klassiek-voor-peuters-en-kleuters-2-t-m-6-jaar-krulmuziek/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
         "Joosen en de Jager"
       ],
       "titel": "Niks Aan Het Handje",
@@ -479,6 +670,19 @@
     {
       "theater": "theater-walhalla",
       "artiesten": [
+        "Whizzkid of Oz"
+      ],
+      "titel": "7+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-12",
+      "tijd": "19:30",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/the-whizzkid-of-oz-7/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
         "Flip Noorman"
       ],
       "titel": "Bonobo",
@@ -488,6 +692,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/flip-noorman-bonobo/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Tussen Kunst en Kids"
+      ],
+      "titel": "7+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-14",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/tussen-kunst-en-kids-7-9/"
     },
     {
       "theater": "theater-walhalla",
@@ -538,6 +755,19 @@
       "bron": "https://www.theaterwalhalla.nl/voorstelling/sezgin-gulec-nieuw-programma-2/"
     },
     {
+      "theater": "kleine-walhalla",
+      "artiesten": [
+        "Hieperdepiep Opera"
+      ],
+      "titel": "4 t/m 7 jaar",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-21",
+      "tijd": "11:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/hieperdepiep-opera-4-t-m-7-jaar/"
+    },
+    {
       "theater": "theater-walhalla",
       "artiesten": [
         "Anuar"
@@ -549,6 +779,19 @@
       "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/anuar-ongeduldig-geduldig-2/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Zingeling"
+      ],
+      "titel": "2+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-03-28",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/zingeling-2-t-m-5-jaar-7/"
     },
     {
       "theater": "theater-walhalla",
@@ -573,6 +816,28 @@
       "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.theaterwalhalla.nl/voorstelling/teun-van-den-elzen-ze-moesten-eens-weten-try-out/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [],
+      "titel": "Cafe Theater Festival 2027",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-02",
+      "tijd": "17:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/cafe-theater-festival-2027/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [],
+      "titel": "Cafe Theater Festival 2027",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-03",
+      "tijd": "17:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/cafe-theater-festival-2027-2/"
     },
     {
       "theater": "theater-walhalla",
@@ -612,6 +877,19 @@
       "status": "uitverkocht",
       "soort": "try-out",
       "bron": "https://www.theaterwalhalla.nl/voorstelling/yunus-aktas-try-out/"
+    },
+    {
+      "theater": "werkplaats-walhalla",
+      "artiesten": [
+        "So Long Sweetwater"
+      ],
+      "titel": "8+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-09",
+      "tijd": "19:30",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/so-long-sweetwater-8/"
     },
     {
       "theater": "kleine-walhalla",
@@ -688,6 +966,19 @@
       "bron": "https://www.theaterwalhalla.nl/voorstelling/de-tunes-versnaperingen-14/"
     },
     {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Tussen Kunst en Kids"
+      ],
+      "titel": "7+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-18",
+      "tijd": "15:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/tussen-kunst-en-kids-7/"
+    },
+    {
       "theater": "kleine-walhalla",
       "artiesten": [
         "Patrick Nederkoorn"
@@ -742,6 +1033,45 @@
     {
       "theater": "theater-walhalla",
       "artiesten": [
+        "Dikkie Dik & Dirk Scheele"
+      ],
+      "titel": "Zing, Spring, Miauw! (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-29",
+      "tijd": "11:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/dikkie-dik-dirk-scheele-zing-spring-miauw-2-t-m-7-jaar/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Dikkie Dik & Dirk Scheele"
+      ],
+      "titel": "Zing, Spring, Miauw! (2+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-04-29",
+      "tijd": "13:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/dirk-scheele-dikkie-dik/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Zingeling"
+      ],
+      "titel": "2+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-05-02",
+      "tijd": "10:00",
+      "status": "uitverkocht",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/zingeling-2-t-m-5-jaar-4/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
         "De Bezorgde Burger"
       ],
       "titel": "Shariff Nasr, Ilker Delikaya en Rachid Larouz",
@@ -790,6 +1120,19 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.theaterwalhalla.nl/voorstelling/de-tunes-versnaperingen-16/"
+    },
+    {
+      "theater": "theater-walhalla",
+      "artiesten": [
+        "Zingeling"
+      ],
+      "titel": "2+",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-06-06",
+      "tijd": "10:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterwalhalla.nl/voorstelling/zingeling-2-t-m-5-jaar-5/"
     },
     {
       "theater": "theater-walhalla",

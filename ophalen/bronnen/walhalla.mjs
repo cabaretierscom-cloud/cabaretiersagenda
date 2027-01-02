@@ -35,7 +35,7 @@ export default {
       if (!kaarten.length) break;
       kaartenTotaal += kaarten.length;
       for (const k of kaarten) {
-        const genres = [...k.matchAll(/\?_genre=[a-z0-9-]+"[\s\S]*?<span[^>]*>([^<]*)<\/span>/g)].map((m) => stripTags(m[1]));
+        const genres = [...k.matchAll(/\?_genre=[^"]+"[\s\S]*?<span[^>]*>([^<]*)<\/span>/g)].map((m) => stripTags(m[1]));
         const genre = herkenGenre(genres);
         if (!genre) continue;
         const d = k.match(/<span class="text-5\.5xl leading-4">\s*\w+\s*<\/span>\s*<span class="text-8xl[^"]*">\s*(\d+)\s*<\/span>\s*<span class="pb-4[^"]*">\s*(\w+)\s*<\/span>\s*<span class="text-xl[^"]*">\s*(\d{1,2})[:.](\d{2})/);
@@ -48,7 +48,7 @@ export default {
         const titelRuw = boven || sub;
         // "(première)" of "try-out" hoort niet in de titel; is er verder geen titel, dan is de naam de titel.
         const schoon = titelRuw.replace(/\s*[-–(]?\s*(try[ -]?outs?|premi[eè]re)\s*\)?\s*$/i, "").replace(/^(try[ -]?outs?|premi[eè]re)$/i, "").trim();
-        const zaalLabel = stripTags(k.match(/\?_venue=[a-z0-9-]+"[\s\S]*?<span[^>]*>([^<]*)<\/span>/)?.[1]).toLowerCase();
+        const zaalLabel = stripTags(k.match(/\?_venue=[^"]+"[\s\S]*?<span[^>]*>([^<]*)<\/span>/)?.[1]).toLowerCase();
         out.push({
           theater: Object.entries(ZALEN).find(([n]) => zaalLabel.includes(n))?.[1] || "theater-walhalla",
           artiesten: schoon && naam ? [netteNaam(naam)] : [],

@@ -255,7 +255,7 @@ function opgeschoondeArtiesten(namen) {
     // "Kobra theaterproducties | Thijs van de Meeberg": de producent ervoor valt weg, de artiest blijft.
     // "TIP van de Lindenberg: Grof Geschud" (Stadsschouwburg Nijmegen): een reeks vooraan, de artiest erachter.
     let n = netteNaam(String(ruw).trim().replace(/^[^|]*\b(theater)?producties?\s*\|\s*(?=\S)/i, "").replace(/^tip van de lindenberg\s*:\s*/i, ""))
-      .replace(/\s*[(\[]\s*(reprise|try[ -]?out|premi[eè]re|derni[eè]re|herneming)\s*[)\]]\s*$/i, "")
+      .replace(/\s*[(\[]\s*(reprise|try[ -]?out|premi[eè]re|derni[eè]re|herneming)\s*[)\]]\s*$/i, "").replace(/\s*\(\d{1,2}\+\)\s*$/, "")
       .replace(/\s*:\s+.*$|\s+[-–|]\s+.*$/, "")
       .replace(/,?\s+e\.?\s?a\.?$/i, "")
       .trim();
@@ -304,12 +304,12 @@ const zonderLeeftijd = (t) => String(t || "")
 // of geen artiest. Hetzelfde stuk bij verschillende zalen wordt daarna één voorstelling (stap 2c-2).
 // Gezelschappen en makers van kindervoorstellingen die zalen op de plek van de titel zetten (zoals
 // "Gewoontedieren" / "Percossa"); december 2026 nagelopen, verzoek van de eigenaar.
-const GEZELSCHAP = /\b(theater|theatre|producties|productions|company|compagnie|collectief|gezelschap|studios?|toneel\w*|dans|media|ensemble|tg(?=\.)|orkest|philharmonie|opera|hetpaleis|horde|laagland|sonnevanck|artemis|wunderbaum|filiaal|houten huis|meneer monster|van hoorne|klein amsterdam|lil ones|plan-d|kik productions|entertainment|events|stichting|mediadome|jaski & groenteman|theaterhuis|\w+theater$|danstheater aya|staatsopera|introdans|percossa|oortwolk|hoge fronten|sterke verhalen|grote mensen$|knars|de zaak a|lab lento|jan sobrie|sibran sampers|the ruggeds|canti vaganti|louise baduel|laika|nigel otermans|oorkaan|donnie stories|daalruit|ministerie van onverrichter zake|deschonecompanie|lloydscompany|kapitein winokio|leo petersen|tafel van vijf|movedbymatter|kopergietery|thomas van caeneghem|the100hands|efrem stein|goele denil|huub cooijmans|mark van vliet|garage tdi|bram van beusekom|muziekdocenten)\b/i;
+const GEZELSCHAP = /\b(theater|theatre|producties|productions|company|compagnie|collectief|gezelschap|studios?|toneel\w*|dans|media|ensemble|tg(?=\.)|orkest|philharmonie|opera|hetpaleis|horde|laagland|sonnevanck|artemis|wunderbaum|filiaal|houten huis|meneer monster|van hoorne|klein amsterdam|lil ones|plan-d|kik productions|entertainment|events|stichting|mediadome|jaski & groenteman|theaterhuis|\w+theater$|danstheater aya|staatsopera|introdans|percossa|oortwolk|hoge fronten|sterke verhalen|grote mensen$|knars|de zaak a|lab lento|jan sobrie|sibran sampers|the ruggeds|canti vaganti|louise baduel|laika|nigel otermans|oorkaan|donnie stories|daalruit|ministerie van onverrichter zake|deschonecompanie|lloydscompany|krulmuziek|cie\b|groen & van lien|judith nab|marcel barelli|kid koala|kapitein winokio|leo petersen|tafel van vijf|movedbymatter|kopergietery|thomas van caeneghem|the100hands|efrem stein|goele denil|huub cooijmans|mark van vliet|garage tdi|bram van beusekom|muziekdocenten)\b/i;
 // Reeksen en festivals van zalen zijn geen maker: "Anansi de Spin" / "Prentenboekjesfestival",
 // "PEUTERFESTIVAL | nijntje op de fiets", "NTW: Meneer Monster". Ze vallen weg uit naam en titel.
-const REEKS = "prentenboekjesfestival!?|peuter ?kleuter ?festival|peuterfestival(\\s*-\\s*[^|]+)?|peuter ?kleuter ?pret|peuterpret|nationaal theaterweekend( \\d{4})?|nat\\. theaterweekend|ntw|caat peutercaf[eé]|caf[eé] peuter|theaterlab|muziektheater blind date|theatercollege blind date|alleen voor kinderen\\.? ouders zijn verboden!?";
+const REEKS = "onderdeel van het (prentenboekjes|peuter)festival!?|prentenboekjesfestival!?|peuter ?kleuter ?festival|peuterfestival(\\s*-\\s*[^|]+)?|peuter ?kleuter ?pret|peuterpret|nationaal theaterweekend( \\d{4})?|nat\\. theaterweekend|ntw|caat peutercaf[eé]|caf[eé] peuter|theaterlab|muziektheater blind date|theatercollege blind date|alleen voor kinderen\\.? ouders zijn verboden!?";
 const IS_REEKS = new RegExp(`^(${REEKS})$`, "i");
-const zonderReeks = (t) => String(t || "").replace(new RegExp(`^\\s*(${REEKS})(\\s*[|:–-]\\s*|\\s+met\\s+)`, "i"), "").replace(new RegExp(`\\s*[|–-]\\s*(${REEKS})\\s*$`, "i"), "").trim();
+const zonderReeks = (t) => String(t || "").replace(/\s+onderdeel van het (prentenboekjes|peuter)festival!?\s*$/i, "").replace(new RegExp(`^\\s*(${REEKS})(\\s*[|:–-]\\s*|\\s+met\\s+)`, "i"), "").replace(new RegExp(`\\s*[|–-]\\s*(${REEKS})\\s*$`, "i"), "").trim();
 // Opgeslagen kindervoorstellingen met een reeks of de titel zelf als artiest ("Prentenboekjesfestival" /
 // "Anansi de Spin") trekken anders de nieuwe avonden weer naar zich toe: daar gaat die artiest af.
 {
@@ -577,7 +577,7 @@ for (const f of bronFiles) {
     const s = {
       voorstelling: vId, theater: theater.id, datum: r.datum, tijd: r.tijd ?? null,
       status: r.status || "gepland", soort: r.soort ?? null, bron: r.bron,
-      opgehaald: bestand.opgehaald, herkomst: bestand.bron,
+      opgehaald: r.opgehaald || bestand.opgehaald, herkomst: bestand.bron,
     };
     if (r.opmerking) s.opmerking = r.opmerking;
     speeldata.push(s);

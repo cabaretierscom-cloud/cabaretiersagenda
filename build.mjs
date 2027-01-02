@@ -222,6 +222,9 @@ writeFileSync(join(out, "sitemap.xml"),
     const pp = t.plaatsPad(th.plaats);
     if (!bestaat.has(pp)) regels.push(`RedirectMatch 301 ^${pp.replace(/\/$/, "").replace(/[.+?^$()[\]{}|\\]/g, "\\$&")}/?$ ${SITE.url}/plaatsen/`);
   }
+  // Een zaal uit de gegevens die (nu) geen pagina heeft, omdat haar avonden bij een andere zaal staan: naar /theaters/.
+  const alDoorgestuurd = new Set([...db.theaters.values()].flatMap((th) => th.oudeIds || []));
+  for (const th of db.theaters.values()) if (!th.afgemeld && !bestaat.has(`/theaters/${th.id}/`) && !alDoorgestuurd.has(th.id)) regels.push(`RedirectMatch 301 ^/theaters/${th.id}/?$ ${SITE.url}/theaters/`);
   const ht = join(out, ".htaccess");
   writeFileSync(ht, readFileSync(ht, "utf8") + `\n# Oude adressen (gemaakt door build.mjs, niet met de hand aanpassen)\n<IfModule mod_alias.c>\n${regels.join("\n")}\n</IfModule>\n`);
 }

@@ -245,6 +245,15 @@ AddType application/manifest+json .webmanifest
   RewriteRule ^theaters-in-west-vlaanderen/?$ https://www.cabaretiers.com/plaatsen/ [L,R=301]
   RewriteRule ^theaters-in-breede-beek/?$ https://www.cabaretiers.com/theaters-in-nijkerk/ [L,R=301]
   RewriteRule ^theaters-in-alphen-aan-de-rijn/?$ https://www.cabaretiers.com/theaters-in-alphen-aan-den-rijn/ [L,R=301]
+  # Andere schrijfwijzen na het terughalen van speeldata (januari 2027)
+  RewriteRule ^artiesten/babyconcert-0-5-tot-1-5(/.*)?$ https://www.cabaretiers.com/artiesten/krulmuziek/ [L,R=301]
+  RewriteRule ^artiesten/dreumesconcert-1-5-tot-2-5(/.*)?$ https://www.cabaretiers.com/artiesten/krulmuziek/ [L,R=301]
+  RewriteRule ^artiesten/neus(/.*)?$ https://www.cabaretiers.com/artiesten/krulmuziek/ [L,R=301]
+  RewriteRule ^artiesten/peuter-en-kleuterconcert(/.*)?$ https://www.cabaretiers.com/artiesten/krulmuziek/ [L,R=301]
+  RewriteRule ^artiesten/peuter-kleuter-concert-2-5-tot-7(/.*)?$ https://www.cabaretiers.com/artiesten/krulmuziek/ [L,R=301]
+  RewriteRule ^artiesten/double-dutch-3-16(/.*)?$ https://www.cabaretiers.com/artiesten/double-dutch/ [L,R=301]
+  RewriteRule ^artiesten/roel-c-verburg/solo-late-show(/.*)?$ https://www.cabaretiers.com/artiesten/roel-c-verburg/ [L,R=301]
+  RewriteRule ^artiesten/roel-c-verburg/solo-matinee(/.*)?$ https://www.cabaretiers.com/artiesten/roel-c-verburg/ [L,R=301]
 </IfModule>
 
 # Lettertypes, afbeeldingen, CSS en JS mogen een tijd in de browser blijven;
