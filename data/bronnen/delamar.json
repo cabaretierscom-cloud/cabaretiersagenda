@@ -1,7 +1,7 @@
 {
   "bron": "delamar",
   "naam": "DeLaMar",
-  "opgehaald": "2027-01-01",
+  "opgehaald": "2027-01-02",
   "theaters": [
     {
       "id": "delamar",
@@ -449,7 +449,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2027-01-02",
       "tijd": "14:30",
-      "status": "gepland",
+      "status": "geannuleerd",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/de-kleine-prins/"
     },
@@ -460,6 +460,17 @@
       "genre": "kindervoorstellingen",
       "datum": "2027-01-03",
       "tijd": "14:30",
+      "status": "geannuleerd",
+      "soort": null,
+      "bron": "https://delamar.nl/voorstellingen/de-kleine-prins/"
+    },
+    {
+      "theater": "delamar",
+      "artiesten": [],
+      "titel": "De Kleine Prins (8+)",
+      "genre": "kindervoorstellingen",
+      "datum": "2027-02-19",
+      "tijd": "19:00",
       "status": "gepland",
       "soort": null,
       "bron": "https://delamar.nl/voorstellingen/de-kleine-prins/"

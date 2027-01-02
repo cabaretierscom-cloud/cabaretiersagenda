@@ -1,7 +1,7 @@
 {
   "bron": "zuidplein",
   "naam": "Theater Zuidplein",
-  "opgehaald": "2026-12-31",
+  "opgehaald": "2027-01-02",
   "theaters": [
     {
       "id": "theater-zuidplein",
@@ -133,6 +133,19 @@
     {
       "theater": "theater-zuidplein",
       "artiesten": [
+        "Buğra Gedik"
+      ],
+      "titel": "Ğelukkig Ğeboren",
+      "genre": "comedy",
+      "datum": "2027-01-20",
+      "tijd": "20:15",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.theaterzuidplein.nl/agenda/gelukkig-geboren-1y73"
+    },
+    {
+      "theater": "theater-zuidplein",
+      "artiesten": [
         "Jaski & Groenteman"
       ],
       "titel": "De musical zonder billen (4+)",
@@ -185,20 +198,6 @@
       "soort": null,
       "bron": "https://www.theaterzuidplein.nl/agenda/wonder-3-8gr7",
       "opgehaald": "2026-12-30"
-    },
-    {
-      "theater": "theater-zuidplein",
-      "artiesten": [
-        "Buğra Gedik"
-      ],
-      "titel": "Ğelukkig Ğeboren",
-      "genre": "comedy",
-      "datum": "2027-01-20",
-      "tijd": "20:15",
-      "status": "gepland",
-      "soort": null,
-      "bron": "https://www.theaterzuidplein.nl/agenda/gelukkig-geboren-1y73",
-      "opgehaald": "2026-12-26"
     },
     {
       "theater": "theater-zuidplein",

@@ -1,7 +1,7 @@
 {
   "bron": "hnt",
   "naam": "Het Nationale Theater",
-  "opgehaald": "2027-01-01",
+  "opgehaald": "2027-01-02",
   "theaters": [
     {
       "id": "koninklijke-schouwburg",
@@ -69,7 +69,7 @@
       "genre": "kindervoorstellingen",
       "datum": "2027-01-02",
       "tijd": "14:00",
-      "status": "gepland",
+      "status": "uitverkocht",
       "soort": null,
       "bron": "https://www.hnt.nl/nl/voorstellingen/beuk-4-c4tn"
     },
@@ -112,6 +112,32 @@
       "status": "gepland",
       "soort": null,
       "bron": "https://www.hnt.nl/nl/voorstellingen/mata-hari-returns-14-smjg"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Patrick Laureij"
+      ],
+      "titel": "Kintsugi",
+      "genre": "cabaret",
+      "datum": "2027-01-15",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/wat-gebroken-is-blijft-zichtbaar-en-dat-is-precies-de-bedoeling-tzf5"
+    },
+    {
+      "theater": "koninklijke-schouwburg",
+      "artiesten": [
+        "Patrick Laureij"
+      ],
+      "titel": "Kintsugi",
+      "genre": "cabaret",
+      "datum": "2027-01-16",
+      "tijd": "20:00",
+      "status": "gepland",
+      "soort": null,
+      "bron": "https://www.hnt.nl/nl/voorstellingen/wat-gebroken-is-blijft-zichtbaar-en-dat-is-precies-de-bedoeling-tzf5"
     }
   ],
   "recensies": {
