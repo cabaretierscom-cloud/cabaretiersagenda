@@ -42,6 +42,11 @@ jobs:
         if: github.event_name != 'push'
         run: npm run samenvoegen
 
+      - name: Ontbrekende begintijden zoeken
+        if: github.event_name != 'push'
+        # Op de pagina achter de kaartlink, voor avonden zonder tijd (data/begintijden.json). Stopt na twintig minuten.
+        run: node --no-warnings scripts/begintijden.mjs --minuten=20 || echo "::warning::Begintijden zoeken niet gelukt."
+
       - name: Nieuwste podcastafleveringen ophalen
         if: github.event_name != 'push'
         # Lukt een feed niet, dan blijft de vorige aflevering staan.

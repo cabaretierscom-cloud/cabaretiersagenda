@@ -1,5 +1,6 @@
 // Leest de gegevens uit data/, controleert verwijzingen en bouwt de opzoektabellen
 // die de templates gebruiken.
+import { vulBegintijden } from "../ophalen/lib/begintijd.mjs";
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
@@ -86,7 +87,15 @@ export function loadData(dir, { today }) {
   const voorstellingen = read(dir, "voorstellingen.json");
   // Een zaal die zich heeft afgemeld (afgemeld in theaters.json) staat nergens meer in de agenda, ook niet via speellijsten.
   const afgemeld = new Set(theaters.filter((t) => t.afgemeld).map((t) => t.id));
-  const speeldata = read(dir, "speeldata.json").filter((s) => !afgemeld.has(s.theater));
+  let speeldata = read(dir, "speeldata.json").filter((s) => !afgemeld.has(s.theater));
+  // Begintijden van de pagina achter de kaartlink (scripts/begintijden.mjs), bij avonden zonder tijd. Stond dezelfde
+  // avond er al met die tijd uit een andere bron, dan blijft er één.
+  if (existsSync(join(dir, "begintijden.json"))) {
+    const aangevuld = vulBegintijden(speeldata, read(dir, "begintijden.json"));
+    const sleutel = (s) => [s.voorstelling, s.theater, s.datum, s.tijd].join("|");
+    const anders = new Set(speeldata.filter((s) => !aangevuld.has(s)).map(sleutel));
+    speeldata = speeldata.filter((s) => !aangevuld.has(s) || !anders.has(sleutel(s)));
+  }
   // Festivals bundelen voorstellingen: via hun "artiest" (Cameretten) of een stuk van de titel.
   const festivals = existsSync(join(dir, "festivals.json")) ? read(dir, "festivals.json") : [];
   // Comedyclubs met meer locaties (Puncher, december 2026): elke locatie is een eigen zaal met `keten` in theaters.json,

@@ -71,7 +71,7 @@ Elke pagina bevat schema.org-gegevens (JSON-LD) voor zoekmachines: de organisati
 }
 ```
 
-- `tijd`: `null` als die nog niet bekend is.
+- `tijd`: `null` als die nog niet bekend is. Staat het beginuur wel op de pagina van de zaal, dan vindt `node scripts/begintijden.mjs` het (elke nacht); dat staat in `data/begintijden.json` en wordt bij het bouwen ingevuld.
 - `status`: `gepland`, `uitverkocht`, `onzeker` (bronnen spreken elkaar tegen), `verplaatst` of `geannuleerd`.
 - `soort`: `null`, `try-out`, `première`, `reprise`, `dernière` of `extra voorstelling`.
 - `opmerking` (optioneel): uitleg, bijvoorbeeld waarom een datum onzeker is.

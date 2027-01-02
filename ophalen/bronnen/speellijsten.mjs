@@ -239,7 +239,8 @@ export function zaalSite(links, artiestUrl, naam) {
   const woorden = naam.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z]+/).filter((w) => w.length >= 4);
   for (const l of links || []) {
     try {
-      const u = new URL(l);
+      // "http://https://www…" op de site van René van Meurs: de echte link staat erachter.
+      const u = new URL(l.replace(/^https?:\/\/(?=https?:\/\/)/, ""));
       const host = u.hostname.replace(/^www\./, "");
       if (!/^https?:$/.test(u.protocol) || host === eigen || GEEN_ZAAL.test(host) || /^(tickets?|shop|webshop|reservaties|app|apps)\./.test(u.hostname) || woorden.some((w) => host.includes(w))) continue;
       return `${u.protocol}//${u.hostname}`;
@@ -294,6 +295,8 @@ export default {
           status: r.status,
           soort: r.soort,
           bron: a.url,
+          // Zonder beginuur de links uit de rij: scripts/begintijden.mjs zoekt de tijd daarachter.
+          ...(!r.tijd && rij.links.length ? { kaartlinks: [...new Set(rij.links)].filter((l) => !/^(#|mailto:|tel:|javascript:)/i.test(l)).slice(0, 4) } : {}),
         });
         n++;
       }
