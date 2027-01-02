@@ -2634,6 +2634,8 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     komedie: "komedie", "open-mic": "open mics", improvisatie: "improvisatietheater",
     festival: "festivals", muzikaal: "muzikaal cabaret", satire: "satire", actueel: "actueel cabaret", kleinkunst: "kleinkunst", kindervoorstellingen: "kindervoorstelling", toneel: "toneel", engelstalig: "Engelstalige comedy",
   };
+  // Na "Het genre is …": de naam van het genre zelf.
+  const GENRE_NAAM = { ...GENRE_TEKST, muzikaal: "muzikaal" };
   // Theaterseizoen voor titels ("2026-2027"): vanaf augustus het nieuwe seizoen.
   const SEIZOEN = (() => { const [j, m] = db.today.split("-").map(Number); return m >= 8 ? `${j}-${j + 1}` : `${j - 1}-${j}`; })();
   // Meta-description van hele zinnen: de eerste altijd, de volgende alleen als het geheel onder de 155 tekens
@@ -2667,7 +2669,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const naam = esc(a.naam);
     const titels = [...new Set(list.map((g) => echteTitel(g.voorstelling)).filter(Boolean))];
     const showIds = [...new Set(list.map((g) => g.voorstelling).filter((vid) => echteTitel(vid)))];
-    const genres = telPer(list, (g) => V.get(g.voorstelling).genre).map(([k]) => GENRE_TEKST[k]);
+    const genres = telPer(list, (g) => V.get(g.voorstelling).genre).map(([k]) => GENRE_NAAM[k]);
     const steden = telPer(list, (g) => T.get(g.theater).plaats);
     const zalen = telPer(list, (g) => g.theater);
     const jaren = [...new Set(list.map((g) => fmt.year(g.datum)))];
@@ -2739,7 +2741,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       ? `In ${plural(steden.length, "plaats", "plaatsen")}, onder meer ${opsomming(steden.slice(0, 6).map(([p]) => plaatsLink(p)))}.`
       : `In ${new Set(list.map((g) => g.theater)).size === 1 ? `${theaterLink(eerste.theater)} in ` : ""}${plaatsLink(steden[0][0])}.`]);
     if (titels.length) vragen.push([titels.length === 1 ? `Wat is de voorstelling van ${a.naam}?` : `Welke voorstellingen speelt ${a.naam}?`,
-      `${titels.length === 1 ? `De voorstelling heet <em>${esc(titels[0])}</em>.` : `${opsomming(titels.slice(0, 4).map((t) => `<em>${esc(t)}</em>`))}.`} Het genre is ${opsomming(telPer(list, (g) => V.get(g.voorstelling).genre).slice(0, 2).map(([k]) => GENRE_TEKST[k]))}.`]);
+      `${titels.length === 1 ? `De voorstelling heet <em>${esc(titels[0])}</em>.` : `${opsomming(titels.slice(0, 4).map((t) => `<em>${esc(t)}</em>`))}.`} Het genre is ${opsomming(telPer(list, (g) => V.get(g.voorstelling).genre).slice(0, 2).map(([k]) => GENRE_NAAM[k]))}.`]);
     const be = list.filter((g) => T.get(g.theater).land === "BE");
     if (be.length || a.land === "BE") vragen.push([`Speelt ${a.naam} ook in België?`, be.length
       ? `Ja, ${keer(be.length)}: in ${opsomming([...new Set(be.map((g) => T.get(g.theater).plaats))].map(plaatsLink))}.`
@@ -3204,7 +3206,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       (zalen.length === 1
         ? `${list.length === 1 ? "De voorstelling is" : "Alle voorstellingen zijn"} in ${theaterLink(zalen[0][0])} in ${plaatsLink(steden[0][0])}.`
         : `De voorstelling is te zien in ${steden.length > 1 ? `${steden.length} plaatsen: ${opsomming(steden.slice(0, 10).map(([p]) => plaatsLink(p)))}${steden.length > 10 ? " en meer" : ""}` : plaatsLink(steden[0][0])}.`) +
-      ` Het genre is ${opsomming(genresVanV(v).map((x) => GENRE_TEKST[x]))}.</p>`);
+      ` Het genre is ${opsomming(genresVanV(v).map((x) => GENRE_NAAM[x]))}.</p>`);
     const p2 = [];
     const premiere = bijzonder(list, "première")[0];
     if (premiere) p2.push(`De première is op ${fmt.long(premiere.datum)} in ${theaterLink(premiere.theater)}.`);
@@ -3581,8 +3583,9 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       ],
     },
     // Sinds november 2026, op verzoek van de eigenaar; met de hand toegekend, vaak als extra genre naast cabaret.
+    // Het genre heet "Muzikaal" (2 januari 2027, verzoek van de eigenaar); `onderwerp` is de naam in zinnen en voor Google.
     muzikaal: {
-      kop: "Muzikaal cabaret", meervoud: "muzikale voorstellingen", wie: "artiesten", kleur: "lila",
+      kop: "Muzikaal", onderwerp: "Muzikaal cabaret", meervoud: "muzikale voorstellingen", wie: "artiesten", kleur: "lila",
       titel: `Muzikaal cabaret ${SEIZOEN}: voorstellingen met liedjes en muziek`,
       uitleg: "Muzikaal cabaret is cabaret waarin liedjes en muziek een grote rol spelen: de artiest zingt, speelt piano of gitaar, of staat op het podium met een band. De grap zit net zo goed in de tekst van het lied als in de conference ertussen.",
       vragen: [
@@ -3651,7 +3654,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const tryouts = list.filter((x) => x.soort === "try-out").length;
     const anders = GENRE_PAGINAS.filter((x) => x !== g);
     // "Oudejaarsconference 2026" -> "oudejaarsconference"
-    const onderwerp = info.kop.replace(/ \d{4}$/, "").toLowerCase();
+    const onderwerp = (info.onderwerp || info.kop).replace(/ \d{4}$/, "").toLowerCase();
     const naamMet = ([id, n]) => `${artiestLink(A.get(id))} (${n})`;
     const tekst = [`<p>${info.uitleg}</p>`];
     tekst.push(`<p>De komende tijd staan er ${list.length.toLocaleString("nl-NL")} ${info.meervoud} in de agenda, in ${plural(zalen, "zaal", "zalen")} in ${plural(steden.length, "plaats", "plaatsen")}.${artiesten.length ? ` Het vaakst te zien zijn ${opsomming(artiesten.map(naamMet))}.` : ""} De meeste voorstellingen zijn in ${opsomming(steden.slice(0, 5).map(([p, n]) => `${plaatsLink(p)} (${n})`))}.</p>`);
@@ -3673,7 +3676,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
     const zoekTekst = info.zoekVoorbeeld ? { voorbeeld: info.zoekVoorbeeld } : {};
     const filterHtml = groot ? filters(list, { genre: false, afstand: true, icoon: true, ...zoekTekst }) : list.length > 12 ? filters(list, { maand: true, afstand: true, icoon: true, ...zoekTekst }) : "";
     // Korte namen in de rij (verzoek van de eigenaar, november 2026); het huidige genre staat vooraan, zodat je ziet waar je bent.
-    const KORT = { muzikaal: "Muzikaal", actueel: "Actueel", improvisatie: "Improvisatie", engelstalig: "Engelstalig" };
+    const KORT = { actueel: "Actueel", improvisatie: "Improvisatie", engelstalig: "Engelstalig" };
     const genreRij = `<nav class="periode genre-rij" aria-label="Genres">${[g, ...GENRE_PAGINAS.filter((x) => x !== g)].map((x) => `<a href="${genrePad(x)}"${x === g ? ' aria-current="page"' : ""}>${esc(KORT[x] || GENRE_INFO[x].kop.replace(/ \d{4}$/, ""))} <span class="genre-n">${genreLijst(x).length}</span></a>`).join("")}</nav>`;
     const body = `${KOP_KLEUR}
     <div class="home-kop agenda-kop genre-kop">
@@ -3706,7 +3709,7 @@ ${uitgelichtBlok("home") ? `<div class="wrap">${uitgelichtBlok("home")}</div>` :
       ${faqHtml(vragen, `Veelgestelde vragen over ${onderwerp}`)}
     </section>`;
     const namen = artiesten.slice(0, 3).map(([id]) => A.get(id).naam);
-    const desc = info.desc ? info.desc(list, steden, namen) : zinnen(`${info.kop} in ${SEIZOEN}: ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden.length, "plaats", "plaatsen")} in Nederland en België.`, namen.length ? `Met onder meer ${opsomming(namen)}.` : "", "Kaarten koop je bij het theater.");
+    const desc = info.desc ? info.desc(list, steden, namen) : zinnen(`${info.onderwerp || info.kop} in ${SEIZOEN}: ${plural(list.length, "voorstelling", "voorstellingen")} in ${plural(steden.length, "plaats", "plaatsen")} in Nederland en België.`, namen.length ? `Met onder meer ${opsomming(namen)}.` : "", "Kaarten koop je bij het theater.");
     return layout({ title: info.titel, description: desc, path: pad, section: "agenda", body,
       schema: { type: "CollectionPage", kruimels: [["Agenda", "/agenda/"], [info.kop, pad]], extra: [...eventsLd(eerste), faqLd(vragen, pad)] } });
   }
