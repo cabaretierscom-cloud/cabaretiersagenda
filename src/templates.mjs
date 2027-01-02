@@ -77,7 +77,7 @@ const TAB_ICON = {
 };
 function tabBalk(path, section) {
   const actief = path === "/" ? "home" : path.startsWith("/in-de-buurt/") ? "buurt" : section === "artiesten" ? "artiesten" : section === "theaters" || section === "comedyclubs" ? "theaters" : section === "agenda" ? "agenda" : "";
-  return `<nav class="tabbalk" aria-label="Snelmenu">${[["home", "/", "Home"], ["agenda", "/agenda/", "Agenda"], ["buurt", "/in-de-buurt/", "In de buurt"], ["artiesten", "/artiesten/", "Artiesten"], ["theaters", "/theaters/", "Theaters"]]
+  return `<nav class="tabbalk" aria-label="Snelmenu">${[["home", "/", "Ontdek"], ["agenda", "/agenda/", "Agenda"], ["buurt", "/in-de-buurt/", "In de buurt"], ["artiesten", "/artiesten/", "Artiesten"], ["theaters", "/theaters/", "Theaters"]]
     .map(([k, href, label]) => `<a href="${href}"${k === actief ? ' aria-current="page"' : ""}><span class="tab-ic">${TAB_ICON[k]}</span><span class="tab-label" data-nosnippet>${label}</span></a>`).join("")}</nav>`;
 }
 
